@@ -58,6 +58,9 @@ def textfood(d):
   for k,l in [('food_name','样品名'),('table_serial','表序'),('aliases','别名'),('english','英文名'),('latin','拉丁学名'),('category','分类'),('variety','品种'),('state','状态'),('origin','产地'),('process','处理'),('description','样品描述')]:
    if row.get(k):ls.append(l+'　'+fmt(row[k]))
   ls.extend(line(n)for n in row['nutrients'])
+  for n in row['nutrients']:
+   source=n.get('representative_source')
+   if source:ls.append(n['name']+'来源　'+source['name']+' · '+source['sample_id']+'（表序 '+source['serial']+'）')
 
  return '\n'.join(ls)+'\n'
 F={r['food_id']:dict(r)for r in Q('select *from foods order by food_id')}
@@ -78,9 +81,22 @@ for row in Q("select *from samples order by case series when '样品描述' then
 for f in F:
  if not B[f]:entry(f,f,None,F[f]['name'])
 symbols={'微量或未检出':'Tr','未检测':'—','未检出':'Tr','空白':'','短横线':'-','无可用值':'un','*':'*'}
+# 补充项保留原专项表样品和来源，禁止与原项重复累加。
+linked={}
+if Q("select name from sqlite_master where type='table' and name='representative_links'").fetchone():
+ for a in Q('''select l.sample_id,n.field_key,l.source_sample_id,b.food_name,b.table_serial,
+ t.value as actual,m.value as source_value,t.status as actual_status,m.status as source_status
+ from representative_links l join nutrients n on n.id=l.nutrient_id
+ join samples b on b.sample_id=l.source_sample_id
+ join measurements t on t.sample_id=l.sample_id and t.nutrient_id=l.nutrient_id
+ join measurements m on m.sample_id=l.source_sample_id and m.nutrient_id=l.nutrient_id'''):
+  check(a['actual']==a['source_value'] and a['actual_status']==a['source_status'],'source mismatch')
+  linked[a['sample_id'],a['field_key']]=dict(sample_id=a['source_sample_id'],name=a['food_name'],serial=a['table_serial'])
 def nutrient(r):
  sid,k,label,v,prec,u,b,den,st=r
- return dict(key=k,name=label,value=v,unit=u,decimals=prec,basis=b,denominator=den,status=st,symbol=symbols.get(st))
+ n=dict(key=k,name=label,value=v,unit=u,decimals=prec,basis=b,denominator=den,status=st,symbol=symbols.get(st))
+ if (sid,k)in linked:n['representative_source']=linked[sid,k]
+ return n
 sql='select sample_id,field_key,field_name,value,decimals,unit,basis,denominator,status from food_search order by sample_id,field_key'
 count=0
 for row in Q(sql):
@@ -162,7 +178,8 @@ for k,d in D.items():
   if z['process'] and z['process'] not in terms:terms.append(z['process'])
 
  terms=items(terms)
- label=' · '.join(items([d['name'],*d['aliases'],*manual.get(k,[]),*detail]))+' ｜ '+k+' ｜ '+'、'.join(items(a['series']for a in ss if a['nutrients']) or ['仅目录'])
+ related_series=[n['name']+'（代表值）' for a in ss for n in a['nutrients'] if 'representative_source' in n]
+ label=' · '.join(items([d['name'],*d['aliases'],*manual.get(k,[]),*detail]))+' ｜ '+k+' ｜ '+'、'.join(items([a['series']for a in ss if a['nutrients']]+related_series) or ['仅目录'])
  summary[k]=dict(name=shown,original_name=old,id=k,food_id=f,category=cat,label=label,terms=terms,**rowlinks(k))
  write('foods/'+k+'.json',dump(d))
  txt=textfood(d);write('text/'+k+'.txt',txt)
@@ -230,6 +247,11 @@ search_ui=r"""
 #finder button:disabled{cursor:default;color:#65776e;background:#eef2ef}
 #count{font-size:.92rem;color:#36574a;padding:.44rem .1rem 0}
 #foods{margin-top:.5rem}#foods li{scroll-margin-top:8rem}#foods li:hover{background:#f0f7f2}
+.pager:not([hidden]){display:flex;align-items:center;justify-content:center;gap:1rem;margin:.5rem 0}
+.pager button{cursor:pointer;background:#fff;border:1px solid #a1bdb1;border-radius:8px;font:inherit;color:#00634d;padding:.4rem .85rem}
+.pager button:disabled{color:#7a8b84;cursor:default;border-color:#d5e1da}
+.page{font-size:.94rem;font-variant-numeric:tabular-nums}
+
 #nohit{padding:1.25rem;background:white;border-radius:.7rem}
 @media(max-width:540px){#finder{font-size:1rem}.searchbox{gap:.45rem;padding-left:.7rem}#finder button{padding:.4rem .62rem}#food-query::placeholder{font-size:.91rem}#count{font-size:.85rem}}
 </style>
@@ -250,39 +272,61 @@ search_js=r"""
 const el=id=>document.getElementById(id);
 const form=el('finder'),input=el('food-query'),clear=el('clear-query'),list=el('foods');
 const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s,、·()\[\]【】/]+/gu,'');
-const records=Array.from(list.children,li=>{
- const label=li.firstElementChild.textContent;
+// 无脚本时直接展示完整索引；支持脚本时只解析当前页的记录节点。
+const raw=el('source-data').textContent;
+const unescapeText=s=>s.replace(/&lt;/g,'<').replace(/&gt;/g,'>').replace(/&quot;/g,'"').replace(/&#x27;/g,"'").replace(/&amp;/g,'&');
+const chunks=raw.slice(raw.indexOf('<ul>')+4,raw.indexOf('</ul>')).split('<li>').slice(1);
+const records=chunks.map(chunk=>{
+ const markup=chunk.slice(0,chunk.lastIndexOf('</li>'));
+ const label=unescapeText(markup.slice(markup.indexOf('>')+1,markup.indexOf('</a>')));
  const primary=norm(label.split(/[（(［\[·｜]/)[0]);
  const names=label.split('｜')[0].split(' · ').map(norm);
- let text=norm(label+'|'+li.querySelector('small').textContent);
+ let text=norm(label+'|'+unescapeText(markup.slice(markup.indexOf('<small>')+7,markup.indexOf('</small>'))));
  if(text.includes('无皮'))text+='|去皮';
  if(text.includes('无骨'))text+='|去骨';
- return {li,primary,names,text,code:norm(label.split('｜')[1]||'')};
+ return {markup,primary,names,text,code:norm(label.split('｜')[1]||'')};
 });
 const fmt=n=>n.toLocaleString('zh-CN');
-let frame=0,previous=null;
+const pageSize=40;
+let current=0,results=records,previous=null,frame=0;
+function draw(move){
+ const pages=Math.max(1,Math.ceil(results.length/pageSize));
+ current=Math.max(0,Math.min(current,pages-1));
+ const start=current*pageSize;
+ list.innerHTML=results.slice(start,start+pageSize).map(r=>'<li>'+r.markup.slice(0,r.markup.indexOf('<small>'))+'</li>').join('');
+ el('nohit').hidden=!!results.length;
+ el('count').textContent=(input.value.trim()?'找到 ':'共 ')+fmt(results.length)+' 条记录'+(results.length?' · 显示 '+fmt(start+1)+'–'+fmt(Math.min(start+pageSize,results.length)):'');
+ for(const pager of document.querySelectorAll('.pager')){
+  pager.hidden=pages<=1;
+  pager.querySelector('.page').textContent=(current+1)+' / '+pages;
+  pager.querySelector('.prev').disabled=current===0;
+  pager.querySelector('.next').disabled=current+1===pages;
+ }
+ if(move&&window.scrollY>0)window.scrollTo(0,0);
+}
 function run(){
  const value=input.value.trim();
+ clear.disabled=!input.value;
  if(previous===value)return;
  const words=value.split(/[\s,，、]+/u).map(norm).filter(Boolean);
  const term=norm(value);
- const groups=[[],[],[],[]];
- for(const row of records){
-  const hit=words.every(w=>row.text.includes(w));
-  if(row.li.hidden===hit)row.li.hidden=!hit;
-  if(hit)groups[!words.length?3:row.code===term||row.names.includes(term)?0:row.primary===term?1:row.primary.startsWith(words[0])?2:3].push(row.li);
+ if(!words.length)results=records;
+ else{
+  const groups=[[],[],[],[]];
+  for(const row of records){
+   if(!words.every(w=>row.text.includes(w)))continue;
+   const rank=row.code===term||row.names.includes(term)?0:row.primary===term?1:row.primary.startsWith(words[0])?2:3;
+   groups[rank].push(row);
+  }
+  results=groups.flat();
  }
- const shown=groups.flat();
- if(words.length&&shown.length>0&&shown.length<500)list.prepend(...shown);
- if(previous&&!words.length)list.replaceChildren(...records.map(x=>x.li));
- el('related').hidden=words.length>0;
- el('nohit').hidden=shown.length!==0;
- el('count').textContent=words.length?'找到 '+fmt(shown.length)+' 条记录，共 '+fmt(records.length)+' 条':'共 '+fmt(records.length)+' 条记录 · 可用空格组合搜索，如“鸡腿 去皮”';
- clear.disabled=!input.value;
- if(previous!==null&&form.getBoundingClientRect().top<=1)form.scrollIntoView({block:'start'});
- previous=value;
+ current=0;draw(previous!==null);previous=value;
 }
-function refresh(){cancelAnimationFrame(frame);frame=requestAnimationFrame(run)}
+for(const pager of document.querySelectorAll('.pager')){
+ pager.querySelector('.prev').onclick=()=>{current--;draw(true)};
+ pager.querySelector('.next').onclick=()=>{current++;draw(true)};
+}
+function refresh(e){if(e.isComposing)return;cancelAnimationFrame(frame);frame=requestAnimationFrame(run)}
 input.addEventListener('input',refresh);
 input.addEventListener('compositionend',refresh);
 form.addEventListener('submit',e=>{e.preventDefault();run();input.blur()});
@@ -293,7 +337,9 @@ form.hidden=false;run();
 })();
 </script>
 """
-write('names.html',html('名称索引',search_ui+'<ul id="foods">'+''.join(listitem(k,True) for k in ordered)+'</ul><section id="related"><h2>同组名称</h2><ul>'+''.join(namehtml)+'</ul></section>'+search_js))
+pager='<div class="pager" hidden><button type="button" class="prev">上一页</button><span class="page"></span><button type="button" class="next">下一页</button></div>'
+fallback='<noscript id="source-data"><ul>'+''.join(listitem(k,True) for k in ordered)+'</ul><section id="related"><h2>同组名称</h2><ul>'+''.join(namehtml)+'</ul></section></noscript>'
+write('names.html',html('名称索引',search_ui+pager+'<ul id="foods" class="paged"></ul>'+pager+fallback+search_js))
 
 cats=[]; catlinks=[];md=['# 食材分类','']
 for cat,entries in sorted(groups.items()):
@@ -321,7 +367,7 @@ write('AI_QUERY.md',f"""# 中国食物营养查询
 
 显示名直接列出同码样品明确标注的生熟、保存、去皮去骨等属性。原名仍可检索。未列出的属性不可默认。购入时带壳、制样去壳的食品按取样状态显示。\n\n1. 已知名称时先尝试 {RAW}names/鸡心.txt ，将“鸡心”换成所需名称，中文可用 UTF-8 URL 编码。结果列出候选及绝对链接。若找不到，请改用[小分类索引]({RAW}categories/index.json)或[完整名称索引]({RAW}index.json)，也可在[文本索引]({RAW}index.txt)中查代码、英文名或俗称。组级名称只是查找线索。
 2. 已知查询编号时可直接读 {RAW}text/091203.txt 或 {RAW}foods/091203.json ，替换文件名中的编号。保留前导零和 x。Raw 不通时打开 {WEB}view/091203.html 或 {WEB}text/091203.txt 。所有页面均可直接读取，无需脚本或 SQL。
-3. 同名、部位、产地、生熟或品牌不同要分别列出。无法确定时先问使用者。同码内各表按 sample_id 分块，不能把相同指标加在一起。没有统一编码的专项表以 SAMPLE- 编号单列，不单凭名称拼入。FOOD- 独立名称条目可能没有测量值。
+3. representative_source 表示该项取自独立的同类代表值，不等同于本批次实测，也不要与来源项重复相加。同名、部位、产地、生熟或品牌不同要分别列出。无法确定时先问使用者。同码内各表按 sample_id 分块，不能把相同指标加在一起。没有统一编码的专项表以 SAMPLE- 编号单列，不单凭名称拼入。FOOD- 独立名称条目可能没有测量值。
 4. 全量查询读完所有样品和全部指标。按各自单位、基准、百分比分母报告。value 是数值，decimals 是小数位，symbol 是符号。0 为数字零，Tr 按表区分未检出、微量或未检出，— 为未检测，- 为短横线，un 为无可用值，空白保持为空。* 保留书中星号，含义依所在表而定。不能用零填缺失数据。读取失败或没有数据时明确说明，禁止编造数值。
 5. 示例只展示一个查询编号，不代表唯一匹配。食物组成数据来自第六版两册及相应数值校订。
 
@@ -345,7 +391,7 @@ for k in ordered:
   for r,n in zip(actual,a['nutrients']):
    check(n==nutrient(r) and line(n) in txt,(sid,n['key']));checked+=1
 check(checked==count,'roundtrip')
-report=dict(enriched_names=sum(d["name"]!=d["original_name"] for d in summary.values()),database_sha256=before,food_ids=len(F),codes=Q('select count(*)from codes').fetchone()[0],records=len(D),samples=len(sample),uncoded_samples=sum(not a['food_code']for a in sample.values()),categories=len(cats),cells=count,verified=checked,numeric=Q('select count(value) from measurements').fetchone()[0],name_paths=len(short),missing_links=0,duplicate_samples=0,unreachable=0)
+report=dict(representative_links=len(linked),enriched_names=sum(d["name"]!=d["original_name"] for d in summary.values()),database_sha256=before,food_ids=len(F),codes=Q('select count(*)from codes').fetchone()[0],records=len(D),samples=len(sample),uncoded_samples=sum(not a['food_code']for a in sample.values()),categories=len(cats),cells=count,verified=checked,numeric=Q('select count(value) from measurements').fetchone()[0],name_paths=len(short),missing_links=0,duplicate_samples=0,unreachable=0)
 write('validation.json',json.dumps(report,indent=2))
 print(report,flush=True)
 for name in sorted({p.split('/')[0] for p in paths}):
