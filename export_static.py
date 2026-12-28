@@ -47,7 +47,7 @@ def line(n):
  if n['status'] and n['status']!='*':info.append(n['status'])
  return fmt(n['name'])+' ['+n['key']+']　'+value+'　'+' ｜ '.join(info)
 def textfood(d):
- fields={'id':'查询编号','food_code':'食物编码','food_id':'食材ID','name':'名称','category':'分类','english':'英文名','aliases':'别名','latin':'拉丁学名',}
+ fields={'id':'查询编号','food_code':'食物编码','food_id':'食材ID','name':'名称','original_name':'原名','category':'分类','english':'英文名','aliases':'别名','latin':'拉丁学名',}
  ls=[]
  for k,l in fields.items():
   x=d.get(k)
@@ -92,6 +92,39 @@ def category(t):
  return (t or '其他').split('/')[0].strip()
 def rowlinks(k):
  return {'txt':link('text/'+k+'.txt'),'json':link('foods/'+k+'.json'),'web':link('view/'+k+'.html',WEB)}
+# 只取同一编码的样品描述。区分购入状态和制样，保留未删节的原名及描述。
+descriptors=set("""生 熟 鲜 鲜肉 鲜活 新鲜 冷冻 冷藏 冰鲜 真空冷冻运输 冷冻运输 无皮无骨 无骨 无皮 去皮 去骨 带皮 带骨 不含鱼骨和内脏 去大骨 去刺 去鳞 去鳃 去鳍 去壳 去硬壳 带壳 去内脏 去头 去筋 去爪 去蒂 去核 去子 去根 去瓤 去叶 去老叶 去粗根 去根须 去果芯 去老茎 去粗茎 去节 去表皮刺 去除头和爪 瘦 纯瘦肉 肥瘦肉 肥瘦 后腿肉 牛腱肉 牛霖肉 藏香猪后腿 整只 干 干品 干燥 晒干 晾干 阴干 风干 油浸 腌制 发酵 加盐 加盐风干 罐装 超高温灭菌 人工养殖 野生 深海 水池养 隔水蒸 隔水蒸15分钟 泡发 烤熟 蒸熟 煮熟 裹面包屑冷冻""".split())
+expansion={'整块带骨带皮肉':['带骨','带皮'],'带皮带骨':['带皮','带骨'],'含鱼皮':['带皮'],'骨和内脏':['去骨','去内脏'],'胸脯肉皮肉混合打匀':['胸脯肉','皮肉混合'],'鲜活鱼去鳞':['鲜活','去鳞'],'鱼化冻后去鳞':['化冻','去鳞'],'除去内脏':['去内脏']}
+def display(d):
+ name=d['name'];ss=d['samples']
+ sample_rows=[z for z in ss if z['series']=='样品描述']
+ check(len(sample_rows)<=1,d['id'])
+ if not sample_rows:return name,[]
+ row=sample_rows[0]; check(row['food_code']==d['food_code'] and row['food_id']==d['food_id'],d['id'])
+ desc=re.split('主要原料|配料|商品名|原料：',row['description'] or '')[0]
+ def parts(text):
+  return items(v for p in re.split('[，。、；,;]',text or '') for v in expansion.get(p.strip(),[p.strip()] if p.strip() in descriptors else []))
+ tags=parts(desc); prep=parts(row['process'])
+ # 食用部已去除的部分不使用原料状态描述。
+ for tag in prep:
+  if tag in ['去壳','去硬壳','去骨','去皮','去刺']:
+   tags=[v for v in tags if v!='带'+tag[-1] and not(v=='带壳' and tag=='去皮')]
+ if '泡发' in prep:tags=[t for t in tags if t!='干']
+ # 运输温度不等同于食用状态；重复的运输说明仅保留在描述中。
+ tags=[t for t in tags if t not in ('冷冻运输','真空冷冻运输')]
+ existing=re.split('[（），,、；()]+',name)
+ if any(t in existing for t in ('干','干制','干品')):tags=[t for t in tags if t not in ('鲜','鲜活','新鲜')]
+ if '带壳' in existing and '去壳' in prep:prep=['制样去壳' if t=='去壳' else t for t in prep]
+ tags=[('熟' if t in ('烤熟','蒸熟','煮熟') and t[0] in existing else t) for t in tags]
+ labels=items(t for t in tags+prep if t not in existing and not (t=='去骨' and '脱骨' in name) and not (t in ('牛腱肉','牛霖肉') and t in name))
+ if not labels:return name,[]
+ head,br,tail=name.partition('[')
+ if not br:head,br,tail=name.partition('［')
+ note='、'.join(labels)
+ shown=head[:-1]+'、'+note+'）' if head.endswith('）') else head+'（'+note+'）'
+ return shown+br+tail,labels
+
+
 def rank(k):
  d=D[k];return (not any(a['series']=='常规营养'for a in d['samples']),not bool(d['food_code']),not any(a['nutrients'] for a in d['samples']),k)
 for k,d in D.items():
@@ -103,12 +136,34 @@ for k,d in D.items():
  d['latin']=' / '.join(scientific) or None
  terms=items([d['name'],base(d['name']),d['english'],*scientific,*d['aliases'],*manual.get(k,[]),*[a['food_name'] for a in ss]])
  
+ old=d['name']
+ shown,tags=display(d)
+ if tags:
+  d['original_name']=old
+  d['name']=shown
+  terms=items([*terms,shown,shown.split('[')[0]])
+ # 同时可用常见名称与取样特征检索；不向原名添加推测条件。
+ if tags:
+  for term in items([base(old),*manual.get(k,[]),*d['aliases']]):
+   if term:terms.append(term+'（'+'、'.join(tags)+'）')
+  terms=items(terms)
  if len(B[f])==1:terms=items(terms+sorted(N[f]))
  for t in terms:byname[t].add(k)
+ for key in ('去皮','去骨','带皮','带骨','冷冻','冷藏','去刺','无皮','无骨','去壳','生','熟'):
+  if key in tags or ('无皮无骨' in tags and key in ('去皮','去骨','无皮','无骨')):
+   for nm in items([base(old),*manual.get(k,[])]):
+    if nm:
+     terms.append(key+nm)
+     byname[key+nm].add(k)
  cat=category(d['category']);groups[cat].append(k)
- detail=items(z[a]for z in ss for a in ['variety','state','origin','process','description'] if z[a] and z[a]!='未说明')
+ detail=items(z[a]for z in ss for a in ['variety','origin'] if z[a] and z[a] not in shown)
+ for z in ss:
+  if z['description'] and z['description'] not in terms:terms.append(z['description'])
+  if z['process'] and z['process'] not in terms:terms.append(z['process'])
+
+ terms=items(terms)
  label=' · '.join(items([d['name'],*d['aliases'],*manual.get(k,[]),*detail]))+' ｜ '+k+' ｜ '+'、'.join(items(a['series']for a in ss if a['nutrients']) or ['仅目录'])
- summary[k]=dict(id=k,food_id=f,category=cat,label=label,terms=terms,**rowlinks(k))
+ summary[k]=dict(name=shown,original_name=old,id=k,food_id=f,category=cat,label=label,terms=terms,**rowlinks(k))
  write('foods/'+k+'.json',dump(d))
  txt=textfood(d);write('text/'+k+'.txt',txt)
  page=html(d['name']+' · '+k,'<p>'+anchor('text/'+k+'.txt','纯文本')+'　'+anchor('foods/'+k+'.json','JSON')+'</p><pre>'+esc(txt)+'</pre>')
@@ -133,14 +188,14 @@ check(len(ordered)==sum(map(len,groups.values())),'index')
 # 未明确对应某一编码的中英文与学名只作名称组检索，不当作特定样品的事实。
 extra=defaultdict(set)
 for f in F:
- for term in N[f]:
+ for term in sorted(N[f]):
   if not byname[term].intersection(B[f]):extra[term].add(f)
 for f,ll in langs['latin'].items():
  if f in B:
   for cn,la in ll:
    if la and not byname[la].intersection(B[f]):extra[la].add(f)
 for t,fs in extra.items():
- for f in fs:
+ for f in sorted(fs):
   for k in B[f]:
    if t not in summary[k]['terms']:summary[k]['terms'].append(t)
 # 目录组名只扩大候选，不合并营养数据。
@@ -159,7 +214,7 @@ for term in sorted(set(byname)|set(extra)):
   namepaths[path.lower()]=term
   write(path,term+'\n'+'\n'.join(textitem(k) for k in direct)+ ('\n同组候选，需核实样品\n'+'\n'.join(textitem(k)for k in related) if related else ''))
   short[term]=link(path)
- if related:namehtml.append('<li>'+esc(term)+' · 同组候选 '+' '.join(anchor('view/'+k+'.html',k) for k in related)+'</li>')
+ if related:namehtml.append('<li>'+esc(term)+' · 同组候选 '+' '.join(anchor('view/'+k+'.html',D[k]['name']+' '+k) for k in related)+'</li>')
 check(indexed==set(D),'unreachable')
 write('names.html',html('名称索引',head+'<ul>'+''.join(listitem(k,True) for k in ordered)+'</ul><h2>同组名称</h2><ul>'+''.join(namehtml)+'</ul>'))
 cats=[]; catlinks=[];md=['# 食材分类','']
@@ -179,14 +234,14 @@ demo={'牛后腿肉':'082103','鸡胸脯肉':'091112','鸡心':'091203','鸡肝'
 quick=[];md=[]
 for t,k in demo.items():
  check(k in byname[t] and t in short,(t,k))
- quick.append('<li>'+anchor('view/'+k+'.html',t)+' · '+anchor('names/'+t+'.txt','同名条目')+'</li>')
+ quick.append('<li>'+anchor('view/'+k+'.html',D[k]['name'])+' · '+anchor('names/'+t+'.txt','同名条目')+'</li>')
  md.append(f"- [{t}候选]({short[t]}) · [{k} 网页]({rowlinks(k)['web']}) · [TXT]({rowlinks(k)['txt']}) · [JSON]({rowlinks(k)['json']})")
-write('index.html',html('中国食物营养查询','<p>《中国食物成分表》第六版双册 · '+str(len(F))+' 个食材索引 · '+str(count)+' 个营养数据位置</p><p>'+anchor('names.html','按中文、俗称、英文或学名查找')+'　<a href="'+GH+'AI_QUERY.md">AI 查询说明</a></p><h2>常用查询</h2><ul class="grid">'+''.join(quick)+'</ul><h2>按分类查找</h2>'+grid+'<p>同名样品分别列出。微量、未检测和空白均不等于零。</p>'))
+write('index.html',html('中国食物营养查询','<p>《中国食物成分表》第六版双册 · '+str(len(F))+' 个食材索引 · '+str(count)+' 个营养数据位置</p><p>'+anchor('names.html','按名称、生熟、带皮或去皮查找')+'　<a href="'+GH+'AI_QUERY.md">AI 查询说明</a></p><h2>常用查询</h2><ul class="grid">'+''.join(quick)+'</ul><h2>按分类查找</h2>'+grid+'<p>同名样品分别列出。微量、未检测和空白均不等于零。</p>'))
 write('AI_QUERY.md',f"""# 中国食物营养查询
 
 [查询首页]({WEB}) · [按名称查找]({WEB}names.html) · [分类目录]({WEB}categories/index.html)
 
-1. 已知名称时先尝试 {RAW}names/鸡心.txt ，将“鸡心”换成所需名称，中文可用 UTF-8 URL 编码。结果列出候选及绝对链接。若找不到，请改用[小分类索引]({RAW}categories/index.json)或[完整名称索引]({RAW}index.json)，也可在[文本索引]({RAW}index.txt)中查代码、英文名或俗称。组级名称只是查找线索。
+显示名直接列出同码样品明确标注的生熟、保存、去皮去骨等属性。原名仍可检索。未列出的属性不可默认。购入时带壳、制样去壳的食品按取样状态显示。\n\n1. 已知名称时先尝试 {RAW}names/鸡心.txt ，将“鸡心”换成所需名称，中文可用 UTF-8 URL 编码。结果列出候选及绝对链接。若找不到，请改用[小分类索引]({RAW}categories/index.json)或[完整名称索引]({RAW}index.json)，也可在[文本索引]({RAW}index.txt)中查代码、英文名或俗称。组级名称只是查找线索。
 2. 已知查询编号时可直接读 {RAW}text/091203.txt 或 {RAW}foods/091203.json ，替换文件名中的编号。保留前导零和 x。Raw 不通时打开 {WEB}view/091203.html 或 {WEB}text/091203.txt 。所有页面均可直接读取，无需脚本或 SQL。
 3. 同名、部位、产地、生熟或品牌不同要分别列出。无法确定时先问使用者。同码内各表按 sample_id 分块，不能把相同指标加在一起。没有统一编码的专项表以 SAMPLE- 编号单列，不单凭名称拼入。FOOD- 独立名称条目可能没有测量值。
 4. 全量查询读完所有样品和全部指标。按各自单位、基准、百分比分母报告。value 是数值，decimals 是小数位，symbol 是符号。0 为数字零，Tr 按表区分未检出、微量或未检出，— 为未检测，- 为短横线，un 为无可用值，空白保持为空。* 保留书中星号，含义依所在表而定。不能用零填缺失数据。读取失败或没有数据时明确说明，禁止编造数值。
@@ -212,7 +267,7 @@ for k in ordered:
   for r,n in zip(actual,a['nutrients']):
    check(n==nutrient(r) and line(n) in txt,(sid,n['key']));checked+=1
 check(checked==count,'roundtrip')
-report=dict(database_sha256=before,food_ids=len(F),codes=Q('select count(*)from codes').fetchone()[0],records=len(D),samples=len(sample),uncoded_samples=sum(not a['food_code']for a in sample.values()),categories=len(cats),cells=count,verified=checked,numeric=Q('select count(value) from measurements').fetchone()[0],name_paths=len(short),missing_links=0,duplicate_samples=0,unreachable=0)
+report=dict(enriched_names=sum(d["name"]!=d["original_name"] for d in summary.values()),database_sha256=before,food_ids=len(F),codes=Q('select count(*)from codes').fetchone()[0],records=len(D),samples=len(sample),uncoded_samples=sum(not a['food_code']for a in sample.values()),categories=len(cats),cells=count,verified=checked,numeric=Q('select count(value) from measurements').fetchone()[0],name_paths=len(short),missing_links=0,duplicate_samples=0,unreachable=0)
 write('validation.json',json.dumps(report,indent=2))
 print(report,flush=True)
 for name in sorted({p.split('/')[0] for p in paths}):
