@@ -1,0 +1,46 @@
+name: Publish food tables
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - food.sqlite3
+      - export_static.py
+      - languages.json
+      - .github/workflows/static.yml
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+concurrency:
+  group: food-pages
+  cancel-in-progress: false
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v6
+      - name: Export and validate
+        run: |
+          python3 export_static.py
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -- AI_QUERY.md index.html index.json index.txt names.html categories foods text view names validation.json
+          if ! git diff --cached --quiet; then
+            git commit -qm '更新静态营养数据和检索目录'
+            git push origin HEAD:main
+          fi
+          mkdir _site
+          cp -r AI_QUERY.md index.html index.json index.txt names.html categories foods text view names validation.json _site/
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+  deploy:
+    needs: build
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/deploy-pages@v4
+        id: deployment
