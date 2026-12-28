@@ -1,0 +1,4250 @@
+{
+ "english": {
+  "091201": "Chicken, liver",
+  "091202": "Chicken, liver, broiler",
+  "091203": "Chicken, heart",
+  "121205": "Anchovy, dried",
+  "045422": "Sanqi Tender leaves",
+  "064207": "*Three lakes* tangerine, red-skinned",
+  "122105": "Chinese white shrimp",
+  "043228": "Sponge gourd, raw",
+  "063909": "Chinese kiwi fruit",
+  "045124": "Flat cabbage",
+  "045111": "Broad beaked cabbage",
+  "129011": "Cuttlefish roe",
+  "121116": "Snakehead",
+  "062305": "Date, *Leling*, small",
+  "133005": "Infant formula, mixture of rice, wheat and sugar",
+  "051046": "Cow spunk, dried",
+  "104005": "Cheese, Cheddar, ordinary",
+  "104006": "Cheese, Cheddar, reduced fat",
+  "104008": "Full fat soft cheese",
+  "104011": "Medium fat soft cheese",
+  "062112": "*May fresh* peach",
+  "011102": "Wheat grain, *Fragrant crops*",
+  "061208": "Bretsehneider pear",
+  "101301": "Breast milk",
+  "065013": "Silverweed cinquefoil",
+  "061102": "Summer apple",
+  "012302": "Glutinous rice, special grade",
+  "065020": "Emblic leaf flower",
+  "043205": "Chayote",
+  "061118": "*Crisp* pear",
+  "133003": "Infant formula, mixture of rice, wheat and sugar",
+  "081405": "Pork sausage, for children",
+  "051053": "Late fall oyster, dried",
+  "089004": "Rabbit meat",
+  "089005": "Hare meat, wild",
+  "102102": "Whole milk powder, sugar added",
+  "102101": "Whole milk powder, fortified with vitamin",
+  "102103": "Whole milk powder",
+  "102104": "Whole milk powder, instant",
+  "102201": "Goat whole milk powder",
+  "092102": "Duck, drake, whole",
+  "045303": "Mallow",
+  "061204": "*Winter fruit* pear",
+  "061228": "*Winter fruit* pear, canned",
+  "062312": "Winter jujube",
+  "043221": "Chinese wax gourd or winter melon, raw",
+  "045405": "Winter bamboo shoot",
+  "051004": "Winter mushroom, dried (Flammulina velutipes (Fr.) Sing.2014)",
+  "042103": "Jackbean",
+  "044203": "Fistular onion, chire",
+  "048085": "Acanthopanax senticosus, tender leaf",
+  "048011": "Common cephalanoplos",
+  "065004": "Bureja gooseberry",
+  "048012": "Septemlobate kalopanax",
+  "092302": "Beijing white duck, fatty, force-fed, whole",
+  "092301": "Beijing white duck, roasted, whole",
+  "051029": "Friedchicken mushroom",
+  "031509": "Soybean curd sheet, semisoft",
+  "081307": "Pork, Luncheon meat",
+  "081418": "Pork sausage, Luncheon, maw filled with ground pork",
+  "081417": "Pork sausage, luncheon sausage",
+  "091105": "Chicken, *Huaqing*, whole",
+  "043213": "Pumpkin",
+  "043227": "Pumpkin, raw",
+  "072011": "Pumpkin seed, in shell, roasted",
+  "072025": "Pumpkin seed, in shell, salted and roasted",
+  "072012": "Pumpkin seed kernel",
+  "043214": "Pumpkin meal",
+  "045421": "Pumpkin Tender leaves",
+  "041102": "Radish, red skin and white flesh, round, raw",
+  "091304": "Chicken, stewed with soy sauce and sugar, whole",
+  "081306": "pork, offal, cooked in spices and soy sauce",
+  "061116": "Indian apple",
+  "045201": "Cabbage",
+  "045210": "Cabbage, green, raw",
+  "045211": "Cabbage, purple, raw",
+  "081301": "Pork, Chinese style BBQ, Char Siu",
+  "051017": "*Foreign* double button mushroom",
+  "042201": "Broad bean, sprouted, with seed coat",
+  "052001": "Black-moss, dried",
+  "121110": "Goldfish carp, freshwater",
+  "051010": "Mongolian mushroom, white dried",
+  "045335": "Beta cicla, raw",
+  "061904": "*Hanging egg* wild pear, brown-skinned",
+  "082304": "Beef, curried, dried",
+  "081308": "Pork, cured meat, salted",
+  "066103": "*Hami* cantaloup",
+  "048037": "Squirting cucumber",
+  "042110": "Beans, snap all season",
+  "042120": "Kidney bean, green, with husk, raw",
+  "042121": "Winged bean, with husk, raw",
+  "022104": "Mixed starch",
+  "061103": "*Bright China* apple",
+  "048051": "Aizoon stonecrop",
+  "048019": "Bugleweed",
+  "048018": "Belvedere",
+  "051003": "Lichens, soaked in water",
+  "042114": "Ridge bean, green",
+  "122109": "Sand shrimp, greasyback shrimp",
+  "121204": "Japanese anchovy, marine",
+  "122113": "Shrimp, small, freshwater",
+  "129006": "Cuttlefish, fresh",
+  "129007": "Cuttlefish, dried",
+  "048054": "Asian selfheal",
+  "048016": "Giant vetch",
+  "048015": "Rippleseed plantain",
+  "045101x": "*Bok choi*, white",
+  "045102": "*Bok choi*, white",
+  "045103": "*Bok choi*, green",
+  "045104": "*Bok choi*, white",
+  "045117": "Chinese cabbage, *Bok choi*, white leaves and stems, raw",
+  "045118": "Chinese cabbage, *Bok choi*, green leaves and stems, raw",
+  "051002": "Red mushroom, large, dried",
+  "081403": "Pork sausage, lean and fat, large",
+  "081402": "Pork sausage, lean and fat, smoked, large",
+  "044202": "Scallion, red skin",
+  "044206": "Scallion, raw, Green chinese onion",
+  "044101": "Garlic bulb",
+  "044102": "Garlic bulb, dehydrated",
+  "044103": "Garlic bulb, purple skin",
+  "048017": "Japanese thistle leaf",
+  "047101": "Winged yam",
+  "014101": "Barley grain",
+  "192003": "Sesame oil",
+  "015201": "Broomcorn millet, hulled",
+  "081317": "Pork floss, *Taicang*, with salt, soy sauce and sugar",
+  "043107": "Tomato, oval",
+  "105001": "Cream",
+  "105002": "Cream",
+  "105003": "Cream, for food industry use",
+  "109003": "Milk tablet, sugar added",
+  "104004": "Cheese, milk lump, sour, dried",
+  "045121": "Pak choi, petiole, raw",
+  "109002": "Milk skin, fresh",
+  "104002": "Milk curd, skimmed",
+  "104003": "Milk curd, fresh",
+  "104001": "Cheese, white, semisoft",
+  "047301": "Ginger",
+  "047302": "Ginger, dried",
+  "047303": "Ginger, young",
+  "045123": "Mini Chinese cabbage, raw",
+  "048038": "Oyster plant, white",
+  "048039": "Oyster plant, black",
+  "131002": "Infant formula",
+  "133006": "Infant formula, mixture of rice flour and milk powder",
+  "133007": "*5410 formula*, mixture of rice, wheat, soybean, egg yolk",
+  "066205": "Seed-watermelon",
+  "081302": "Pork, diced meat, with chili and peanuts, canned",
+  "062306": "*Miyun* date, small",
+  "122106": "Penaeid shrimp",
+  "064209": "*Small leaf* tangerine",
+  "048057": "Ivy glorybind",
+  "062313": "Date, dried",
+  "041109": "Radish, small, red skin",
+  "045120": "*Bok choy*, petiole, raw",
+  "015101": "Foxtail millet, hulled",
+  "015104": "Foxtail millet, hulled, yellow, raw",
+  "015103": "Foxtail millet porridge",
+  "015102": "Foxtail millet flour",
+  "066206": "Water melon, small",
+  "043220": "Summer squash, green",
+  "033201": "Adzuki bean porridge, with osmanthus flower & sugar",
+  "011101": "Wheat grain",
+  "011201x": "Wheat flour",
+  "011202": "Wheat flour, refined, special grade1",
+  "011203": "Wheat flour, refined, special grade2",
+  "011206": "Wheat flour, moderately refined, standard grade",
+  "011207": "Wheat flour, refined, special grade 1",
+  "011208": "Wheat flour, specially refined",
+  "011204": "Wheat germ flour",
+  "121109": "Silver gar, freshwater",
+  "071006": "Wild walnut or hickory nut, in shell, dried",
+  "071026": "Wild walnut or hickory nut, in shell, salted and roasted",
+  "065030": "Mangosteen",
+  "083110": "Goat, meat, raw",
+  "083308": "Lamb, spiced, cooked with soy sauce",
+  "048046": "Ixeris",
+  "047104": "Yam",
+  "047105": "Yam, dried",
+  "062207": "American plum or hog plum",
+  "121203": "Belt fish",
+  "051032": "Ganba fungus",
+  "051015": "Oyster mushroom",
+  "051048": "Oyster mushroom",
+  "081407": "Pork sausage, Canton style, light and sweet",
+  "062110": "*Celebrate Harvest* peach",
+  "061209": "*Kuerle* pear",
+  "071039": "Pistachio, in shell, salted and roasted",
+  "043125": "Pepper or capsicum, sweet, red, yellow or purple etc., raw",
+  "046001": "Arrowhead",
+  "048009": "Common knotgrass",
+  "039101": "Hyacinth bean, green, dried",
+  "039102": "Hyacinth bean, white, dried",
+  "042101": "Hyacinth bean, green, with husk, raw",
+  "042118": "Hyacinth bean, green, with husk, raw",
+  "124111": "Scallop, fresh",
+  "124112": "Scallop, dried",
+  "091301": "Chicken, braised, whole",
+  "045212": "Brussels sprouts, raw",
+  "011301x": "Wheat noodle, dried",
+  "011302": "Wheat noodle, standard grade wheat flour, dried",
+  "011304": "Wheat noodle, lysine enriched wheat flour, dried",
+  "011313": "Noodle, from refined wheat flour, dried, raw",
+  "048041": "Japan clover",
+  "122102": "Giant tiger prawn",
+  "043204": "Pumpkin",
+  "081419": "Pork, luncheon, shaped into large squares",
+  "063908": "Fig",
+  "063912": "Fig, dried",
+  "062113": "Peach, yellow, early maturing",
+  "064210": "*Early* tangerine, early maturing",
+  "012204": "Long grained rice, early crop, unhulled",
+  "012205": "Long grained rice, early crop, standard grade 1",
+  "012206": "Long grained rice, early crop, standard grade 2",
+  "012207": "Long grained rice, early crop, special grade",
+  "012303": "Glutinous rice, early crop, unhulled",
+  "061225": "*Crisp* pear, early crop",
+  "062104": "*Jiubao* peach, early maturing",
+  "061104": "*Drought* apple",
+  "061212": "*Moon* pear",
+  "122112": "Prawn, freshwater",
+  "045404": "Spring bamboo shoot",
+  "062111": "Peach, yellow, late maturing",
+  "012208": "Long grained rice, late crop, standard grade 1",
+  "012209": "Long grained rice, late crop, standard grade 2",
+  "012210": "Long grained rice, late crop, special grade",
+  "051016": "Red mushroom, medium sized, dried",
+  "104007": "Qula, Cheddar, homemade, crude product",
+  "048010": "Artichokes",
+  "061213": "*Wood* pear",
+  "065012": "Papaya",
+  "065027": "Papaya",
+  "051013": "Wood ear fungus, dried",
+  "051014": "Wood ear fungus, soaked in water",
+  "021301": "Cassava",
+  "039902": "Cajan, dried",
+  "062201": "*Apricot* plum",
+  "062202": "*Plum* apricot",
+  "062204": "Apricot",
+  "062205": "Apricot, canned",
+  "071014": "Almond kernel",
+  "071015": "Almond kernel, large",
+  "071016": "Almond kernel, in shell, roasted",
+  "071017": "Almond",
+  "071018": "Almond, bleached",
+  "071019": "Almond, fried, whole",
+  "071020": "Almond, roasted, without salt",
+  "071021": "Almond, roasted and salted, whole",
+  "071034": "Almond, in shell, salted and roasted",
+  "071035": "Almond, shell removed, salted and roasted, large",
+  "062206": "Apricot, dried",
+  "051051": "King oyster mushroom",
+  "065016": "Common averrhoa",
+  "065015": "Bayberry",
+  "071011": "Pine-nut, in shell",
+  "071012": "Pine-nut, in shell, roasted",
+  "071033": "Pine nut, in shell, salted and roasted",
+  "071013": "Pine-nut, kernel",
+  "081411": "Pork sausage, *Songjiang* brand",
+  "111203": "*Chicken, century egg, preserved in lime",
+  "112201": "Duck, century egg, preserved in powdered lime",
+  "051018": "*Pine* mushroom, dried",
+  "051050": "Matsutake, dried",
+  "065018": "Loquat",
+  "031508": "*Soy bamboo* film, skimmed from soy milk, rolled",
+  "062301": "Date",
+  "062302": "Date, dried",
+  "062303": "Date, large, dried",
+  "062304": "Date, *Jinsi* small",
+  "048086": "leaf, Chinese wolf berry",
+  "048079": "Wolfberry leaf",
+  "064301": "Pomelo",
+  "064302": "Lemon",
+  "063301": "Persimmon",
+  "063304": "Persimmon, dried",
+  "071008": "Chestnut, in shell",
+  "071009": "Chestnut, in shell, dried",
+  "071010": "Chestnut, in shell",
+  "071027": "Chestnut, in shell, raw, from Miyun, Beijing",
+  "071028": "Chestnut, in shell, raw, from Henan",
+  "071029": "Chestnut, in shell, raw, from Shandong",
+  "071030": "Chestnut, in shell, raw, from Qianxi, Hebei",
+  "071031": "Chestnut, in shell, raw, from Xingtai, Hebei",
+  "071032": "Chestnut, roasted, shell removed",
+  "071003": "Walnunt, in shell",
+  "071004": "Walnut, in shell, dried",
+  "041402": "Celeriac, raw",
+  "065006": "Longan",
+  "065007": "Longan, dried",
+  "065021": "Longan, dried",
+  "065008": "Longan flesh",
+  "022106": "Lotus root starch, with osmanthus flower",
+  "062101x": "Peach",
+  "062105": "Yellow peach",
+  "062107": "*Jiubao* Peach",
+  "062116": "Peach, canned in syrup",
+  "063901x": "Mulberry",
+  "063902": "Mulberry, white",
+  "063903": "Mulberry, purple",
+  "063904": "Mulberry, dried",
+  "062203": "Stellatehair vatica",
+  "121216": "Japanese lion fish, drum fish, marine",
+  "048053": "Phoenix tree",
+  "061201x": "Pear",
+  "061202": "*Ba* pear",
+  "061229": "Pear, canned in sugar",
+  "123004": "Blue crab",
+  "192013": "Cottonseed oil",
+  "192018": "Palm oil",
+  "045423": "Tangli flower",
+  "065017": "Coconut",
+  "192015": "Coconut oil",
+  "048065": "Elm, young green fruit",
+  "071024": "Hazelnut, in shell, dried",
+  "071025": "Hazelnut, in shell, roasted",
+  "071037": "Hazelnut, in shell, roasted",
+  "071038": "Hazelnut, without shell, salted and roasted",
+  "051026": "Bolete mushroom, dried",
+  "051027": "Bolete mushroom, soaked in water",
+  "051055": "Honey mushroom, wild, dried",
+  "065025": "Durian",
+  "048025": "Japanese pagoda tree",
+  "047202": "Taro, *Binglang*",
+  "062902": "False sour cherry",
+  "062903": "Downy cherry, wild, white prickle",
+  "043120": "Cherry tomato, raw",
+  "041115": "Cherry radish, raw",
+  "045328": "Cherry radish leaf and stem, raw",
+  "065019": "Chinese olive, white",
+  "192019": "Olive oil",
+  "064204": "Kumquat, oval",
+  "064208": "*Sichuan* tangerine, rad-skinned",
+  "064203": "Satsuma orange",
+  "064211": "Tangerine, preserved in sugar",
+  "064101": "Orange",
+  "071022": "Blue Japanese oak",
+  "048052": "Pair vetch",
+  "131001": "Infant formula, simulated breast milk",
+  "091103": "Chicken, young hen, whole",
+  "092103": "Duck, hen, whole",
+  "071005": "*Mockernut* hikory, wild",
+  "045407": "baby bamboo shoot",
+  "042109": "*Pale green* soybean, with seed coat",
+  "046006": "Water celery",
+  "041108": "Radish, Chinese",
+  "011501": "Wheat gluten, fresh",
+  "122110": "Shrimp, freshwater",
+  "048050": "*Tangcai*, used for flavoring soups",
+  "121217": "Sardine",
+  "048044": "Upright ladybell",
+  "061903": "Crabapple",
+  "063907": "Sea buckthorn",
+  "048045": "Squarrose agriophyllum",
+  "121218": "Sand smelt",
+  "091106": "Sandgrouse, whole",
+  "012411": "Rice noodle, flattened, dried, raw",
+  "122108": "Shrimp, freshwater",
+  "124106": "Swan mussel",
+  "124107": "Asian clam",
+  "123002": "Crab, freshwater",
+  "121221": "Barracuda",
+  "011409": "Wheat dough stick, deep-fried",
+  "045113": "Chinese cabbage, pakchoi",
+  "045114": "Chinese cabbage, dehydrated",
+  "045115": "Chinese cabbage, small",
+  "045125": "Chinese cabbage, baby choi",
+  "045126": "baby cabbage",
+  "045116": "Cabbage Rape, Broccoli Raab",
+  "031506": "Soybean curd, diced, deep fried",
+  "042113": "Scarlet runner bean",
+  "011502": "Wheat gluten, deep-fried",
+  "011408": "Wheat pancake, deep-fried",
+  "045334": "Romaine lettuce, raw",
+  "124110": "Blood cockle",
+  "121114": "Oriental loach",
+  "045424": "Towel gourd green shoots",
+  "044301": "Onion bulb",
+  "044302": "Onion bulb, white skin, dehydrated",
+  "044303": "Onion bulb, purple skin, dehydrated",
+  "052005": "Agar agar, dried",
+  "129001": "Sea cucumber, fresh",
+  "129002": "Sea cucumber, dried",
+  "129003": "Sea cucumber, soaked in water",
+  "052002": "Kelp",
+  "052003": "Kelp",
+  "052004": "Kelp, soaked in water",
+  "052011": "Kelp sliver, with sugar, sesame and salt",
+  "061902": "Crabapple, canned",
+  "061901": "Crabapple",
+  "122107": "Shrimp, marine",
+  "129005": "Jellyfish, arm",
+  "129004": "Jellyfish, bell",
+  "123001": "Crab, marine",
+  "121207": "Perch",
+  "121208": "Pike eel",
+  "022108": "Starch, wheat",
+  "022109": "Starch, rice",
+  "022110": "Starch, potato",
+  "022111": "Starch, sweet potato",
+  "192008": "Mixed oil, rapeseed and palm oil",
+  "048042": "Cudweed",
+  "121118": "Naked carp",
+  "121119": "Naked carp",
+  "081420": "Pork, ham",
+  "081409": "Pork, ham sausage",
+  "081415": "Pork ham sausage, finely ground filling, red-skinned",
+  "081416": "Pork ham sausage, with minced meat filling",
+  "081422": "Pork, luncheon",
+  "094201": "Turkey, liver",
+  "094202": "Turkey, gizzard",
+  "094102": "Turkey, breast",
+  "094101": "Turkey, leg meat",
+  "065023": "Pitaya or dragon fruit",
+  "048087": "Chenopodium album Linn, wild vegetables",
+  "066106": "*Lingmi* melon",
+  "031525": "*Soy shrimp*, spices, deep fried",
+  "091303": "Chicken, *Kentucky*, fried",
+  "109001": "Condensed milk, pasteurized, sweetened, canned",
+  "011403": "Wheat pancake, standard grade wheat flour, unleavened",
+  "091302": "Chicken, roasted, whole",
+  "031526": "Wheat gluten, cooked with soy sauce and sugar",
+  "011407": "Wheat bread, leavened, baked with sesame seeds and sugar",
+  "093301": "Goose, stewed in soy sauce, whole",
+  "022112": "Potato starch flour, for pan-frying",
+  "082302": "Beef, stewed, lean and fat, canned",
+  "019012": "Quinoa",
+  "048036": "Gypsophila",
+  "082202": "Beef, large intestine",
+  "082209": "Beef, heart",
+  "191001": "Beef tallow",
+  "191002": "Beef tallow, rendered",
+  "051047": "Puffball",
+  "082101x": "Beef, lean and fat",
+  "082102": "Beef, short rib",
+  "082103": "Beef, round",
+  "082104": "Beef, hind shank",
+  "082105": "Beef, tenderloin",
+  "082106": "Beef, fore leg",
+  "082107": "Beef, shoulder",
+  "082108x": "Beef, lean",
+  "082303": "Beef, dried",
+  "082305": "Beef floss, with salt, soy sauce and sugar",
+  "082203": "Beef, tripe",
+  "082205": "Beef, liver",
+  "051042": "King bolete",
+  "051043": "King bolete, dried",
+  "051044": "Queen bolete",
+  "051045": "—",
+  "082204": "Beef, lung",
+  "082208": "Beef, kidney",
+  "082206": "Beef, brain",
+  "048034": "Common origanum",
+  "082207": "Beef, tongue",
+  "048035": "Great burdock",
+  "082109": "Beef, tendon, raw",
+  "082110": "Beef, tendon, soaked in water",
+  "082306": "Beef, tendon, cooked",
+  "082201": "Beef, penis, soaked in water",
+  "124108": "Oyster",
+  "121206": "Lizardfish",
+  "089001": "Dog meat",
+  "048021": "Peppergrass",
+  "048022": "Peppergrass",
+  "081114": "Pork, spare ribs",
+  "081113": "Pork, large intestine",
+  "081118": "Pork, head skin",
+  "081119": "Pork, baby back ribs",
+  "081210": "Pork, small intestine",
+  "081211": "Pork, heart",
+  "191006": "Lard (leaf lard), unrendered",
+  "191007": "Lard, rendered",
+  "081115": "Pork, ear",
+  "081101x": "Pork, lean and fat",
+  "081103": "Pork, rump",
+  "081104": "Pork, rear hock",
+  "081105": "Pork, spare ribs (meat only)",
+  "081106": "Pork, tenderloin",
+  "081107": "Pork, side bacon",
+  "081108": "Pork, belly bacon",
+  "081109": "Pork, shoulder",
+  "081110": "Pork, lean",
+  "081111": "Pork, ham",
+  "081112": "Pork, neck",
+  "081311": "Pork, steamed with salt and ginger",
+  "081314x": "Pork floss, with salt, soy sauce and sugar",
+  "081309": "Pork, tenderloin strips and glutinous rice, canned",
+  "081120": "Pork, hock",
+  "081313": "Pork, hock, cooked",
+  "081202": "Pork, maw",
+  "081201": "Pork, liver",
+  "081204": "Pork, liver",
+  "081310": "Pork, liver, stewed with spices and soy sauce",
+  "081102": "Pork, fatty",
+  "081203": "Pork, lung",
+  "081208": "Pork, kidney",
+  "081205": "Pork, brain",
+  "081206": "Pork, spleen",
+  "081207": "Pork, tongue",
+  "081212": "Pork, blood",
+  "081116": "Pork, trotter",
+  "081312": "Pork, trotter, cooked",
+  "081117": "Pork, tendon",
+  "051005": "*Monkey head* mushroom, canned",
+  "045408": "Bamboo shoot, sliced, soaked in water",
+  "013101": "Corn, fresh",
+  "013102": "Corn grain, white, dried",
+  "013103": "Corn grain, yellow, dried",
+  "192016": "Corn oil",
+  "022103": "Corn starch",
+  "013201": "Baby corn, sweet, canned",
+  "013108": "Corn grain, yellow, dried, raw",
+  "013110": "Corn grits, yellow, dried, raw",
+  "013104": "Corn flour, white",
+  "013106": "Corn flour, enriched with soybean flour",
+  "013109": "Corn flour, yellow, dried, raw",
+  "013202": "Corn noodle, wheat flour added, dried, raw",
+  "051025": "*Pearl* mushroom, white, dried",
+  "048067": "Clethra loosestrife",
+  "045339": "Anise, raw",
+  "052006": "Agar agar powder",
+  "045110": "Mustard, broad beaked",
+  "091305": "Chicken soup, meat, cooked in clay pot",
+  "091306": "Chicken soup, broth, cooked in clay pot",
+  "021201": "Sweet potato, white flesh",
+  "021205": "Sweet potato, red flesh, raw",
+  "021203": "Sweet potato slice, dried",
+  "021204": "Sweet potato flour",
+  "043112": "Sweet pepper, dehydrated",
+  "043124": "Pepper or capsicum, sweet, green, raw",
+  "066108": "Casaba",
+  "042122": "Sugar pea, with husk, raw",
+  "045316": "Beta vulgaris",
+  "041401": "Beetroot",
+  "045333": "Endive lettuce, curl leafed, raw",
+  "124109": "Oyster",
+  "124306": "*Rice-paddy field* snail, globular, freshwater",
+  "045327": "Common tetragonia, raw",
+  "065005": "Guava",
+  "043106": "Tomato, whole, canned",
+  "043119": "Tomato, raw",
+  "066102": "Honeydew, white-skinned, light green pulp",
+  "045329": "Green Gynura, raw",
+  "121201": "White croaker",
+  "121101": "Wild carp",
+  "071001": "Ginkgo nut, in shell, dried",
+  "048004": "Ciliatescale wormwood",
+  "048005": "Ciliatescale wormwood seeds",
+  "043201": "Conomon, white skin",
+  "045402": "bamboo shoot, dried",
+  "122101": "*White rice* shrimp",
+  "062102": "White peach",
+  "105006": "Butter, for food industry use",
+  "048003": "Balloonflower",
+  "048002": "Common spiderflower",
+  "045105": "Cabbage, dehydrated",
+  "045108": "Cabbage flowering stalk",
+  "041101": "Radish, white skin and flesh, raw",
+  "041112": "Radish, white skin and flesh, round, raw",
+  "048006": "Hispid yam leaf",
+  "051028": "Button mushroom",
+  "066101": "Conomon, white-skinned",
+  "045409": "Lily",
+  "045411": "Lily, dehydrated",
+  "048007": "Thyme",
+  "092306": "Duck, boiled in salted water, whole",
+  "045214": "Mustard greens, broad leaf, raw",
+  "039201": "Cowpea, catjang, dried",
+  "063201x": "Pomegranate, pale green-skinned",
+  "063202": "Pomegranate, pink-skinned",
+  "063203": "*Agate* pomegranate",
+  "063204": "Pomegranate, pale green-skinned",
+  "124305": "Stone snail",
+  "048027": "Common russian thistle",
+  "063303": "*Millstone* persimmon",
+  "061117": "*Blessing* apple",
+  "081315": "Pork floss, Fujian style, with salt, soy sauce and sugar",
+  "064202": "*Fu* Tangerine",
+  "043126": "Okra, raw",
+  "061114": "*Qiulimeng* apple",
+  "043226": "Cucumber, *Autumn*, raw",
+  "012001x": "Rice, grained",
+  "011402": "Wheat bun, leavened, baked",
+  "045419": "Andrographis paniculata, leaf",
+  "129012": "Octopus ocellatus",
+  "129013": "Octopus, Octopodidae",
+  "045401": "Bamboo shoot, whole",
+  "051054": "Long net stinkhorn",
+  "043217": "Winter squash",
+  "012410": "Rice noodle, dried, raw",
+  "012401x": "Rice, steamed",
+  "012211": "Long grained rice, red, unhulled",
+  "012201": "Long grained rice, standard grade 1",
+  "012202": "Long grained rice, standard grade",
+  "012203": "Long grained rice, special grade",
+  "012214": "Rice, long grain, moderately refined, raw",
+  "012405": "Long grained rice noodle, dried",
+  "012406": "Long grained rice noodle, dried and thin",
+  "012409": "Rice porridge, long grain, moderately refined, boiled",
+  "012408": "Rice, long grain, moderately refined, steamed",
+  "012306": "Glutinous rice, long grained",
+  "022201": "Corn starch noodle, thin, dried",
+  "022203": "Pea starch noodle, broad, dried",
+  "012101": "Round grained rice, standard grade 1",
+  "012102": "Round grained rice, standard grade 2",
+  "012103": "Round grained rice, standand grade 3",
+  "012104": "Round grained rice, standand grade 4",
+  "012105": "Round grained rice, special grade",
+  "012106": "Rice, round grain, refined, raw",
+  "012107": "Rice, round grain, refined, raw, from Xinjiang",
+  "012108": "Rice, round grain, refined, raw, from Tianjin",
+  "012404": "Round grained rice, porridge",
+  "012402": "Round grained rice, steamed",
+  "012305": "Glutinous rice, round grained",
+  "012216": "brown rice",
+  "019002": "Prosomillet, unhulled",
+  "019003": "Prosomillet, roasted",
+  "012301": "Glutinous rice, regular grade",
+  "031524": "Mixed soybean curd, cooked with soy sauce, semisoft",
+  "031520": "*Soy intestine*, rolled sheet, cooked with spices, semisoft",
+  "031521": "*Soy ham*, rolled sheet, cooked with spices, semisoft",
+  "031522": "*Soy chicken *, rolled sheet, cooked with spices, semisoft",
+  "031523": "*Soy chicken shreds*, thin strip of rolled sheet, with spices",
+  "012304": "Glutinous rice, purple",
+  "045330": "Gynura, raw",
+  "048068": "Balloonflower",
+  "052008": "Laver, dried",
+  "041403": "Garden beet, purple skin and flesh, raw",
+  "048069": "Purplehair rabdosia",
+  "063106": "Grape, purple",
+  "061226": "*Zisu* pear",
+  "061109": "*Red Marshal* apple, red",
+  "051033": "Weeping milk cap",
+  "121209": "Gurnards",
+  "061105": "*Red Fuji* apple",
+  "041105": "Radish, red flesh",
+  "041110": "*Beautiful heart *radish, red flesh and green skin",
+  "063911": "Grape or fox grape",
+  "041103": "Radish, red skin",
+  "061107": "*Red star* apple",
+  "061301": "Hawthorn, large",
+  "061302": "Hawthorn, large, dried",
+  "081408": "Pork sausage, hawthorn flavored",
+  "065022": "Rambutan",
+  "092303": "Duck, stewed in soy sauce, canned",
+  "061108": "*Red Jade* apple",
+  "063102": "*Red rose* grape",
+  "061206": "*Red skin* pear",
+  "192005": "safflower oil",
+  "045109": "Rape flowering stalk, red",
+  "041104": "Red radish",
+  "045420": "Sweet potato leaves",
+  "124302": "Red sea snail",
+  "033204": "Adzuki bean paste, skin removed, sweetened",
+  "033205": "Adzuki bean paste, with skin, sweetened",
+  "061106": "*Banana* apple, banana flavored, red",
+  "101101x": "Milk, pasteurized",
+  "101102": "Milk, full fat, American breed",
+  "101103": "Milk, fortified with vitamins A and D",
+  "101104": "Milk, full fat, German breed",
+  "044207": "Chive, raw",
+  "045417": "Radicchio Chicory, red, raw",
+  "032101": "Mung bean, dried",
+  "042206": "Sprout, mung bean, raw",
+  "032102": "Mung bean flour",
+  "032201": "Mung bean pancake",
+  "121215": "Filefish",
+  "048030": "Basil",
+  "121112": "Tilapia",
+  "121113": "Tilapia",
+  "101201": "Goat milk",
+  "104010": "Feta",
+  "083201": "Lamb, large intestine",
+  "083208": "Lamb, heart",
+  "191004": "Sheep fat, unrendered, leaf fat",
+  "191005": "Sheep fat, rendered",
+  "083101x": "Lamb, lean and fat",
+  "083102": "Lamb, frozen",
+  "083103": "Lamb, leg, with bone",
+  "083104": "Lamb, neck",
+  "083105": "Lamb, tenderloin",
+  "083106": "Lamb, Shoulder",
+  "083107": "Lamb, “Green” sheep breed",
+  "083108": "Lamb, lean",
+  "083109": "Lamb, breast",
+  "083302": "Lamb, cooked",
+  "083307": "Lamb, boiled in large chunks and shredded with hands",
+  "083303": "Lamb, skewers, roasted in electric grill or oven",
+  "083304": "lamb, skewers, grilled over fire",
+  "083305": "Lamb, skewers, deep-fried",
+  "083306": "Lamb, dried",
+  "083202": "Lamb, tripe",
+  "051023": "Morel mushroom",
+  "083204": "Lamb, liver",
+  "083203": "Lamb, lung",
+  "083207": "Lamb, kidney",
+  "083205": "Lamb, brain",
+  "083206": "Lamb, tongue",
+  "083209": "Lamb, blood",
+  "083111": "Lamb, Tendon, raw",
+  "083112": "Lamb, Tendon, soaked in water",
+  "045213": "Brassica, oleracea",
+  "081316": "Pork floss, for the elderly, with soy sauce and sugar",
+  "091104": "Chicken, broiler, whole",
+  "014201": "Naked barley grain, yellow inside",
+  "121105": "Whiskered catfish, freshwater",
+  "048024": "Shrub lespedeza",
+  "041201": "Carrot, red",
+  "041202": "Carrot, yellow",
+  "041203": "Carrot, dehydrated",
+  "041204": "Carrot, yellow, raw",
+  "045305": "Carrot leaf",
+  "072001": "False sesame seeds",
+  "192006": "Linseed oil",
+  "035105": "Broad bean, *Naodou*, dried",
+  "083301": "Lamb, salted and smoked",
+  "081304": "Pork, bacon",
+  "081305": "Pork, cured meat, salted and smoked",
+  "081410": "Pork sausage, cured sausage, Canton style, small",
+  "031507": "Soybean milk film, stick shaped, skimmed from soy milk, dried",
+  "031528": "Soybean stick, dried, skimmed from soybean milk",
+  "071036": "Cashew nut, salted and roasted",
+  "121220": "Tonguefish",
+  "192014": "Salad oil, mix oil",
+  "048001": "Moxa",
+  "043209": "Wax gourd",
+  "047203": "Taro, raw",
+  "047204": "Taro, boiled",
+  "065011": "Mango",
+  "065026": "Mango, *Datou*",
+  "072016": "Sesame seed, white",
+  "072017": "Sesame seed, black",
+  "192017": "Sesame oil",
+  "072018": "Gorgon foxnut seeds, fresh",
+  "072019": "Gorgon euryale seed",
+  "045205": "Crispifolia mustard greens",
+  "045206": "Mustard greens, broad leaf",
+  "045207": "Mustard stem",
+  "045208": "Mustard greens, small leaf",
+  "041301": "Horseradish",
+  "045215": "Kale, raw",
+  "064205": "*Lugan* tangerine",
+  "045415": "Asparagus stem, raw",
+  "045416": "Asparagus stem, purple, raw",
+  "065001": "Plantain",
+  "011401": "Wheat bun, leavened, salted and twisted, steamed",
+  "011410": "Bun, twisted, form refined wheat flour, milk and salt added, leavened, steamed",
+  "041106": "radish, Petal leaf",
+  "072002": "Peanut, in shell, fresh",
+  "072003": "Peanut, in shell, roasted",
+  "072020": "Peanut, in shell, salted and roasted, QINJIAN",
+  "072021": "Peanut, in shell, salted and roasted, MIRIXING",
+  "072004": "Peanut kernel, raw",
+  "072005": "Peanut kernel, roasted",
+  "072022": "Peanut, without shell, fried, salted",
+  "192007": "Peanut oil",
+  "034101": "Kidney bean, red, dried",
+  "034102": "Kidney bean, purple, dried",
+  "034103": "Kidney bean, white, dried",
+  "034104": "Kidney bean, red, dried",
+  "034105": "Kidney bean, variegated, dried",
+  "034106": "Kidney bean, multi colored, dried",
+  "042115": "Kidney bean, green",
+  "045331": "Chinese celery stem, raw",
+  "045313": "Celery leaf",
+  "045312": "Celery stem",
+  "045319": "Amaranth, pale green",
+  "045320": "Amaranth, purple",
+  "061217": "*Sumu* pear",
+  "061216": "*Sumei* pear",
+  "052007": "Sea grass, dried",
+  "048082": "Alfalfa, raw",
+  "048072": "Medic",
+  "048070": "Curly Endire bitter",
+  "041302": "Kohlrabi",
+  "043212": "Balsampear, bitter melon",
+  "048081": "Common sow thistle, raw",
+  "048028": "Wild lettuce",
+  "019004": "Tartarian buckwheat flour",
+  "045306": "Common sowthistle",
+  "061101x": "Apple",
+  "061119": "Apple, canned",
+  "061214": "*Apple* pear",
+  "043101x": "Eggplant",
+  "043102": "Eggplant, long, pale green skin",
+  "043103": "Eggplant, round",
+  "043115": "Eggplant, long, white skin, raw",
+  "043116": "Eggplant, long, dark purple skin, raw",
+  "043117": "Eggplant, round, dark purple skin, raw",
+  "046007": "Water bamboo",
+  "048073": "Diversifolious pimpinella",
+  "045322": "Fennel",
+  "048064": "Capillary wormwood",
+  "051031": "Columnar agroc",
+  "192002": "Tea-seed oil",
+  "081401": "Pork sausage, *tea sausage*, lightly spiced and salted",
+  "045321": "Chrysanthemum crown daisy, greens",
+  "048088": "Herba schizonepetae",
+  "039901": "Gorse, dried",
+  "063910": "Strawberry",
+  "051001": "Straw mushroom",
+  "051030": "Straw mushroom, soaked in salted water, canned",
+  "121102": "Grass carp",
+  "065010": "Lychee",
+  "065024": "Litchi, dried",
+  "048074": "Knotweed",
+  "019005": "Buckwheat, hulled",
+  "019006": "Buckwheat, with hull",
+  "019010": "Buckwheat flour, refined",
+  "045323": "Shepherd's purse",
+  "042106": "Snow pea, edible pod",
+  "063302": "*Lotus * persimmon",
+  "046008": "Water chestnut",
+  "019011": "Oat flour, refined",
+  "061210": "*Laiyang* pear",
+  "072009": "Lotus seed, dried",
+  "072010": "Lotus seed, in sugar syrup",
+  "133004": "“Lotus” infant formula, mixture of rice, wheat, lotus seed",
+  "045324": "Lettuce stem",
+  "045336": "Lettuce, leaf, raw",
+  "046009": "Walershie, bottled",
+  "047304": "Jerusalem artichoke",
+  "045413": "Endive, Chicory",
+  "043202": "Conomon, white skin",
+  "192001": "Rapeseed oil",
+  "045203": "Cauliflower, dehydrated",
+  "045216": "Cauliflower, white, raw",
+  "045301": "Spinach",
+  "045302": "Spinach, dehydrated",
+  "065002": "Pineapple",
+  "065003": "Jackfruit flesh",
+  "071002": "Jackfruit seed",
+  "046003": "Water caltrop",
+  "045307": "Radish leaf, white root",
+  "045308": "Radish leaf, green root",
+  "045309": "Radish leaf, red root, small",
+  "133008": "Nutrient enriched infant formula",
+  "045310": "Vinespinach, red",
+  "047103": "Kudzu",
+  "063101x": "Grape",
+  "063103": "*Giant* grape, large",
+  "063104": "*Mare's nipple* grape, green",
+  "063105": "*Rose fragrant* grape, rose flavored",
+  "063107": "Raisin",
+  "064303": "Grapefruit, from Taiwan of China",
+  "064304": "Grapefruit, from Israel",
+  "043113": "Hispid bottle gourd",
+  "043206": "Calabash",
+  "043207": "Calabash strip, dried",
+  "044205": "Scallion, spring onion",
+  "072006": "Sunflower seed, in shell",
+  "072007": "Sunflower seed, in shell, roasted",
+  "072023": "Sunflower seed, in shell, salted and roasted, butter flavor",
+  "072024": "Sunflower seed, in shell, salted and roasted",
+  "072008": "Sunflower seed kernel",
+  "192009": "Sunflower seed oil",
+  "048075": "Seleng wormwood",
+  "081412": "Pork sausage, garlic flavored",
+  "044106": "Garlic stalk",
+  "044107": "Garlic scapes",
+  "044105": "Garlic greens, yellow leaf",
+  "048040": "Dandelion greens",
+  "062109": "*Pu* peach",
+  "065029": "Rose apple",
+  "046005": "Cattail",
+  "048076": "Wild brake",
+  "048077": "Bracken, dehydrated",
+  "048078": "Silverweed cinquefoil",
+  "045337": "Water spinach, raw",
+  "019008": "Adlay, *Job's tears*",
+  "019009": "Adlay flour",
+  "044501": "Longstamen onion bulb",
+  "044502": "Longstamen onion bulb",
+  "046010": "Lotus root, raw",
+  "022105": "Lotus root starch",
+  "019013": "Quinoa (Green Agriculture)",
+  "019014": "Quinoa (AOJIA)",
+  "051011": "Button mushroom",
+  "122115": "*Hairy* shrimp, dried, marine",
+  "122201": "Shrimp, small to medium, dried",
+  "122202": "Shrimp head paste",
+  "122114": "Mantis shrimp",
+  "035101": "Broad bean, dried",
+  "035102": "Broad bean, with seed coat",
+  "035103": "Broad bean, seed coat removed",
+  "035201": "Broad bean, roasted",
+  "035202": "Broad bean, deep fried",
+  "035203": "Broad bean, immature seeds, cooked, boiled, drained, without salt",
+  "042102": "Broad bean, with double seed coats",
+  "022101": "Broad bean starch",
+  "061907": "Apple, red delicious",
+  "043215": "Serpent gourd",
+  "121219": "Mullet, marine, estuarine",
+  "081404": "Pork sausage, lean meat mixed with egg-white",
+  "124103": "Razor clam",
+  "124104": "Razor clam, dried",
+  "124201x": "clam",
+  "124202": "Clam, Venus clam",
+  "124203": "Clam, Blood clam",
+  "124204": "Clam, Autumn* surf clam",
+  "124205": "Clam, Surf clam, marine",
+  "124206": "Clam, *Multicolor* surf clam, marine",
+  "051056": "Cordyceps militaris",
+  "062310": "*Honey* date, deglet noor",
+  "062115": "Peach, *Honey* type",
+  "064206": "*Honey* tangerine",
+  "122104": "Procambarus clarkia",
+  "122116": "Crawfish, Procambarus clarkia",
+  "124301x": "Sea snail",
+  "052009": "Spirulina, dried",
+  "124304": "River snail, mystery snail",
+  "123005": "Crab meat",
+  "051052": "Red mushroom, dried",
+  "052010": "Sea water fungus, dried",
+  "045217": "Broccoli, raw",
+  "062208": "Prune or garden plum",
+  "066201x": "Watermelon",
+  "066202": "Watermelon, *Jingxin #1*",
+  "066203": "Watermelon, *Zhengzhou #3*",
+  "066204": "Watermelon, *Zhongyu #6*, dark green-skinned",
+  "072013": "Watermelon seed, roasted, in shell",
+  "072014": "Watermelon seed, processed, in shell, plum flavored",
+  "072026": "Watermelon seed, in shell, salted and roasted",
+  "072015": "Watermelon seed, kernel",
+  "045332": "Celery stem, raw",
+  "043218": "Zucchini, green, summer squash",
+  "045338": "Swiss chard, leaf and stem, raw",
+  "031402": "Soybean milk, mixed with bovine milk",
+  "031206": "Soybean milk powder, WEIWEI, cow's milk and sugar added",
+  "031207": "Soybean milk powder, DUOLI, cow's milk powder, egg powder and sugar added, calcium fortified",
+  "031208": "Soybean milk powder, DAMO, cow's milk added, calcium and iron fortified, unsweetened",
+  "133001": "Soy milk powder, mixture of soy and cow's milk",
+  "031403": "*Sour soybean drink*, fermented ground beans",
+  "192004": "Soybean oil",
+  "031405": "Soybean milk, unsweetened",
+  "031406": "Soybean milk, sweetened",
+  "031203": "Soybean milk powder",
+  "046002": "Watercress",
+  "031519": "Soybean curd pieces, cooked with spices, semisoft",
+  "031301x": "Tofu, Soybean curd, semisoft",
+  "031304": "Tofu, Soybean curd, coagulated with gluconalactone, soft",
+  "031306": "Tofu, Soybean curd, semisoft, Northern style",
+  "031307": "Tofu, Soybean curd, soft, Southern style",
+  "031501": "Soybean curd sheet, thin strip, semisoft",
+  "031502": "Soybean curd sheet, thin strip, dried",
+  "031503": "Soybean curd sheet, thin strip, deep fried",
+  "031504": "Soybean curd sheet, rolled",
+  "031510x": "Soybean curd slab, semisoft",
+  "031511": "Soybean curd slab, salted, semisoft",
+  "031512": "Fermented soybean curd slab, semisoft, pungent",
+  "031513": "Soybean curd slab, with soy sauce, semisoft",
+  "031514": "Soybean curd slab, cooked in soy sauce, semisoft",
+  "031515": "Soybean curd slab, semisoft",
+  "031516": "Soybean curd slab, cooked with spices, semisoft",
+  "031517": "Soybean curd slab, spiced, semisoft",
+  "031518": "Soybean curd slab, smoked, semisoft",
+  "031529": "Soybean curd slab, semisoft",
+  "048020": "Japanese premna",
+  "031527": "Soybean sheet, dried, skimmed from soybean milk",
+  "031305": "Soybean curd, soft, cooked with pickled vegetables",
+  "031202": "Soybean milk powder",
+  "047102": "Yambean",
+  "042104": "Kidney bean, green",
+  "042105": "Kidney bean, white",
+  "039202": "Common cowpea, dried",
+  "039203": "Cowpea, purple, dried",
+  "039204": "Cowpea, boiled",
+  "042117": "Yardlong cowpea",
+  "042119": "Cowpea, common, with husk, raw",
+  "039301": "Carden pea, dried",
+  "039302": "Carden pea, variegated",
+  "039303": "Pea, boiled",
+  "042111": "Pea, with pod",
+  "042112": "Pea shoots, tender greens",
+  "022102": "Pea starch",
+  "022202": "Pea starch noodle",
+  "042208": "Seedling, pea, raw",
+  "048008": "Whiteflower patrinia",
+  "124115": "Mussel, fresh",
+  "124116": "Mussel, dried",
+  "033101": "Red bean, dried",
+  "121103": "Eastern barb, freshwater shark",
+  "124105": "Arkshell clam",
+  "048029": "Lance asiabell",
+  "045418": "Chicory witloof, raw",
+  "061215": "*Soft* pear",
+  "043108": "Hot pepper, red, sharp top, dried",
+  "043109": "Hot pepper, red, small",
+  "043121": "Chilli or hot pepper, red, small, raw",
+  "043122": "Chilli or hot pepper, red, small, raw, dried",
+  "043123": "Chilli or hot pepper, green, pointed tip, raw",
+  "192010": "*Chili oil*, fried with chili pepper",
+  "048013": "Dahurian bushclover",
+  "048014": "Dahurian bushclover seeds",
+  "043225": "Mini cucumber, raw",
+  "011312": "Wheat macaroni",
+  "062309": "Date, preserved in liquor",
+  "048080": "Garden sorrel",
+  "061218": "*Crisp* pear",
+  "105007": "Shortening",
+  "081303": "Pork, cooked with soy sauce",
+  "082301": "Beef, lean and fat, spiced, cooked with soy sauce",
+  "092304": "Duck, cooked with soy sauce and spices, whole",
+  "092305": "Duck, braised, with fermented cabbage, canned",
+  "061906": "Spinyleaf crazyweed, spine, a kind of wild fruit",
+  "103001x": "Yogurt, full fat",
+  "103002": "Yogurt, high protein",
+  "103003": "Yogurt, skimmed",
+  "103004": "Yogurt, low-skimmed",
+  "103005": "*Fruit* yogurt, whole milk, with fruits",
+  "103006": "*Orange flavor* yogurt, skimmed",
+  "065028": "sour papaya",
+  "062901": "Spine date",
+  "061219": "Sour pear",
+  "048049": "Garden sorrel",
+  "045119": "Chinese cabbage, pickled",
+  "031404": "Sour soybean milk, fermented",
+  "104009": "Cottage cheese",
+  "063905": "Gooseberry",
+  "048063": "Wrinkledfruit amaranth",
+  "048061": "Indian dendranthema",
+  "048059": "Yellowflower onion",
+  "048062": "Wild onion, young leaf and bulb",
+  "048060": "Aging onion",
+  "043211": "Cochinchina gymnopetalum",
+  "061112": "*Gold Marshal* apple, yellow",
+  "081421": "Pork, Jinhua ham",
+  "066105": "*Jintasi* melon",
+  "043210": "Spaghetti squash",
+  "062106": "*Golden red* peach",
+  "121214": "Golden threadfish bream",
+  "051008": "*Gold needle* mushroom, thin",
+  "051009": "*Gold needle* mushroom, thin, canned",
+  "133002": "Calcium fortified formula, mixture of rice, wheat, sugar",
+  "051024": "Silver ear fungus, white, dried",
+  "124114": "Silver cockle",
+  "121117": "Icefish, noodlefish",
+  "061207": "*Jinfeng* pear",
+  "123003": "Mangrove crab, mud crab",
+  "061203": "Pear, long stem",
+  "122103": "*Long feeler* prawn",
+  "061222": "*Snow* pear",
+  "061221": "*Snowflower* pear",
+  "051049": "Virescent russule",
+  "014202": "Naked barley grain",
+  "041113": "Radish, green skin and flesh, raw",
+  "044104": "Leeks, young leaf",
+  "031103": "Green soybean",
+  "061113": "*Banana* apple, banana flavored, green",
+  "121115": "Black carp",
+  "011305x": "Wheat noodle, fresh",
+  "011306": "Wheat noodle, standard grade wheat flour, fresh",
+  "011308": "Wheat noodle, special grade 1 wheat flour",
+  "011310": "Wheat noodle, dried",
+  "011311": "Wheat noodle, shrimp flavoured",
+  "011316": "Noodle, from refined wheat flour, fresh, raw",
+  "011317": "Noodle, from refined wheat flour, boiled, drained",
+  "011503": "Wheat gluten, filled with mince pork",
+  "061905": "Wild pear, *Miandan*, only juice is consumed",
+  "043219": "Summer squash, yellow",
+  "045403": "Summer bamboo shoot",
+  "044404": "Chinese chive, raw",
+  "044403": "Chives flowering stalk",
+  "044402": "Chives, yellow",
+  "121222": "Needlefish",
+  "081406": "Pork sausage, air-dried",
+  "043222": "Scallop squash, raw",
+  "048047": "rhubarb root",
+  "048048": "Jute",
+  "011404x": "Wheat bun, leavened, steamed",
+  "011405": "Wheat bun, leavened, standard grade wheat flour, steamed",
+  "011411": "Bun, from refined wheat flour, leavened, steamed",
+  "051021": "*Apricot* mushroom, large sized, dried",
+  "051022": "*Apricot* Mongolian mushroom, sliced, dried",
+  "061220": "*Fragrant* pear",
+  "048055": "Toona leaf, young",
+  "071040": "Chinese torreya, in shell, salted and roasted",
+  "124307": "*Fragrant* sea snail, marine",
+  "061115": "*Fragrant Jade* apple, red",
+  "043118": "Pepino, raw",
+  "012213": "Long grained rice, fragrant",
+  "012215": "Rice, long grain, fragrant, refined, raw",
+  "081413": "Pork sausage, lightly spiced and sweetened, small",
+  "081414": "Pork sausage, lightly spiced and sweetened, canned",
+  "048056": "Citronella",
+  "051019": "Shitake mushroom",
+  "051020": "Shitake mushroom dried",
+  "045317": "Coriander leaf",
+  "045318": "Coriander leaf, dehydrated",
+  "065031": "Banana, red skin, from Hainan",
+  "065032": "Banana, red skin, from Thailand",
+  "065033": "Banana",
+  "048032": "Kalimeris, Indica",
+  "085201": "Horse heart",
+  "035104": "Broad bean, *Maya*, dried",
+  "085101": "Horse meat",
+  "085301": "Horse meat, stewed",
+  "061211": "*Snowflower* pear",
+  "021101": "Potato, white",
+  "021105": "Potato, baked, peeled",
+  "021106": "Potato, steamed, peeled",
+  "021107": "Potato, boiled, peeled",
+  "021102": "Potato, slab, dehydrated",
+  "021108": "Potato flour",
+  "048031": "Purslane",
+  "084101": "Donkey meat, lean",
+  "084301": "Donkey meat, spiced, with soy sauce",
+  "084302": "Donkey meat, stewed",
+  "084303": "Donkey meat, cooked",
+  "084201": "Donkey penis",
+  "089003": "Camel hoof",
+  "089002": "Camel leg",
+  "062103": "*Mountain* peach, white",
+  "019001": "Sorghum, broomcorn",
+  "019201": "Sorghum noodle, wheat flour added, dried, raw",
+  "012407": "Long grained rice flour, high-protein, soybean flour enriched",
+  "022107": "Giant arum flour",
+  "121302": "*Yuqiyou*, fermented fishes and shrimps with salt",
+  "121301": "Fish jerky, meat only, cooked, dried",
+  "048083": "Heartleaf houttuynia, leaf, raw",
+  "048084": "Heartleaf houttuynia, root, raw",
+  "129008": "Squid, fresh",
+  "129009": "Squid, dried",
+  "129010": "Squid, soaked in water",
+  "121223": "Spanish mackerel",
+  "121224": "Spanish mackerel, preserved in brine",
+  "121225": "Flatfish",
+  "121120": "Catfish",
+  "121226": "Sea bass",
+  "124101": "Abalone",
+  "124102": "Abalone, dried",
+  "121227": "Chub mackerel",
+  "121228": "Chum salmon",
+  "121229": "Caviar, chum salmon",
+  "121121": "Goldfish carp, freshwater",
+  "121230": "*Phoenix* anchovy, large, anadromous",
+  "121231": "*Phoenix* anchovy, small, anadromous",
+  "124113": "Scallop",
+  "121122": "Silver carp",
+  "121111": "Common carp",
+  "121232": "Shark",
+  "121123": "Goldfish carp, freshwater",
+  "121124": "Mud carp",
+  "121125": "Mud carp, canned",
+  "121233": "Pomfret",
+  "121234": "Sea bream",
+  "121202": "Round scad",
+  "121235": "Mullet",
+  "121236": "Flounder",
+  "061227": "Avocado",
+  "121126": "Bream",
+  "121237": "Rays",
+  "121238": "Chinese herring or shad",
+  "121239": "Pacific cod",
+  "121127": "River eel",
+  "121128": "Bighead carp",
+  "121129": "Chinese perch",
+  "121107": "Rice eel, swamp eel",
+  "121130": "Rainbow trout",
+  "121104": "Sheltostsher carp, freshwater",
+  "091101x": "Chicken, whole",
+  "091102": "Chicken, free range, whole",
+  "091107": "Black boned chicken, hole",
+  "051038": "Termite mushroom",
+  "051039": "Termite mushroom, dried",
+  "051040": "Termite mushroom, steamed, fried, salted, in oil",
+  "051041": "Termite mushroom flowers",
+  "045122": "Mini pak choi, leaf and stem, raw",
+  "051037": "Chanterelle",
+  "091111": "Chicken, feet",
+  "091109": "Chicken, wing",
+  "091307": "Chicken, floss, with salt, soy sauce and sugar",
+  "091205": "Chicken, gizzard",
+  "091108": "Chicken, breast",
+  "091110": "Chicken, leg",
+  "051036": "Shaggy mane, dried",
+  "111101x": "Chicken, egg",
+  "111102": "Chicken, egg, white shell, whole",
+  "111103": "Chicken, egg, brown shell, whole",
+  "111104": "Chicken, egg, free range chicken, whole",
+  "111105": "Chicken, egg white",
+  "111106": "Chicken, egg white, black-boned chicken",
+  "111201": "Chicken, egg powder, whole",
+  "111107": "Chicken, egg yolk",
+  "111108": "Chicken, egg yolk, black boned chicken",
+  "111202": "Chicken, egg yolk powder",
+  "091204": "Chicken, blood",
+  "092101x": "Duck, whole",
+  "061223": "*Yaguang* pear",
+  "092206": "Duck, heart",
+  "092107": "Duck, feet",
+  "061224": "*Duck* pear",
+  "191003": "Duck fat, rendered",
+  "092105": "Duck, skin",
+  "092106": "Duck, wing",
+  "092202": "Duck, liver",
+  "092203": "Duck, liver, drake",
+  "092204": "Duck, liver, hen",
+  "092201": "Duck, intestine",
+  "092211": "Duck, gizzard",
+  "092212": "Duck, gizzard, drake",
+  "092213": "Duck, gizzard, hen",
+  "092210": "Duck, pancreas",
+  "092104": "Duck, breast",
+  "092205": "Duck, tongue",
+  "112101": "Duck, egg, whole",
+  "112202": "Duck, egg, whole, preserved in salt, raw",
+  "112102": "Duck, egg white",
+  "112103": "Duck, egg yolk",
+  "092207": "Beijing white duck, blood",
+  "092208": "Duck, blood, drake",
+  "092209": "Duck, blood, hen",
+  "048058": "Common dayflower",
+  "099001": "Pigeon, whole",
+  "093101": "Goose, whole",
+  "093201": "Goose, liver",
+  "093202": "Goose, gizzard",
+  "113101": "Goose egg, whole",
+  "113102": "Goose egg white",
+  "113103": "Goose egg yolk",
+  "061205": "*Light yellow* pear",
+  "099002": "Quail, whole",
+  "114101": "Quail egg, whole",
+  "114201": "Quail egg, whole, flavored with five spice, canned",
+  "039401": "Chickpeas, dried, raw",
+  "048033": "Silene",
+  "192012": "Wheatgerm oil",
+  "011205": "Wheat bran",
+  "066107": "*Chamring* melon",
+  "051035": "Golden pholiota, dried",
+  "061111": "*Yellow Marshal* apple, yellow",
+  "121210": "Yellow spotted maigre, marine",
+  "066104": "*Yellow River* honey melon",
+  "105004": "Butter",
+  "105005": "Butter residue, milk solids",
+  "043208": "Cucumber",
+  "065009": "Wampee",
+  "015202": "Broomcorn millet, hulled, yellow",
+  "045412": "Daylily flower",
+  "043224": "Calabaza, raw",
+  "051006": "Yellow mushroom, dried",
+  "051007": "Yellow mushroom, soaked in wate",
+  "051034": "Yellow mushroom, dried",
+  "124303": "Spotted babylon",
+  "031101": "Soybean",
+  "031104": "Soybean, yellow",
+  "031201": "Soybean flour",
+  "042202": "Soybean sprouts",
+  "042205": "Sprout, soybean, raw",
+  "043223": "Zucchini, Golden, raw",
+  "121106": "Yellowhead catfish",
+  "061110": "*Banana* apple, banana flavored, yellow",
+  "121211": "Yellow croaker, large",
+  "121212": "Yellow croaker, small",
+  "121213": "John Dory",
+  "121108": "Rice eel, swamp eel, strips",
+  "048026": "Jute, potherb",
+  "014102": "Barley grain, naked, black, raw",
+  "062307": "Dateplum persimmon, seeds removed, dried",
+  "062308": "Date, black, smoked",
+  "045406": "bamboo shoot, dried",
+  "012212": "Long grained rice, purple",
+  "031102": "Black soybean",
+  "042207": "Seedling, black bean, raw",
+  "063906": "Currant",
+  "042108": "Kidney bean",
+  "122111": "Lobster",
+  "042107": "Kidney bean",
+  "011314": "Vermicelli, from wheat flour, plain or vegetarian, dried, raw",
+  "011315": "Vermicelli, from wheat flour, egg powder added, dried, raw",
+  "121240": "Brown croaker, marine"
+ },
+ "latin": {
+  "FOOD-000012": [
+   [
+    "",
+    "Loligo formosana"
+   ]
+  ],
+  "FOOD-000021": [
+   [
+    "三叉大麦",
+    "Hordeum vulgare var. trifurcatumm"
+   ]
+  ],
+  "FOOD-000027": [
+   [
+    "东海鲐鱼",
+    "Chub mackerel"
+   ]
+  ],
+  "FOOD-000028": [
+   [
+    "东风菜",
+    "Aster Scaber Thunb."
+   ]
+  ],
+  "FOOD-000029": [
+   [
+    "丝瓜",
+    "Luffa cylindrica"
+   ]
+  ],
+  "FOOD-000032": [
+   [
+    "中华小长臂虾",
+    "Palaemonetes sinensis"
+   ]
+  ],
+  "FOOD-000033": [
+   [
+    "中华猕猴桃",
+    "Actinidia chinensis"
+   ]
+  ],
+  "FOOD-000034": [
+   [
+    "中国蛤蜊",
+    "Mactra chinensis"
+   ]
+  ],
+  "FOOD-000038": [
+   [
+    "丽塔鲶",
+    "Rita rita"
+   ]
+  ],
+  "FOOD-000040": [
+   [
+    "乌原鲤",
+    "Procypris merus"
+   ]
+  ],
+  "FOOD-000047": [
+   [
+    "乌鳢",
+    "Ophiocephalus argus"
+   ]
+  ],
+  "FOOD-000060": [
+   [
+    "云鲥",
+    "Tenualosa ilisha"
+   ]
+  ],
+  "FOOD-000069": [
+   [
+    "亚侧耳",
+    "Hohenbuehelia serotina"
+   ]
+  ],
+  "FOOD-000075": [
+   [
+    "人参果",
+    "Potentilla anserina"
+   ]
+  ],
+  "FOOD-000080": [
+   [
+    "仙桃",
+    "Opuntia monacancha Haw."
+   ]
+  ],
+  "FOOD-000090": [
+   [
+    "佛座",
+    "Lamium amplexicaule L."
+   ]
+  ],
+  "FOOD-000091": [
+   [
+    "佛手瓜",
+    "Sechium edule Swartz."
+   ],
+   [
+    "佛手瓜",
+    "Sechium edule"
+   ]
+  ],
+  "FOOD-000095": [
+   [
+    "假芋",
+    "Colocasia fallax"
+   ]
+  ],
+  "FOOD-000096": [
+   [
+    "假芹菜",
+    "Dentaria macrophylla Bunge."
+   ]
+  ],
+  "FOOD-000097": [
+   [
+    "假蜜环菌",
+    "Armillariella mellea"
+   ]
+  ],
+  "FOOD-000104": [
+   [
+    "兔儿伞",
+    "Cacalia aconitifolia Bge."
+   ]
+  ],
+  "FOOD-000125": [
+   [
+    "八角鱼",
+    "Agonus cataphractus"
+   ]
+  ],
+  "FOOD-000136": [
+   [
+    "冬瓜",
+    "Benincasa hispida"
+   ]
+  ],
+  "FOOD-000141": [
+   [
+    "冬葵",
+    "Malva crispa"
+   ]
+  ],
+  "FOOD-000156": [
+   [
+    "刀豆",
+    "Canavalia gladiata"
+   ]
+  ],
+  "FOOD-000159": [
+   [
+    "刀鲚",
+    "Coilia ectenes"
+   ]
+  ],
+  "FOOD-000165": [
+   [
+    "刺儿菜",
+    "Cirsium segetum Bge."
+   ]
+  ],
+  "FOOD-000167": [
+   [
+    "刺梨",
+    "Rosa roxbur ghii Tratt."
+   ]
+  ],
+  "FOOD-000171": [
+   [
+    "刺鲳",
+    "Psenopsis anomala"
+   ]
+  ],
+  "FOOD-000175": [
+   [
+    "北五味子",
+    "Schizandra chinensi Baill."
+   ]
+  ],
+  "FOOD-000190": [
+   [
+    "半滑舌鳎",
+    "Cynoglossus semilaevis"
+   ]
+  ],
+  "FOOD-000192": [
+   [
+    "华山松",
+    "Pinus armandii"
+   ]
+  ],
+  "FOOD-000194": [
+   [
+    "南亚野鲮鱼",
+    "Labeo rohita"
+   ]
+  ],
+  "FOOD-000197": [
+   [
+    "南瓜",
+    "Cucurbita moschata"
+   ]
+  ],
+  "FOOD-000205": [
+   [
+    "南苜蓿",
+    "Medicago hispida Gaertn"
+   ]
+  ],
+  "FOOD-000208": [
+   [
+    "卡特拉鲃",
+    "Catla catla"
+   ]
+  ],
+  "FOOD-000213": [
+   [
+    "印度囊鳃鲶",
+    "Heteropneustes fossilis"
+   ]
+  ],
+  "FOOD-000214": [
+   [
+    "印度小鳞鲥",
+    "Gudusia chapra"
+   ]
+  ],
+  "FOOD-000215": [
+   [
+    "印度明对虾",
+    "Fenneropenaeus indicus"
+   ]
+  ],
+  "FOOD-000216": [
+   [
+    "印度水牛",
+    "Bubalus buffelus"
+   ]
+  ],
+  "FOOD-000219": [
+   [
+    "印度鲮鱼",
+    "Cirrhinus mrigala"
+   ]
+  ],
+  "FOOD-000230": [
+   [
+    "卷心菜",
+    "Brassica oleracea var.capitata capitata"
+   ]
+  ],
+  "FOOD-000233": [
+   [
+    "双孢蘑菇",
+    "Agaricus bisporus"
+   ]
+  ],
+  "FOOD-000238": [
+   [
+    "发菜",
+    "Nostoc flagelliforme"
+   ]
+  ],
+  "FOOD-000240": [
+   [
+    "变豆菜",
+    "Sanicula elata Ham."
+   ]
+  ],
+  "FOOD-000242": [
+   [
+    "口蘑",
+    "Tricholoma gambosum"
+   ]
+  ],
+  "FOOD-000250": [
+   [
+    "司氏江珧",
+    "Pinna strangei"
+   ]
+  ],
+  "FOOD-000252": [
+   [
+    "向日葵",
+    "Helianthus annuus"
+   ]
+  ],
+  "FOOD-000253": [
+   [
+    "君达菜",
+    "Beta vulgaris var.cicla"
+   ]
+  ],
+  "FOOD-000275": [
+   [
+    "圆紫菜",
+    "Porphyra suborbiculata"
+   ]
+  ],
+  "FOOD-000277": [
+   [
+    "土三七",
+    "Sedum aizoon L."
+   ]
+  ],
+  "FOOD-000278": [
+   [
+    "土当归花",
+    "Heracleum lanatum Michx."
+   ]
+  ],
+  "FOOD-000283": [
+   [
+    "地木耳",
+    "Nostoc commune"
+   ]
+  ],
+  "FOOD-000285": [
+   [
+    "地瓜儿苗",
+    "Lycopus lucidus Turcz."
+   ]
+  ],
+  "FOOD-000290": [
+   [
+    "坛紫菜",
+    "Porphyra haitanensis"
+   ]
+  ],
+  "FOOD-000295": [
+   [
+    "堇菜",
+    "Viola Sp."
+   ]
+  ],
+  "FOOD-000297": [
+   [
+    "塌棵菜",
+    "Brassica narinosa"
+   ]
+  ],
+  "FOOD-000299": [
+   [
+    "墨脱四须𱇒",
+    "Neolissochilus hexagonolepis"
+   ]
+  ],
+  "FOOD-000300": [
+   [
+    "墨鱼",
+    "Sepiella maindroni"
+   ]
+  ],
+  "FOOD-000304": [
+   [
+    "夏枯草",
+    "Prunella vulgaris L."
+   ]
+  ],
+  "FOOD-000306": [
+   [
+    "多耙牙鲆",
+    "Fine flounder"
+   ]
+  ],
+  "FOOD-000308": [
+   [
+    "大叶草藤",
+    "Vicia pseudo-orobus Fisch.et Mey."
+   ]
+  ],
+  "FOOD-000309": [
+   [
+    "大嘴鸦",
+    "Corvus macrorhynchos"
+   ]
+  ],
+  "FOOD-000312": [
+   [
+    "大头鲤",
+    "Cyprinus pellegrir"
+   ]
+  ],
+  "FOOD-000313": [
+   [
+    "大巢菜",
+    "Vicia sativa L."
+   ]
+  ],
+  "FOOD-000315": [
+   [
+    "大果榆",
+    "Ulmus macrocarpa"
+   ]
+  ],
+  "FOOD-000320": [
+   [
+    "大琉璃草",
+    "Cynoglossum furcatun Wall."
+   ]
+  ],
+  "FOOD-000324": [
+   [
+    "大石花菜",
+    "Gelidium pacificum"
+   ]
+  ],
+  "FOOD-000335": [
+   [
+    "蒜",
+    "Allium sativum"
+   ]
+  ],
+  "FOOD-000336": [
+   [
+    "大蓟",
+    "Carduus crispus L."
+   ]
+  ],
+  "FOOD-000339": [
+   [
+    "大薯",
+    "Dioscorea alata"
+   ]
+  ],
+  "FOOD-000356": [
+   [
+    "大麦",
+    "Hordeum vulgare"
+   ]
+  ],
+  "FOOD-000363": [
+   [
+    "大黄鱼",
+    "Pseudosciaena crocea"
+   ]
+  ],
+  "FOOD-000365": [
+   [
+    "太平洋拟鲈",
+    "Pacific sandperch"
+   ]
+  ],
+  "FOOD-000366": [
+   [
+    "太平洋鲳鱼",
+    "Pacific pomfret"
+   ]
+  ],
+  "FOOD-000383": [
+   [
+    "姜",
+    "Zingiber officinale"
+   ]
+  ],
+  "FOOD-000404": [
+   [
+    "家山羊",
+    "Capra hircus"
+   ]
+  ],
+  "FOOD-000405": [
+   [
+    "家鸭",
+    "Anas platyrhynchos domesticus"
+   ]
+  ],
+  "FOOD-000406": [
+   [
+    "家鹅",
+    "Anser domestica"
+   ]
+  ],
+  "FOOD-000410": [
+   [
+    "对虾",
+    "Penaeus orientalis"
+   ]
+  ],
+  "FOOD-000413": [
+   [
+    "小叶柠条",
+    "Caragana microphylla am."
+   ]
+  ],
+  "FOOD-000418": [
+   [
+    "小旋花",
+    "Calystegia hederacea Wall."
+   ]
+  ],
+  "FOOD-000429": [
+   [
+    "小石花菜",
+    "Gelidium divaricatum"
+   ]
+  ],
+  "FOOD-000432": [
+   [
+    "小米",
+    "Setaria italica"
+   ]
+  ],
+  "FOOD-000453": [
+   [
+    "小麦",
+    "Triticum aestivum"
+   ]
+  ],
+  "FOOD-000461": [
+   [
+    "小黄鱼",
+    "Pseudosciaena polyactis"
+   ]
+  ],
+  "FOOD-000463": [
+   [
+    "尖吻鲈鱼",
+    "Lates calcarifer"
+   ]
+  ],
+  "FOOD-000467": [
+   [
+    "尼罗罗非鱼",
+    "Tilapia nilotica"
+   ]
+  ],
+  "FOOD-000468": [
+   [
+    "山斑鸠",
+    "Streptopelia orientalis"
+   ]
+  ],
+  "FOOD-000469": [
+   [
+    "山核桃",
+    "Carya cathayensis"
+   ]
+  ],
+  "FOOD-000470": [
+   [
+    "山桑系",
+    "Morus bombycis"
+   ]
+  ],
+  "FOOD-000472": [
+   [
+    "山牛蒡",
+    "Serratula deltoides Makino"
+   ]
+  ],
+  "FOOD-000476": [
+   [
+    "山苦荬",
+    "Lactuca Sp."
+   ]
+  ],
+  "FOOD-000485": [
+   [
+    "巴基斯坦艾利鲶",
+    "Ailia coila"
+   ]
+  ],
+  "FOOD-000490": [
+   [
+    "巴鲣鱼",
+    "Euthynnus affinis"
+   ]
+  ],
+  "FOOD-000494": [
+   [
+    "带鱼",
+    "Trichiurus haumela"
+   ]
+  ],
+  "FOOD-000502": [
+   [
+    "干贝",
+    "Chlamys farrei"
+   ]
+  ],
+  "FOOD-000508": [
+   [
+    "广东桑",
+    "Morus atropurpurea"
+   ]
+  ],
+  "FOOD-000513": [
+   [
+    "庵蒿",
+    "Artemisia keiskeana Miq."
+   ]
+  ],
+  "FOOD-000514": [
+   [
+    "康氏小公鱼",
+    "Stolephorus commersonii"
+   ]
+  ],
+  "FOOD-000515": [
+   [
+    "康氏马鲛",
+    "Scomberomorus commersoni"
+   ]
+  ],
+  "FOOD-000518": [
+   [
+    "异齿颔针鱼",
+    "Xenentodon cancila"
+   ]
+  ],
+  "FOOD-000526": [
+   [
+    "悬钩子",
+    "Rubus Sp."
+   ]
+  ],
+  "FOOD-000529": [
+   [
+    "慈姑",
+    "Sagittaria sagittifolia"
+   ]
+  ],
+  "FOOD-000536": [
+   [
+    "扁豆",
+    "Dolichos lablab"
+   ]
+  ],
+  "FOOD-000543": [
+   [
+    "扫帚苗",
+    "Kochia scoparia (L.)Schrad."
+   ]
+  ],
+  "FOOD-000549": [
+   [
+    "掐不齐",
+    "Kummerowia striata Sehindl."
+   ]
+  ],
+  "FOOD-000554": [
+   [
+    "攀鲈鱼",
+    "Anabas testudineus"
+   ]
+  ],
+  "FOOD-000555": [
+   [
+    "救军粮",
+    "Pyracattha fortuneana(Maxim)L."
+   ]
+  ],
+  "FOOD-000557": [
+   [
+    "文冠果",
+    "Xanthoceras sorbifolia"
+   ]
+  ],
+  "FOOD-000558": [
+   [
+    "文蛤",
+    "Meretrix meretrix"
+   ]
+  ],
+  "FOOD-000560": [
+   [
+    "斑乌鳢",
+    "Ophiocephalus maculatus"
+   ]
+  ],
+  "FOOD-000561": [
+   [
+    "斑尾小鲃鱼",
+    "Puntius sophore"
+   ]
+  ],
+  "FOOD-000562": [
+   [
+    "斑节对虾",
+    "Penaeus monodon"
+   ],
+   [
+    "斑节对虾",
+    "Penaeus monodon"
+   ]
+  ],
+  "FOOD-000569": [
+   [
+    "方斑东风螺",
+    "Babylonia areolata"
+   ]
+  ],
+  "FOOD-000573": [
+   [
+    "旋花",
+    "Calystegia japonica Choisy."
+   ]
+  ],
+  "FOOD-000575": [
+   [
+    "无花果",
+    "Ficus carica"
+   ]
+  ],
+  "FOOD-000577": [
+   [
+    "日月贝",
+    "Amussium japonica"
+   ]
+  ],
+  "FOOD-000578": [
+   [
+    "日本金线鱼",
+    "Nemipterus japonicus"
+   ]
+  ],
+  "FOOD-000579": [
+   [
+    "日本鲟",
+    "Charybdis japonica"
+   ]
+  ],
+  "FOOD-000586": [
+   [
+    "旱榆",
+    "Ulmus glaucescens"
+   ]
+  ],
+  "FOOD-000587": [
+   [
+    "旱芹",
+    "Apium graveolens"
+   ]
+  ],
+  "FOOD-000589": [
+   [
+    "昆布",
+    "Ecklonia kurome"
+   ]
+  ],
+  "FOOD-000598": [
+   [
+    "智利竹夹鱼",
+    "Chilean jack mackerel"
+   ]
+  ],
+  "FOOD-000599": [
+   [
+    "智利鳕鱼",
+    "Chilean hake"
+   ]
+  ],
+  "FOOD-000601": [
+   [
+    "月尾鳠鱼",
+    "Sperata seenghala"
+   ]
+  ],
+  "FOOD-000611": [
+   [
+    "木耳",
+    "Auricularia auricula"
+   ]
+  ],
+  "FOOD-000614": [
+   [
+    "李",
+    "Prunus salicina"
+   ]
+  ],
+  "FOOD-000617": [
+   [
+    "杏",
+    "Prunus armeniaca"
+   ]
+  ],
+  "FOOD-000627": [
+   [
+    "条浒苔",
+    "Enteromor pha clathrata"
+   ]
+  ],
+  "FOOD-000630": [
+   [
+    "杨梅",
+    "Myrica rubra"
+   ]
+  ],
+  "FOOD-000632": [
+   [
+    "松口蘑",
+    "Tricholoma matsutake"
+   ]
+  ],
+  "FOOD-000633": [
+   [
+    "松子",
+    "Pinus koraiensis"
+   ]
+  ],
+  "FOOD-000639": [
+   [
+    "枇杷",
+    "Eriobotrya japonica"
+   ]
+  ],
+  "FOOD-000643": [
+   [
+    "枣",
+    "Ziziphus jujuba"
+   ]
+  ],
+  "FOOD-000646": [
+   [
+    "枸杞",
+    "Lycium chinense"
+   ]
+  ],
+  "FOOD-000648": [
+   [
+    "枸杞芽",
+    "Lycium chinensis Mill."
+   ]
+  ],
+  "FOOD-000653": [
+   [
+    "柚",
+    "Citrus grandis"
+   ]
+  ],
+  "FOOD-000656": [
+   [
+    "柠檬",
+    "Citrus limonia"
+   ]
+  ],
+  "FOOD-000662": [
+   [
+    "栗",
+    "Castanea mollissima"
+   ]
+  ],
+  "FOOD-000664": [
+   [
+    "胡桃",
+    "Juglans regia"
+   ]
+  ],
+  "FOOD-000668": [
+   [
+    "龙眼",
+    "Dimocarpus longan"
+   ]
+  ],
+  "FOOD-000673": [
+   [
+    "桃",
+    "Prunus persica"
+   ]
+  ],
+  "FOOD-000679": [
+   [
+    "桑葚",
+    "Morus alba"
+   ]
+  ],
+  "FOOD-000680": [
+   [
+    "桔梗",
+    "Platycodon Sp."
+   ]
+  ],
+  "FOOD-000682": [
+   [
+    "梅童鱼",
+    "Collichthys lucidus"
+   ]
+  ],
+  "FOOD-000685": [
+   [
+    "梧桐子",
+    "Sterculia platanifolia L."
+   ]
+  ],
+  "FOOD-000703": [
+   [
+    "椰子",
+    "Cocos nucifera"
+   ]
+  ],
+  "FOOD-000707": [
+   [
+    "楸子",
+    "Malus prunifolia"
+   ]
+  ],
+  "FOOD-000708": [
+   [
+    "榆",
+    "Ulmus campestris Sm."
+   ]
+  ],
+  "FOOD-000710": [
+   [
+    "榆钱",
+    "Ulmus pumila"
+   ]
+  ],
+  "FOOD-000712": [
+   [
+    "榛",
+    "Corylus heterophylla"
+   ]
+  ],
+  "FOOD-000717": [
+   [
+    "槐",
+    "Sophora japonica L."
+   ]
+  ],
+  "FOOD-000721": [
+   [
+    "樱桃",
+    "Prunus pseudocerasus"
+   ]
+  ],
+  "FOOD-000725": [
+   [
+    "橄榄",
+    "Canarium album"
+   ]
+  ],
+  "FOOD-000728": [
+   [
+    "橘",
+    "Citrus reticulata"
+   ]
+  ],
+  "FOOD-000739": [
+   [
+    "欧洲甜樱桃",
+    "Prunus avium"
+   ]
+  ],
+  "FOOD-000740": [
+   [
+    "欧洲酸樱桃",
+    "Prunus cerasus"
+   ]
+  ],
+  "FOOD-000744": [
+   [
+    "歪头菜",
+    "Vicia unijuga Al.Br."
+   ]
+  ],
+  "FOOD-000746": [
+   [
+    "母猪蔓",
+    "Cissus japonica Willd."
+   ]
+  ],
+  "FOOD-000752": [
+   [
+    "毛樱桃",
+    "Prunus tomentosa"
+   ]
+  ],
+  "FOOD-000757": [
+   [
+    "毛虾",
+    "Acetes chinensis"
+   ]
+  ],
+  "FOOD-000758": [
+   [
+    "毛蚶",
+    "Anadara subcrenata"
+   ]
+  ],
+  "FOOD-000762": [
+   [
+    "水杨梅",
+    "Geum aleppicum Jacq."
+   ]
+  ],
+  "FOOD-000765": [
+   [
+    "水生菜",
+    "Nasturtium officinale"
+   ]
+  ],
+  "FOOD-000766": [
+   [
+    "水紫萼",
+    "Hosta lancifolia Engler."
+   ]
+  ],
+  "FOOD-000767": [
+   [
+    "水芹",
+    "Oenanthe javanica DC."
+   ]
+  ],
+  "FOOD-000770": [
+   [
+    "水蒿",
+    "Artemisia selengensis Turcz."
+   ]
+  ],
+  "FOOD-000778": [
+   [
+    "江南山梗菜",
+    "Lobelia davidii"
+   ]
+  ],
+  "FOOD-000780": [
+   [
+    "江珧柱",
+    "Pinna pectinata"
+   ]
+  ],
+  "FOOD-000781": [
+   [
+    "江篱②",
+    "Gracilaria verrucosa"
+   ]
+  ],
+  "FOOD-000783": [
+   [
+    "江芒决明",
+    "Lathyrus davidii Hance."
+   ]
+  ],
+  "FOOD-000786": [
+   [
+    "沙丁鱼",
+    "Sardinops melanosticte"
+   ]
+  ],
+  "FOOD-000787": [
+   [
+    "沙参",
+    "Adenophora Sp."
+   ]
+  ],
+  "FOOD-000791": [
+   [
+    "沙枣",
+    "Elaeagnus angustifolia"
+   ]
+  ],
+  "FOOD-000792": [
+   [
+    "沙梨",
+    "Pyrus pyrifolia"
+   ]
+  ],
+  "FOOD-000793": [
+   [
+    "沙棘",
+    "Hippophae rhamnoides"
+   ]
+  ],
+  "FOOD-000797": [
+   [
+    "沙蓬",
+    "Agriophyllum arenarium Bieberstein"
+   ]
+  ],
+  "FOOD-000805": [
+   [
+    "河蟹",
+    "Eriocheia sinensis"
+   ]
+  ],
+  "FOOD-000812": [
+   [
+    "油柿",
+    "Diospyros kaki"
+   ]
+  ],
+  "FOOD-000816": [
+   [
+    "油菜",
+    "Brassica campestris"
+   ]
+  ],
+  "FOOD-000828": [
+   [
+    "波兰小麦",
+    "Triticum polonicum"
+   ]
+  ],
+  "FOOD-000830": [
+   [
+    "鳅",
+    "Cobitis taenia"
+   ],
+   [
+    "泥鳅",
+    "Misgurnus anguillicaudatus"
+   ]
+  ],
+  "FOOD-000833": [
+   [
+    "洋葱",
+    "Allium cepa"
+   ]
+  ],
+  "FOOD-000836": [
+   [
+    "浒苔",
+    "Enteromor pha prolifera"
+   ]
+  ],
+  "FOOD-000841": [
+   [
+    "海参",
+    "Stichopus japonicus"
+   ]
+  ],
+  "FOOD-000842": [
+   [
+    "海带",
+    "Laminaria japonica"
+   ]
+  ],
+  "FOOD-000859": [
+   [
+    "海蛰蚶",
+    "Rhopilema esculenta"
+   ]
+  ],
+  "FOOD-000866": [
+   [
+    "海蟹",
+    "Portunus trituberculatus"
+   ]
+  ],
+  "FOOD-000872": [
+   [
+    "海鳗",
+    "Muraenesox cinereus"
+   ]
+  ],
+  "FOOD-000876": [
+   [
+    "淡菜",
+    "Mytilus edulis"
+   ]
+  ],
+  "FOOD-000882": [
+   [
+    "清明菜",
+    "Gnaphalium multiceps Wall."
+   ]
+  ],
+  "FOOD-000903": [
+   [
+    "灰菜",
+    "Chenopodium album L."
+   ]
+  ],
+  "FOOD-000935": [
+   [
+    "燕麦",
+    "Avena sativa"
+   ]
+  ],
+  "FOOD-000946": [
+   [
+    "爬景天",
+    "Sedum sarmentosum Bge."
+   ]
+  ],
+  "FOOD-000980": [
+   [
+    "牛蒡",
+    "Arctium lappa Lim."
+   ]
+  ],
+  "FOOD-000990": [
+   [
+    "牡蛎",
+    "Crassostrea Madrasensis"
+   ],
+   [
+    "牡蛎",
+    "Ostrea rivularis"
+   ]
+  ],
+  "FOOD-000991": [
+   [
+    "牦牛",
+    "Bos(Poephagus)grunniens"
+   ]
+  ],
+  "FOOD-000996": [
+   [
+    "牻牛儿苗",
+    "Geranium nepalen Sweet."
+   ]
+  ],
+  "FOOD-000997": [
+   [
+    "狗",
+    "Canis familiars"
+   ]
+  ],
+  "FOOD-000998": [
+   [
+    "狗母鱼",
+    "Trachinocephalus myops"
+   ]
+  ],
+  "FOOD-001002": [
+   [
+    "猪",
+    "Sus domestica"
+   ]
+  ],
+  "FOOD-001045": [
+   [
+    "猴头菌",
+    "Hericium erinaceus"
+   ]
+  ],
+  "FOOD-001048": [
+   [
+    "玉竹",
+    "Polygonatum officinale All."
+   ]
+  ],
+  "FOOD-001049": [
+   [
+    "玉米",
+    "Zea mays"
+   ]
+  ],
+  "FOOD-001069": [
+   [
+    "玛瑙石榴",
+    "Punica granatum var legrellei."
+   ]
+  ],
+  "FOOD-001073": [
+   [
+    "珍珠菜",
+    "Lysimachia clethroides Duby"
+   ]
+  ],
+  "FOOD-001076": [
+   [
+    "理氏裂腹鱼",
+    "Schizothorax richardsonii"
+   ]
+  ],
+  "FOOD-001079": [
+   [
+    "瓠子",
+    "Lagenaria siceraria var.hispita"
+   ]
+  ],
+  "FOOD-001084": [
+   [
+    "甘蔗",
+    "Saccharum sinense"
+   ]
+  ],
+  "FOOD-001085": [
+   [
+    "甘薯",
+    "Ipomoea batatas"
+   ],
+   [
+    "白薯",
+    "Dioscorea Sp."
+   ]
+  ],
+  "FOOD-001088": [
+   [
+    "甘露子",
+    "Stachys sieboldi"
+   ]
+  ],
+  "FOOD-001091": [
+   [
+    "灯笼椒",
+    "Capsicum frutescens var.grossu"
+   ]
+  ],
+  "FOOD-001093": [
+   [
+    "甜橙",
+    "Citrus sinensis"
+   ]
+  ],
+  "FOOD-001096": [
+   [
+    "甜瓜",
+    "Cucumis melon"
+   ]
+  ],
+  "FOOD-001098": [
+   [
+    "甜菜",
+    "Beta vulgaris"
+   ],
+   [
+    "甜菜",
+    "Beta vulgaris"
+   ]
+  ],
+  "FOOD-001112": [
+   [
+    "番石榴",
+    "Psidium guajava"
+   ]
+  ],
+  "FOOD-001114": [
+   [
+    "番茄",
+    "Lycopersicon esculentum"
+   ]
+  ],
+  "FOOD-001120": [
+   [
+    "白姑鱼",
+    "Argyrosomus argentatus"
+   ]
+  ],
+  "FOOD-001121": [
+   [
+    "白带鱼",
+    "Trichiurus lepturus"
+   ]
+  ],
+  "FOOD-001124": [
+   [
+    "白梨",
+    "Pyrus bretschneideri"
+   ]
+  ],
+  "FOOD-001125": [
+   [
+    "白沙蒿",
+    "Artemisia ordosica Krasehen."
+   ]
+  ],
+  "FOOD-001131": [
+   [
+    "白皮松",
+    "Pinus bungeana"
+   ]
+  ],
+  "FOOD-001144": [
+   [
+    "白花败酱",
+    "Patrinia villosa Juss."
+   ]
+  ],
+  "FOOD-001148": [
+   [
+    "白菜",
+    "Brassica pekinensis"
+   ]
+  ],
+  "FOOD-001155": [
+   [
+    "白虾",
+    "Palaemon (Exopalaemon)carinicauda"
+   ]
+  ],
+  "FOOD-001167": [
+   [
+    "百合",
+    "Lilium brownii var.viridulum"
+   ]
+  ],
+  "FOOD-001175": [
+   [
+    "皱纹盘鲍",
+    "Haliotis discus haunai"
+   ]
+  ],
+  "FOOD-001180": [
+   [
+    "眉豆",
+    "Vigna cylindrica"
+   ]
+  ],
+  "FOOD-001182": [
+   [
+    "真蛸",
+    "Octopus vulgaris"
+   ]
+  ],
+  "FOOD-001183": [
+   [
+    "短尾大眼鲷",
+    "Priacanthus macrocanthus"
+   ]
+  ],
+  "FOOD-001184": [
+   [
+    "石斑鱼",
+    "Epinephelus spp."
+   ],
+   [
+    "石斑鱼",
+    "Epinephelus akaara"
+   ]
+  ],
+  "FOOD-001185": [
+   [
+    "石榴",
+    "Punica granatum"
+   ]
+  ],
+  "FOOD-001186": [
+   [
+    "石花菜④",
+    "Gelidium amansii"
+   ]
+  ],
+  "FOOD-001190": [
+   [
+    "硬粒小麦",
+    "Triticum durum"
+   ]
+  ],
+  "FOOD-001198": [
+   [
+    "碱蓬",
+    "Salsola collina Pallas."
+   ]
+  ],
+  "FOOD-001202": [
+   [
+    "磨齿钝齿鱼",
+    "Amblypharyngodon mola"
+   ]
+  ],
+  "FOOD-001206": [
+   [
+    "秋子梨",
+    "Pyrus ussuriensis"
+   ]
+  ],
+  "FOOD-001208": [
+   [
+    "秋葵",
+    "Abelmoschus esculentus"
+   ]
+  ],
+  "FOOD-001211": [
+   [
+    "秘鲁唇指鲈",
+    "Peruvian morwong"
+   ]
+  ],
+  "FOOD-001213": [
+   [
+    "稻",
+    "Oryza sativa subsp hsien"
+   ]
+  ],
+  "FOOD-001218": [
+   [
+    "穴兔",
+    "Oryctolagus cuniculus domestica"
+   ]
+  ],
+  "FOOD-001224": [
+   [
+    "竹笋",
+    "Phyllostachys pubescens"
+   ]
+  ],
+  "FOOD-001227": [
+   [
+    "笋瓜",
+    "Cucurbita maxima"
+   ]
+  ],
+  "FOOD-001238": [
+   [
+    "米虾",
+    "Neocaridina denticulata sinensis"
+   ]
+  ],
+  "FOOD-001260": [
+   [
+    "粗皮侧耳",
+    "Pleurotus ostreatus"
+   ]
+  ],
+  "FOOD-001262": [
+   [
+    "粳",
+    "Oryza sativa subsp jing"
+   ]
+  ],
+  "FOOD-001277": [
+   [
+    "糯",
+    "Oryza sativa var.glutinosa"
+   ]
+  ],
+  "FOOD-001289": [
+   [
+    "紫江珧",
+    "Pinna atropurpurea"
+   ]
+  ],
+  "FOOD-001295": [
+   [
+    "紫苜蓿",
+    "Medicago sativa L."
+   ],
+   [
+    "紫苜蓿",
+    "Medicago sativa L."
+   ]
+  ],
+  "FOOD-001297": [
+   [
+    "紫菜⑤",
+    "Porphyra marginata"
+   ]
+  ],
+  "FOOD-001309": [
+   [
+    "红娘鱼",
+    "Lepidotrigla microptera"
+   ]
+  ],
+  "FOOD-001319": [
+   [
+    "山里红",
+    "Crataegus pinnatifida var.major"
+   ],
+   [
+    "山楂",
+    "Crataegus pinnatifida"
+   ]
+  ],
+  "FOOD-001337": [
+   [
+    "红腐乳",
+    "Mucor sufu"
+   ]
+  ],
+  "FOOD-001358": [
+   [
+    "红鳍笛鲷",
+    "Lutianus erythopterus"
+   ]
+  ],
+  "FOOD-001366": [
+   [
+    "绵羊",
+    "Ovis aries"
+   ]
+  ],
+  "FOOD-001368": [
+   [
+    "绿腹丽鱼",
+    "Etroplus suratensis"
+   ]
+  ],
+  "FOOD-001372": [
+   [
+    "绿豆",
+    "Phaseolus radiatus"
+   ]
+  ],
+  "FOOD-001387": [
+   [
+    "罗氏沼虾",
+    "Macrobrachium rosenbergii"
+   ]
+  ],
+  "FOOD-001388": [
+   [
+    "罗汉果",
+    "Momordic grosvenori"
+   ]
+  ],
+  "FOOD-001389": [
+   [
+    "罗非鱼",
+    "Tilapia mossambica"
+   ]
+  ],
+  "FOOD-001404": [
+   [
+    "羊肚菌",
+    "Morchella esculenta"
+   ]
+  ],
+  "FOOD-001412": [
+   [
+    "羊蹄",
+    "Rumex crispus L."
+   ]
+  ],
+  "FOOD-001419": [
+   [
+    "羽鳃鲐鱼",
+    "Rastrelliger kanagurta"
+   ]
+  ],
+  "FOOD-001421": [
+   [
+    "翡翠贻贝",
+    "Perna viridis"
+   ]
+  ],
+  "FOOD-001422": [
+   [
+    "翼红娘鱼",
+    "Lepidotrigla alata"
+   ]
+  ],
+  "FOOD-001425": [
+   [
+    "耳鲍",
+    "Haliotis asinina"
+   ]
+  ],
+  "FOOD-001441": [
+   [
+    "肿胀小麦",
+    "Triticum turgidum"
+   ]
+  ],
+  "FOOD-001445": [
+   [
+    "胡子鲶",
+    "Clarias batrachus"
+   ]
+  ],
+  "FOOD-001446": [
+   [
+    "胡枝子",
+    "Lespedeza bicolor Turcz."
+   ]
+  ],
+  "FOOD-001448": [
+   [
+    "胡萝卜",
+    "Daucus carota var.sativa"
+   ]
+  ],
+  "FOOD-001478": [
+   [
+    "臭腐乳",
+    "Mucor sufu"
+   ]
+  ],
+  "FOOD-001483": [
+   [
+    "节瓜",
+    "Benincasa hispida var.chiehqua"
+   ]
+  ],
+  "FOOD-001484": [
+   [
+    "节蝾螺",
+    "Turbo articulatus"
+   ]
+  ],
+  "FOOD-001485": [
+   [
+    "芋",
+    "Colocasia esculenta"
+   ]
+  ],
+  "FOOD-001487": [
+   [
+    "芒果",
+    "Mangifera indica"
+   ]
+  ],
+  "FOOD-001509": [
+   [
+    "芭蕉",
+    "Musa basjoo"
+   ]
+  ],
+  "FOOD-001515": [
+   [
+    "落花生",
+    "Arachis hypogaea"
+   ]
+  ],
+  "FOOD-001520": [
+   [
+    "花红",
+    "Malus asiatica"
+   ]
+  ],
+  "FOOD-001539": [
+   [
+    "苋",
+    "Amaranthus tricolor"
+   ],
+   [
+    "苋菜",
+    "Amaranthus caudatus var.atropur pureus"
+   ]
+  ],
+  "FOOD-001540": [
+   [
+    "苍术",
+    "Atractylis ovata Thunb."
+   ]
+  ],
+  "FOOD-001557": [
+   [
+    "苦瓜",
+    "Momordica charantia"
+   ]
+  ],
+  "FOOD-001562": [
+   [
+    "苦荞麦",
+    "Fagopyrum tataricum"
+   ]
+  ],
+  "FOOD-001565": [
+   [
+    "苦菜",
+    "Sonchus oleraceus L."
+   ]
+  ],
+  "FOOD-001567": [
+   [
+    "苴莲",
+    "Brassica caulorapa"
+   ]
+  ],
+  "FOOD-001568": [
+   [
+    "苹果",
+    "Malus pumila"
+   ]
+  ],
+  "FOOD-001581": [
+   [
+    "茄",
+    "Solanum melongena"
+   ]
+  ],
+  "FOOD-001583": [
+   [
+    "茭白",
+    "Zizania caduciflora"
+   ]
+  ],
+  "FOOD-001584": [
+   [
+    "茴芹",
+    "Pimpinella Sp."
+   ]
+  ],
+  "FOOD-001585": [
+   [
+    "茴香",
+    "Foenieulum vulgare"
+   ]
+  ],
+  "FOOD-001586": [
+   [
+    "茵陈蒿",
+    "Artemisia capillaris Thunb."
+   ]
+  ],
+  "FOOD-001591": [
+   [
+    "茼蒿",
+    "Chrysanthemum coronarium"
+   ]
+  ],
+  "FOOD-001594": [
+   [
+    "草木樨",
+    "Melilolus Sp."
+   ]
+  ],
+  "FOOD-001595": [
+   [
+    "草莓",
+    "Fragaria ananassa"
+   ]
+  ],
+  "FOOD-001598": [
+   [
+    "草菇",
+    "Volvariella volvacea"
+   ]
+  ],
+  "FOOD-001600": [
+   [
+    "草鱼",
+    "Ctenopharyngodon idellus"
+   ]
+  ],
+  "FOOD-001601": [
+   [
+    "荔枝",
+    "Litchi chinensis"
+   ]
+  ],
+  "FOOD-001604": [
+   [
+    "荞麦",
+    "Fagopyrum esculentum"
+   ]
+  ],
+  "FOOD-001610": [
+   [
+    "荠",
+    "Capsella bursa-pastoris"
+   ]
+  ],
+  "FOOD-001611": [
+   [
+    "荨麻",
+    "Urtica thunber giana Sieb.et Zucc."
+   ]
+  ],
+  "FOOD-001615": [
+   [
+    "荸荠",
+    "Eleocharis dulcis"
+   ]
+  ],
+  "FOOD-001617": [
+   [
+    "莜麦",
+    "Avena nuda"
+   ]
+  ],
+  "FOOD-001621": [
+   [
+    "莲",
+    "Nelumbo nucifera"
+   ]
+  ],
+  "FOOD-001625": [
+   [
+    "莴笋",
+    "Lactuca sativa var.asparagina"
+   ]
+  ],
+  "FOOD-001627": [
+   [
+    "莴苣",
+    "Lactuca sativa"
+   ]
+  ],
+  "FOOD-001629": [
+   [
+    "莼菜",
+    "Brasenia schreberi"
+   ]
+  ],
+  "FOOD-001631": [
+   [
+    "菊芋",
+    "Helianthus tuberosus"
+   ],
+   [
+    "洋姜",
+    "Helianthus tuberosus L."
+   ]
+  ],
+  "FOOD-001634": [
+   [
+    "菜心",
+    "Brassica parachinensis"
+   ]
+  ],
+  "FOOD-001635": [
+   [
+    "菜瓜",
+    "Cucumis melo var.conomon"
+   ]
+  ],
+  "FOOD-001637": [
+   [
+    "花椰菜",
+    "Brassica oleracea var.botrytis"
+   ]
+  ],
+  "FOOD-001639": [
+   [
+    "菜豆",
+    "Phaseolus vulgaris"
+   ]
+  ],
+  "FOOD-001640": [
+   [
+    "菠菜",
+    "Spinacia oleracea"
+   ]
+  ],
+  "FOOD-001641": [
+   [
+    "凤梨",
+    "Ananas comosus"
+   ]
+  ],
+  "FOOD-001645": [
+   [
+    "萝卜",
+    "Raphanus sativus var.sativus"
+   ],
+   [
+    "萝卜（小）",
+    "Raphanus sativus"
+   ]
+  ],
+  "FOOD-001650": [
+   [
+    "萱草",
+    "Hemerocallis fulva L."
+   ]
+  ],
+  "FOOD-001651": [
+   [
+    "落葵",
+    "Basella rubra"
+   ]
+  ],
+  "FOOD-001654": [
+   [
+    "葡萄",
+    "Vitis vinifera"
+   ]
+  ],
+  "FOOD-001670": [
+   [
+    "葫芦",
+    "Lagenaria siceraria"
+   ],
+   [
+    "瓠瓜",
+    "Lagenaria siceraria var.makinoi"
+   ]
+  ],
+  "FOOD-001681": [
+   [
+    "蒙古口蘑",
+    "Tricholoma mongolicum"
+   ]
+  ],
+  "FOOD-001686": [
+   [
+    "蒲公英",
+    "Taraxacum mongolicum Hand-Mazz."
+   ]
+  ],
+  "FOOD-001689": [
+   [
+    "蒲桃",
+    "Syzygium jambos"
+   ]
+  ],
+  "FOOD-001691": [
+   [
+    "蓄菜",
+    "Polygonum aviculare L."
+   ]
+  ],
+  "FOOD-001692": [
+   [
+    "蓝圆",
+    "Decapterus maruadsi"
+   ]
+  ],
+  "FOOD-001702": [
+   [
+    "蕨菜",
+    "Pteridium aquilinum(L.)Ruhn."
+   ]
+  ],
+  "FOOD-001703": [
+   [
+    "蕨麻",
+    "Potentilla anserina L."
+   ]
+  ],
+  "FOOD-001704": [
+   [
+    "蕹菜",
+    "Ipomoea aquatica"
+   ]
+  ],
+  "FOOD-001705": [
+   [
+    "蕺菜",
+    "Houttuynia cordata Thunb."
+   ]
+  ],
+  "FOOD-001710": [
+   [
+    "薏苡",
+    "Coix lachryma-jobi"
+   ]
+  ],
+  "FOOD-001712": [
+   [
+    "小根蒜",
+    "Allium nipponicum Franch et Sav."
+   ]
+  ],
+  "FOOD-001715": [
+   [
+    "薯蓣",
+    "Dioscorea opposita"
+   ]
+  ],
+  "FOOD-001717": [
+   [
+    "莲藕",
+    "Nelumbo nucifera"
+   ]
+  ],
+  "FOOD-001724": [
+   [
+    "藿香",
+    "Agastache rugosa O.Ktze."
+   ]
+  ],
+  "FOOD-001725": [
+   [
+    "蘑菇",
+    "Agaricus campestris"
+   ]
+  ],
+  "FOOD-001726": [
+   [
+    "虎班乌贼",
+    "Sepia tigris"
+   ]
+  ],
+  "FOOD-001728": [
+   [
+    "虹",
+    "Dasyatis akajei"
+   ]
+  ],
+  "FOOD-001729": [
+   [
+    "虹鳟鱼",
+    "Oncorhynchus mykiss"
+   ]
+  ],
+  "FOOD-001738": [
+   [
+    "蚌",
+    "Anodonta woodiana"
+   ]
+  ],
+  "FOOD-001741": [
+   [
+    "蚕豆",
+    "Vicia faba"
+   ]
+  ],
+  "FOOD-001744": [
+   [
+    "蚬",
+    "Corbicula fluminea"
+   ]
+  ],
+  "FOOD-001746": [
+   [
+    "蚶",
+    "Arca(anadara)granosa"
+   ]
+  ],
+  "FOOD-001748": [
+   [
+    "蛇瓜",
+    "Trichosanthes anguina"
+   ]
+  ],
+  "FOOD-001749": [
+   [
+    "蛇鲻",
+    "Saurida elongata"
+   ]
+  ],
+  "FOOD-001757": [
+   [
+    "蛏干",
+    "Sinonovacula constricta"
+   ]
+  ],
+  "FOOD-001758": [
+   [
+    "蛤",
+    "Venerupis(Amygdala) variegata"
+   ]
+  ],
+  "FOOD-001760": [
+   [
+    "蛤蜊",
+    "Mactra veneriformis"
+   ]
+  ],
+  "FOOD-001778": [
+   [
+    "螺",
+    "Cipangopaludina chinensis"
+   ]
+  ],
+  "FOOD-001781": [
+   [
+    "螺蛳",
+    "Margarya melanoides"
+   ]
+  ],
+  "FOOD-001791": [
+   [
+    "裂叶马尾藻",
+    "Sargassum siliquastrum"
+   ]
+  ],
+  "FOOD-001792": [
+   [
+    "裙带菜",
+    "Undaria pinnatifida"
+   ]
+  ],
+  "FOOD-001794": [
+   [
+    "裸麦（裸粒大麦青稞）",
+    "Hordeum vulgare var.nudum"
+   ]
+  ],
+  "FOOD-001796": [
+   [
+    "褶纹冠蚌",
+    "Cristatia plicata"
+   ]
+  ],
+  "FOOD-001801": [
+   [
+    "西洋梨",
+    "Pyrus communis"
+   ]
+  ],
+  "FOOD-001802": [
+   [
+    "西瓜",
+    "Citrullus lanatus"
+   ]
+  ],
+  "FOOD-001807": [
+   [
+    "西葫芦",
+    "Cucurbita pepo"
+   ]
+  ],
+  "FOOD-001812": [
+   [
+    "角鲨",
+    "Squalus acanthias"
+   ]
+  ],
+  "FOOD-001845": [
+   [
+    "豆薯",
+    "Pachyrhizus erosus"
+   ]
+  ],
+  "FOOD-001851": [
+   [
+    "豇豆",
+    "Vigna sinensis"
+   ]
+  ],
+  "FOOD-001855": [
+   [
+    "豌豆",
+    "Pisum sativum"
+   ]
+  ],
+  "FOOD-001869": [
+   [
+    "赤豆",
+    "Phaseolus angularis"
+   ]
+  ],
+  "FOOD-001871": [
+   [
+    "赤眼鳟",
+    "Squaliobarbus curriculus"
+   ]
+  ],
+  "FOOD-001873": [
+   [
+    "车前子",
+    "Plantago major L."
+   ]
+  ],
+  "FOOD-001884": [
+   [
+    "辣椒",
+    "Capsicum frutescens"
+   ]
+  ],
+  "FOOD-001887": [
+   [
+    "达乌里胡枝子",
+    "Lespedeza davurica(Laxm)Schindl."
+   ]
+  ],
+  "FOOD-001889": [
+   [
+    "连钱草",
+    "Glechoma hederacea L."
+   ]
+  ],
+  "FOOD-001896": [
+   [
+    "酢酱草",
+    "Oxalis corniculata L."
+   ]
+  ],
+  "FOOD-001914": [
+   [
+    "酸枣",
+    "Ziziphus jujuba var. spinosa"
+   ]
+  ],
+  "FOOD-001915": [
+   [
+    "酸梗儿",
+    "Polygonatum Sp."
+   ]
+  ],
+  "FOOD-001917": [
+   [
+    "酸模",
+    "Rumex acetosa L."
+   ]
+  ],
+  "FOOD-001918": [
+   [
+    "酸橙",
+    "Citrus aur antium"
+   ]
+  ],
+  "FOOD-001923": [
+   [
+    "酿酒酵母",
+    "Saccharomyces cerevisiae"
+   ]
+  ],
+  "FOOD-001928": [
+   [
+    "野当归",
+    "Angelica flaccida Kom."
+   ]
+  ],
+  "FOOD-001936": [
+   [
+    "野艾蒿",
+    "Artemisia Sp."
+   ]
+  ],
+  "FOOD-001937": [
+   [
+    "野苋菜",
+    "Amaranthus viridis L."
+   ]
+  ],
+  "FOOD-001938": [
+   [
+    "野荞",
+    "Polygonum Sp."
+   ]
+  ],
+  "FOOD-001939": [
+   [
+    "野菊",
+    "Chrysanthemum indicum L."
+   ]
+  ],
+  "FOOD-001940": [
+   [
+    "野葛",
+    "Pueraria lobatai"
+   ]
+  ],
+  "FOOD-001941": [
+   [
+    "野葱",
+    "Allium ledebouriaum Schult."
+   ]
+  ],
+  "FOOD-001943": [
+   [
+    "野蔷薇",
+    "Rosa multiflora Thunb."
+   ]
+  ],
+  "FOOD-001944": [
+   [
+    "野韭菜",
+    "Allium japonicum Regel"
+   ]
+  ],
+  "FOOD-001945": [
+   [
+    "野鸡",
+    "Phasianus colchrcus"
+   ]
+  ],
+  "FOOD-001947": [
+   [
+    "金丝蝴蝶",
+    "Hypericum ascyror L."
+   ]
+  ],
+  "FOOD-001952": [
+   [
+    "金墨贼",
+    "Sepia esculenta"
+   ]
+  ],
+  "FOOD-001956": [
+   [
+    "金橘",
+    "Fortunella margarita"
+   ]
+  ],
+  "FOOD-001959": [
+   [
+    "金线鱼",
+    "Nemipterus virgatus"
+   ]
+  ],
+  "FOOD-001960": [
+   [
+    "金针菇",
+    "Collybia velutipes"
+   ]
+  ],
+  "FOOD-001962": [
+   [
+    "金银花",
+    "Lonicera japonica Thunb."
+   ]
+  ],
+  "FOOD-001973": [
+   [
+    "银耳",
+    "Tremella fuciformis"
+   ]
+  ],
+  "FOOD-001975": [
+   [
+    "银鱼",
+    "Salanx curieri"
+   ]
+  ],
+  "FOOD-001980": [
+   [
+    "锯缘青蟹",
+    "Scylla serrata"
+   ]
+  ],
+  "FOOD-001982": [
+   [
+    "长叶莴苣",
+    "Lactuca sativa var.lonifolia"
+   ]
+  ],
+  "FOOD-001983": [
+   [
+    "长头小沙丁鱼",
+    "Sardinella longiceps"
+   ]
+  ],
+  "FOOD-001985": [
+   [
+    "长毛对虾",
+    "Penaeus penicillatus"
+   ]
+  ],
+  "FOOD-001986": [
+   [
+    "长牡蛎",
+    "Ostrea gigas"
+   ]
+  ],
+  "FOOD-001988": [
+   [
+    "长豇豆",
+    "Vigna sesquipedalis"
+   ]
+  ],
+  "FOOD-001991": [
+   [
+    "阔口真鲨",
+    "Carcharhinus latisiomus"
+   ]
+  ],
+  "FOOD-002005": [
+   [
+    "雪里蕻",
+    "Brassica juncea var.crispifolia"
+   ]
+  ],
+  "FOOD-002013": [
+   [
+    "青杨梅",
+    "Myrica adenophora"
+   ]
+  ],
+  "FOOD-002024": [
+   [
+    "青菜",
+    "Brassica chinensis"
+   ]
+  ],
+  "FOOD-002028": [
+   [
+    "青蒿",
+    "Artemisia Sp."
+   ]
+  ],
+  "FOOD-002029": [
+   [
+    "青虾",
+    "Macrobrachium nipponensis"
+   ]
+  ],
+  "FOOD-002035": [
+   [
+    "青鱼",
+    "Mylopharyngodon piceus"
+   ]
+  ],
+  "FOOD-002036": [
+   [
+    "青鳞鱼",
+    "Harengula zunasi"
+   ]
+  ],
+  "FOOD-002044": [
+   [
+    "革质红菇",
+    "Russula alutacea"
+   ]
+  ],
+  "FOOD-002047": [
+   [
+    "韭菜",
+    "Allium Tuberosum"
+   ]
+  ],
+  "FOOD-002051": [
+   [
+    "颚针鱼",
+    "Ablennes anastomella"
+   ]
+  ],
+  "FOOD-002074": [
+   [
+    "香椿",
+    "Toona sinensis"
+   ]
+  ],
+  "FOOD-002090": [
+   [
+    "香菇",
+    "Lentinus edodes"
+   ]
+  ],
+  "FOOD-002093": [
+   [
+    "芫荽",
+    "Coriandrum sativum"
+   ]
+  ],
+  "FOOD-002095": [
+   [
+    "香蕉",
+    "Musa nana"
+   ]
+  ],
+  "FOOD-002099": [
+   [
+    "马",
+    "Equus caballus"
+   ]
+  ],
+  "FOOD-002100": [
+   [
+    "马兰",
+    "Kalimeris indica"
+   ]
+  ],
+  "FOOD-002109": [
+   [
+    "马铃薯",
+    "Solanum tuberosum"
+   ]
+  ],
+  "FOOD-002115": [
+   [
+    "马鞭梢",
+    "Sambucus javanica Reinw."
+   ]
+  ],
+  "FOOD-002117": [
+   [
+    "马齿苋",
+    "Portulaca oleracea L."
+   ]
+  ],
+  "FOOD-002118": [
+   [
+    "驴",
+    "Equus asinus"
+   ]
+  ],
+  "FOOD-002124": [
+   [
+    "骆驼",
+    "Camelus spp."
+   ]
+  ],
+  "FOOD-002130": [
+   [
+    "高粱",
+    "Sorghum vulgare"
+   ]
+  ],
+  "FOOD-002136": [
+   [
+    "魁蚶",
+    "Arca inflata"
+   ]
+  ],
+  "FOOD-002137": [
+   [
+    "魏氏小公鱼",
+    "Stolephorus waitei"
+   ]
+  ],
+  "FOOD-002138": [
+   [
+    "魔芋",
+    "Amorphophallus rivieri"
+   ]
+  ],
+  "FOOD-002155": [
+   [
+    "鱿鱼",
+    "Loligo chinensis"
+   ]
+  ],
+  "FOOD-002157": [
+   [
+    "鲀",
+    "Cantherinus modestus"
+   ]
+  ],
+  "FOOD-002158": [
+   [
+    "鲁桑系",
+    "Morus multicaulis"
+   ]
+  ],
+  "FOOD-002159": [
+   [
+    "鲂",
+    "Megalobrama amblycephala"
+   ]
+  ],
+  "FOOD-002160": [
+   [
+    "鲅鱼",
+    "Scomberomorus niphonius"
+   ]
+  ],
+  "FOOD-002162": [
+   [
+    "鲆",
+    "Paralichthys olivaceus"
+   ]
+  ],
+  "FOOD-002164": [
+   [
+    "鲈",
+    "Lateolabrax japoincus"
+   ]
+  ],
+  "FOOD-002165": [
+   [
+    "鲍",
+    "Haliotis diversicolor"
+   ]
+  ],
+  "FOOD-002168": [
+   [
+    "鲐鱼",
+    "Pneumatophorus japonicus"
+   ]
+  ],
+  "FOOD-002169": [
+   [
+    "大麻哈鱼",
+    "Oncorhynchus keta"
+   ]
+  ],
+  "FOOD-002172": [
+   [
+    "鲚",
+    "Coilia mystus"
+   ]
+  ],
+  "FOOD-002187": [
+   [
+    "鲢",
+    "Hypopthalmichthys motitrix"
+   ]
+  ],
+  "FOOD-002188": [
+   [
+    "鲣鱼",
+    "Katsuwonus pelamis"
+   ]
+  ],
+  "FOOD-002189": [
+   [
+    "鲤鱼",
+    "Cyprinus carpio"
+   ],
+   [
+    "鲤",
+    "Cyprinus carpio"
+   ]
+  ],
+  "FOOD-002191": [
+   [
+    "鲨",
+    "Hemiculter leucisculus"
+   ]
+  ],
+  "FOOD-002192": [
+   [
+    "鲨鱼",
+    "Notorynchus platycephalus"
+   ]
+  ],
+  "FOOD-002193": [
+   [
+    "鲫",
+    "Carassius auratus"
+   ]
+  ],
+  "FOOD-002194": [
+   [
+    "鲬",
+    "Platycephalus indicus"
+   ]
+  ],
+  "FOOD-002196": [
+   [
+    "鲮鱼",
+    "Cirrhina molitorella"
+   ]
+  ],
+  "FOOD-002197": [
+   [
+    "鲳",
+    "Stromateoides argenteus"
+   ]
+  ],
+  "FOOD-002198": [
+   [
+    "鲶",
+    "Clarias batrachus"
+   ],
+   [
+    "鲶",
+    "Parasilurus asotus"
+   ]
+  ],
+  "FOOD-002199": [
+   [
+    "鲷",
+    "Plectorhinchus cinctus"
+   ]
+  ],
+  "FOOD-002200": [
+   [
+    "鲹",
+    "Megalaspis cordyla"
+   ]
+  ],
+  "FOOD-002201": [
+   [
+    "鲻鱼",
+    "Mugil cephalus"
+   ],
+   [
+    "鲻",
+    "Mugil cephalus"
+   ]
+  ],
+  "FOOD-002202": [
+   [
+    "鲽",
+    "Pleuronichthys cornutus"
+   ]
+  ],
+  "FOOD-002204": [
+   [
+    "鳀",
+    "Engraulis japonicus"
+   ]
+  ],
+  "FOOD-002206": [
+   [
+    "鳊",
+    "Parabramis pekinensis"
+   ]
+  ],
+  "FOOD-002207": [
+   [
+    "鳎",
+    "Cynoglossus joyneri"
+   ]
+  ],
+  "FOOD-002208": [
+   [
+    "鳐",
+    "Platyrhina sinensis"
+   ]
+  ],
+  "FOOD-002210": [
+   [
+    "鳓",
+    "Ilisha elongata"
+   ]
+  ],
+  "FOOD-002211": [
+   [
+    "鳕",
+    "Theragra chalcogramma"
+   ]
+  ],
+  "FOOD-002213": [
+   [
+    "鳗鲡",
+    "Anguilla japonica"
+   ]
+  ],
+  "FOOD-002214": [
+   [
+    "鳙",
+    "Aristichthys nobilis"
+   ]
+  ],
+  "FOOD-002216": [
+   [
+    "鳝",
+    "Monopterus albus"
+   ]
+  ],
+  "FOOD-002217": [
+   [
+    "鳟",
+    "Salmo irideus"
+   ]
+  ],
+  "FOOD-002218": [
+   [
+    "鳡鱼",
+    "Elopichthys bambusa"
+   ]
+  ],
+  "FOOD-002219": [
+   [
+    "鸡",
+    "Gallus domestic"
+   ]
+  ],
+  "FOOD-002258": [
+   [
+    "鸦葱",
+    "Scorzonera austriaca L."
+   ]
+  ],
+  "FOOD-002260": [
+   [
+    "鸭儿芹",
+    "Cryptotaenia japonica Hassk."
+   ]
+  ],
+  "FOOD-002282": [
+   [
+    "鸭跖草",
+    "Commeline communis L."
+   ]
+  ],
+  "FOOD-002285": [
+   [
+    "鸽",
+    "Columba domestica"
+   ]
+  ],
+  "FOOD-002300": [
+   [
+    "鹌鹑",
+    "Coturnix coturnix"
+   ]
+  ],
+  "FOOD-002306": [
+   [
+    "麒麟菜③",
+    "Euchenuma muricatum"
+   ]
+  ],
+  "FOOD-002312": [
+   [
+    "麦瓶草",
+    "Silene conoidea L."
+   ]
+  ],
+  "FOOD-002319": [
+   [
+    "麻杂菜",
+    "Gypsophila oldhamiana Miq."
+   ]
+  ],
+  "FOOD-002329": [
+   [
+    "黄姑鱼",
+    "Nibea albiflora"
+   ]
+  ],
+  "FOOD-002335": [
+   [
+    "黄牛",
+    "Bos taurus domestica"
+   ]
+  ],
+  "FOOD-002336": [
+   [
+    "黄瓜",
+    "Cucumis sativus"
+   ]
+  ],
+  "FOOD-002337": [
+   [
+    "黄皮",
+    "Clausena lenis"
+   ]
+  ],
+  "FOOD-002344": [
+   [
+    "黄花菜",
+    "Hemerocallis citrina"
+   ]
+  ],
+  "FOOD-002346": [
+   [
+    "黄花龙芽",
+    "Patrinia scabiosaefolia Fisch."
+   ]
+  ],
+  "FOOD-002352": [
+   [
+    "大豆",
+    "Glycine max"
+   ]
+  ],
+  "FOOD-002368": [
+   [
+    "黄鳍结鱼",
+    "Tor putitora"
+   ]
+  ],
+  "FOOD-002369": [
+   [
+    "黄鳍金枪鱼",
+    "Thunnus albacares"
+   ]
+  ],
+  "FOOD-002372": [
+   [
+    "黍",
+    "Panicum miliaceum"
+   ]
+  ],
+  "FOOD-002376": [
+   [
+    "黏鱼须",
+    "Smilax sieboidii Miq."
+   ]
+  ],
+  "FOOD-002380": [
+   [
+    "黑怪参",
+    "Holothuria atra"
+   ]
+  ],
+  "FOOD-002381": [
+   [
+    "黑枣",
+    "Diospyrus lotus"
+   ]
+  ],
+  "FOOD-002397": [
+   [
+    "黑边鲾鱼",
+    "Leiognathus splendens"
+   ]
+  ],
+  "FOOD-002401": [
+   [
+    "黑鲷",
+    "Sparus macrocephalus"
+   ]
+  ],
+  "FOOD-002405": [
+   [
+    "龙头鱼",
+    "Harpadon nehereus"
+   ]
+  ],
+  "FOOD-002407": [
+   [
+    "龙芽草",
+    "Agrimonia pilosa Ledeb."
+   ]
+  ],
+  "FOOD-002408": [
+   [
+    "龙虾",
+    "Panulirus spp."
+   ]
+  ],
+  "FOOD-002415": [
+   [
+    "𬶮",
+    "Sillago sihama"
+   ]
+  ],
+  "FOOD-002416": [
+   [
+    "𮬛",
+    "Sphyraena pinguis"
+   ]
+  ]
+ }
+}

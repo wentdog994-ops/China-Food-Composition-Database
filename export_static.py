@@ -1,0 +1,226 @@
+#!/usr/bin/env python3
+"""Build static files and validate every field. Python >= 3.10, standard library only."""
+from pathlib import Path
+from collections import defaultdict, Counter
+from html import escape as esc
+from urllib.parse import quote,unquote
+import sqlite3,json,hashlib,os,re,shutil,tempfile,unicodedata
+from decimal import Decimal
+
+root=Path(__file__).resolve().parent
+if root.name=='scripts': root=root.parent
+os.chdir(root)
+REPO="wentdog994-ops/China-Food-Composition-Database"
+RAW=f"https://raw.githubusercontent.com/{REPO}/main/"
+WEB="https://wentdog994-ops.github.io/China-Food-Composition-Database/"
+GH=f"https://github.com/{REPO}/blob/main/"
+def digest(path):return hashlib.sha256(Path(path).read_bytes()).hexdigest()
+before=digest('food.sqlite3')
+db=sqlite3.connect(Path('food.sqlite3').resolve().as_uri()+'?mode=ro',uri=True)
+db.row_factory=sqlite3.Row
+def Q(s):return db.execute(s)
+def check(ok,*why):
+ if not ok:raise ValueError(why)
+check(Q('pragma integrity_check').fetchone()[0]=='ok' and not Q('pragma foreign_key_check').fetchone(),'sqlite')
+langs=json.loads(Path('languages.json').read_text(encoding='utf8'))
+temp=tempfile.TemporaryDirectory(dir=root);work=Path(temp.name)
+paths=set();linkset=set()
+def dump(x):return json.dumps(x,ensure_ascii=False,separators=(',',':'))
+def write(p,s):
+ check(p not in paths and '..' not in p.split('/'),p)
+ paths.add(p);x=work/p;x.parent.mkdir(exist_ok=True,parents=True);x.write_bytes((s.rstrip('\n')+'\n').encode())
+def link(p,base=RAW):
+ linkset.add(p);return base+quote(p,safe='/.-_')
+def fmt(t):return str(t or '').strip().replace('\n',' ').replace('\r',' ')
+def items(seq):return list(dict.fromkeys(t for t in seq if t))
+def split(t):return items(fmt(a)for a in re.split('[、，;；]',t or ''))
+def base(t):return re.split('[（(［\\[]',t)[0].strip()
+def anchor(p,label):return '<a href="'+esc(link(p,WEB))+'">'+esc(label)+'</a>'
+def html(title,body):
+ return """<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>"""+esc(title)+""" · 食物营养查询</title><style>
+*{box-sizing:border-box}body{background:#f6f8f5;color:#152f2a;font:1.03rem/1.7 system-ui,sans-serif;margin:0}main{max-width:62rem;margin:auto;padding:2rem 1rem 5rem}nav,small{font-size:.92rem;color:#456258}nav{display:flex;gap:1rem;flex-wrap:wrap;border-bottom:1px solid #cbdbd4;padding-bottom:1rem}h1{font-size:clamp(1.6rem,4vw,2.45rem);line-height:1.3}h2{font-size:1.2rem;margin:1.6em 0 .5em}a{color:#006953;text-underline-offset:.18em}a:hover{color:#a6471a}pre{white-space:pre-wrap;font:inherit;font-variant-numeric:tabular-nums;background:white;padding:1rem;border:1px solid #d8e3de;border-radius:10px}p,pre,li{overflow-wrap:anywhere}ul{padding:0;list-style:none}li{background:white;padding:.7em .9em;border-bottom:1px solid #dae3de}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr));gap:.4rem}summary{cursor:pointer}small{display:block}</style><main><nav>"""+' '.join([anchor('index.html','营养查询'),anchor('categories/index.html','分类目录'),anchor('names.html','名称索引'),anchor('index.txt','TXT 索引'),anchor('index.json','JSON 索引')])+'</nav><h1>'+esc(title)+'</h1>'+body+'</main></html>'
+def line(n):
+ value=n['symbol'] or ''
+ if n['value'] is not None:value=format(n['value'],'.'+str(n['decimals'])+'f')+value
+ info=[n['unit'] or '无量纲',n['basis']]
+ if n['denominator']:info.append('分母 '+n['denominator'])
+ if n['status'] and n['status']!='*':info.append(n['status'])
+ return fmt(n['name'])+' ['+n['key']+']　'+value+'　'+' ｜ '.join(info)
+def textfood(d):
+ fields={'id':'查询编号','food_code':'食物编码','food_id':'食材ID','name':'名称','category':'分类','english':'英文名','aliases':'别名','latin':'拉丁学名',}
+ ls=[]
+ for k,l in fields.items():
+  x=d.get(k)
+  if x:ls.append(l+'　'+('、'.join(x) if isinstance(x,list)else fmt(x)))
+ if not d['samples']:ls.append('仅名称索引，无独立营养数值。')
+ for row in d['samples']:
+  ls+=['','【'+row['series']+'】 '+row['sample_id']]
+  for k,l in [('food_name','样品名'),('table_serial','表序'),('aliases','别名'),('english','英文名'),('latin','拉丁学名'),('category','分类'),('variety','品种'),('state','状态'),('origin','产地'),('process','处理'),('description','样品描述')]:
+   if row.get(k):ls.append(l+'　'+fmt(row[k]))
+  ls.extend(line(n)for n in row['nutrients'])
+
+ return '\n'.join(ls)+'\n'
+F={r['food_id']:dict(r)for r in Q('select *from foods order by food_id')}
+N=defaultdict(set)
+for f,n in Q('select * from names order by 1,2'):N[f].add(n)
+D={};B=defaultdict(list)
+def entry(k,f,c,name):
+ check(k not in D and re.fullmatch('[a-zA-Z0-9_-]+',k),k)
+ D[k]=dict(id=k,food_id=f,food_code=c,name=name,category=F[f]['category'],english=None,aliases=[],latin=None,samples=[])
+ B[f].append(k)
+for c,f,n in Q('select *from codes order by 1'):entry(c,f,c,n)
+sample={}
+for row in Q("select *from samples order by case series when '样品描述' then 0 when '常规营养' then 1 when '氨基酸' then 2 when '脂肪酸' then 3 else 4 end, sample_id"):
+ a=dict(row);sid=a['sample_id'];c=a['food_code'];f=a['food_id'];k=c or sid
+ if not c:entry(k,f,None,a['food_name'])
+ check(D[k]['food_id']==f and sid not in sample,sid)
+ a['nutrients']=[];D[k]['samples'].append(a);sample[sid]=a
+for f in F:
+ if not B[f]:entry(f,f,None,F[f]['name'])
+symbols={'微量或未检出':'Tr','未检测':'—','未检出':'Tr','空白':'','短横线':'-','无可用值':'un','*':'*'}
+def nutrient(r):
+ sid,k,label,v,prec,u,b,den,st=r
+ return dict(key=k,name=label,value=v,unit=u,decimals=prec,basis=b,denominator=den,status=st,symbol=symbols.get(st))
+sql='select sample_id,field_key,field_name,value,decimals,unit,basis,denominator,status from food_search order by sample_id,field_key'
+count=0
+for row in Q(sql):
+ n=nutrient(row);sample[row[0]]['nutrients'].append(n);count+=1
+ check(n['status']!='参考' and (n['value'] is not None or n['symbol'] is not None),row[0])
+manual={'082103':['牛后腿肉','牛后腿'],'091112':['鸡胸肉','鸡胸'],'081110':['瘦猪肉','猪瘦肉'],'072017':['黑芝麻'],'072016':['白芝麻'],'045217':['西蓝花','青花菜']}
+groups=defaultdict(list);byname=defaultdict(set);summary={};seen=set();verified=0
+def category(t):
+ return (t or '其他').split('/')[0].strip()
+def rowlinks(k):
+ return {'txt':link('text/'+k+'.txt'),'json':link('foods/'+k+'.json'),'web':link('view/'+k+'.html',WEB)}
+def rank(k):
+ d=D[k];return (not any(a['series']=='常规营养'for a in d['samples']),not bool(d['food_code']),not any(a['nutrients'] for a in d['samples']),k)
+for k,d in D.items():
+ f=d['food_id'];ss=d['samples']
+ d['category']=next((r['category'] for r in ss if r['category']),d['category'])
+ d['english']=langs['english'].get(k) or next((a['english'] for a in ss if a['english']),None)
+ d['aliases']=items(n for a in ss for n in split(a['aliases']))
+ scientific=items([a['latin']for a in ss]+[la for cn,la in langs['latin'].get(f,[]) if cn and base(cn)==base(d['name'])])
+ d['latin']=' / '.join(scientific) or None
+ terms=items([d['name'],base(d['name']),d['english'],*scientific,*d['aliases'],*manual.get(k,[]),*[a['food_name'] for a in ss]])
+ 
+ if len(B[f])==1:terms=items(terms+sorted(N[f]))
+ for t in terms:byname[t].add(k)
+ cat=category(d['category']);groups[cat].append(k)
+ detail=items(z[a]for z in ss for a in ['variety','state','origin','process','description'] if z[a] and z[a]!='未说明')
+ label=' · '.join(items([d['name'],*d['aliases'],*manual.get(k,[]),*detail]))+' ｜ '+k+' ｜ '+'、'.join(items(a['series']for a in ss if a['nutrients']) or ['仅目录'])
+ summary[k]=dict(id=k,food_id=f,category=cat,label=label,terms=terms,**rowlinks(k))
+ write('foods/'+k+'.json',dump(d))
+ txt=textfood(d);write('text/'+k+'.txt',txt)
+ page=html(d['name']+' · '+k,'<p>'+anchor('text/'+k+'.txt','纯文本')+'　'+anchor('foods/'+k+'.json','JSON')+'</p><pre>'+esc(txt)+'</pre>')
+ write('view/'+k+'.html',page)
+ loaded=json.loads((work/('foods/'+k+'.json')).read_text(encoding='utf8'))
+ check(loaded==d and (work/('text/'+k+'.txt')).read_text(encoding='utf8')==textfood(loaded),k)
+ for a in loaded['samples']:
+  sid=a['sample_id'];check(sid not in seen and (a['food_code']or sid)==k and a['food_id']==f,sid);seen.add(sid)
+  for n in a['nutrients']:
+   if n['value'] is not None:check(Decimal(format(n['value'],'.'+str(n['decimals'])+'f'))==Decimal(str(n['value'])),sid)
+   verified+=1
+check(set(sample)==seen and verified==count,'samples or fields')
+check(len(D)==len(B.keys())+sum(len(v)-1 for v in B.values()) and set(B)==set(F),'foods')
+check(set(k for k,d in D.items() if d['food_code'])=={r[0]for r in Q('select food_code from codes')},'codes')
+def listitem(k,full=False):
+ r=summary[k]
+ return '<li>'+anchor('view/'+k+'.html',r['label'])+'　'+anchor('text/'+k+'.txt','TXT')+'　'+anchor('foods/'+k+'.json','JSON')+('<small>'+esc(' · '.join(r['terms']))+'</small>' if full else '')+'</li>'
+def textitem(k):
+ r=summary[k];return r['label']+'\n'+r['txt']+'\n'+r['json']+'\n'+r['web']
+ordered=sorted(D,key=lambda k:(summary[k]['category'],rank(k)))
+check(len(ordered)==sum(map(len,groups.values())),'index')
+# 未明确对应某一编码的中英文与学名只作名称组检索，不当作特定样品的事实。
+extra=defaultdict(set)
+for f in F:
+ for term in N[f]:
+  if not byname[term].intersection(B[f]):extra[term].add(f)
+for f,ll in langs['latin'].items():
+ if f in B:
+  for cn,la in ll:
+   if la and not byname[la].intersection(B[f]):extra[la].add(f)
+for t,fs in extra.items():
+ for f in fs:
+  for k in B[f]:
+   if t not in summary[k]['terms']:summary[k]['terms'].append(t)
+# 目录组名只扩大候选，不合并营养数据。
+write('index.json',dump([summary[k]for k in ordered]))
+write('index.txt','\n\n'.join(' / '.join([summary[k]['category']]+summary[k]['terms'])+'\n'+textitem(k) for k in ordered))
+head='<p>使用浏览器的页内查找输入名称或编码。查看部位、处理状态、产地及表名后选择样品。</p>'
+namehtml=[];indexed=set();namepaths={};short={}
+for term in sorted(set(byname)|set(extra)):
+ direct=sorted(byname[term],key=rank)
+ related=sorted({k for f in extra[term] for k in B[f]}-set(direct),key=rank)
+ if not direct and not related:continue
+ indexed.update(direct+related)
+ path='names/'+term+'.txt'
+ safe=bool(re.fullmatch('[一-龥A-Za-z0-9（）()·、，_ -]{1,65}',term)) and not re.fullmatch('(?i:aux|con|prn|nul|com[0-9]|lpt[0-9])',term)
+ if safe and path.lower() not in namepaths and term==term.strip():
+  namepaths[path.lower()]=term
+  write(path,term+'\n'+'\n'.join(textitem(k) for k in direct)+ ('\n同组候选，需核实样品\n'+'\n'.join(textitem(k)for k in related) if related else ''))
+  short[term]=link(path)
+ if related:namehtml.append('<li>'+esc(term)+' · 同组候选 '+' '.join(anchor('view/'+k+'.html',k) for k in related)+'</li>')
+check(indexed==set(D),'unreachable')
+write('names.html',html('名称索引',head+'<ul>'+''.join(listitem(k,True) for k in ordered)+'</ul><h2>同组名称</h2><ul>'+''.join(namehtml)+'</ul>'))
+cats=[]; catlinks=[];md=['# 食材分类','']
+for cat,entries in sorted(groups.items()):
+ cid='c'+hashlib.sha256(cat.encode()).hexdigest()[:10];ids=sorted(entries,key=rank)
+ page='categories/'+cid
+ rc=dict(name=cat,count=len(ids),txt=link(page+'.txt'),json=link(page+'.json'),web=link(page+'.html',WEB))
+ cats.append(rc);catlinks.append('<li>'+anchor(page+'.html',cat)+' · '+str(len(ids))+'</li>')
+ md.append(f"- [{cat}]({rc['web']}) · [TXT]({rc['txt']}) · [JSON]({rc['json']})")
+ write(page+'.json',dump([summary[k]for k in ids]))
+ write(page+'.txt',cat+'\n'+'\n\n'.join(textitem(k)for k in ids))
+ write(page+'.html',html(cat,head+'<ul>'+''.join(listitem(k,True) for k in ids)+'</ul>'))
+write('categories/index.md','\n'.join(md));write('categories/index.json',dump(cats))
+grid='<ul class="grid">'+''.join(catlinks)+'</ul>'
+write('categories/index.html',html('按分类查找',grid))
+demo={'牛后腿肉':'082103','鸡胸脯肉':'091112','鸡心':'091203','鸡肝':'091201','猪肉（瘦）':'081110','鲅鱼':'121223','鲅鱼肉':'121263','西兰花':'045217','小麦粉':'011201x','黑芝麻':'072017'}
+quick=[];md=[]
+for t,k in demo.items():
+ check(k in byname[t] and t in short,(t,k))
+ quick.append('<li>'+anchor('view/'+k+'.html',t)+' · '+anchor('names/'+t+'.txt','同名条目')+'</li>')
+ md.append(f"- [{t}候选]({short[t]}) · [{k} 网页]({rowlinks(k)['web']}) · [TXT]({rowlinks(k)['txt']}) · [JSON]({rowlinks(k)['json']})")
+write('index.html',html('中国食物营养查询','<p>《中国食物成分表》第六版双册 · '+str(len(F))+' 个食材索引 · '+str(count)+' 个营养数据位置</p><p>'+anchor('names.html','按中文、俗称、英文或学名查找')+'　<a href="'+GH+'AI_QUERY.md">AI 查询说明</a></p><h2>常用查询</h2><ul class="grid">'+''.join(quick)+'</ul><h2>按分类查找</h2>'+grid+'<p>同名样品分别列出。微量、未检测和空白均不等于零。</p>'))
+write('AI_QUERY.md',f"""# 中国食物营养查询
+
+[查询首页]({WEB}) · [按名称查找]({WEB}names.html) · [分类目录]({WEB}categories/index.html)
+
+1. 已知名称时先尝试 {RAW}names/鸡心.txt ，将“鸡心”换成所需名称，中文可用 UTF-8 URL 编码。结果列出候选及绝对链接。若找不到，请改用[小分类索引]({RAW}categories/index.json)或[完整名称索引]({RAW}index.json)，也可在[文本索引]({RAW}index.txt)中查代码、英文名或俗称。组级名称只是查找线索。
+2. 已知查询编号时可直接读 {RAW}text/091203.txt 或 {RAW}foods/091203.json ，替换文件名中的编号。保留前导零和 x。Raw 不通时打开 {WEB}view/091203.html 或 {WEB}text/091203.txt 。所有页面均可直接读取，无需脚本或 SQL。
+3. 同名、部位、产地、生熟或品牌不同要分别列出。无法确定时先问使用者。同码内各表按 sample_id 分块，不能把相同指标加在一起。没有统一编码的专项表以 SAMPLE- 编号单列，不单凭名称拼入。FOOD- 独立名称条目可能没有测量值。
+4. 全量查询读完所有样品和全部指标。按各自单位、基准、百分比分母报告。value 是数值，decimals 是小数位，symbol 是符号。0 为数字零，Tr 按表区分未检出、微量或未检出，— 为未检测，- 为短横线，un 为无可用值，空白保持为空。* 保留书中星号，含义依所在表而定。不能用零填缺失数据。读取失败或没有数据时明确说明，禁止编造数值。
+5. 示例只展示一个查询编号，不代表唯一匹配。食物组成数据来自第六版两册及相应数值校订。
+
+"""+'\n'.join(md))
+for term in ('参考','估算','存疑','裁定','待核','修订','待审','项目决定'):
+ check(not any(term in dump(d)for d in D.values()),term)
+check(linkset<=paths,sorted(linkset-paths)[:3])
+check(len({p.lower()for p in paths})==len(paths),'case collision')
+check(count==Q('select count(*) from measurements').fetchone()[0],'measurement count')
+check(before==digest('food.sqlite3'),'database changed')
+# 第二次从 SQLite 独立逐格对照磁盘 JSON 和 TXT。
+checked=0
+for k in ordered:
+ data=json.loads((work/('foods/'+k+'.json')).read_text(encoding='utf8'))
+ txt=(work/('text/'+k+'.txt')).read_text(encoding='utf8').splitlines()
+ check(data['id']==k and data['food_id']in F,k)
+ for a in data['samples']:
+  sid=a['sample_id']
+  actual=list(Q("select sample_id,field_key,field_name,value,decimals,unit,basis,denominator,status from food_search where sample_id='"+sid.replace("'","''")+"' order by field_key"))
+  check(len(actual)==len(a['nutrients']),sid)
+  for r,n in zip(actual,a['nutrients']):
+   check(n==nutrient(r) and line(n) in txt,(sid,n['key']));checked+=1
+check(checked==count,'roundtrip')
+report=dict(database_sha256=before,food_ids=len(F),codes=Q('select count(*)from codes').fetchone()[0],records=len(D),samples=len(sample),uncoded_samples=sum(not a['food_code']for a in sample.values()),categories=len(cats),cells=count,verified=checked,numeric=Q('select count(value) from measurements').fetchone()[0],name_paths=len(short),missing_links=0,duplicate_samples=0,unreachable=0)
+write('validation.json',json.dumps(report,indent=2))
+print(report,flush=True)
+for name in sorted({p.split('/')[0] for p in paths}):
+ dst=root/name;src=work/name
+ if src.is_dir():
+  if dst.exists():
+   check(not dst.is_symlink() and all(z.suffix in {'.json','.txt','.html','.md'}for z in dst.rglob('*')if z.is_file()),dst)
+   dst.rename(work/('old-'+name))
+  src.rename(dst)
+ else:os.replace(src,dst)
+
