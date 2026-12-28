@@ -1,4 +1,8 @@
 胡萝卜（生）
+胡萝卜（生、鲜、去蒂）（完整数据） ｜ 041204 ｜ 常规营养、嘌呤、植物甾醇、胆碱分项、叶酸、碘、叶黄素与玉米黄素、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041204.html
 胡萝卜（生） ｜ SAMPLE-002786 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002786.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002786.json

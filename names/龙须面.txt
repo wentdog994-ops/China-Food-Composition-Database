@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011314.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011314.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011314.html
-龙须面（鸡蛋） · 天津 ｜ 011315 ｜ 常规营养、氨基酸、脂肪酸
+龙须面（鸡蛋）（完整数据） · 天津 ｜ 011315 ｜ 常规营养、叶酸、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011315.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011315.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011315.html

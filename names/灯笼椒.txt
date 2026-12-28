@@ -1,5 +1,5 @@
 灯笼椒
-甜椒（生、鲜、去蒂、去子）[灯笼椒、柿子椒] · 灯笼椒 · 柿子椒 ｜ 043124 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+甜椒（生、鲜、去蒂、去子）[灯笼椒、柿子椒]（完整数据） · 灯笼椒 · 柿子椒 ｜ 043124 ｜ 常规营养、叶酸、碘、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043124.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043124.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043124.html

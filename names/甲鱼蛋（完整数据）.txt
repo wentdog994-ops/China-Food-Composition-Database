@@ -1,0 +1,5 @@
+甲鱼蛋（完整数据）
+甲鱼蛋（完整数据） · 北京 ｜ 129014 ｜ 常规营养、碘、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129014.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129014.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129014.html

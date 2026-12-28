@@ -1,14 +1,14 @@
 荆桃
 
 同组候选，需核实样品
-樱桃 ｜ 062902 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062902.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062902.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062902.html
 樱桃（野，白刺） ｜ 062903 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062903.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062903.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062903.html
+樱桃（完整数据） ｜ 062902 ｜ 常规营养、嘌呤、叶酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062902.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062902.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062902.html
 樱桃 ｜ SAMPLE-002537 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002537.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002537.json

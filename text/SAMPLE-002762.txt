@@ -1,17 +1,22 @@
 查询编号　SAMPLE-002762
 食材ID　FOOD-001876
-名称　软（南）豆腐（用硫酸钙和氯化镁制成）
+名称　软（南）豆腐（用硫酸钙和氯化镁制成）（完整数据）
+原名　软（南）豆腐（用硫酸钙和氯化镁制成）
 分类　豆类及制品
 英文名　Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)
 
-【胆碱分项】 SAMPLE-002762
+【胆碱分项、大豆异黄酮】 SAMPLE-002762
 样品名　软（南）豆腐（用硫酸钙和氯化镁制成）
 表序　Cl 041
 英文名　Tofu, soft, prepared with calcium sulfate and magnesium chloride (nigari)
 分类　豆类及制品
 甜菜碱 [betaine]　0.4　mg ｜ 每100g可食部
+黄豆甙元 [daidzein]　9.49　mg/100g 可食部 ｜ 每100g可食部
 游离胆碱 [free_choline]　9.7　mg ｜ 每100g可食部
+染料木黄酮 [genistein]　11.91　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　1.68　mg/100g 可食部 ｜ 每100g可食部
 甘油磷酸胆碱 [gpc]　0.7　mg ｜ 每100g可食部
+总计 [isoflavone_total]　22.61　mg/100g 可食部 ｜ 每100g可食部
 磷酸胆碱 [pcho]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
 卵磷脂 [ptdcho]　17.0　mg ｜ 每100g可食部
 神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出

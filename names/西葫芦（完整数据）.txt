@@ -1,0 +1,5 @@
+西葫芦（完整数据）
+西葫芦（完整数据） ｜ 043218 ｜ 常规营养、嘌呤、植物甾醇、叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043218.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043218.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043218.html

@@ -1,5 +1,5 @@
 皮蛋
-松花蛋（鸭蛋）[皮蛋] · 皮蛋 ｜ 112201 ｜ 常规营养、氨基酸、脂肪酸
+松花蛋（鸭蛋）[皮蛋]（完整数据） · 皮蛋 ｜ 112201 ｜ 常规营养、叶酸、碘、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/112201.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/112201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/112201.html

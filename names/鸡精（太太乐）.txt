@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007334.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007334.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007334.html
-鸡精（太太乐） · 黑龙江 ｜ SAMPLE-008410 ｜ 嘌呤
+鸡精（太太乐）（完整数据） · 黑龙江 ｜ SAMPLE-008410 ｜ 嘌呤、碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008410.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008410.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008410.html

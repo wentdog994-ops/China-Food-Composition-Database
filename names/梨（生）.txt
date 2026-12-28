@@ -1,4 +1,8 @@
 梨（生）
+梨（代表值）（完整数据） ｜ 061201x ｜ 常规营养、胆碱分项、叶酸、碘、叶黄素与玉米黄素、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061201x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061201x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061201x.html
 梨（生） ｜ SAMPLE-003256 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003256.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003256.json

@@ -1,5 +1,5 @@
 豇豆（生、鲜、去蒂、去筋）
-豇豆（生、鲜、去蒂、去筋） ｜ 042119 ｜ 常规营养、胆碱、生物素、泛酸
+豇豆（生、鲜、去蒂、去筋）（完整数据） ｜ 042119 ｜ 常规营养、植物甾醇、叶酸、碘、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042119.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042119.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042119.html

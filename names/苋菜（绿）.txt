@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002196.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002196.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002196.html
-苋菜（绿） ｜ SAMPLE-002996 ｜ 胡萝卜素
+苋菜（绿）（完整数据） ｜ SAMPLE-002996 ｜ 胡萝卜素、碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002996.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002996.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002996.html

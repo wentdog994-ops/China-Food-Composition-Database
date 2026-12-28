@@ -1,7 +1,7 @@
 菜子油
 
 同组候选，需核实样品
-菜籽油[青油] · 青油 ｜ 192001 ｜ 常规营养
+菜籽油[青油]（完整数据） · 青油 ｜ 192001 ｜ 常规营养、植物甾醇、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192001.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192001.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192001.html

@@ -1,10 +1,11 @@
 查询编号　SAMPLE-002836
 食材ID　FOOD-000674
-名称　桃子
+名称　桃子（完整数据）
+原名　桃子
 分类　水果类及制品
 英文名　Peaches, raw
 
-【胆碱分项】 SAMPLE-002836
+【胆碱分项、叶黄素与玉米黄素】 SAMPLE-002836
 样品名　桃子
 表序　Cl 115
 英文名　Peaches, raw
@@ -13,6 +14,7 @@
 甜菜碱 [betaine]　0.3　mg ｜ 每100g可食部
 游离胆碱 [free_choline]　0.8　mg ｜ 每100g可食部
 甘油磷酸胆碱 [gpc]　1.1　mg ｜ 每100g可食部
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　91.18　μg/100g 可食部 ｜ 每100g可食部
 磷酸胆碱 [pcho]　0.5　mg ｜ 每100g可食部
 卵磷脂 [ptdcho]　3.7　mg ｜ 每100g可食部
 神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出

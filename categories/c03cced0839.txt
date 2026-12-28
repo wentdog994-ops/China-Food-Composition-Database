@@ -9,11 +9,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011102.html
 
-小麦粉（代表值） ｜ 011201x ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011201x.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011201x.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011201x.html
-
 小麦粉（富强粉，特一粉） ｜ 011202 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011202.json
@@ -49,20 +44,10 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011208.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011208.html
 
-挂面（代表值） ｜ 011301x ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011301x.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011301x.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011301x.html
-
 挂面（标准粉） ｜ 011302 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011302.html
-
-挂面（精制龙须面） ｜ 011304 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011304.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011304.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011304.html
 
 面条（生，代表值） ｜ 011305x ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011305x.txt
@@ -104,25 +89,10 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011314.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011314.html
 
-龙须面（鸡蛋） · 天津 ｜ 011315 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011315.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011315.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011315.html
-
 面条（富强粉，切面、生） · 北京 ｜ 011316 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011316.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011316.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011316.html
-
-面条（富强粉，煮） ｜ 011317 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011317.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011317.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011317.html
-
-花卷 ｜ 011401 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011401.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011401.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011401.html
 
 空锅饼 ｜ 011402 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011402.txt
@@ -133,11 +103,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011402.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011403.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011403.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011403.html
-
-馒头（代表值） ｜ 011404x ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011404x.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011404x.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011404x.html
 
 馒头（标准粉） ｜ 011405 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011405.txt
@@ -154,20 +119,10 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011408.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011408.html
 
-油条 ｜ 011409 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011409.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011409.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011409.html
-
 花卷（加牛奶） · 广东 ｜ 011410 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011410.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011410.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011410.html
-
-馒头（富强粉） · 北京 ｜ 011411 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011411.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011411.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011411.html
 
 水面筋 ｜ 011501 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011501.txt
@@ -183,11 +138,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011502.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011503.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011503.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011503.html
-
-稻米（代表值） ｜ 012001x ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012001x.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012001x.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012001x.html
 
 粳米（标一） ｜ 012101 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012101.txt
@@ -284,11 +234,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012211.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012211.html
 
-黑米 ｜ 012212 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012212.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012212.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012212.html
-
 香米 ｜ 012213 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012213.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012213.json
@@ -303,16 +248,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012214.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012215.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012215.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012215.html
-
-糙米 · 河南 ｜ 012216 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012216.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012216.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012216.html
-
-糯米[江米] · 江米 ｜ 012301 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012301.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012301.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012301.html
 
 优糯米 ｜ 012302 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012302.txt
@@ -439,11 +374,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/013202.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/013202.html
 
-大麦[元麦] · 元麦 ｜ 014101 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/014101.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/014101.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/014101.html
-
 黑大麦（生） · 江苏 ｜ 014102 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/014102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/014102.json
@@ -454,25 +384,10 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/014201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/014201.html
 
-青稞 ｜ 014202 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/014202.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/014202.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/014202.html
-
-小米 ｜ 015101 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/015101.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/015101.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/015101.html
-
 小米面 ｜ 015102 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/015102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/015102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/015102.html
-
-小米粥 ｜ 015103 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/015103.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/015103.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/015103.html
 
 小米（黄、生） · 山西 ｜ 015104 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/015104.txt
@@ -483,16 +398,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/015104.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/015201.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/015201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/015201.html
-
-黄米 ｜ 015202 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/015202.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/015202.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/015202.html
-
-高粱米 ｜ 019001 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019001.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019001.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019001.html
 
 糜子（带皮） ｜ 019002 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019002.txt
@@ -509,40 +414,20 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019004.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019004.html
 
-荞麦 ｜ 019005 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019005.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019005.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019005.html
-
 荞麦（带皮） ｜ 019006 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019006.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019006.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019006.html
-
-薏米[薏仁米，苡米] · 薏仁米 · 苡米 ｜ 019008 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019008.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019008.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019008.html
 
 薏米面 ｜ 019009 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019009.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019009.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019009.html
 
-荞麦面 · 山西 ｜ 019010 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019010.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019010.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019010.html
-
 莜麦面 · 山西 ｜ 019011 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019011.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019011.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019011.html
-
-燕麦 · 青海 ｜ 019012 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019012.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019012.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019012.html
 
 藜麦（散装、生） · 山西 ｜ 019013 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019013.txt
@@ -558,6 +443,121 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019014.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019201.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019201.html
+
+小麦粉（代表值）（完整数据） ｜ 011201x ｜ 常规营养、叶酸、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011201x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011201x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011201x.html
+
+挂面（代表值）（完整数据） ｜ 011301x ｜ 常规营养、嘌呤、叶酸、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011301x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011301x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011301x.html
+
+挂面（精制龙须面）（完整数据） ｜ 011304 ｜ 常规营养、叶酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011304.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011304.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011304.html
+
+龙须面（鸡蛋）（完整数据） · 天津 ｜ 011315 ｜ 常规营养、叶酸、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011315.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011315.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011315.html
+
+面条（富强粉，煮）（完整数据） ｜ 011317 ｜ 常规营养、叶酸、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011317.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011317.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011317.html
+
+花卷（完整数据） ｜ 011401 ｜ 常规营养、嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011401.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011401.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011401.html
+
+馒头（代表值）（完整数据） ｜ 011404x ｜ 常规营养、嘌呤、叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011404x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011404x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011404x.html
+
+油条（完整数据） ｜ 011409 ｜ 常规营养、嘌呤、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011409.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011409.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011409.html
+
+馒头（富强粉）（完整数据） · 北京 ｜ 011411 ｜ 常规营养、血糖生成指数、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011411.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011411.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011411.html
+
+稻米（代表值）（完整数据） ｜ 012001x ｜ 常规营养、嘌呤、植物甾醇、叶酸、碘、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012001x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012001x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012001x.html
+
+黑米（完整数据） ｜ 012212 ｜ 常规营养、嘌呤、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012212.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012212.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012212.html
+
+糙米（完整数据） · 河南 ｜ 012216 ｜ 常规营养、嘌呤、叶酸、碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012216.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012216.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012216.html
+
+糯米[江米]（完整数据） · 江米 ｜ 012301 ｜ 常规营养、嘌呤、植物甾醇、叶酸、碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012301.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012301.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012301.html
+
+大麦[元麦]（完整数据） · 元麦 ｜ 014101 ｜ 常规营养、嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/014101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/014101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/014101.html
+
+青稞（完整数据） ｜ 014202 ｜ 常规营养、叶酸、碘、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/014202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/014202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/014202.html
+
+小米（完整数据） ｜ 015101 ｜ 常规营养、嘌呤、叶酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/015101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/015101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/015101.html
+
+小米粥（完整数据） ｜ 015103 ｜ 常规营养、血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/015103.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/015103.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/015103.html
+
+黄米（完整数据） ｜ 015202 ｜ 常规营养、嘌呤、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/015202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/015202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/015202.html
+
+高粱米（完整数据） ｜ 019001 ｜ 常规营养、嘌呤、叶酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019001.html
+
+荞麦（完整数据） ｜ 019005 ｜ 常规营养、嘌呤、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019005.html
+
+薏米[薏仁米，苡米]（完整数据） · 薏仁米 · 苡米 ｜ 019008 ｜ 常规营养、嘌呤、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019008.html
+
+荞麦面（完整数据） · 山西 ｜ 019010 ｜ 常规营养、叶酸、碘、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019010.html
+
+燕麦（完整数据） · 青海 ｜ 019012 ｜ 常规营养、嘌呤、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019012.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019012.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019012.html
 
 小麦粉 ｜ 011201 ｜ 仅目录
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011201.txt
@@ -639,7 +639,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002061.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002061.html
 
-香米（黑） ｜ SAMPLE-002062 ｜ 碘
+香米（黑）（完整数据） ｜ SAMPLE-002062 ｜ 碘、叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002062.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002062.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002062.html
@@ -1154,12 +1154,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002412.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002412.html
 
-小麦粉（白面，强化的） ｜ SAMPLE-002722 ｜ 胆碱分项
+小麦粉（白面，强化的）（完整数据） ｜ SAMPLE-002722 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002722.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002722.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002722.html
 
-全麦小麦粉 ｜ SAMPLE-002723 ｜ 胆碱分项
+全麦小麦粉（完整数据） ｜ SAMPLE-002723 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002723.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002723.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002723.html
@@ -1174,7 +1174,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002725.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002725.html
 
-碎荞麦片（烤、烹调过的） ｜ SAMPLE-002726 ｜ 胆碱分项
+碎荞麦片（烤、烹调过的）（完整数据） ｜ SAMPLE-002726 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002726.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002726.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002726.html
@@ -1224,7 +1224,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002735.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002735.html
 
-燕麦麸（生） ｜ SAMPLE-002736 ｜ 胆碱分项
+燕麦麸（生）（完整数据） ｜ SAMPLE-002736 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002736.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002736.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002736.html
@@ -1264,7 +1264,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002743.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002743.html
 
-全麦粉 ｜ SAMPLE-002895 ｜ 植物甾醇
+全麦粉（完整数据） ｜ SAMPLE-002895 ｜ 植物甾醇、嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002895.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002895.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002895.html
@@ -1274,7 +1274,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002896.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002896.html
 
-富强粉 ｜ SAMPLE-002897 ｜ 植物甾醇
+富强粉（完整数据） ｜ SAMPLE-002897 ｜ 植物甾醇、嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002897.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002897.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002897.html

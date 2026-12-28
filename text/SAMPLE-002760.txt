@@ -1,19 +1,24 @@
 查询编号　SAMPLE-002760
 食材ID　FOOD-002352
-名称　大豆（生）
+名称　大豆（生）（完整数据）
+原名　大豆（生）
 分类　豆类及制品
 英文名　Soybeans, mature seeds, raw
 拉丁学名　Glycine max
 
-【胆碱分项】 SAMPLE-002760
+【胆碱分项、大豆异黄酮】 SAMPLE-002760
 样品名　大豆（生）
 表序　Cl 039
 英文名　Soybeans, mature seeds, raw
 分类　豆类及制品
 状态　生
 甜菜碱 [betaine]　2.1　mg ｜ 每100g可食部
+黄豆甙元 [daidzein]　62.07　mg/100g 可食部 ｜ 每100g可食部
 游离胆碱 [free_choline]　47.0　mg ｜ 每100g可食部
+染料木黄酮 [genistein]　80.99　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　14.99　mg/100g 可食部 ｜ 每100g可食部
 甘油磷酸胆碱 [gpc]　2.9　mg ｜ 每100g可食部
+总计 [isoflavone_total]　154.53　mg/100g 可食部 ｜ 每100g可食部
 磷酸胆碱 [pcho]　1.1　mg ｜ 每100g可食部
 卵磷脂 [ptdcho]　65.0　mg ｜ 每100g可食部
 神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出

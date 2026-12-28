@@ -1,4 +1,8 @@
 大豆油
+豆油（完整数据） ｜ 192004 ｜ 常规营养、嘌呤、植物甾醇、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192004.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192004.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192004.html
 大豆油（代表值） ｜ 192029x ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192029x.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192029x.json

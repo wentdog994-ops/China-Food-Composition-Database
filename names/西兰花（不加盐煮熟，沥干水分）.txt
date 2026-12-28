@@ -1,4 +1,8 @@
 西兰花（不加盐煮熟，沥干水分）
+西兰花（不加盐水煮后沥干水分）（完整数据） ｜ SAMPLE-002777 ｜ 胆碱分项、叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002777.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002777.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002777.html
 西兰花（不加盐煮熟，沥干水分） ｜ SAMPLE-003053 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003053.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003053.json

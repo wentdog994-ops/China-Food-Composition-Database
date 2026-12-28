@@ -1,0 +1,5 @@
+杏干（完整数据）
+杏干（完整数据） ｜ 062206 ｜ 常规营养、血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062206.html

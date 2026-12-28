@@ -7,10 +7,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071008.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071009.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071009.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071009.html
-栗子（熟）[板栗] · 板栗 ｜ 071010 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071010.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071010.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071010.html
 栗子（生、去壳）[板栗] · 板栗 · 北京密云 ｜ 071027 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071027.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071027.json
@@ -31,6 +27,10 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071030.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071031.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071031.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071031.html
+栗子（熟）[板栗]（完整数据） · 板栗 ｜ 071010 ｜ 常规营养、嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071010.html
 栗子［板栗］ · 板栗 ｜ SAMPLE-002549 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002549.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002549.json

@@ -1,4 +1,8 @@
 鹌鹑蛋（代表值）
+鹌鹑蛋（完整数据） ｜ 114101 ｜ 常规营养、碘、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/114101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/114101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/114101.html
 鹌鹑蛋（代表值） ｜ SAMPLE-007203 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007203.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007203.json

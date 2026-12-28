@@ -39,11 +39,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071009.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071009.html
 
-栗子（熟）[板栗] · 板栗 ｜ 071010 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071010.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071010.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071010.html
-
 松子（生） ｜ 071011 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071011.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071011.json
@@ -53,11 +48,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071011.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071012.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071012.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071012.html
-
-松子仁 ｜ 071013 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071013.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071013.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071013.html
 
 杏仁 ｜ 071014 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071014.txt
@@ -269,11 +259,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072016.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072016.html
 
-芝麻子（黑） · 黑芝麻 ｜ 072017 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/072017.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072017.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072017.html
-
 芡实米（鲜）[鸡头米] · 鸡头米 ｜ 072018 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/072018.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072018.json
@@ -318,6 +303,21 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072025.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/072026.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072026.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072026.html
+
+栗子（熟）[板栗]（完整数据） · 板栗 ｜ 071010 ｜ 常规营养、嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071010.html
+
+松子仁（完整数据） ｜ 071013 ｜ 常规营养、碘、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071013.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071013.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071013.html
+
+芝麻子（黑）（完整数据） · 黑芝麻 ｜ 072017 ｜ 常规营养、叶酸、碘、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/072017.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072017.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072017.html
 
 核桃 ｜ SAMPLE-002260 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002260.txt

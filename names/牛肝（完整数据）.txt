@@ -1,0 +1,5 @@
+牛肝（完整数据）
+牛肝（完整数据） ｜ 082205 ｜ 常规营养、嘌呤、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082205.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082205.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082205.html

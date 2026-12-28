@@ -11,7 +11,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071025.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071037.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071037.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071037.html
-榛子 ｜ SAMPLE-002882 ｜ 胆碱分项
+榛子（完整数据） ｜ SAMPLE-002882 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002882.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002882.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002882.html

@@ -1,10 +1,11 @@
 查询编号　SAMPLE-002879
 食材ID　FOOD-001475
-名称　腰果（油炸，加盐）
+名称　腰果（油炸，加盐）（完整数据）
+原名　腰果（油炸，加盐）
 分类　坚果、种子类及制品
 英文名　Nuts, cashew nuts, oil roasted, with salt added
 
-【胆碱分项】 SAMPLE-002879
+【胆碱分项、叶黄素与玉米黄素】 SAMPLE-002879
 样品名　腰果（油炸，加盐）
 表序　Cl 158
 英文名　Nuts, cashew nuts, oil roasted, with salt added
@@ -13,6 +14,7 @@
 甜菜碱 [betaine]　11.0　mg ｜ 每100g可食部
 游离胆碱 [free_choline]　20.0　mg ｜ 每100g可食部
 甘油磷酸胆碱 [gpc]　3.3　mg ｜ 每100g可食部
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　24.69　μg/100g 可食部 ｜ 每100g可食部
 磷酸胆碱 [pcho]　0.9　mg ｜ 每100g可食部
 卵磷脂 [ptdcho]　37.0　mg ｜ 每100g可食部
 神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出

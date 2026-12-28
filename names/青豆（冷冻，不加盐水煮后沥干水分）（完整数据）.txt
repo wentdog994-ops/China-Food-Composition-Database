@@ -1,0 +1,5 @@
+青豆（冷冻，不加盐水煮后沥干水分）（完整数据）
+青豆（冷冻，不加盐水煮后沥干水分）（完整数据） ｜ SAMPLE-002805 ｜ 胆碱分项、叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002805.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002805.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002805.html

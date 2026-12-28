@@ -1,5 +1,5 @@
 青稞
-青稞 ｜ 014202 ｜ 常规营养、氨基酸
+青稞（完整数据） ｜ 014202 ｜ 常规营养、叶酸、碘、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/014202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/014202.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/014202.html
@@ -20,7 +20,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007400.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007400.html
 同组候选，需核实样品
-大麦[元麦] · 元麦 ｜ 014101 ｜ 常规营养
+大麦[元麦]（完整数据） · 元麦 ｜ 014101 ｜ 常规营养、嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/014101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/014101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/014101.html

@@ -6,7 +6,7 @@
 
 1. 已知名称时先尝试 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/names/鸡心.txt ，将“鸡心”换成所需名称，中文可用 UTF-8 URL 编码。结果列出候选及绝对链接。若找不到，请改用[小分类索引](https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/categories/index.json)或[完整名称索引](https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/index.json)，也可在[文本索引](https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/index.txt)中查代码、英文名或俗称。组级名称只是查找线索。
 2. 已知查询编号时可直接读 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091203.txt 或 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091203.json ，替换文件名中的编号。保留前导零和 x。Raw 不通时打开 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091203.html 或 https://wentdog994-ops.github.io/China-Food-Composition-Database/text/091203.txt 。所有页面均可直接读取，无需脚本或 SQL。
-3. representative_source 表示该项取自独立的同类代表值，不等同于本批次实测，也不要与来源项重复相加。同名、部位、产地、生熟或品牌不同要分别列出。无法确定时先问使用者。同码内各表按 sample_id 分块，不能把相同指标加在一起。没有统一编码的专项表以 SAMPLE- 编号单列，不单凭名称拼入。FOOD- 独立名称条目可能没有测量值。
+3. 名称末尾的“完整数据”表示已归集对应专项表的有效数值，不表示所有营养素均有测定。source_sample_id 指向原专项记录，勿重复相加。representative_source 表示该项取自独立的同类代表值，不等同于本批次实测，也不要与来源项重复相加。同名、部位、产地、生熟或品牌不同要分别列出。无法确定时先问使用者。同码内各表按 sample_id 分块，不能把相同指标加在一起。没有统一编码的专项表以 SAMPLE- 编号单列，不单凭名称拼入。FOOD- 独立名称条目可能没有测量值。
 4. 全量查询读完所有样品和全部指标。按各自单位、基准、百分比分母报告。value 是数值，decimals 是小数位，symbol 是符号。0 为数字零，Tr 按表区分未检出、微量或未检出，— 为未检测，- 为短横线，un 为无可用值，空白保持为空。* 保留书中星号，含义依所在表而定。不能用零填缺失数据。读取失败或没有数据时明确说明，禁止编造数值。
 5. 示例只展示一个查询编号，不代表唯一匹配。食物组成数据来自第六版两册及相应数值校订。
 

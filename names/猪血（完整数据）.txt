@@ -1,0 +1,5 @@
+猪血（完整数据）
+猪血（完整数据） ｜ 081212 ｜ 常规营养、嘌呤、叶酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081212.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081212.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081212.html

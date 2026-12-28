@@ -64,30 +64,15 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091116.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091116.html
 
-鸡肝 ｜ 091201 ｜ 常规营养、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091201.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091201.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091201.html
-
 鸡肝（肉鸡） ｜ 091202 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091202.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091202.html
 
-鸡心 ｜ 091203 ｜ 常规营养、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091203.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091203.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091203.html
-
 鸡血 ｜ 091204 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091204.html
-
-鸡肫[鸡胗] · 鸡胗 ｜ 091205 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091205.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091205.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091205.html
 
 扒鸡 ｜ 091301 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091301.txt
@@ -284,11 +269,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/093101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/093101.html
 
-鹅肝 ｜ 093201 ｜ 常规营养、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/093201.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/093201.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/093201.html
-
 鹅肫 ｜ 093202 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/093202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/093202.json
@@ -394,6 +374,21 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091124.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091124.html
 
+鸡肝（完整数据） ｜ 091201 ｜ 常规营养、嘌呤、胆碱分项、叶酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091201.html
+
+鸡心（完整数据） ｜ 091203 ｜ 常规营养、嘌呤、叶酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091203.html
+
+鸡肫[鸡胗]（完整数据） · 鸡胗 ｜ 091205 ｜ 常规营养、嘌呤、碘、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091205.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091205.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091205.html
+
 鸡心（华都、生、鲜） · 北京 ｜ 091206 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091206.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091206.json
@@ -463,6 +458,11 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092217.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/093102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/093102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/093102.html
+
+鹅肝（完整数据） ｜ 093201 ｜ 常规营养、嘌呤、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/093201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/093201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/093201.html
 
 鸡胸脯肉 ｜ 091108 ｜ 仅目录
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091108.txt

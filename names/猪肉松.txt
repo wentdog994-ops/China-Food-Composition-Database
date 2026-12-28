@@ -1,5 +1,5 @@
 猪肉松
-猪肉松 ｜ 081327 ｜ 胆碱、生物素、泛酸
+猪肉松（完整数据） ｜ 081327 ｜ 胆碱、生物素、泛酸、嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081327.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081327.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081327.html

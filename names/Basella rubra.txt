@@ -1,5 +1,5 @@
 Basella rubra
-落葵[木耳菜，软浆菜] · 木耳菜 · 软浆菜 ｜ 045310 ｜ 常规营养
+落葵[木耳菜，软浆菜]（完整数据） · 木耳菜 · 软浆菜 ｜ 045310 ｜ 常规营养、碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045310.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045310.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045310.html

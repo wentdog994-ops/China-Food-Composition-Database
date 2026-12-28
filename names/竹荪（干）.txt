@@ -1,4 +1,8 @@
 竹荪（干）
+竹荪（干）[竹笙、竹参]（完整数据） · 竹笙 · 竹参 · 云南 ｜ 051054 ｜ 常规营养、嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051054.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051054.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051054.html
 竹荪（干） · 黑龙江 ｜ SAMPLE-008065 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008065.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008065.json

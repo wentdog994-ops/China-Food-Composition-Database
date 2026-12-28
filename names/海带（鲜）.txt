@@ -1,4 +1,8 @@
 海带（鲜）
+海带（鲜）[江白菜]（完整数据） · 江白菜 ｜ 052002 ｜ 常规营养、碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052002.html
 海带（鲜） ｜ SAMPLE-002231 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002231.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002231.json

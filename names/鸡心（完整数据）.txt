@@ -1,0 +1,5 @@
+鸡心（完整数据）
+鸡心（完整数据） ｜ 091203 ｜ 常规营养、嘌呤、叶酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091203.html

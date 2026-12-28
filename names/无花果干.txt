@@ -1,4 +1,8 @@
 无花果干
+无花果（干）（完整数据） · 中国台湾 ｜ 063912 ｜ 常规营养、胆碱分项、叶黄素与玉米黄素、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063912.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063912.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063912.html
 无花果干 ｜ SAMPLE-002867 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002867.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002867.json

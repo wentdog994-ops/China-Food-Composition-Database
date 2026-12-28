@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002256.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002256.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002256.html
-橘子 ｜ SAMPLE-002841 ｜ 胆碱分项
+橘子（完整数据） ｜ SAMPLE-002841 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002841.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002841.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002841.html

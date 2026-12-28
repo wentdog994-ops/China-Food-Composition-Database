@@ -1,5 +1,5 @@
 挂面（精制龙须面）
-挂面（精制龙须面） ｜ 011304 ｜ 常规营养、氨基酸
+挂面（精制龙须面）（完整数据） ｜ 011304 ｜ 常规营养、叶酸、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011304.html

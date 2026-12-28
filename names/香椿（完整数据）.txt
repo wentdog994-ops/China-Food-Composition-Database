@@ -1,0 +1,5 @@
+香椿（完整数据）
+香椿（完整数据） · 黑龙江 ｜ SAMPLE-008034 ｜ 嘌呤、碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008034.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008034.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008034.html

@@ -1,5 +1,5 @@
 Mung bean flour
-绿豆面 ｜ 032102 ｜ 常规营养、氨基酸、脂肪酸
+绿豆面（完整数据） ｜ 032102 ｜ 常规营养、叶酸、碘、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/032102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/032102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/032102.html

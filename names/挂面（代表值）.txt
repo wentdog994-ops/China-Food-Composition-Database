@@ -1,5 +1,5 @@
 挂面（代表值）
-挂面（代表值） ｜ 011301x ｜ 常规营养、氨基酸、脂肪酸
+挂面（代表值）（完整数据） ｜ 011301x ｜ 常规营养、嘌呤、叶酸、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011301x.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011301x.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011301x.html

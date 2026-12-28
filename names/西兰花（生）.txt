@@ -1,4 +1,8 @@
 西兰花（生）
+西兰花（生、鲜、去粗茎）[绿菜花]（完整数据） · 绿菜花 · 西蓝花 · 青花菜 ｜ 045217 ｜ 常规营养、嘌呤、植物甾醇、胆碱分项、叶黄素与玉米黄素、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045217.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045217.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045217.html
 西兰花（生） ｜ SAMPLE-002779 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002779.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002779.json

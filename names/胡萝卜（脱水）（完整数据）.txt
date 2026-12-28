@@ -1,0 +1,5 @@
+胡萝卜（脱水）（完整数据）
+胡萝卜（脱水）（完整数据） ｜ 041203 ｜ 常规营养、碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041203.html

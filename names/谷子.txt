@@ -1,14 +1,14 @@
 谷子
 
 同组候选，需核实样品
-小米 ｜ 015101 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/015101.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/015101.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/015101.html
 小米（黄、生） · 山西 ｜ 015104 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/015104.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/015104.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/015104.html
+小米（完整数据） ｜ 015101 ｜ 常规营养、嘌呤、叶酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/015101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/015101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/015101.html
 小米（代表值） ｜ SAMPLE-002076 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002076.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002076.json

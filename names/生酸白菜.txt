@@ -1,5 +1,5 @@
 生酸白菜
-酸白菜（生、发酵）[酸菜] · 酸菜 ｜ 045119 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+酸白菜（生、发酵）[酸菜]（完整数据） · 酸菜 ｜ 045119 ｜ 常规营养、嘌呤、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045119.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045119.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045119.html

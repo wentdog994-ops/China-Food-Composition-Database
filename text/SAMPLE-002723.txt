@@ -1,10 +1,11 @@
 查询编号　SAMPLE-002723
 食材ID　FOOD-000113
-名称　全麦小麦粉
+名称　全麦小麦粉（完整数据）
+原名　全麦小麦粉
 分类　谷类及制品
 英文名　Wheat flour, whole-grain
 
-【胆碱分项】 SAMPLE-002723
+【胆碱分项、叶黄素与玉米黄素】 SAMPLE-002723
 样品名　全麦小麦粉
 表序　Cl 002
 英文名　Wheat flour, whole-grain
@@ -12,6 +13,7 @@
 甜菜碱 [betaine]　73.0　mg ｜ 每100g可食部
 游离胆碱 [free_choline]　13.0　mg ｜ 每100g可食部
 甘油磷酸胆碱 [gpc]　2.2　mg ｜ 每100g可食部
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　220.00　μg/100g 可食部 ｜ 每100g可食部
 磷酸胆碱 [pcho]　0.5　mg ｜ 每100g可食部
 卵磷脂 [ptdcho]　13.0　mg ｜ 每100g可食部
 神经鞘磷脂 [sm]　2.9　mg ｜ 每100g可食部

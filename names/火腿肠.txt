@@ -1,8 +1,4 @@
 火腿肠
-火腿肠 ｜ 081409 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081409.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081409.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081409.html
 火腿肠（小红肠） ｜ 081415 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081415.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081415.json
@@ -19,6 +15,10 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081422.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081425.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081425.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081425.html
+火腿肠（完整数据） ｜ 081409 ｜ 常规营养、碘、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081409.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081409.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081409.html
 火腿肠（洛阳） ｜ SAMPLE-002273 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002273.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002273.json

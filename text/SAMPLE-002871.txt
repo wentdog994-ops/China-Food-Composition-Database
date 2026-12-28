@@ -1,10 +1,11 @@
 查询编号　SAMPLE-002871
 食材ID　FOOD-000687
-名称　梨罐头（浓汁）
+名称　梨罐头（浓汁）（完整数据）
+原名　梨罐头（浓汁）
 分类　水果类及制品
 英文名　Pears, canned, heavy syrup pack, solids and liquids
 
-【胆碱分项】 SAMPLE-002871
+【胆碱分项、叶黄素与玉米黄素】 SAMPLE-002871
 样品名　梨罐头（浓汁）
 表序　Cl 150
 英文名　Pears, canned, heavy syrup pack, solids and liquids
@@ -13,6 +14,7 @@
 甜菜碱 [betaine]　0.3　mg ｜ 每100g可食部
 游离胆碱 [free_choline]　0.6　mg ｜ 每100g可食部
 甘油磷酸胆碱 [gpc]　1.1　mg ｜ 每100g可食部
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　33.83　μg/100g 可食部 ｜ 每100g可食部
 磷酸胆碱 [pcho]　0.0　mg ｜ 每100g可食部
 卵磷脂 [ptdcho]　0.3　mg ｜ 每100g可食部
 神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出

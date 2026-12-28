@@ -1,14 +1,14 @@
 小圆白萝卜
 
 同组候选，需核实样品
-白萝卜（鲜）[莱菔] · 莱菔 ｜ 041101 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041101.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041101.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041101.html
 白萝卜（圆、生、鲜、去蒂） ｜ 041112 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041112.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041112.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041112.html
+白萝卜（鲜）[莱菔]（完整数据） · 莱菔 ｜ 041101 ｜ 常规营养、胆碱、生物素、泛酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041101.html
 白萝卜［莱菔］ · 莱菔 ｜ 041111 ｜ 胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041111.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041111.json

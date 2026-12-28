@@ -1,7 +1,7 @@
 白耳子
 
 同组候选，需核实样品
-银耳（干）[白木耳] · 白木耳 ｜ 051024 ｜ 常规营养、氨基酸、脂肪酸
+银耳（干）[白木耳]（完整数据） · 白木耳 ｜ 051024 ｜ 常规营养、嘌呤、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051024.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051024.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051024.html

@@ -1,5 +1,5 @@
 茼蒿
-茼蒿（鲜）[蓬蒿菜，艾菜] · 蓬蒿菜 · 艾菜 ｜ 045321 ｜ 常规营养、氨基酸
+茼蒿（鲜）[蓬蒿菜，艾菜]（完整数据） · 蓬蒿菜 · 艾菜 ｜ 045321 ｜ 常规营养、嘌呤、叶酸、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045321.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045321.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045321.html

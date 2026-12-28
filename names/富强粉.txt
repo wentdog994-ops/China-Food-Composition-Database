@@ -1,5 +1,5 @@
 富强粉
-富强粉 ｜ SAMPLE-002897 ｜ 植物甾醇
+富强粉（完整数据） ｜ SAMPLE-002897 ｜ 植物甾醇、嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002897.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002897.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002897.html

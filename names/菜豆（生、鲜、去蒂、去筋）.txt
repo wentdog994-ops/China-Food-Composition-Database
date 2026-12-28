@@ -1,5 +1,5 @@
 菜豆（生、鲜、去蒂、去筋）
-四季豆（生、鲜、去蒂、去筋）[菜豆、芸豆] · 菜豆 · 芸豆 ｜ 042120 ｜ 常规营养、胆碱、生物素、泛酸
+四季豆（生、鲜、去蒂、去筋）[菜豆、芸豆]（完整数据） · 菜豆 · 芸豆 ｜ 042120 ｜ 常规营养、嘌呤、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042120.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042120.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042120.html

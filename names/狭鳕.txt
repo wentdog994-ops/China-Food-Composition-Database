@@ -5,14 +5,14 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121239.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121239.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121239.html
-鳕鱼（烤） ｜ 121421 ｜ 常规营养、胆碱、生物素、泛酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121421.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121421.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121421.html
 鳕鱼（炸、裹面包屑冷冻） ｜ 121422 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121422.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121422.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121422.html
+鳕鱼（烤）（完整数据） ｜ 121421 ｜ 常规营养、嘌呤、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121421.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121421.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121421.html
 鳕鱼 ｜ SAMPLE-007239 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007239.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007239.json

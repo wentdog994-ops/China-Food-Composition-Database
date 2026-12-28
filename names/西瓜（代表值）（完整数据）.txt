@@ -1,0 +1,5 @@
+西瓜（代表值）（完整数据）
+西瓜（代表值）（完整数据） ｜ 066201x ｜ 常规营养、嘌呤、胆碱分项、叶酸、叶黄素与玉米黄素、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066201x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066201x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066201x.html

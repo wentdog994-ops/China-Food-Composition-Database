@@ -1,14 +1,14 @@
 芋
 
 同组候选，需核实样品
-芋头（生、鲜、去皮）[芋艿、毛芋] · 芋艿 · 毛芋 ｜ 047203 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/047203.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/047203.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/047203.html
 芋头（煮） ｜ 047204 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/047204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/047204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/047204.html
+芋头（生、鲜、去皮）[芋艿、毛芋]（完整数据） · 芋艿 · 毛芋 ｜ 047203 ｜ 常规营养、叶酸、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/047203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/047203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/047203.html
 芋头［芋艿，毛芋］ · 芋艿 · 毛芋 ｜ SAMPLE-002512 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002512.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002512.json

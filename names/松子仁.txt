@@ -1,5 +1,5 @@
 松子仁
-松子仁 ｜ 071013 ｜ 常规营养、氨基酸、脂肪酸
+松子仁（完整数据） ｜ 071013 ｜ 常规营养、碘、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071013.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071013.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071013.html

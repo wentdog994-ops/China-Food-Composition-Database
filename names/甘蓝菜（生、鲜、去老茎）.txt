@@ -1,5 +1,5 @@
 甘蓝菜（生、鲜、去老茎）
-芥蓝（生、鲜、去老茎）[甘蓝菜、盖蓝菜] · 甘蓝菜 · 盖蓝菜 ｜ 045215 ｜ 常规营养、胆碱、生物素、泛酸
+芥蓝（生、鲜、去老茎）[甘蓝菜、盖蓝菜]（完整数据） · 甘蓝菜 · 盖蓝菜 ｜ 045215 ｜ 常规营养、嘌呤、胡萝卜素、碘、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045215.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045215.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045215.html

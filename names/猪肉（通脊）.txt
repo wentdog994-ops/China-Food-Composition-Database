@@ -29,10 +29,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081108.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081109.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081109.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081109.html
-猪肉（瘦） · 瘦猪肉 · 猪瘦肉 ｜ 081110 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081110.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081110.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081110.html
 猪肉（瘦，fat 8g） ｜ 081110x ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081110x.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081110x.json
@@ -81,14 +77,18 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081127.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081128.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081128.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081128.html
-猪肉（里脊、生、瘦） · 河北 ｜ 081129 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081129.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081129.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081129.html
 猪肉（清蒸） ｜ 081311 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081311.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081311.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081311.html
+猪肉（瘦）（完整数据） · 瘦猪肉 · 猪瘦肉 ｜ 081110 ｜ 常规营养、叶酸、碘、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081110.html
+猪肉（里脊、生、瘦）（完整数据） · 河北 ｜ 081129 ｜ 常规营养、叶酸、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081129.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081129.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081129.html
 猪肉（后腿，土猪、生、鲜、去骨） · 北京 ｜ 081134 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081134.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081134.json

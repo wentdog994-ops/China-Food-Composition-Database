@@ -1,0 +1,5 @@
+牛肉干（完整数据）
+牛肉干（完整数据） ｜ 082303 ｜ 常规营养、嘌呤、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082303.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082303.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082303.html

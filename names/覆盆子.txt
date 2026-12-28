@@ -1,5 +1,5 @@
 覆盆子
-覆盆子 ｜ SAMPLE-002838 ｜ 胆碱分项
+覆盆子（完整数据） ｜ SAMPLE-002838 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002838.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002838.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002838.html

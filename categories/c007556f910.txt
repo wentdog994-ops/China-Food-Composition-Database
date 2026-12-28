@@ -1,9 +1,4 @@
 水果类及制品
-苹果（代表值） ｜ 061101x ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061101x.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061101x.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061101x.html
-
 伏苹果 ｜ 061102 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061102.json
@@ -93,11 +88,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061118.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061119.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061119.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061119.html
-
-梨（代表值） ｜ 061201x ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061201x.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061201x.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061201x.html
 
 梨（巴梨） ｜ 061202 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061202.txt
@@ -189,16 +179,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061219.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061219.html
 
-香梨 ｜ 061220 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061220.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061220.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061220.html
-
-雪花梨 ｜ 061221 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061221.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061221.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061221.html
-
 雪梨 ｜ 061222 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061222.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061222.json
@@ -208,11 +188,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061222.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061223.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061223.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061223.html
-
-鸭梨 ｜ 061224 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061224.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061224.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061224.html
 
 早酥梨 ｜ 061225 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061225.txt
@@ -238,11 +213,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061228.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061229.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061229.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061229.html
-
-红果[山里红，大山楂] · 山里红 · 大山楂 ｜ 061301 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061301.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061301.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061301.html
 
 红果（干） ｜ 061302 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061302.txt
@@ -283,11 +253,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061906.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061907.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061907.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061907.html
-
-桃（代表值） ｜ 062101x ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062101x.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062101x.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062101x.html
 
 白粉桃 ｜ 062102 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062102.txt
@@ -354,11 +319,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062116.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062116.html
 
-李子 ｜ 062201 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062201.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062201.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062201.html
-
 李子杏 ｜ 062202 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062202.json
@@ -369,20 +329,10 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062203.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062203.html
 
-杏 ｜ 062204 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062204.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062204.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062204.html
-
 杏（罐头） ｜ 062205 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062205.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062205.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062205.html
-
-杏干 ｜ 062206 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062206.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062206.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062206.html
 
 布朗（去皮、去核） ｜ 062207 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062207.txt
@@ -398,11 +348,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062208.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062301.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062301.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062301.html
-
-枣（干） ｜ 062302 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062302.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062302.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062302.html
 
 枣（干，大） ｜ 062303 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062303.txt
@@ -444,11 +389,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062310.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062310.html
 
-冬枣（去核） · 山东 ｜ 062312 ｜ 常规营养、胆碱、生物素、泛酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062312.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062312.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062312.html
-
 小枣（干、去核） · 河北 ｜ 062313 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062313.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062313.json
@@ -459,20 +399,10 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062901.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062901.html
 
-樱桃 ｜ 062902 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062902.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062902.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062902.html
-
 樱桃（野，白刺） ｜ 062903 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062903.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062903.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062903.html
-
-葡萄（代表值） ｜ 063101x ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063101x.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063101x.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063101x.html
 
 红玫瑰葡萄 ｜ 063102 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063102.txt
@@ -499,11 +429,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063106.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063106.html
 
-葡萄干 ｜ 063107 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063107.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063107.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063107.html
-
 石榴（代表值） ｜ 063201x ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063201x.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063201x.json
@@ -523,11 +448,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063203.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063204.html
-
-柿 ｜ 063301 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063301.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063301.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063301.html
 
 荷柿 ｜ 063302 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063302.txt
@@ -589,20 +509,10 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063909.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063909.html
 
-草莓[洋莓，凤阳草莓] · 洋莓 · 凤阳草莓 ｜ 063910 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063910.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063910.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063910.html
-
 红提子葡萄 ｜ 063911 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063911.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063911.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063911.html
-
-无花果（干） · 中国台湾 ｜ 063912 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063912.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063912.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063912.html
 
 橙 ｜ 064101 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/064101.txt
@@ -628,11 +538,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/064204.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/064205.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/064205.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/064205.html
-
-蜜橘 ｜ 064206 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/064206.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/064206.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/064206.html
 
 三湖红橘 ｜ 064207 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/064207.txt
@@ -684,11 +589,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065001.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065001.html
 
-菠萝[凤梨，地菠萝] · 凤梨 · 地菠萝 ｜ 065002 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065002.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065002.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065002.html
-
 菠萝蜜[木菠萝] · 木菠萝 ｜ 065003 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065003.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065003.json
@@ -724,16 +624,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065009.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065009.html
 
-荔枝 ｜ 065010 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065010.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065010.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065010.html
-
-芒果[抹猛果，望果] · 抹猛果 · 望果 ｜ 065011 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065011.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065011.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065011.html
-
 木瓜[番木瓜] · 番木瓜 ｜ 065012 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065012.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065012.json
@@ -743,11 +633,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065012.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065013.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065013.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065013.html
-
-杨梅[树梅，山杨梅] · 树梅 · 山杨梅 ｜ 065015 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065015.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065015.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065015.html
 
 杨桃 ｜ 065016 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065016.txt
@@ -783,16 +668,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065021.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065022.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065022.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065022.html
-
-火龙果（去皮）[仙蜜果、红龙果] · 仙蜜果 · 红龙果 ｜ 065023 ｜ 常规营养、胆碱、生物素、泛酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065023.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065023.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065023.html
-
-荔枝（干、去皮、去核） · 福建 ｜ 065024 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065024.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065024.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065024.html
 
 榴莲（去壳） · 泰国 ｜ 065025 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065025.txt
@@ -834,11 +709,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065032.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065032.html
 
-香蕉[甘蕉] · 甘蕉 ｜ 065033 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065033.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065033.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065033.html
-
 白金瓜 ｜ 066101 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066101.json
@@ -879,11 +749,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066108.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066108.html
 
-西瓜（代表值） ｜ 066201x ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066201x.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066201x.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066201x.html
-
 西瓜（京欣一号） ｜ 066202 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066202.json
@@ -908,6 +773,141 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066205.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066206.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066206.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066206.html
+
+苹果（代表值）（完整数据） ｜ 061101x ｜ 常规营养、嘌呤、叶酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061101x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061101x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061101x.html
+
+梨（代表值）（完整数据） ｜ 061201x ｜ 常规营养、胆碱分项、叶酸、碘、叶黄素与玉米黄素、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061201x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061201x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061201x.html
+
+香梨（完整数据） ｜ 061220 ｜ 常规营养、嘌呤、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061220.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061220.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061220.html
+
+雪花梨（完整数据） ｜ 061221 ｜ 常规营养、植物甾醇、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061221.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061221.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061221.html
+
+鸭梨（完整数据） ｜ 061224 ｜ 常规营养、植物甾醇、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061224.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061224.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061224.html
+
+红果[山里红，大山楂]（完整数据） · 山里红 · 大山楂 ｜ 061301 ｜ 常规营养、叶酸、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061301.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061301.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061301.html
+
+桃（代表值）（完整数据） ｜ 062101x ｜ 常规营养、嘌呤、植物甾醇、叶酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062101x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062101x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062101x.html
+
+李子（完整数据） ｜ 062201 ｜ 常规营养、嘌呤、叶酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062201.html
+
+杏（完整数据） ｜ 062204 ｜ 常规营养、嘌呤、叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062204.html
+
+杏干（完整数据） ｜ 062206 ｜ 常规营养、血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062206.html
+
+枣（干）（完整数据） ｜ 062302 ｜ 常规营养、叶酸、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062302.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062302.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062302.html
+
+冬枣（去核）（完整数据） · 山东 ｜ 062312 ｜ 常规营养、碘、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062312.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062312.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062312.html
+
+樱桃（完整数据） ｜ 062902 ｜ 常规营养、嘌呤、叶酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062902.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062902.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062902.html
+
+葡萄（代表值）（完整数据） ｜ 063101x ｜ 常规营养、植物甾醇、叶酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063101x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063101x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063101x.html
+
+葡萄干（完整数据） ｜ 063107 ｜ 常规营养、血糖生成指数、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063107.html
+
+柿（完整数据） ｜ 063301 ｜ 常规营养、叶酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063301.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063301.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063301.html
+
+草莓[洋莓，凤阳草莓]（完整数据） · 洋莓 · 凤阳草莓 ｜ 063910 ｜ 常规营养、胆碱分项、叶酸、叶黄素与玉米黄素、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063910.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063910.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063910.html
+
+无花果（干）（完整数据） · 中国台湾 ｜ 063912 ｜ 常规营养、胆碱分项、叶黄素与玉米黄素、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063912.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063912.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063912.html
+
+蜜橘（完整数据） ｜ 064206 ｜ 常规营养、嘌呤、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/064206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/064206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/064206.html
+
+菠萝[凤梨，地菠萝]（完整数据） · 凤梨 · 地菠萝 ｜ 065002 ｜ 常规营养、嘌呤、植物甾醇、叶酸、碘、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065002.html
+
+荔枝（完整数据） ｜ 065010 ｜ 常规营养、叶酸、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065010.html
+
+芒果[抹猛果，望果]（完整数据） · 抹猛果 · 望果 ｜ 065011 ｜ 常规营养、植物甾醇、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065011.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065011.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065011.html
+
+杨梅[树梅，山杨梅]（完整数据） · 树梅 · 山杨梅 ｜ 065015 ｜ 常规营养、嘌呤、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065015.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065015.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065015.html
+
+火龙果（去皮）[仙蜜果、红龙果]（完整数据） · 仙蜜果 · 红龙果 ｜ 065023 ｜ 常规营养、嘌呤、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065023.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065023.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065023.html
+
+荔枝（干、去皮、去核）（完整数据） · 福建 ｜ 065024 ｜ 常规营养、嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065024.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065024.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065024.html
+
+香蕉[甘蕉]（完整数据） · 甘蕉 ｜ 065033 ｜ 常规营养、嘌呤、胆碱分项、叶酸、碘、叶黄素与玉米黄素、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065033.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065033.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065033.html
+
+西瓜（代表值）（完整数据） ｜ 066201x ｜ 常规营养、嘌呤、胆碱分项、叶酸、叶黄素与玉米黄素、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066201x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066201x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066201x.html
 
 苹果 ｜ SAMPLE-002246 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002246.txt
@@ -1074,12 +1074,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002547.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002547.html
 
-苹果（带皮，生） ｜ SAMPLE-002828 ｜ 胆碱分项
+苹果（带皮，生）（完整数据） ｜ SAMPLE-002828 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002828.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002828.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002828.html
 
-鳄梨（加利福尼亚） ｜ SAMPLE-002829 ｜ 胆碱分项
+鳄梨（加利福尼亚）（完整数据） ｜ SAMPLE-002829 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002829.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002829.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002829.html
@@ -1089,12 +1089,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002830.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002830.html
 
-黑莓 ｜ SAMPLE-002831 ｜ 胆碱分项
+黑莓（完整数据） ｜ SAMPLE-002831 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002831.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002831.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002831.html
 
-蓝莓 ｜ SAMPLE-002832 ｜ 胆碱分项
+蓝莓（完整数据） ｜ SAMPLE-002832 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002832.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002832.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002832.html
@@ -1104,17 +1104,17 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002833.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002833.html
 
-油桃 ｜ SAMPLE-002834 ｜ 胆碱分项
+油桃（完整数据） ｜ SAMPLE-002834 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002834.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002834.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002834.html
 
-脐橙 ｜ SAMPLE-002835 ｜ 胆碱分项
+脐橙（完整数据） ｜ SAMPLE-002835 ｜ 胆碱分项、植物甾醇
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002835.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002835.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002835.html
 
-桃子 ｜ SAMPLE-002836 ｜ 胆碱分项
+桃子（完整数据） ｜ SAMPLE-002836 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002836.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002836.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002836.html
@@ -1124,7 +1124,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002837.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002837.html
 
-覆盆子 ｜ SAMPLE-002838 ｜ 胆碱分项
+覆盆子（完整数据） ｜ SAMPLE-002838 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002838.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002838.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002838.html
@@ -1139,7 +1139,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002840.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002840.html
 
-橘子 ｜ SAMPLE-002841 ｜ 胆碱分项
+橘子（完整数据） ｜ SAMPLE-002841 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002841.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002841.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002841.html
@@ -1219,7 +1219,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002856.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002856.html
 
-枣椰子（蜜枣） ｜ SAMPLE-002857 ｜ 胆碱分项
+枣椰子（蜜枣）（完整数据） ｜ SAMPLE-002857 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002857.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002857.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002857.html
@@ -1229,7 +1229,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002858.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002858.html
 
-红葡萄柚（粉红葡萄柚） ｜ SAMPLE-002859 ｜ 胆碱分项
+红葡萄柚（粉红葡萄柚）（完整数据） ｜ SAMPLE-002859 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002859.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002859.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002859.html
@@ -1259,7 +1259,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002864.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002864.html
 
-西梅干 ｜ SAMPLE-002865 ｜ 胆碱分项
+西梅干（完整数据） ｜ SAMPLE-002865 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002865.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002865.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002865.html
@@ -1289,7 +1289,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002870.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002870.html
 
-梨罐头（浓汁） ｜ SAMPLE-002871 ｜ 胆碱分项
+梨罐头（浓汁）（完整数据） ｜ SAMPLE-002871 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002871.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002871.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002871.html
@@ -1299,7 +1299,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002872.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002872.html
 
-橙汁（冷冻浓缩，未加甜味剂，未稀释） ｜ SAMPLE-002873 ｜ 胆碱分项
+橙汁（冷冻浓缩，未加甜味剂，未稀释）（完整数据） ｜ SAMPLE-002873 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002873.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002873.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002873.html

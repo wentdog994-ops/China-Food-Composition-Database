@@ -1,4 +1,8 @@
 菠菜（冷冻，切碎或叶子，不加盐煮熟，沥干水分）
+菠菜（冷冻，切块或叶子，不加盐水煮后沥干）（完整数据） ｜ SAMPLE-002818 ｜ 胆碱分项、叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002818.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002818.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002818.html
 菠菜（冷冻，切碎或叶子，不加盐煮熟，沥干水分） ｜ SAMPLE-003111 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003111.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003111.json

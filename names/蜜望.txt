@@ -1,14 +1,14 @@
 蜜望
 
 同组候选，需核实样品
-芒果[抹猛果，望果] · 抹猛果 · 望果 ｜ 065011 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065011.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065011.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065011.html
 芒果（大头） · 云南 ｜ 065026 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065026.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065026.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065026.html
+芒果[抹猛果，望果]（完整数据） · 抹猛果 · 望果 ｜ 065011 ｜ 常规营养、植物甾醇、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065011.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065011.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065011.html
 芒果 ｜ SAMPLE-002951 ｜ 植物甾醇
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002951.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002951.json

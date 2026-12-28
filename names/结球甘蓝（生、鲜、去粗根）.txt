@@ -1,9 +1,9 @@
 结球甘蓝（生、鲜、去粗根）
-结球甘蓝（绿、生、鲜、去粗根）[圆白菜] · 圆白菜 ｜ 045210 ｜ 常规营养、胆碱、生物素、泛酸
+结球甘蓝（绿、生、鲜、去粗根）[圆白菜]（完整数据） · 圆白菜 ｜ 045210 ｜ 常规营养、碘、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045210.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045210.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045210.html
-结球甘蓝（紫、生、鲜、去粗根）[圆白菜] · 圆白菜 ｜ 045211 ｜ 常规营养、胆碱、生物素、泛酸
+结球甘蓝（紫、生、鲜、去粗根）[圆白菜]（完整数据） · 圆白菜 ｜ 045211 ｜ 常规营养、碘、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045211.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045211.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045211.html

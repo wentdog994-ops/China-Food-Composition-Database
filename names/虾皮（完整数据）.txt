@@ -1,0 +1,5 @@
+虾皮（完整数据）
+虾皮（完整数据） ｜ 122205 ｜ 常规营养、叶酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122205.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122205.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122205.html

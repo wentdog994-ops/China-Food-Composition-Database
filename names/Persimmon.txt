@@ -1,5 +1,5 @@
 Persimmon
-柿 ｜ 063301 ｜ 常规营养、氨基酸
+柿（完整数据） ｜ 063301 ｜ 常规营养、叶酸、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063301.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063301.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063301.html

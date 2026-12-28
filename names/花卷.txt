@@ -1,12 +1,12 @@
 花卷
-花卷 ｜ 011401 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011401.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011401.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011401.html
 花卷（加牛奶） · 广东 ｜ 011410 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011410.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011410.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011410.html
+花卷（完整数据） ｜ 011401 ｜ 常规营养、嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011401.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011401.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011401.html
 花卷 · 黑龙江 ｜ SAMPLE-007925 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007925.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007925.json

@@ -1,5 +1,5 @@
 草莓
-草莓[洋莓，凤阳草莓] · 洋莓 · 凤阳草莓 ｜ 063910 ｜ 常规营养、氨基酸
+草莓[洋莓，凤阳草莓]（完整数据） · 洋莓 · 凤阳草莓 ｜ 063910 ｜ 常规营养、胆碱分项、叶酸、叶黄素与玉米黄素、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063910.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063910.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063910.html

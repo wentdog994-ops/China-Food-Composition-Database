@@ -1,8 +1,4 @@
 Laminaria japonica
-海带（鲜）[江白菜] · 江白菜 ｜ 052002 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052002.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052002.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052002.html
 海带[江白菜，昆布] · 江白菜 · 昆布 ｜ 052003 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052003.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052003.json
@@ -11,6 +7,10 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052003.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052004.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052004.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052004.html
+海带（鲜）[江白菜]（完整数据） · 江白菜 ｜ 052002 ｜ 常规营养、碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052002.html
 海带（深海、冷鲜） ｜ SAMPLE-002229 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002229.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002229.json

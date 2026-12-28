@@ -1,10 +1,6 @@
 山药豆
 
 同组候选，需核实样品
-马铃薯[土豆、洋芋] · 土豆 · 洋芋 ｜ 021101 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021101.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021101.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021101.html
 马铃薯（烤、熟、去皮） ｜ 021105 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021105.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021105.json
@@ -17,6 +13,10 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021106.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021107.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021107.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021107.html
+马铃薯[土豆、洋芋]（完整数据） · 土豆 · 洋芋 ｜ 021101 ｜ 常规营养、嘌呤、氨基酸、胆碱、生物素、泛酸、叶酸、碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021101.html
 马铃薯[土豆、洋芋] · 土豆 · 洋芋 ｜ 021104 ｜ 氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021104.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021104.json

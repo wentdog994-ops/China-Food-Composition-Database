@@ -1,0 +1,5 @@
+鸡肝（完整数据）
+鸡肝（完整数据） ｜ 091201 ｜ 常规营养、嘌呤、胆碱分项、叶酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091201.html

@@ -1,0 +1,5 @@
+茄子（代表值）（完整数据）
+茄子（代表值）（完整数据） ｜ 043101x ｜ 常规营养、植物甾醇、叶酸、碘、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043101x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043101x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043101x.html

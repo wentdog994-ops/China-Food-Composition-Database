@@ -1,5 +1,5 @@
 Apricot
-杏 ｜ 062204 ｜ 常规营养
+杏（完整数据） ｜ 062204 ｜ 常规营养、嘌呤、叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062204.html

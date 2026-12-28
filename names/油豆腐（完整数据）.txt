@@ -1,0 +1,5 @@
+油豆腐（完整数据）
+油豆腐（完整数据） ｜ 031506 ｜ 常规营养、叶酸、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031506.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031506.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031506.html

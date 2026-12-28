@@ -1,0 +1,5 @@
+紫菜（干）（完整数据）
+紫菜（干）（完整数据） ｜ 052008 ｜ 常规营养、嘌呤、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052008.html

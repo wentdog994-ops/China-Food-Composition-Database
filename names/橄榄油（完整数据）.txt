@@ -1,0 +1,5 @@
+橄榄油（完整数据）
+橄榄油（完整数据） ｜ 192019 ｜ 常规营养、植物甾醇、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192019.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192019.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192019.html

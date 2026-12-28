@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044202.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044202.html
-大葱（生、鲜、去根） ｜ 044206 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+大葱（生、鲜、去根）（完整数据） ｜ 044206 ｜ 常规营养、嘌呤、植物甾醇、叶酸、碘、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044206.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044206.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044206.html

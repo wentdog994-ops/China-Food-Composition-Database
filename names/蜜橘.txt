@@ -1,5 +1,5 @@
 蜜橘
-蜜橘 ｜ 064206 ｜ 常规营养、氨基酸
+蜜橘（完整数据） ｜ 064206 ｜ 常规营养、嘌呤、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/064206.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/064206.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/064206.html

@@ -1,5 +1,5 @@
 鸡胗
-鸡肫[鸡胗] · 鸡胗 ｜ 091205 ｜ 常规营养、氨基酸、脂肪酸
+鸡肫[鸡胗]（完整数据） · 鸡胗 ｜ 091205 ｜ 常规营养、嘌呤、碘、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091205.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091205.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091205.html

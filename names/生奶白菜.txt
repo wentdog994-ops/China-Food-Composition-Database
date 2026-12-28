@@ -1,5 +1,5 @@
 生奶白菜
-奶白菜（生、鲜） · 北京 ｜ 045121 ｜ 常规营养
+奶白菜（生、鲜）（完整数据） · 北京 ｜ 045121 ｜ 常规营养、碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045121.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045121.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045121.html

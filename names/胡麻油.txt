@@ -1,5 +1,5 @@
 胡麻油
-胡麻油 ｜ 192006 ｜ 常规营养
+胡麻油（完整数据） ｜ 192006 ｜ 常规营养、植物甾醇
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192006.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192006.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192006.html

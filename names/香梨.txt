@@ -1,5 +1,5 @@
 香梨
-香梨 ｜ 061220 ｜ 常规营养、氨基酸
+香梨（完整数据） ｜ 061220 ｜ 常规营养、嘌呤、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061220.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061220.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061220.html

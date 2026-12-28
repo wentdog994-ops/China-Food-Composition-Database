@@ -1,0 +1,5 @@
+馒头（代表值）（完整数据）
+馒头（代表值）（完整数据） ｜ 011404x ｜ 常规营养、嘌呤、叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011404x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011404x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011404x.html

@@ -1,4 +1,8 @@
 酱油（大豆、小麦）
+大豆酱油（大豆和小麦制成）（完整数据） ｜ SAMPLE-002764 ｜ 胆碱分项、大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002764.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002764.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002764.html
 酱油（大豆、小麦） ｜ SAMPLE-003732 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003732.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003732.json

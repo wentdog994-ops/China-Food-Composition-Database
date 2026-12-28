@@ -1,10 +1,6 @@
 咸鸭蛋（煮）
 
 同组候选，需核实样品
-鸭蛋 ｜ 112101 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/112101.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/112101.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/112101.html
 鸭蛋（咸鸭蛋，生） ｜ 112202 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/112202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/112202.json
@@ -13,6 +9,10 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/112202.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/112203.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/112203.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/112203.html
+鸭蛋（完整数据） ｜ 112101 ｜ 常规营养、叶酸、碘、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/112101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/112101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/112101.html
 鸭蛋（生、鲜、去壳） · 湖北 ｜ 112105 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/112105.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/112105.json

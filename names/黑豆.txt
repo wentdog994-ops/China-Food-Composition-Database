@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031102.html
-黑豆（有机） ｜ SAMPLE-002091 ｜ 碘
+黑豆（有机）（完整数据） ｜ SAMPLE-002091 ｜ 碘、叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002091.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002091.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002091.html

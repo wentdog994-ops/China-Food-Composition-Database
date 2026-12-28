@@ -1,11 +1,12 @@
 查询编号　SAMPLE-002785
 食材ID　FOOD-001448
-名称　胡萝卜（不加盐水煮后沥干水分）
+名称　胡萝卜（不加盐水煮后沥干水分）（完整数据）
+原名　胡萝卜（不加盐水煮后沥干水分）
 分类　蔬菜类及制品
 英文名　Carrots, cooked, boiled, drained, without salt
 拉丁学名　Daucus carota var.sativa
 
-【胆碱分项】 SAMPLE-002785
+【胆碱分项、叶黄素与玉米黄素】 SAMPLE-002785
 样品名　胡萝卜（不加盐水煮后沥干水分）
 表序　Cl 064
 英文名　Carrots, cooked, boiled, drained, without salt
@@ -14,6 +15,7 @@
 甜菜碱 [betaine]　0.1　mg ｜ 每100g可食部
 游离胆碱 [free_choline]　0.4　mg ｜ 每100g可食部
 甘油磷酸胆碱 [gpc]　0.4　mg ｜ 每100g可食部
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　687.18　μg/100g 可食部 ｜ 每100g可食部
 磷酸胆碱 [pcho]　1.1　mg ｜ 每100g可食部
 卵磷脂 [ptdcho]　6.8　mg ｜ 每100g可食部
 神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出

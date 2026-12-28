@@ -1,5 +1,5 @@
 橙汁（冷冻浓缩，未加甜味剂，未稀释）
-橙汁（冷冻浓缩，未加甜味剂，未稀释） ｜ SAMPLE-002873 ｜ 胆碱分项
+橙汁（冷冻浓缩，未加甜味剂，未稀释）（完整数据） ｜ SAMPLE-002873 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002873.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002873.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002873.html

@@ -1,5 +1,5 @@
 茄子（圆）
-茄子（圆） ｜ 043103 ｜ 常规营养
+茄子（圆）（完整数据） ｜ 043103 ｜ 常规营养、碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043103.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043103.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043103.html

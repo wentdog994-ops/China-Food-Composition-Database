@@ -1,10 +1,6 @@
 寒瓜
 
 同组候选，需核实样品
-西瓜（代表值） ｜ 066201x ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066201x.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066201x.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066201x.html
 西瓜（京欣一号） ｜ 066202 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066202.json
@@ -17,6 +13,10 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066203.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066204.html
+西瓜（代表值）（完整数据） ｜ 066201x ｜ 常规营养、嘌呤、胆碱分项、叶酸、叶黄素与玉米黄素、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066201x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066201x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066201x.html
 西瓜 ｜ SAMPLE-002547 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002547.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002547.json

@@ -1,4 +1,8 @@
 红甜椒（生）
+红椒（生）（完整数据） ｜ SAMPLE-002808 ｜ 胆碱分项、叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002808.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002808.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002808.html
 红甜椒（生） ｜ SAMPLE-003136 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003136.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003136.json

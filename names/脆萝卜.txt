@@ -1,5 +1,5 @@
 脆萝卜
-水萝卜[脆萝卜] · 脆萝卜 ｜ 041108 ｜ 常规营养
+水萝卜[脆萝卜]（完整数据） · 脆萝卜 ｜ 041108 ｜ 常规营养、嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041108.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041108.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041108.html

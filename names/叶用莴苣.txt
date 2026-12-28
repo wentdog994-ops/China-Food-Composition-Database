@@ -1,5 +1,5 @@
 叶用莴苣
-生菜（生、鲜、去粗根）[叶用莴苣] · 叶用莴苣 ｜ 045333 ｜ 常规营养、胆碱、生物素、泛酸
+生菜（生、鲜、去粗根）[叶用莴苣]（完整数据） · 叶用莴苣 ｜ 045333 ｜ 常规营养、嘌呤、叶酸、碘、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045333.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045333.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045333.html

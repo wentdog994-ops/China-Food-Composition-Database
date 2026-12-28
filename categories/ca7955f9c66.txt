@@ -34,11 +34,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051007.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051007.html
 
-金针菇（鲜）[智力菇] · 智力菇 ｜ 051008 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051008.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051008.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051008.html
-
 金针菇（罐装） ｜ 051009 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051009.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051009.json
@@ -53,11 +48,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051010.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051011.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051011.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051011.html
-
-木耳（干）[黑木耳，云耳] · 黑木耳 · 云耳 ｜ 051013 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051013.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051013.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051013.html
 
 木耳（水发）[黑木耳，云耳] · 黑木耳 · 云耳 ｜ 051014 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051014.txt
@@ -84,16 +74,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051018.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051018.html
 
-香菇（鲜）[香蕈，冬菇] · 香蕈 · 冬菇 ｜ 051019 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051019.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051019.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051019.html
-
-香菇（干）[香蕈，冬菇] · 香蕈 · 冬菇 ｜ 051020 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051020.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051020.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051020.html
-
 香杏丁蘑（干，大） ｜ 051021 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051021.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051021.json
@@ -108,11 +88,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051022.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051023.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051023.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051023.html
-
-银耳（干）[白木耳] · 白木耳 ｜ 051024 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051024.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051024.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051024.html
 
 珍珠白蘑（干） ｜ 051025 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051025.txt
@@ -143,11 +118,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051029.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051030.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051030.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051030.html
-
-茶树菇（干）[柱状田头菇、油茶菇] · 柱状田头菇 · 油茶菇 · 茶薪菇 · 江西 ｜ 051031 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051031.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051031.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051031.html
 
 干巴菌 · 云南 ｜ 051032 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051032.txt
@@ -244,11 +214,6 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051050.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051050.html
 
-杏鲍菇 · 河南 ｜ 051051 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051051.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051051.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051051.html
-
 血红菇（干） · 北京 ｜ 051052 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051052.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051052.json
@@ -258,11 +223,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051052.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051053.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051053.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051053.html
-
-竹荪（干）[竹笙、竹参] · 竹笙 · 竹参 · 云南 ｜ 051054 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051054.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051054.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051054.html
 
 榛蘑（干、野生）[小蜜环菌] · 小蜜环菌 · 吉林 ｜ 051055 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051055.txt
@@ -278,11 +238,6 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051056.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052001.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052001.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052001.html
-
-海带（鲜）[江白菜] · 江白菜 ｜ 052002 ｜ 常规营养
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052002.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052002.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052002.html
 
 海带[江白菜，昆布] · 江白菜 · 昆布 ｜ 052003 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052003.txt
@@ -309,25 +264,70 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052007.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052007.html
 
-紫菜（干） ｜ 052008 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052008.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052008.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052008.html
-
 螺旋藻（干） · 云南 ｜ 052009 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052009.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052009.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052009.html
 
-裙带菜（干）[海芥菜、海木耳] · 海芥菜 · 海木耳 · 辽宁 ｜ 052010 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052010.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052010.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052010.html
-
 海带菜（鲜，姑香牌） · 山东 ｜ 052011 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052011.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052011.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052011.html
+
+金针菇（鲜）[智力菇]（完整数据） · 智力菇 ｜ 051008 ｜ 常规营养、嘌呤、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051008.html
+
+木耳（干）[黑木耳，云耳]（完整数据） · 黑木耳 · 云耳 ｜ 051013 ｜ 常规营养、嘌呤、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051013.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051013.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051013.html
+
+香菇（鲜）[香蕈，冬菇]（完整数据） · 香蕈 · 冬菇 ｜ 051019 ｜ 常规营养、嘌呤、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051019.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051019.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051019.html
+
+香菇（干）[香蕈，冬菇]（完整数据） · 香蕈 · 冬菇 ｜ 051020 ｜ 常规营养、叶酸、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051020.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051020.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051020.html
+
+银耳（干）[白木耳]（完整数据） · 白木耳 ｜ 051024 ｜ 常规营养、嘌呤、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051024.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051024.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051024.html
+
+茶树菇（干）[柱状田头菇、油茶菇]（完整数据） · 柱状田头菇 · 油茶菇 · 茶薪菇 · 江西 ｜ 051031 ｜ 常规营养、嘌呤、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051031.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051031.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051031.html
+
+杏鲍菇（完整数据） · 河南 ｜ 051051 ｜ 常规营养、碘、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051051.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051051.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051051.html
+
+竹荪（干）[竹笙、竹参]（完整数据） · 竹笙 · 竹参 · 云南 ｜ 051054 ｜ 常规营养、嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051054.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051054.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051054.html
+
+海带（鲜）[江白菜]（完整数据） · 江白菜 ｜ 052002 ｜ 常规营养、碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052002.html
+
+紫菜（干）（完整数据） ｜ 052008 ｜ 常规营养、嘌呤、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052008.html
+
+裙带菜（干）[海芥菜、海木耳]（完整数据） · 海芥菜 · 海木耳 · 辽宁 ｜ 052010 ｜ 常规营养、嘌呤、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052010.html
 
 蘑菇（干） ｜ SAMPLE-002517 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002517.txt
@@ -804,7 +804,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008074.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008074.html
 
-平菇（鲜） · 黑龙江 ｜ SAMPLE-008075 ｜ 嘌呤
+平菇（鲜）（完整数据） · 黑龙江 ｜ SAMPLE-008075 ｜ 嘌呤、碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008075.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008075.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008075.html

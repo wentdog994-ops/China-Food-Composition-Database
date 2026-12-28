@@ -1,4 +1,8 @@
 大米
+稻米（代表值）（完整数据） ｜ 012001x ｜ 常规营养、嘌呤、植物甾醇、叶酸、碘、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012001x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012001x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012001x.html
 大米（代表值） ｜ SAMPLE-002054 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002054.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002054.json

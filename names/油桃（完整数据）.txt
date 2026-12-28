@@ -1,0 +1,5 @@
+油桃（完整数据）
+油桃（完整数据） ｜ SAMPLE-002834 ｜ 胆碱分项、叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002834.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002834.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002834.html

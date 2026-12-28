@@ -1,5 +1,5 @@
-荔枝（干、去皮、去核）
-荔枝（干、去皮、去核） · 福建 ｜ 065024 ｜ 常规营养
+荔枝（干、去皮、去核）（完整数据）
+荔枝（干、去皮、去核）（完整数据） · 福建 ｜ 065024 ｜ 常规营养、嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065024.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065024.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065024.html

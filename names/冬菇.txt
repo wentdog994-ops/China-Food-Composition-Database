@@ -3,23 +3,23 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051004.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051004.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051004.html
-香菇（鲜）[香蕈，冬菇] · 香蕈 · 冬菇 ｜ 051019 ｜ 常规营养、氨基酸、脂肪酸
+香菇（鲜）[香蕈，冬菇]（完整数据） · 香蕈 · 冬菇 ｜ 051019 ｜ 常规营养、嘌呤、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051019.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051019.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051019.html
-香菇（干）[香蕈，冬菇] · 香蕈 · 冬菇 ｜ 051020 ｜ 常规营养、氨基酸、脂肪酸
+香菇（干）[香蕈，冬菇]（完整数据） · 香蕈 · 冬菇 ｜ 051020 ｜ 常规营养、叶酸、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051020.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051020.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051020.html
 同组候选，需核实样品
-金针菇（鲜）[智力菇] · 智力菇 ｜ 051008 ｜ 常规营养、氨基酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051008.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051008.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051008.html
 金针菇（罐装） ｜ 051009 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051009.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051009.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051009.html
+金针菇（鲜）[智力菇]（完整数据） · 智力菇 ｜ 051008 ｜ 常规营养、嘌呤、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051008.html
 金针菇（代表值） ｜ SAMPLE-002218 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002218.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002218.json

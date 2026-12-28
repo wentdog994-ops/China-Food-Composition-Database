@@ -1,4 +1,8 @@
 红萝卜（代表值）
+红萝卜[卞萝卜]（完整数据） · 卞萝卜 ｜ 041104 ｜ 常规营养、嘌呤、碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041104.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041104.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041104.html
 红萝卜（代表值） ｜ SAMPLE-002108 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002108.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002108.json

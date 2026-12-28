@@ -1,5 +1,5 @@
 金花菜（生、鲜）
-苜蓿（生、鲜）[草头、金花菜] · 草头 · 金花菜 · 上海 ｜ 048082 ｜ 常规营养、氨基酸
+苜蓿（生、鲜）[草头、金花菜]（完整数据） · 草头 · 金花菜 · 上海 ｜ 048082 ｜ 常规营养、叶酸、碘、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048082.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048082.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048082.html

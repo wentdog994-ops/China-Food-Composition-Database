@@ -1,5 +1,5 @@
 Celery leaf
-芹菜叶（鲜） ｜ 045313 ｜ 常规营养
+芹菜叶（鲜）（完整数据） ｜ 045313 ｜ 常规营养、碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045313.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045313.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045313.html

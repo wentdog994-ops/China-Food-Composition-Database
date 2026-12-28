@@ -1,5 +1,5 @@
 高粱米
-高粱米 ｜ 019001 ｜ 常规营养、氨基酸
+高粱米（完整数据） ｜ 019001 ｜ 常规营养、嘌呤、叶酸、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019001.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019001.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019001.html

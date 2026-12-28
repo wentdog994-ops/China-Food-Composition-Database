@@ -1,5 +1,5 @@
 冰山莴苣
-冰山莴苣（包括皱叶莴苣，生） ｜ SAMPLE-002799 ｜ 胆碱分项
+冰山莴苣（包括皱叶莴苣，生）（完整数据） ｜ SAMPLE-002799 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002799.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002799.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002799.html

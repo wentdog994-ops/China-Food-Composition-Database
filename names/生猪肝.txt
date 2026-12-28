@@ -1,5 +1,5 @@
 生猪肝
-猪肝（生） · 河北 ｜ 081214 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肝（生）（完整数据） · 河北 ｜ 081214 ｜ 常规营养、嘌呤、叶酸、碘、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081214.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081214.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081214.html

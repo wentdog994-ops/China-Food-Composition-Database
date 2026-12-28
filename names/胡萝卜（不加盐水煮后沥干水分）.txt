@@ -1,5 +1,5 @@
 胡萝卜（不加盐水煮后沥干水分）
-胡萝卜（不加盐水煮后沥干水分） ｜ SAMPLE-002785 ｜ 胆碱分项
+胡萝卜（不加盐水煮后沥干水分）（完整数据） ｜ SAMPLE-002785 ｜ 胆碱分项、叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002785.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002785.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002785.html

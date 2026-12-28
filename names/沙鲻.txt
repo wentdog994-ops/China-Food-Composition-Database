@@ -1,5 +1,5 @@
 沙鲻
-沙丁鱼[沙鲻] · 沙鲻 ｜ 121217 ｜ 常规营养、脂肪酸
+沙丁鱼[沙鲻]（完整数据） · 沙鲻 ｜ 121217 ｜ 常规营养、碘、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121217.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121217.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121217.html

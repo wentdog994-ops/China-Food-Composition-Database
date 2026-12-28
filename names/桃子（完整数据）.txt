@@ -1,0 +1,5 @@
+桃子（完整数据）
+桃子（完整数据） ｜ SAMPLE-002836 ｜ 胆碱分项、叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002836.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002836.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002836.html

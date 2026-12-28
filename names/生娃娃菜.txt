@@ -1,5 +1,5 @@
 生娃娃菜
-娃娃菜（生、鲜、去根） · 北京 ｜ 045123 ｜ 常规营养、胆碱、生物素、泛酸
+娃娃菜（生、鲜、去根）（完整数据） · 北京 ｜ 045123 ｜ 常规营养、植物甾醇、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045123.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045123.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045123.html

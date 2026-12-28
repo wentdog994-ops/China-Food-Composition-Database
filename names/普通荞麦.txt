@@ -1,14 +1,14 @@
 普通荞麦
 
 同组候选，需核实样品
-荞麦 ｜ 019005 ｜ 常规营养、氨基酸、脂肪酸
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019005.txt
-https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019005.json
-https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019005.html
 荞麦（带皮） ｜ 019006 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019006.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019006.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019006.html
+荞麦（完整数据） ｜ 019005 ｜ 常规营养、嘌呤、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019005.html
 荞麦（广州） ｜ SAMPLE-003335 ｜ 植物化学物
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003335.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003335.json

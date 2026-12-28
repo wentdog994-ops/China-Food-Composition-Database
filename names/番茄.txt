@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043106.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043106.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043106.html
-番茄（生、鲜、去蒂）[西红柿] · 西红柿 ｜ 043119 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+番茄（生、鲜、去蒂）[西红柿]（完整数据） · 西红柿 ｜ 043119 ｜ 常规营养、嘌呤、植物甾醇、胆碱分项、叶酸、叶黄素与玉米黄素、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043119.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043119.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043119.html
