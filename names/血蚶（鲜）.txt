@@ -1,0 +1,5 @@
+血蚶（鲜）
+血蚶（鲜） · 鲜 · 去壳，样品混合匀样 · 心脏形，两壳质厚而隆起，左右同形，表面有垄沟，肉柱紫赤色，多血 ｜ 124314 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124314.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124314.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124314.html

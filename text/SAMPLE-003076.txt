@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003076
+食材ID　FOOD-002336
+名称　黄瓜（去皮的，生）
+分类　蔬菜类及制品
+英文名　Cucumber, peeled, raw
+拉丁学名　Cucumis sativus
+
+【叶黄素与玉米黄素】 SAMPLE-003076
+样品名　黄瓜（去皮的，生）
+表序　LZ033
+英文名　Cucumber, peeled, raw
+分类　蔬菜类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　16.07　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,21 @@
+巴鱼
+鲅鱼[马鲛鱼、燕鲅鱼、巴鱼] · 马鲛鱼 · 燕鲅鱼 · 巴鱼 ｜ 121223 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121223.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121223.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121223.html
+巴鱼 ｜ SAMPLE-002289 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002289.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002289.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002289.html
+巴鱼（咸） ｜ SAMPLE-002290 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002290.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002290.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002290.html
+巴鱼［鲅鱼、马鲛鱼］ · 鲅鱼 · 马鲛鱼 ｜ SAMPLE-007213 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007213.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007213.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007213.html
+巴鱼（咸） ｜ SAMPLE-007214 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007214.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007214.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007214.html

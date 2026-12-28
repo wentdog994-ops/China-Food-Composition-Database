@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003313
+食材ID　FOOD-002383
+名称　黑米（天津）
+分类　谷类及制品
+
+【植物化学物】 SAMPLE-003313
+样品名　黑米（天津）
+表序　P007
+分类　谷类及制品
+芹菜配基 [apigenin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+矢车菊素 [cyanidin]　122.7　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆黄素 [glycitein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+坎二菲醇 [kaempferol]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+玉米黄酮 [luteolin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+杨梅黄酮 [myricetin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+芍药素 [peonidin]　5.8　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇苷 [polydatin]　350　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+白藜芦醇 [resveratrol]　304　μg/100g 鲜重 ｜ 每100g鲜重
+水分 [water]　—　g/100g ｜ 每100g ｜ 未检测

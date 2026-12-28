@@ -1,0 +1,6 @@
+查询编号　FOOD-000405
+食材ID　FOOD-000405
+名称　家鸭
+分类　禽类
+拉丁学名　Anas platyrhynchos domesticus
+仅名称索引，无独立营养数值。

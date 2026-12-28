@@ -1,0 +1,13 @@
+橙子
+橙子 ｜ SAMPLE-002255 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002255.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002255.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002255.html
+橙子 ｜ SAMPLE-002949 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002949.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002949.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002949.html
+橙子 ｜ SAMPLE-007140 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007140.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007140.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007140.html

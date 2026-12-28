@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003064
+食材ID　FOOD-001448
+名称　胡萝卜（不加盐煮熟，沥干水分）
+分类　蔬菜类及制品
+英文名　Carrots, cooked, boiled, drained, without salt
+拉丁学名　Daucus carota var.sativa
+
+【叶黄素与玉米黄素】 SAMPLE-003064
+样品名　胡萝卜（不加盐煮熟，沥干水分）
+表序　LZ021
+英文名　Carrots, cooked, boiled, drained, without salt
+分类　蔬菜类及制品
+状态　煮、沥干水分
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　687.18　μg/100g 可食部 ｜ 每100g可食部

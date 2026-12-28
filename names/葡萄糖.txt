@@ -1,0 +1,5 @@
+葡萄糖
+葡萄糖 ｜ SAMPLE-003762 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003762.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003762.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003762.html

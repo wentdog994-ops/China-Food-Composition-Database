@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003733
+食材ID　FOOD-000352
+名称　大豆黄油（全脂）
+分类　豆类及制品
+英文名　Soybean butter, full fat, Worthington Foods, Inc.
+
+【大豆异黄酮】 SAMPLE-003733
+样品名　大豆黄油（全脂）
+表序　I081
+英文名　Soybean butter, full fat, Worthington Foods, Inc.
+分类　豆类及制品
+黄豆甙元 [daidzein]　0.22　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.30　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.05　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　0.57　mg/100g 可食部 ｜ 每100g可食部

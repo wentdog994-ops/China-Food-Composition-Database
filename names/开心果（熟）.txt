@@ -1,0 +1,9 @@
+开心果（熟）
+开心果（熟） · 熟 · 甘肃 · 去壳，数包混合磨碎 · 带壳，加盐。正林牌 ｜ 071039 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071039.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071039.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071039.html
+开心果（熟） · 熟 · 黑龙江 ｜ SAMPLE-008127 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008127.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008127.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008127.html

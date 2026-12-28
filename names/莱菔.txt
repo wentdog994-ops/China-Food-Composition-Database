@@ -1,0 +1,25 @@
+莱菔
+白萝卜（鲜）[莱菔] · 莱菔 · 鲜 ｜ 041101 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041101.html
+白萝卜［莱菔］ · 莱菔 ｜ 041111 ｜ 胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041111.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041111.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041111.html
+白萝卜（代表值）［莱菔］ · 莱菔 ｜ SAMPLE-002106 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002106.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002106.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002106.html
+白萝卜［莱菔］ · 莱菔 ｜ SAMPLE-002462 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002462.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002462.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002462.html
+白萝卜（代表值）［莱菔］ · 莱菔 ｜ SAMPLE-006987 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006987.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006987.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006987.html
+白萝卜［莱菔］ · 莱菔 ｜ SAMPLE-007465 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007465.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007465.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007465.html

@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003752
+食材ID　FOOD-000342
+名称　大豆粉
+分类　提取物和原料类
+英文名　Soy flour (textured)
+
+【大豆异黄酮】 SAMPLE-003752
+样品名　大豆粉
+表序　I100
+英文名　Soy flour (textured)
+分类　提取物和原料类
+黄豆甙元 [daidzein]　67.69　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　89.42　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　20.02　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　172.55　mg/100g 可食部 ｜ 每100g可食部

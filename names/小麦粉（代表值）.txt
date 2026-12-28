@@ -1,0 +1,13 @@
+小麦粉（代表值）
+小麦粉（代表值） ｜ 011201x ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011201x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011201x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011201x.html
+小麦粉（代表值） ｜ SAMPLE-002050 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002050.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002050.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002050.html
+小麦粉（代表值） ｜ SAMPLE-006931 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006931.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006931.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006931.html

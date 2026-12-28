@@ -1,0 +1,21 @@
+豆腐皮
+豆腐皮 · 辽宁 · 数包混合均匀磨碎 · 主要原料：黄豆等。禾宝牌　见附图 ｜ 031527 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031527.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031527.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031527.html
+豆腐皮 ｜ SAMPLE-002096 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002096.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002096.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002096.html
+豆腐皮 ｜ SAMPLE-002429 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002429.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002429.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002429.html
+豆腐皮 ｜ SAMPLE-006977 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006977.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006977.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006977.html
+豆腐皮 ｜ SAMPLE-007432 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007432.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007432.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007432.html

@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003087
+食材ID　FOOD-001208
+名称　秋葵（不加盐煮熟，沥干水分）
+分类　蔬菜类及制品
+英文名　Okra, cooked, boiled, drained, without salt
+拉丁学名　Abelmoschus esculentus
+
+【叶黄素与玉米黄素】 SAMPLE-003087
+样品名　秋葵（不加盐煮熟，沥干水分）
+表序　LZ044
+英文名　Okra, cooked, boiled, drained, without salt
+分类　蔬菜类及制品
+状态　煮、沥干水分
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　390.00　μg/100g 可食部 ｜ 每100g可食部

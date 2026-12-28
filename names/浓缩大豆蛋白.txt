@@ -1,0 +1,9 @@
+浓缩大豆蛋白
+浓缩大豆蛋白（水洗） ｜ SAMPLE-003759 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003759.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003759.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003759.html
+浓缩大豆蛋白（乙醇提取） ｜ SAMPLE-003760 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003760.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003760.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003760.html

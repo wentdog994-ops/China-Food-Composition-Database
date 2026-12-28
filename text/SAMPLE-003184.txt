@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003184
+食材ID　FOOD-000937
+名称　燕麦片（常规速食，非强化的，不加盐加水煮熟或微波烹调熟）
+分类　即食谷物类
+英文名　Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt
+
+【叶黄素与玉米黄素】 SAMPLE-003184
+样品名　燕麦片（常规速食，非强化的，不加盐加水煮熟或微波烹调熟）
+表序　LZ141
+英文名　Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt
+分类　即食谷物类
+状态　煮
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　176.91　μg/100g 可食部 ｜ 每100g可食部

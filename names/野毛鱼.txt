@@ -1,0 +1,5 @@
+野毛鱼
+刀鲚 ｜ FOOD-000159 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000159.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000159.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000159.html

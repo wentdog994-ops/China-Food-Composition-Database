@@ -1,0 +1,9 @@
+茄汁沙丁鱼
+茄汁沙丁鱼（罐头） · 罐头 ｜ SAMPLE-002295 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002295.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002295.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002295.html
+茄汁沙丁鱼（罐头） · 罐头 ｜ SAMPLE-007247 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007247.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007247.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007247.html

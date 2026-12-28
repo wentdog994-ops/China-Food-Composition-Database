@@ -1,0 +1,6 @@
+查询编号　FOOD-001691
+食材ID　FOOD-001691
+名称　蓄菜
+分类　蔬菜类
+拉丁学名　Polygonum aviculare L.
+仅名称索引，无独立营养数值。

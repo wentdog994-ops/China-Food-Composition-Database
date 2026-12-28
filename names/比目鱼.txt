@@ -1,0 +1,21 @@
+比目鱼
+鲆[片口鱼、比目鱼] · 片口鱼 · 比目鱼 ｜ 121225 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121225.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121225.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121225.html
+鲽[比目鱼、凸眼鱼] · 比目鱼 · 凸眼鱼 ｜ 121236 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121236.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121236.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121236.html
+比目鱼［鲽鱼］ · 鲽鱼 ｜ SAMPLE-007215 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007215.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007215.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007215.html
+比目鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008259 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008259.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008259.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008259.html
+比目鱼 · 黑龙江 ｜ SAMPLE-008278 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008278.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008278.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008278.html

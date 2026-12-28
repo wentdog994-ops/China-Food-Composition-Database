@@ -1,0 +1,5 @@
+牛肉（后腿）
+牛肉（后腿） · 牛后腿肉 · 牛后腿 ｜ 082103 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082103.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082103.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082103.html

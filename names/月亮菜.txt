@@ -1,0 +1,5 @@
+月亮菜
+扁豆[月亮菜] · 月亮菜 ｜ 042101 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042101.html

@@ -1,0 +1,5 @@
+液态豆奶
+液态豆奶 ｜ SAMPLE-002758 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002758.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002758.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002758.html

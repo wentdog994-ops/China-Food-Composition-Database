@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003507
+食材ID　FOOD-001455
+名称　胭脂红番石榴（广州）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003507
+样品名　胭脂红番石榴（广州）
+表序　P201
+分类　水果类及制品
+芹菜配基 [apigenin]　6.28　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　1.6　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　0.3　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　0.01　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　4.03　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　15.80　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　0.3　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇苷 [polydatin]　3　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　1.41　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　84.9　g/100g ｜ 每100g

@@ -1,0 +1,17 @@
+圣女果
+圣女果 ｜ SAMPLE-002960 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002960.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002960.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002960.html
+圣女果 ｜ SAMPLE-003027 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003027.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003027.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003027.html
+圣女果（天津，秋冬） ｜ SAMPLE-003609 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003609.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003609.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003609.html
+圣女果（重庆，秋冬） ｜ SAMPLE-003610 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003610.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003610.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003610.html

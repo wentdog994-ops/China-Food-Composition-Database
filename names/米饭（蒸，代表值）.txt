@@ -1,0 +1,5 @@
+米饭（蒸，代表值）
+米饭（蒸，代表值） · 蒸 ｜ 012401x ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012401x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012401x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012401x.html

@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002784
+食材ID　FOOD-001287
+名称　紫包菜（生）
+分类　蔬菜类及制品
+英文名　Cabbage, red, raw
+
+【胆碱分项】 SAMPLE-002784
+样品名　紫包菜（生）
+表序　Cl 063
+英文名　Cabbage, red, raw
+分类　蔬菜类及制品
+状态　生
+甜菜碱 [betaine]　0.1　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　9.7　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　4.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　2.0　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　1.5　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　17.0　mg ｜ 每100g可食部

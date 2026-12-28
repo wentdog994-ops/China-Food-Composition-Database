@@ -1,0 +1,5 @@
+五香小肚
+五香小肚 ｜ SAMPLE-007172 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007172.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007172.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007172.html

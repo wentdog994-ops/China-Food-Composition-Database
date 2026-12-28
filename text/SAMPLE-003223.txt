@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003223
+食材ID　FOOD-001258
+名称　粉红葡萄柚（生）
+分类　水果类及制品
+英文名　Grapefruit, raw, pink and red, all areas
+
+【叶黄素与玉米黄素】 SAMPLE-003223
+样品名　粉红葡萄柚（生）
+表序　LZ180
+英文名　Grapefruit, raw, pink and red, all areas
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　4.88　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+咸马胶
+鲅鱼（咸）[咸马胶] · 咸马胶 ｜ 121224 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121224.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121224.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121224.html

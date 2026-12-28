@@ -1,0 +1,5 @@
+曼氏无针乌贼
+墨鱼［曼氏无针乌贼］ · 曼氏无针乌贼 ｜ SAMPLE-002300 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002300.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002300.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002300.html

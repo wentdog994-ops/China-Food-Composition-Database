@@ -1,0 +1,5 @@
+Corn oil
+玉米油 ｜ 192016 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192016.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192016.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192016.html

@@ -1,0 +1,5 @@
+李子（罐装，紫色，浓稠糖浆装）
+李子（罐装，紫色，浓稠糖浆装） · 罐装 ｜ SAMPLE-003263 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003263.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003263.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003263.html

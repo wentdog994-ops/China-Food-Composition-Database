@@ -1,0 +1,18 @@
+查询编号　SAMPLE-002722
+食材ID　FOOD-000456
+名称　小麦粉（白面，强化的）
+分类　谷类及制品
+英文名　Wheat flour, white, all purpose, enriched, bleached
+
+【胆碱分项】 SAMPLE-002722
+样品名　小麦粉（白面，强化的）
+表序　Cl 001
+英文名　Wheat flour, white, all purpose, enriched, bleached
+分类　谷类及制品
+甜菜碱 [betaine]　70.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　5.7　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.5　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.1　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　3.2　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　10.0　mg ｜ 每100g可食部

@@ -1,0 +1,5 @@
+纯牛奶（代表值，脱脂）
+纯牛奶（代表值，脱脂） ｜ 101161x ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101161x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101161x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101161x.html

@@ -1,0 +1,9 @@
+小萝卜（生）
+小萝卜（生） · 生 ｜ SAMPLE-002817 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002817.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002817.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002817.html
+小萝卜（生） · 生 ｜ SAMPLE-003107 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003107.html

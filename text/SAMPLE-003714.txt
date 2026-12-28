@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003714
+食材ID　FOOD-001832
+名称　豆腐（经卤水处理）
+分类　豆类及制品
+英文名　Tofu, extra firm, prepared with nigari
+
+【大豆异黄酮】 SAMPLE-003714
+样品名　豆腐（经卤水处理）
+表序　I062
+英文名　Tofu, extra firm, prepared with nigari
+分类　豆类及制品
+黄豆甙元 [daidzein]　8.23　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　12.45　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　1.95　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　22.63　mg/100g 可食部 ｜ 每100g可食部

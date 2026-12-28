@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003447
+食材ID　FOOD-001960
+名称　金针菇（上海，秋冬）
+分类　菌藻类
+拉丁学名　Collybia velutipes
+
+【植物化学物】 SAMPLE-003447
+样品名　金针菇（上海，秋冬）
+表序　P141
+分类　菌藻类
+芹菜配基 [apigenin]　1.63　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　0.29　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+杨梅黄酮 [myricetin]　4.52　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+槲皮素 [quercetin]　0.43　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　90.3　g/100g ｜ 每100g

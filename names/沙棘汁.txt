@@ -1,0 +1,5 @@
+沙棘汁
+沙棘汁 · 黑龙江 ｜ SAMPLE-008361 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008361.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008361.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008361.html

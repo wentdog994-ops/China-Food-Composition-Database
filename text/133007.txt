@@ -1,0 +1,7 @@
+查询编号　133007
+食物编码　133007
+食材ID　FOOD-000390
+名称　婴儿营养粉［婴宝 *5410*］
+分类　婴幼儿食品
+英文名　*5410 formula*, mixture of rice, wheat, soybean, egg yolk
+仅名称索引，无独立营养数值。

@@ -1,0 +1,25 @@
+鲭鱼
+鲭鱼 · 台北 · 生，含鱼皮，去鳞、骨和内脏 ｜ 121244 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121244.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121244.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121244.html
+鲭鱼（烤，150℃，20分） · 烤 · 台北 · 熟，不含鱼骨和内脏 ｜ 121410 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121410.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121410.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121410.html
+鲭鱼（炸） · 炸 · 台北 · 熟，不含鱼骨和内脏，在180℃沙拉油中炸3分钟 ｜ 121414 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121414.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121414.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121414.html
+鲭鱼（蒸） · 蒸 · 台北 · 熟，不含鱼骨和内脏，以100℃蒸10分钟 ｜ 121415 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121415.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121415.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121415.html
+鲭鱼（煮） · 煮 · 台北 · 熟，不含鱼骨和内脏，以100℃煮10分钟 ｜ 121416 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121416.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121416.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121416.html
+鲭鱼 · 黑龙江 ｜ SAMPLE-008220 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008220.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008220.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008220.html

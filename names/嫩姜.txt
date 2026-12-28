@@ -1,0 +1,5 @@
+嫩姜
+姜（子姜，鲜）[嫩姜] · 嫩姜 · 鲜 ｜ 047303 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/047303.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/047303.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/047303.html

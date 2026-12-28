@@ -1,0 +1,5 @@
+牛黄
+牛黄 · 打碎机打碎 · 宰牛时检查胆夹，胆管，肝管等有无结石，如发现，立即取出，去净附着的薄膜，用纱布包好，阴至半干，用线扎好，阴干 ｜ 219033 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219033.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219033.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219033.html

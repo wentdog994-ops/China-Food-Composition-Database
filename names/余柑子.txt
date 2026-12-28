@@ -1,0 +1,5 @@
+余柑子
+余柑子[油柑子] · 油柑子 ｜ 065020 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065020.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065020.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065020.html

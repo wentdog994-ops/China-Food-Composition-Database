@@ -1,0 +1,9 @@
+芹菜（西芹）
+芹菜（西芹） ｜ SAMPLE-002494 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002494.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002494.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002494.html
+芹菜（西芹） ｜ SAMPLE-007497 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007497.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007497.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007497.html

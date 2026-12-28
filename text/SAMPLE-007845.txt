@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007845
+食材ID　FOOD-002243
+名称　鸡背肉（去皮，烤）
+分类　禽肉类及制品
+英文名　Chicken, broilers or fryers, back, meat only, cooked, rotisserie
+
+【胆碱分项】 SAMPLE-007845
+样品名　鸡背肉（去皮，烤）
+表序　CI 021
+英文名　Chicken, broilers or fryers, back, meat only, cooked, rotisserie
+分类　禽肉类及制品
+状态　去皮、烤
+甜菜碱 [betaine]　6.6　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　5.8　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.8　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　2.8　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　44.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　11.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　64.0　mg ｜ 每100g可食部

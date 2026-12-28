@@ -1,0 +1,5 @@
+牛肉（肋条）
+牛肉（肋条） ｜ 082102 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082102.html

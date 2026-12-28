@@ -1,0 +1,5 @@
+纯牛奶（全脂，光明牌）
+纯牛奶（全脂，光明牌） · 上海 · 数包混合均匀 · 利乐包装，超高温灭菌。商品名：纯牛奶（100%） ｜ 101105 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101105.html

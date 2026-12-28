@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003290
+食材ID　FOOD-000712
+名称　榛子
+分类　坚果类
+英文名　Nuts, hazelnuts or filberts
+
+【叶黄素与玉米黄素】 SAMPLE-003290
+样品名　榛子
+表序　LZ247
+英文名　Nuts, hazelnuts or filberts
+分类　坚果类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　91.71　μg/100g 可食部 ｜ 每100g可食部

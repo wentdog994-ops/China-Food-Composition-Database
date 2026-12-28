@@ -1,0 +1,147 @@
+玉谷
+
+同组候选，需核实样品
+玉米（鲜） · 鲜 ｜ 013101 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/013101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/013101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/013101.html
+玉米（白，干） · 干制 ｜ 013102 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/013102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/013102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/013102.html
+玉米（黄，干） · 干制 ｜ 013103 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/013103.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/013103.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/013103.html
+玉米（代表值） ｜ SAMPLE-002064 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002064.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002064.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002064.html
+玉米（鲜） · 鲜 ｜ SAMPLE-002065 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002065.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002065.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002065.html
+玉米（干） · 干制 ｜ SAMPLE-002066 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002066.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002066.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002066.html
+玉米（甜） ｜ SAMPLE-002067 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002067.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002067.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002067.html
+玉米（粘） ｜ SAMPLE-002068 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002068.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002068.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002068.html
+玉米（珍珠） ｜ SAMPLE-002069 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002069.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002069.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002069.html
+玉米（旱地） ｜ SAMPLE-002070 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002070.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002070.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002070.html
+玉米（水地） ｜ SAMPLE-002071 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002071.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002071.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002071.html
+玉米 ｜ SAMPLE-002384 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002384.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002384.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002384.html
+玉米（棒） ｜ SAMPLE-002385 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002385.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002385.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002385.html
+玉米（糁） ｜ SAMPLE-002386 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002386.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002386.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002386.html
+玉米（老玉米） ｜ SAMPLE-002975 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002975.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002975.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002975.html
+玉米（白玉米） ｜ SAMPLE-002976 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002976.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002976.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002976.html
+玉米（珍珠玉米） ｜ SAMPLE-002977 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002977.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002977.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002977.html
+玉米（甜玉米） ｜ SAMPLE-002978 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002978.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002978.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002978.html
+玉米（粘玉米） ｜ SAMPLE-002979 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002979.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002979.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002979.html
+玉米（武汉） ｜ SAMPLE-003318 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003318.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003318.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003318.html
+玉米（天津） ｜ SAMPLE-003319 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003319.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003319.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003319.html
+玉米（黄，鲜，广州） · 鲜 ｜ SAMPLE-003320 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003320.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003320.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003320.html
+玉米（紫，鲜） · 鲜 ｜ SAMPLE-003321 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003321.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003321.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003321.html
+玉米（紫，熟） · 熟 ｜ SAMPLE-003322 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003322.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003322.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003322.html
+玉米（甜，煮） · 煮 ｜ SAMPLE-003808 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003808.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003808.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003808.html
+玉米（代表值） ｜ SAMPLE-006945 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006945.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006945.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006945.html
+玉米（鲜） · 鲜 ｜ SAMPLE-006946 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006946.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006946.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006946.html
+玉米（干） · 干制 ｜ SAMPLE-006947 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006947.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006947.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006947.html
+玉米（甜） ｜ SAMPLE-006948 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006948.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006948.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006948.html
+玉米（黏） ｜ SAMPLE-006949 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006949.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006949.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006949.html
+玉米（珍珠） ｜ SAMPLE-006950 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006950.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006950.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006950.html
+玉米（旱地） ｜ SAMPLE-006951 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006951.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006951.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006951.html
+玉米（水地） ｜ SAMPLE-006952 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006952.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006952.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006952.html
+玉米 ｜ SAMPLE-007387 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007387.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007387.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007387.html
+玉米（棒） ｜ SAMPLE-007388 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007388.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007388.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007388.html
+玉米（糁） ｜ SAMPLE-007389 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007389.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007389.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007389.html

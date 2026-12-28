@@ -1,0 +1,5 @@
+海鲈鱼（鲜）
+海鲈鱼（鲜） · 鲜 · 去刺，带皮，样品混合匀样 · 白鲈背部呈青灰色，腹部较白，体侧有不规则黑色斑点 ｜ 121250 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121250.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121250.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121250.html

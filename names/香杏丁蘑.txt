@@ -1,0 +1,5 @@
+香杏丁蘑
+香杏丁蘑（干，大） · 干制 ｜ 051021 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051021.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051021.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051021.html

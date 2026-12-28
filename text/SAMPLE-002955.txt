@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002955
+食材ID　FOOD-002001
+名称　雪花梨
+分类　水果类
+
+【植物甾醇】 SAMPLE-002955
+样品名　雪花梨
+表序　Ps061
+分类　水果类
+β-谷甾烷醇 [beta_sitostanol]　0.18　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　7.99　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　0.21　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　8.63　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　0.26　mg/100g 可食部 ｜ 每100g可食部

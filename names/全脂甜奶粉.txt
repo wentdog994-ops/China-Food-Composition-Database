@@ -1,0 +1,25 @@
+全脂甜奶粉
+全脂甜奶粉（代表值） ｜ 102130x ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102130x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102130x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102130x.html
+全脂甜奶粉 ｜ 102131 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102131.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102131.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102131.html
+全脂甜奶粉（伊利牌） · 内蒙古 · 数袋等量混合均匀 · 主要原料：牛奶、白砂糖、复合维生素等。速溶 ｜ 102132 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102132.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102132.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102132.html
+全脂甜奶粉（飞鹤全脂甜乳粉） · 黑龙江 ｜ 102133 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102133.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102133.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102133.html
+全脂甜奶粉（红星速溶全脂甜奶粉） · 天津 ｜ 102134 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102134.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102134.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102134.html
+全脂甜奶粉（三元燕山牌全脂甜奶粉） ｜ 102135 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102135.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102135.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102135.html

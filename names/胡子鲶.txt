@@ -1,0 +1,9 @@
+胡子鲶
+胡子鲶（代表值） ｜ SAMPLE-007206 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007206.html
+胡子鲶 ｜ SAMPLE-008422 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008422.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008422.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008422.html

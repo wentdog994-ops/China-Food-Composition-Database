@@ -1,0 +1,17 @@
+鸡腿菇
+鸡腿菇（干）[毛头鬼伞] · 毛头鬼伞 · 干制 · 广东 · 数包等量混合磨碎 · 十爹牌。见附图 ｜ 051036 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051036.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051036.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051036.html
+鸡腿菇（重庆） ｜ SAMPLE-003450 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003450.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003450.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003450.html
+鸡腿菇（天津） ｜ SAMPLE-003451 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003451.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003451.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003451.html
+鸡腿菇（武汉） ｜ SAMPLE-003452 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003452.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003452.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003452.html

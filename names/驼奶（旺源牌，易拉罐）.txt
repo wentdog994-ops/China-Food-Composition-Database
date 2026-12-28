@@ -1,0 +1,5 @@
+驼奶（旺源牌，易拉罐）
+驼奶（旺源牌，易拉罐） · 新疆 · 数盒混合均匀 ｜ 101503 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101503.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101503.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101503.html

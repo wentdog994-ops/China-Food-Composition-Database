@@ -1,0 +1,5 @@
+小麦粉（特二粉）
+小麦粉（特二粉） ｜ 011203 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011203.html

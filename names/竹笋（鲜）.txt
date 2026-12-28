@@ -1,0 +1,5 @@
+竹笋（鲜）
+竹笋（鲜） · 鲜 ｜ 045401 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045401.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045401.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045401.html

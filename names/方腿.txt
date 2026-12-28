@@ -1,0 +1,5 @@
+方腿
+方腿 ｜ 081419 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081419.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081419.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081419.html

@@ -1,0 +1,6 @@
+查询编号　FOOD-001048
+食材ID　FOOD-001048
+名称　玉竹
+分类　蔬菜类
+拉丁学名　Polygonatum officinale All.
+仅名称索引，无独立营养数值。

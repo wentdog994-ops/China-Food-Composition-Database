@@ -1,0 +1,9 @@
+燕麦粒（有机）
+燕麦粒（有机） ｜ SAMPLE-002393 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002393.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002393.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002393.html
+燕麦粒（有机） ｜ SAMPLE-007396 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007396.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007396.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007396.html

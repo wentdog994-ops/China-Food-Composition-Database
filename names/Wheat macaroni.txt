@@ -1,0 +1,5 @@
+Wheat macaroni
+通心面[通心粉] · 通心粉 ｜ 011312 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011312.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011312.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011312.html

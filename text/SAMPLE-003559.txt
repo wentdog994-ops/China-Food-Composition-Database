@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003559
+食材ID　FOOD-001601
+名称　荔枝（广东，秋冬）
+分类　水果类及制品
+拉丁学名　Litchi chinensis
+
+【植物化学物】 SAMPLE-003559
+样品名　荔枝（广东，秋冬）
+表序　P253
+分类　水果类及制品
+芹菜配基 [apigenin]　1.36　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　0.4　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　0.56　mg/100g 鲜重 ｜ 每100g鲜重
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　3.95　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　4.09　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　100　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　0.27　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　70　μg/100g 鲜重 ｜ 每100g鲜重
+水分 [water]　81.6　g/100g ｜ 每100g

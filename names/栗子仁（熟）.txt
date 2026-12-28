@@ -1,0 +1,5 @@
+栗子仁（熟）
+栗子仁（熟） · 熟 · 河北 · 数包混合磨碎 · 商品名：甘栗仁 ｜ 071032 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071032.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071032.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071032.html

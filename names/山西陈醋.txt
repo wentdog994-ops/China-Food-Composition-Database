@@ -1,0 +1,5 @@
+山西陈醋
+山西陈醋 · 黑龙江 ｜ SAMPLE-008401 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008401.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008401.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008401.html

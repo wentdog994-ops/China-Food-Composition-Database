@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003756
+食材ID　FOOD-001893
+名称　速溶豆粉
+分类　提取物和原料类
+英文名　Instant beverage, soy, powder, not reconstituted
+
+【大豆异黄酮】 SAMPLE-003756
+样品名　速溶豆粉
+表序　I104
+英文名　Instant beverage, soy, powder, not reconstituted
+分类　提取物和原料类
+黄豆甙元 [daidzein]　40.07　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　62.18　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　10.90　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　109.51　mg/100g 可食部 ｜ 每100g可食部

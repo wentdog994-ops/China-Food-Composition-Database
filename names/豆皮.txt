@@ -1,0 +1,21 @@
+豆皮
+豆皮（广州） ｜ SAMPLE-003396 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003396.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003396.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003396.html
+豆皮（天津） ｜ SAMPLE-003397 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003397.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003397.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003397.html
+豆皮（武汉） ｜ SAMPLE-003398 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003398.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003398.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003398.html
+豆皮（重庆） ｜ SAMPLE-003399 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003399.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003399.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003399.html
+豆皮 · 北京 ｜ SAMPLE-007988 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007988.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007988.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007988.html

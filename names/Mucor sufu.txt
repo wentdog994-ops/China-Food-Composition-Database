@@ -1,0 +1,9 @@
+Mucor sufu
+红腐乳 ｜ FOOD-001337 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001337.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001337.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001337.html
+臭腐乳 ｜ FOOD-001478 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001478.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001478.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001478.html

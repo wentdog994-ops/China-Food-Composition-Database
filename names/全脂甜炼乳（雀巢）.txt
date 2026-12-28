@@ -1,0 +1,5 @@
+全脂甜炼乳（雀巢）
+全脂甜炼乳（雀巢） · 山东 · 数罐等量混合均匀 · 主要原料：牛奶、白砂糖等。商品名：鹰唛炼乳 ｜ 109004 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/109004.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/109004.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/109004.html

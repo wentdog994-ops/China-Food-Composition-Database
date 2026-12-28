@@ -1,0 +1,10 @@
+种子类
+花生 ｜ SAMPLE-003928 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003928.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003928.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003928.html
+
+腰果 ｜ SAMPLE-003929 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003929.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003929.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003929.html

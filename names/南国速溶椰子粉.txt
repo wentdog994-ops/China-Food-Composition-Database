@@ -1,0 +1,5 @@
+南国速溶椰子粉
+南国速溶椰子粉 · 黑龙江 ｜ SAMPLE-008370 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008370.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008370.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008370.html

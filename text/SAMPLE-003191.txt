@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003191
+食材ID　FOOD-001767
+名称　蜂蜜坚果早餐（即食，通用磨房）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, GENERAL MILLS, HONEY NUT CLUSTERS
+
+【叶黄素与玉米黄素】 SAMPLE-003191
+样品名　蜂蜜坚果早餐（即食，通用磨房）
+表序　LZ148
+英文名　Cereals ready-to-eat, GENERAL MILLS, HONEY NUT CLUSTERS
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　81.82　μg/100g 可食部 ｜ 每100g可食部

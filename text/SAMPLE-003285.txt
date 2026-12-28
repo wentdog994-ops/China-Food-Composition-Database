@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003285
+食材ID　FOOD-000183
+名称　千岛酱（低脂型）
+分类　调味品类
+英文名　Salad dressing, thousand island dressing, reduced fat
+
+【叶黄素与玉米黄素】 SAMPLE-003285
+样品名　千岛酱（低脂型）
+表序　LZ242
+英文名　Salad dressing, thousand island dressing, reduced fat
+分类　调味品类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　98.04　μg/100g 可食部 ｜ 每100g可食部

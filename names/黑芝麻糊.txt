@@ -1,0 +1,5 @@
+黑芝麻糊
+黑芝麻糊 · 黑龙江 ｜ SAMPLE-008341 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008341.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008341.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008341.html

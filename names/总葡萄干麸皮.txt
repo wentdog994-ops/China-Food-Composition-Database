@@ -1,0 +1,5 @@
+总葡萄干麸皮
+总葡萄干麸皮（一种即食谷物） ｜ SAMPLE-003193 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003193.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003193.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003193.html

@@ -1,0 +1,5 @@
+夏威夷果（带盐干烤）
+夏威夷果（带盐干烤） · 烤 ｜ SAMPLE-002883 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002883.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002883.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002883.html

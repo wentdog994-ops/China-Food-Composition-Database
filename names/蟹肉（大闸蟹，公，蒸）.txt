@@ -1,0 +1,5 @@
+蟹肉（大闸蟹，公，蒸）
+蟹肉（大闸蟹，公，蒸） · 蒸 · 样品混合匀样 · 白色 ｜ 123303 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123303.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123303.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123303.html

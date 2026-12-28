@@ -1,0 +1,5 @@
+Chanterelle
+鸡油菌[黄丝菌、杏菌] · 黄丝菌 · 杏菌 · 云南 · 见附图 ｜ 051037 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051037.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051037.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051037.html

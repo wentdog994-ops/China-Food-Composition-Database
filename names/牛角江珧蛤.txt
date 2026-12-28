@@ -1,0 +1,9 @@
+牛角江珧蛤
+牛角江珧蛤（鲜）[长带子] · 长带子 · 鲜 · 去壳，样品混合匀样 · 贝壳大，呈三角形、楔形。壳质较薄，贝壳略凸。肉圆形，扁状 ｜ 124312 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124312.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124312.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124312.html
+牛角江珧蛤 · 深圳 · 清洗、去壳、去内脏 · 贝壳大，呈三角形、楔形。壳质较薄，贝壳略凸。肉圆形，扁状 ｜ 124209 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124209.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124209.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124209.html

@@ -1,0 +1,9 @@
+即食玉米片
+即食玉米片（家乐氏） ｜ SAMPLE-003164 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003164.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003164.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003164.html
+即食玉米片（家乐氏 CORN POPS） ｜ SAMPLE-003175 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003175.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003175.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003175.html

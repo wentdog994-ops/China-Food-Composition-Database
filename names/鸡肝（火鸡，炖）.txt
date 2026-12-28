@@ -1,0 +1,5 @@
+鸡肝（火鸡，炖）
+鸡肝（火鸡，炖） · 炖 ｜ SAMPLE-007865 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007865.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007865.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007865.html

@@ -1,0 +1,17 @@
+香椿
+香椿（鲜）[香椿芽] · 香椿芽 · 鲜 ｜ 048055 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048055.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048055.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048055.html
+香椿 ｜ SAMPLE-002215 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002215.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002215.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002215.html
+香椿 ｜ SAMPLE-007096 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007096.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007096.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007096.html
+香椿 · 黑龙江 ｜ SAMPLE-008034 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008034.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008034.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008034.html

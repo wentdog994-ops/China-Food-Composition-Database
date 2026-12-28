@@ -1,0 +1,5 @@
+彩椒（黄）
+彩椒（黄） ｜ SAMPLE-003029 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003029.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003029.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003029.html

@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003532
+食材ID　FOOD-002379
+名称　黑布林（重庆）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003532
+样品名　黑布林（重庆）
+表序　P226
+分类　水果类及制品
+芹菜配基 [apigenin]　0.97　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　35.4　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　5.18　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　43.20　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　116　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　2.71　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　85.0　g/100g ｜ 每100g

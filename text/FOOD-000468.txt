@@ -1,0 +1,6 @@
+查询编号　FOOD-000468
+食材ID　FOOD-000468
+名称　山斑鸠
+分类　禽类
+拉丁学名　Streptopelia orientalis
+仅名称索引，无独立营养数值。

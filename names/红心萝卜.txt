@@ -1,0 +1,9 @@
+红心萝卜
+红心萝卜[心里美] · 心里美 ｜ 041105 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041105.html
+红心萝卜[心里美] · 心里美 ｜ 041110 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041110.html

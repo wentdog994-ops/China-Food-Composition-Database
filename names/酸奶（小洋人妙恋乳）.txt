@@ -1,0 +1,5 @@
+酸奶（小洋人妙恋乳）
+酸奶（小洋人妙恋乳） · 黑龙江 ｜ SAMPLE-008210 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008210.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008210.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008210.html

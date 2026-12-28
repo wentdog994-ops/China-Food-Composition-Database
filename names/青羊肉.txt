@@ -1,0 +1,5 @@
+青羊肉
+青羊肉 ｜ SAMPLE-007590 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007590.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007590.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007590.html

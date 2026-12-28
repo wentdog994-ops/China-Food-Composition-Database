@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003232
+食材ID　FOOD-001001
+名称　猕猴桃（生）
+分类　水果类及制品
+英文名　Kiwifruit, green, raw
+
+【叶黄素与玉米黄素】 SAMPLE-003232
+样品名　猕猴桃（生）
+表序　LZ189
+英文名　Kiwifruit, green, raw
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　122.39　μg/100g 可食部 ｜ 每100g可食部

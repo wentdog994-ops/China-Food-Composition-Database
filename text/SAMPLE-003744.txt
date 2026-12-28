@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003744
+食材ID　FOOD-001519
+名称　花生酱（减脂）
+分类　婴幼儿早餐谷物类和其他
+英文名　Peanut butter, smooth, reduced fat
+
+【大豆异黄酮】 SAMPLE-003744
+样品名　花生酱（减脂）
+表序　I092
+英文名　Peanut butter, smooth, reduced fat
+分类　婴幼儿早餐谷物类和其他
+黄豆甙元 [daidzein]　1.30　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.69　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.08　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　2.09　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+开心果（加盐干烤）
+开心果（加盐干烤） · 烤 ｜ SAMPLE-003300 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003300.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003300.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003300.html

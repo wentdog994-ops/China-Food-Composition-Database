@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002855
+食材ID　FOOD-000103
+名称　克莱门氏小柑橘
+分类　水果类及制品
+英文名　Clementines, raw
+
+【胆碱分项】 SAMPLE-002855
+样品名　克莱门氏小柑橘
+表序　Cl 134
+英文名　Clementines, raw
+分类　水果类及制品
+状态　生
+甜菜碱 [betaine]　0.1　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　11.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.5　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.3　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　2.1　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　0.2　mg ｜ 每100g可食部
+总胆碱 [total_choline]　14.0　mg ｜ 每100g可食部

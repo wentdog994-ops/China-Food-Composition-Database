@@ -1,0 +1,27 @@
+翁菜
+
+同组候选，需核实样品
+蕹菜[空心菜、藤藤菜] · 空心菜 · 藤藤菜 · 数份数斤混合打匀 · 生、鲜。见附图 ｜ 045337 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045337.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045337.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045337.html
+空心菜（代表值） ｜ SAMPLE-002199 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002199.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002199.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002199.html
+蕹菜［空心菜，藤藤菜］ · 空心菜 · 藤藤菜 ｜ SAMPLE-002501 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002501.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002501.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002501.html
+空心菜（代表值） ｜ SAMPLE-007080 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007080.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007080.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007080.html
+蕹菜［空心菜、藤藤菜］ · 空心菜 · 藤藤菜 ｜ SAMPLE-007504 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007504.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007504.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007504.html
+空心菜 · 黑龙江 ｜ SAMPLE-008038 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008038.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008038.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008038.html

@@ -1,0 +1,5 @@
+玉米粉（湿润粉糊，强化的，黄色的）
+玉米粉（湿润粉糊，强化的，黄色的） ｜ SAMPLE-002731 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002731.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002731.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002731.html

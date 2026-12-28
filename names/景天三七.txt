@@ -1,0 +1,5 @@
+景天三七
+土三七（鲜）[景天三七] · 景天三七 · 鲜 ｜ 048051 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048051.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048051.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048051.html

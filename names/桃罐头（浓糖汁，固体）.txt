@@ -1,0 +1,5 @@
+桃罐头（浓糖汁，固体）
+桃罐头（浓糖汁，固体） · 罐装 ｜ SAMPLE-002870 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002870.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002870.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002870.html

@@ -1,0 +1,5 @@
+豇豆（干，紫）
+豇豆（干，紫） · 干制 ｜ 039203 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039203.html

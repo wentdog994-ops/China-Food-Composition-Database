@@ -1,0 +1,5 @@
+粳米粥
+粳米粥 ｜ 012404 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012404.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012404.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012404.html

@@ -1,0 +1,9 @@
+小米麸皮
+小米麸皮 ｜ SAMPLE-002392 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002392.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002392.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002392.html
+小米麸皮 ｜ SAMPLE-007395 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007395.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007395.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007395.html

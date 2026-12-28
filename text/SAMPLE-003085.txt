@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003085
+食材ID　FOOD-001367
+名称　绿叶莴苣（生）
+分类　蔬菜类及制品
+英文名　Lettuce, green leaf, raw
+
+【叶黄素与玉米黄素】 SAMPLE-003085
+样品名　绿叶莴苣（生）
+表序　LZ042
+英文名　Lettuce, green leaf, raw
+分类　蔬菜类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　1730.00　μg/100g 可食部 ｜ 每100g可食部

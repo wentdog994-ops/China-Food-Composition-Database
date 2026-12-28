@@ -1,0 +1,6 @@
+查询编号　FOOD-000836
+食材ID　FOOD-000836
+名称　浒苔
+分类　菌藻类
+拉丁学名　Enteromor pha prolifera
+仅名称索引，无独立营养数值。

@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003215
+食材ID　FOOD-000629
+名称　杨桃（生）
+分类　水果类及制品
+英文名　Carambola, (starfruit), raw
+
+【叶黄素与玉米黄素】 SAMPLE-003215
+样品名　杨桃（生）
+表序　LZ172
+英文名　Carambola, (starfruit), raw
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　65.74　μg/100g 可食部 ｜ 每100g可食部

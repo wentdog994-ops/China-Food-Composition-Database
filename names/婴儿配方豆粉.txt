@@ -1,0 +1,5 @@
+婴儿配方豆粉
+婴儿配方豆粉（三元爱力优豆基婴儿配方粉） · 超市购买 ｜ 131901 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/131901.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/131901.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/131901.html

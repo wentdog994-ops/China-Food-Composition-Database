@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003243
+食材ID　FOOD-000736
+名称　橙汁（罐装，未加甜味剂）
+分类　水果类及制品
+英文名　Orange juice, canned, unsweetened
+
+【叶黄素与玉米黄素】 SAMPLE-003243
+样品名　橙汁（罐装，未加甜味剂）
+表序　LZ200
+英文名　Orange juice, canned, unsweetened
+分类　水果类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　114.86　μg/100g 可食部 ｜ 每100g可食部

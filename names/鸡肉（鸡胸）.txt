@@ -1,0 +1,5 @@
+鸡肉（鸡胸）
+鸡肉（鸡胸） · 黑龙江 ｜ SAMPLE-008186 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008186.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008186.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008186.html

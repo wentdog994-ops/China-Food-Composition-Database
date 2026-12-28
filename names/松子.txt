@@ -1,0 +1,25 @@
+松子
+松子（生） · 生 ｜ 071011 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071011.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071011.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071011.html
+松子（炒） · 炒 ｜ 071012 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071012.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071012.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071012.html
+松子（熟） · 熟 · 广东 · 去壳，数包混合磨碎 · 带壳，加盐。商品名：巴西松子。见附图 ｜ 071033 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071033.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071033.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071033.html
+松子（干） · 干制 ｜ SAMPLE-002885 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002885.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002885.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002885.html
+松子（干） · 干制 ｜ SAMPLE-003292 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003292.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003292.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003292.html
+松子（熟） · 熟 · 黑龙江 ｜ SAMPLE-008126 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008126.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008126.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008126.html

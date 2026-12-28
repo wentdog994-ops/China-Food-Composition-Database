@@ -1,0 +1,5 @@
+奶酪（爱氏晨曦牌，儿童奶酪条）
+奶酪（爱氏晨曦牌，儿童奶酪条） · 丹麦 · 数袋混合打碎机搅匀 · 主要原料：干酪（生牛乳、食用盐、乳酸乳球菌乳酸亚种、凝乳酶）、水、磷酸三钠、磷酸氢二钠、黄油、脱脂乳粉、柠檬酸 ｜ 104016 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104016.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104016.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104016.html

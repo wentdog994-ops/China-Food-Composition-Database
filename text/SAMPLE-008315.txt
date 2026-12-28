@@ -1,0 +1,16 @@
+查询编号　SAMPLE-008315
+食材ID　FOOD-000990
+名称　牡蛎
+分类　鱼虾蟹贝类
+拉丁学名　Crassostrea Madrasensis / Ostrea rivularis
+
+【嘌呤】 SAMPLE-008315
+样品名　牡蛎
+表序　393
+分类　鱼虾蟹贝类
+产地　黑龙江
+腺嘌呤 [adenine]　63.3　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　87.2　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　90.2　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　242　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　1.1　mg/100g 可食部 ｜ 每100g可食部

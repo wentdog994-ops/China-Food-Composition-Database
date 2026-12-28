@@ -1,0 +1,21 @@
+Portunus trituberculatus
+海蟹 ｜ 123001 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123001.html
+海蟹（小） · 浙江 · 去硬壳，数包混合打匀 · 冷冻，无背盖 ｜ 123006 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123006.html
+海蟹（公） · 去壳，样品混合匀样 · 黑色、深海 ｜ 123010 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123010.html
+海蟹（母） · 去壳，样品混合匀样 · 黑色、深海 ｜ 123011 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123011.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123011.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123011.html
+海蟹（去壳，冷冻） · 去壳、冷冻 ｜ SAMPLE-007632 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007632.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007632.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007632.html

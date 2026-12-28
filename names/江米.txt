@@ -1,0 +1,21 @@
+江米
+糯米[江米] · 江米 ｜ 012301 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012301.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012301.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012301.html
+糯米［江米］ · 江米 ｜ SAMPLE-002368 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002368.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002368.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002368.html
+江米（天津） ｜ SAMPLE-003317 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003317.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003317.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003317.html
+糯米［江米］ · 江米 ｜ SAMPLE-007371 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007371.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007371.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007371.html
+江米 · 黑龙江 ｜ SAMPLE-007946 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007946.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007946.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007946.html

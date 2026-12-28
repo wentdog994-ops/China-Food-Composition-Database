@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003719
+食材ID　FOOD-001839
+名称　豆腐片（生）
+分类　豆类及制品
+英文名　Tofu, pressed (Tau kwa), raw
+
+【大豆异黄酮】 SAMPLE-003719
+样品名　豆腐片（生）
+表序　I067
+英文名　Tofu, pressed (Tau kwa), raw
+分类　豆类及制品
+状态　生
+黄豆甙元 [daidzein]　15.59　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　16.01　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　2.77　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　33.91　mg/100g 可食部 ｜ 每100g可食部

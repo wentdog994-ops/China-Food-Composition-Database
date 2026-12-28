@@ -1,0 +1,95 @@
+混合膳及其他
+馒头+芹菜炒鸡蛋 ｜ SAMPLE-004002 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004002.html
+
+馒头+酱牛肉 ｜ SAMPLE-004003 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004003.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004003.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004003.html
+
+馒头+黄油 ｜ SAMPLE-004004 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004004.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004004.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004004.html
+
+饼+鸡蛋炒木耳 ｜ SAMPLE-004005 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004005.html
+
+饺子/三鲜 ｜ SAMPLE-004006 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004006.html
+
+包子/芹菜猪肉 ｜ SAMPLE-004007 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004007.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004007.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004007.html
+
+硬质小麦粉肉馅馄饨 ｜ SAMPLE-004008 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004008.html
+
+牛肉面 ｜ SAMPLE-004009 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004009.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004009.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004009.html
+
+米饭+鱼 ｜ SAMPLE-004010 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004010.html
+
+米饭+芹菜炒猪肉 ｜ SAMPLE-004011 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004011.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004011.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004011.html
+
+米饭+炒蒜苗 ｜ SAMPLE-004012 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004012.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004012.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004012.html
+
+米饭+蒜苗炒鸡蛋 ｜ SAMPLE-004013 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004013.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004013.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004013.html
+
+米饭+红烧猪肉 ｜ SAMPLE-004014 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004014.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004014.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004014.html
+
+玉米粉加入人造黄油/煮 ｜ SAMPLE-004015 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004015.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004015.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004015.html
+
+猪肉炖粉条 ｜ SAMPLE-004016 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004016.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004016.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004016.html
+
+西红柿汤 ｜ SAMPLE-004017 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004017.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004017.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004017.html
+
+二合面窝头/玉米面+面粉 ｜ SAMPLE-004018 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004018.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004018.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004018.html
+
+牛奶蛋糊/牛奶+淀粉+糖 ｜ SAMPLE-004019 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004019.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004019.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004019.html
+
+黑五类粉 ｜ SAMPLE-004020 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004020.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004020.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004020.html

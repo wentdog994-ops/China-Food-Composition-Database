@@ -1,0 +1,18 @@
+查询编号　SAMPLE-002858
+食材ID　FOOD-000644
+名称　枣椰子（medjool，加州）
+分类　水果类及制品
+英文名　Dates, medjool
+
+【胆碱分项】 SAMPLE-002858
+样品名　枣椰子（medjool，加州）
+表序　Cl 137
+英文名　Dates, medjool
+分类　水果类及制品
+甜菜碱 [betaine]　0.4　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　8.9　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.0　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　0.8　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　0.2　mg ｜ 每100g可食部
+总胆碱 [total_choline]　9.9　mg ｜ 每100g可食部

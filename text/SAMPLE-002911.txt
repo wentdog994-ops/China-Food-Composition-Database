@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002911
+食材ID　FOOD-001833
+名称　豆腐丝
+分类　豆类及制品
+
+【植物甾醇】 SAMPLE-002911
+样品名　豆腐丝
+表序　Ps017
+分类　豆类及制品
+β-谷甾烷醇 [beta_sitostanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+β-谷甾醇 [beta_sitosterol]　50.99　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　1.16　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　19.63　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　86.40　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　14.66　mg/100g 可食部 ｜ 每100g可食部

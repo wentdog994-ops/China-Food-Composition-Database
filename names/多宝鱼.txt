@@ -1,0 +1,17 @@
+多宝鱼
+大菱鲆鱼（鲜）[多宝鱼] · 多宝鱼 · 鲜 · 去刺，带皮，样品混合匀样 · 体呈菱形，侧扁而高，两眼均位于头的左侧，裸露无鳞 ｜ 121249 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121249.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121249.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121249.html
+大菱鲆鱼（鲜）[多宝鱼] · 多宝鱼 · 鲜 · 深圳 · 清洗、去骨、去内脏 · 体甚侧扁，呈长椭圆形。两眼均位于头的一侧，身体的朝下一侧为白色 ｜ 121272 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121272.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121272.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121272.html
+多宝鱼 ｜ SAMPLE-007220 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007220.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007220.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007220.html
+多宝鱼 · 黑龙江 ｜ SAMPLE-008283 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008283.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008283.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008283.html

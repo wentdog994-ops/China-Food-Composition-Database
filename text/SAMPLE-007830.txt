@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007830
+食材ID　FOOD-001016
+名称　猪肉（里脊，烤）
+分类　畜肉类及制品
+英文名　Pork, fresh, loin, tenderloin, separable lean only, cooked, roasted
+
+【胆碱分项】 SAMPLE-007830
+样品名　猪肉（里脊，烤）
+表序　CI 006
+英文名　Pork, fresh, loin, tenderloin, separable lean only, cooked, roasted
+分类　畜肉类及制品
+状态　烤
+甜菜碱 [betaine]　4.3　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　1.8　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　17.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.7　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　62.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　7.6　mg ｜ 每100g可食部
+总胆碱 [total_choline]　89.0　mg ｜ 每100g可食部

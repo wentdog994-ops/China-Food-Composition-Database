@@ -1,0 +1,5 @@
+黑芝麻（武汉）
+黑芝麻（武汉） ｜ SAMPLE-003635 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003635.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003635.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003635.html

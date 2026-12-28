@@ -1,0 +1,5 @@
+低脂水果酸奶（每8盎司含10g蛋白质）
+低脂水果酸奶（每8盎司含10g蛋白质） ｜ SAMPLE-007904 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007904.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007904.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007904.html

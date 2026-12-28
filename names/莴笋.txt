@@ -1,0 +1,25 @@
+莴笋
+莴笋（鲜）[莴苣] · 莴苣 · 鲜 ｜ 045324 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045324.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045324.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045324.html
+莴笋 ｜ SAMPLE-002200 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002200.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002200.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002200.html
+莴笋 ｜ SAMPLE-003005 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003005.html
+莴笋（各种类型） ｜ SAMPLE-003896 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003896.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003896.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003896.html
+莴笋 ｜ SAMPLE-007081 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007081.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007081.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007081.html
+莴笋 · 黑龙江 ｜ SAMPLE-008050 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008050.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008050.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008050.html

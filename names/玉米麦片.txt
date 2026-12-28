@@ -1,0 +1,9 @@
+玉米麦片
+玉米麦片（全麦，黄色） ｜ SAMPLE-003147 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003147.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003147.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003147.html
+玉米麦片（无胚强化，黄色） ｜ SAMPLE-003148 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003148.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003148.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003148.html

@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003182
+食材ID　FOOD-001058
+名称　玉米糁（白，不加盐加水烹调）
+分类　即食谷物类
+英文名　Cereals, corn grits, white, regular and quick, enriched, cooked with water, without salt
+
+【叶黄素与玉米黄素】 SAMPLE-003182
+样品名　玉米糁（白，不加盐加水烹调）
+表序　LZ139
+英文名　Cereals, corn grits, white, regular and quick, enriched, cooked with water, without salt
+分类　即食谷物类
+状态　熟
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　0.83　μg/100g 可食部 ｜ 每100g可食部

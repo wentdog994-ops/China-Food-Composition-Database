@@ -1,0 +1,5 @@
+鸭掌
+鸭掌 ｜ 092107 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092107.html

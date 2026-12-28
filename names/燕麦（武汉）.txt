@@ -1,0 +1,5 @@
+燕麦（武汉）
+燕麦（武汉） ｜ SAMPLE-003332 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003332.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003332.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003332.html

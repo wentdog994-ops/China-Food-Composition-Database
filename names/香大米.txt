@@ -1,0 +1,47 @@
+香大米
+
+同组候选，需核实样品
+香米 ｜ 012213 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012213.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012213.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012213.html
+香米 · 泰国 · 混合均匀磨碎 · 生，袋装。商品名：泰香米数袋等量 ｜ 012215 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012215.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012215.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012215.html
+香米（黑） ｜ SAMPLE-002062 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002062.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002062.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002062.html
+香米（红） ｜ SAMPLE-002063 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002063.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002063.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002063.html
+香米（长） ｜ SAMPLE-002371 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002371.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002371.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002371.html
+香米（黑） ｜ SAMPLE-002372 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002372.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002372.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002372.html
+香米 ｜ SAMPLE-002901 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002901.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002901.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002901.html
+香米（黑） ｜ SAMPLE-006943 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006943.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006943.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006943.html
+香米（红） ｜ SAMPLE-006944 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006944.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006944.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006944.html
+香米（长） ｜ SAMPLE-007374 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007374.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007374.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007374.html
+香米（黑） ｜ SAMPLE-007375 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007375.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007375.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007375.html

@@ -1,0 +1,55 @@
+糖类
+葡萄糖 ｜ SAMPLE-003762 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003762.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003762.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003762.html
+
+绵白糖 ｜ SAMPLE-003763 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003763.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003763.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003763.html
+
+蔗糖 ｜ SAMPLE-003764 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003764.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003764.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003764.html
+
+果糖 ｜ SAMPLE-003765 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003765.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003765.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003765.html
+
+乳糖 ｜ SAMPLE-003766 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003766.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003766.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003766.html
+
+麦芽糖 ｜ SAMPLE-003767 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003767.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003767.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003767.html
+
+蜂蜜 ｜ SAMPLE-003768 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003768.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003768.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003768.html
+
+胶质软糖 ｜ SAMPLE-003769 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003769.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003769.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003769.html
+
+巧克力 ｜ SAMPLE-003770 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003770.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003770.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003770.html
+
+MM巧克力 ｜ SAMPLE-003771 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003771.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003771.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003771.html
+
+方糖 ｜ SAMPLE-003772 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003772.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003772.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003772.html

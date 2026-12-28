@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002876
+食材ID　FOOD-001662
+名称　葡萄汁（罐装或瓶装，无添加蔗糖及维C）
+分类　水果类及制品
+英文名　Grape juice, canned or bottled, unsweetened, without added vitamin C
+
+【胆碱分项】 SAMPLE-002876
+样品名　葡萄汁（罐装或瓶装，无添加蔗糖及维C）
+表序　Cl 155
+英文名　Grape juice, canned or bottled, unsweetened, without added vitamin C
+分类　水果类及制品
+状态　罐装
+甜菜碱 [betaine]　0.2　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　3.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.0　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　0.2　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　3.2　mg ｜ 每100g可食部

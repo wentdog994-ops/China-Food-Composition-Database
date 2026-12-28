@@ -1,0 +1,5 @@
+猪肉（腿）
+猪肉（腿） ｜ 081111 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081111.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081111.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081111.html

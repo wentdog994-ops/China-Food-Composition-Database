@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003419
+食材ID　FOOD-001296
+名称　紫茄子（武汉）
+分类　蔬菜类及制品
+
+【植物化学物】 SAMPLE-003419
+样品名　紫茄子（武汉）
+表序　P113
+分类　蔬菜类及制品
+芹菜配基 [apigenin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+矢车菊素 [cyanidin]　10.9　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+飞燕草素 [delphinidin]　3.7　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆黄素 [glycitein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+杨梅黄酮 [myricetin]　2.96　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　2.01　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　93.8　g/100g ｜ 每100g

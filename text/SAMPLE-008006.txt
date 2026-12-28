@@ -1,0 +1,16 @@
+查询编号　SAMPLE-008006
+食材ID　FOOD-001448
+名称　胡萝卜
+分类　蔬菜类及制品
+拉丁学名　Daucus carota var.sativa
+
+【嘌呤】 SAMPLE-008006
+样品名　胡萝卜
+表序　84
+分类　蔬菜类及制品
+产地　黑龙江
+腺嘌呤 [adenine]　5.7　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　6.5　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　1.8　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　17　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　3.0　mg/100g 可食部 ｜ 每100g可食部

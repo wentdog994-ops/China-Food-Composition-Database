@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003195
+食材ID　FOOD-001658
+名称　葡萄干果仁麸皮（一种即食谷物，通用磨房 RAISIN NUT BRAN）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, GENERAL MILLS, RAISIN NUT BRAN
+
+【叶黄素与玉米黄素】 SAMPLE-003195
+样品名　葡萄干果仁麸皮（一种即食谷物，通用磨房 RAISIN NUT BRAN）
+表序　LZ152
+英文名　Cereals ready-to-eat, GENERAL MILLS, RAISIN NUT BRAN
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　150.91　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,11 @@
+查询编号　SAMPLE-007109
+食材ID　FOOD-001973
+名称　银耳
+分类　菌藻类
+拉丁学名　Tremella fuciformis
+
+【碘】 SAMPLE-007109
+样品名　银耳
+表序　179
+分类　菌藻类
+碘含量 [iodine]　3.0　μg ｜ 每100g可食部

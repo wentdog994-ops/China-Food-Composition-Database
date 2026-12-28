@@ -1,0 +1,9 @@
+冬菜
+冬菜 ｜ SAMPLE-002322 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002322.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002322.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002322.html
+冬菜 ｜ SAMPLE-007325 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007325.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007325.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007325.html

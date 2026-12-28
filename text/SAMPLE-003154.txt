@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003154
+食材ID　FOOD-000456
+名称　小麦粉（白色的，用于制作面包的，强化的）
+分类　谷类及制品
+英文名　Wheat flour, white, bread, enriched
+
+【叶黄素与玉米黄素】 SAMPLE-003154
+样品名　小麦粉（白色的，用于制作面包的，强化的）
+表序　LZ111
+英文名　Wheat flour, white, bread, enriched
+分类　谷类及制品
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　78.83　μg/100g 可食部 ｜ 每100g可食部

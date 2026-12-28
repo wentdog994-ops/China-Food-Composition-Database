@@ -1,0 +1,7 @@
+查询编号　133008
+食物编码　133008
+食材ID　FOOD-001648
+名称　营养乳儿糕
+分类　婴幼儿食品
+英文名　Nutrient enriched infant formula
+仅名称索引，无独立营养数值。

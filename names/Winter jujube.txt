@@ -1,0 +1,5 @@
+Winter jujube
+冬枣 · 山东 · 去核，数斤混合打匀 · 见附图 ｜ 062312 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062312.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062312.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062312.html

@@ -1,0 +1,5 @@
+Calabash
+葫芦[长瓜，蒲瓜，瓠瓜] · 长瓜 · 蒲瓜 · 瓠瓜 ｜ 043206 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043206.html

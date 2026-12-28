@@ -1,0 +1,5 @@
+红烧鸭（罐头）
+红烧鸭（罐头） · 罐头 ｜ 092303 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092303.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092303.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092303.html

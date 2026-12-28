@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003200
+食材ID　FOOD-000227
+名称　即食谷物（通用磨房，BERRY BERRY KIX）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, GENERAL MILLS, BERRY BERRY KIX
+
+【叶黄素与玉米黄素】 SAMPLE-003200
+样品名　即食谷物（通用磨房，BERRY BERRY KIX）
+表序　LZ157
+英文名　Cereals ready-to-eat, GENERAL MILLS, BERRY BERRY KIX
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　593.33　μg/100g 可食部 ｜ 每100g可食部

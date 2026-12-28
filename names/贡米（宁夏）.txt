@@ -1,0 +1,9 @@
+贡米（宁夏）
+贡米（宁夏） ｜ SAMPLE-002367 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002367.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002367.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002367.html
+贡米（宁夏） ｜ SAMPLE-007370 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007370.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007370.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007370.html

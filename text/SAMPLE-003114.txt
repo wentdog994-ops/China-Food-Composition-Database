@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003114
+食材ID　FOOD-000532
+名称　成熟的番茄（罐装，炖熟）
+分类　蔬菜类及制品
+英文名　Tomatoes, red, ripe, canned, stewed
+
+【叶黄素与玉米黄素】 SAMPLE-003114
+样品名　成熟的番茄（罐装，炖熟）
+表序　LZ071
+英文名　Tomatoes, red, ripe, canned, stewed
+分类　蔬菜类及制品
+状态　罐装、炖
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　125.88　μg/100g 可食部 ｜ 每100g可食部

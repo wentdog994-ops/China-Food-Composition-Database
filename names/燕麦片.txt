@@ -1,0 +1,25 @@
+燕麦片
+燕麦片 ｜ SAMPLE-002395 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002395.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002395.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002395.html
+燕麦片（有机） ｜ SAMPLE-002396 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002396.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002396.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002396.html
+燕麦片（常规速食，非强化的，不加盐加水煮熟或微波烹调熟） · 煮 ｜ SAMPLE-003184 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003184.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003184.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003184.html
+燕麦片（混合） ｜ SAMPLE-003950 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003950.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003950.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003950.html
+燕麦片 ｜ SAMPLE-007398 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007398.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007398.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007398.html
+燕麦片（有机） ｜ SAMPLE-007399 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007399.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007399.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007399.html

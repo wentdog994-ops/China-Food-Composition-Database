@@ -1,0 +1,16 @@
+查询编号　SAMPLE-008050
+食材ID　FOOD-001625
+名称　莴笋
+分类　蔬菜类及制品
+拉丁学名　Lactuca sativa var.asparagina
+
+【嘌呤】 SAMPLE-008050
+样品名　莴笋
+表序　128
+分类　蔬菜类及制品
+产地　黑龙江
+腺嘌呤 [adenine]　1.1　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　1.7　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　2.7　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　12　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　6.3　mg/100g 可食部 ｜ 每100g可食部

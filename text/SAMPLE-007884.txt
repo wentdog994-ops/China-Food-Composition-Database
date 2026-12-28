@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007884
+食材ID　FOOD-002169
+名称　大马哈鱼（银大马哈鱼，阿拉斯加天然）
+分类　鱼虾蟹贝类
+英文名　Fish, salmon, coho (silver), raw (Alaska Native)
+
+【胆碱分项】 SAMPLE-007884
+样品名　大马哈鱼（银大马哈鱼，阿拉斯加天然）
+表序　CI 060
+英文名　Fish, salmon, coho (silver), raw (Alaska Native)
+分类　鱼虾蟹贝类
+状态　生
+甜菜碱 [betaine]　5.4　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　31.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　39.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.5　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　22.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　1.3　mg ｜ 每100g可食部
+总胆碱 [total_choline]　94.0　mg ｜ 每100g可食部

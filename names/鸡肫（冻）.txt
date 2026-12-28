@@ -1,0 +1,23 @@
+鸡肫（冻）
+
+同组候选，需核实样品
+鸡肫[鸡胗] · 鸡胗 ｜ 091205 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091205.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091205.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091205.html
+鸡肫（华都） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 091207 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091207.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091207.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091207.html
+鸡肫（肉鸡） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 091208 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091208.html
+鸡胗 ｜ SAMPLE-007189 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007189.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007189.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007189.html
+鸡胗 · 黑龙江 ｜ SAMPLE-008185 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008185.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008185.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008185.html

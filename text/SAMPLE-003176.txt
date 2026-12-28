@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003176
+食材ID　FOOD-000221
+名称　即食冻麦片（家乐氏）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S FROSTED FLAKES
+
+【叶黄素与玉米黄素】 SAMPLE-003176
+样品名　即食冻麦片（家乐氏）
+表序　LZ133
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S FROSTED FLAKES
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　732.26　μg/100g 可食部 ｜ 每100g可食部

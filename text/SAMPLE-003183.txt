@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003183
+食材ID　FOOD-002308
+名称　麦乳（谷物类，加水不加盐烹调）
+分类　即食谷物类
+英文名　Cereals, CREAM OF WHEAT, regular (10 minute), cooked with water, without salt
+
+【叶黄素与玉米黄素】 SAMPLE-003183
+样品名　麦乳（谷物类，加水不加盐烹调）
+表序　LZ140
+英文名　Cereals, CREAM OF WHEAT, regular (10 minute), cooked with water, without salt
+分类　即食谷物类
+状态　熟
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　1.99　μg/100g 可食部 ｜ 每100g可食部

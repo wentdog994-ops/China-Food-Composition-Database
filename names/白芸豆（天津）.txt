@@ -1,0 +1,5 @@
+白芸豆（天津）
+白芸豆（天津） ｜ SAMPLE-003359 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003359.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003359.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003359.html

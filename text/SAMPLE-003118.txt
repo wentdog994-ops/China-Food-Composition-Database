@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003118
+食材ID　FOOD-001646
+名称　萝卜叶（冷冻，不加盐煮熟，沥干水分）
+分类　蔬菜类及制品
+英文名　Turnip greens, frozen, cooked, boiled, drained, without salt
+
+【叶黄素与玉米黄素】 SAMPLE-003118
+样品名　萝卜叶（冷冻，不加盐煮熟，沥干水分）
+表序　LZ075
+英文名　Turnip greens, frozen, cooked, boiled, drained, without salt
+分类　蔬菜类及制品
+状态　冷冻、煮、沥干水分
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　11915.24　μg/100g 可食部 ｜ 每100g可食部

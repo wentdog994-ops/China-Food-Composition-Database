@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002905
+食材ID　FOOD-002393
+名称　黑豆
+分类　豆类及制品
+
+【植物甾醇】 SAMPLE-002905
+样品名　黑豆
+表序　Ps011
+分类　豆类及制品
+β-谷甾烷醇 [beta_sitostanol]　6.00　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　53.40　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　1.04　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　13.06　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　83.84　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　10.34　mg/100g 可食部 ｜ 每100g可食部

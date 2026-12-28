@@ -1,0 +1,5 @@
+椰肉干
+椰肉干（加糖，薄片状包装） · 干制 ｜ SAMPLE-002880 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002880.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002880.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002880.html

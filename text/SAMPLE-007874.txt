@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007874
+食材ID　FOOD-002169
+名称　鲑鱼（粉红色，带骨，罐头）
+分类　鱼虾蟹贝类
+英文名　Fish, salmon, pink, canned, drained solids with bone
+
+【胆碱分项】 SAMPLE-007874
+样品名　鲑鱼（粉红色，带骨，罐头）
+表序　CI 050
+英文名　Fish, salmon, pink, canned, drained solids with bone
+分类　鱼虾蟹贝类
+状态　带骨、罐头
+甜菜碱 [betaine]　9.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　4.3　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　28.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.6　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　52.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　2.5　mg ｜ 每100g可食部
+总胆碱 [total_choline]　88.0　mg ｜ 每100g可食部

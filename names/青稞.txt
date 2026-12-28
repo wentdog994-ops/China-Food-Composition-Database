@@ -1,0 +1,34 @@
+青稞
+青稞 ｜ 014202 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/014202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/014202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/014202.html
+青稞 ｜ SAMPLE-002079 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002079.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002079.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002079.html
+青稞 ｜ SAMPLE-002397 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002397.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002397.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002397.html
+青稞 ｜ SAMPLE-006960 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006960.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006960.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006960.html
+青稞 ｜ SAMPLE-007400 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007400.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007400.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007400.html
+同组候选，需核实样品
+大麦[元麦] · 元麦 ｜ 014101 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/014101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/014101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/014101.html
+大麦（整粒，煮） · 煮 ｜ SAMPLE-003805 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003805.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003805.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003805.html
+大麦 · 黑龙江 ｜ SAMPLE-007964 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007964.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007964.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007964.html

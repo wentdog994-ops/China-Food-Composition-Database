@@ -1,0 +1,17 @@
+早籼
+早籼 ｜ 012204 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012204.html
+早籼（标一） ｜ 012205 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012205.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012205.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012205.html
+早籼（标二） ｜ 012206 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012206.html
+早籼（特等） ｜ 012207 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012207.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012207.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012207.html

@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003718
+食材ID　FOOD-001832
+名称　豆腐（炸）
+分类　豆类及制品
+英文名　Tofu, fried
+
+【大豆异黄酮】 SAMPLE-003718
+样品名　豆腐（炸）
+表序　I066
+英文名　Tofu, fried
+分类　豆类及制品
+状态　炸
+黄豆甙元 [daidzein]　13.80　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　18.43　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　2.93　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　34.78　mg/100g 可食部 ｜ 每100g可食部

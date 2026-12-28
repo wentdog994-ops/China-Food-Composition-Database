@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003644
+食材ID　FOOD-001622
+名称　莲子（武汉）
+分类　坚果、种子类
+
+【植物化学物】 SAMPLE-003644
+样品名　莲子（武汉）
+表序　P338
+分类　坚果、种子类
+芹菜配基 [apigenin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+矢车菊素 [cyanidin]　2.4　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　0.5　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　0.04　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　0.52　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+杨梅黄酮 [myricetin]　22.30　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　104　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　3.79　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　—　g/100g ｜ 每100g ｜ 未检测

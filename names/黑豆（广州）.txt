@@ -1,0 +1,5 @@
+黑豆（广州）
+黑豆（广州） ｜ SAMPLE-003350 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003350.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003350.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003350.html

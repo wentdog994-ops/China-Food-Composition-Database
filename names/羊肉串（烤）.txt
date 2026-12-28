@@ -1,0 +1,5 @@
+羊肉串（烤）
+羊肉串（烤） · 烤 ｜ 083304 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083304.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083304.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083304.html

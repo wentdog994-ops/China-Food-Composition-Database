@@ -1,0 +1,5 @@
+海鲜菇
+海鲜菇（广州） ｜ SAMPLE-003463 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003463.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003463.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003463.html

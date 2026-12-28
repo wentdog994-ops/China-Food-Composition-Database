@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003300
+食材ID　FOOD-000517
+名称　开心果（加盐干烤）
+分类　坚果类
+英文名　Nuts, pistachio nuts, dry roasted, with salt added
+
+【叶黄素与玉米黄素】 SAMPLE-003300
+样品名　开心果（加盐干烤）
+表序　LZ257
+英文名　Nuts, pistachio nuts, dry roasted, with salt added
+分类　坚果类
+状态　烤
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　1160.49　μg/100g 可食部 ｜ 每100g可食部

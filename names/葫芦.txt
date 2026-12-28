@@ -1,0 +1,21 @@
+葫芦
+葫芦[长瓜，蒲瓜，瓠瓜] · 长瓜 · 蒲瓜 · 瓠瓜 ｜ 043206 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043206.html
+瓠瓜［葫芦］ · 葫芦 ｜ SAMPLE-002144 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002144.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002144.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002144.html
+葫芦 ｜ SAMPLE-002145 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002145.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002145.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002145.html
+瓠瓜［葫芦］ · 葫芦 ｜ SAMPLE-007025 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007025.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007025.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007025.html
+葫芦 ｜ SAMPLE-007026 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007026.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007026.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007026.html

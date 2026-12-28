@@ -1,0 +1,5 @@
+意大利面条（强化的，干的）
+意大利面条（强化的，干的） · 干制 ｜ SAMPLE-002742 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002742.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002742.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002742.html

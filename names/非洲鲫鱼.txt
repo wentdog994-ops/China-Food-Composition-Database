@@ -1,0 +1,23 @@
+非洲鲫鱼
+
+同组候选，需核实样品
+罗非鱼 ｜ 121112 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121112.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121112.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121112.html
+罗非鱼（莫桑比克）[非洲黑鲫鱼] · 非洲黑鲫鱼 ｜ 121113 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121113.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121113.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121113.html
+罗非鱼（干燥加热） · 熟 ｜ SAMPLE-007877 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007877.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007877.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007877.html
+罗非鱼 · 生 ｜ SAMPLE-007878 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007878.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007878.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007878.html
+罗非鱼 · 黑龙江 ｜ SAMPLE-008267 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008267.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008267.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008267.html

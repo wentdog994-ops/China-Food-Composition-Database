@@ -1,0 +1,9 @@
+鸭肠
+鸭肠 ｜ 092201 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092201.html
+鸭肠（熟） · 熟 · 黑龙江 ｜ SAMPLE-008193 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008193.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008193.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008193.html

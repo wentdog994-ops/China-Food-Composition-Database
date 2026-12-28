@@ -1,0 +1,11 @@
+查询编号　SAMPLE-007081
+食材ID　FOOD-001625
+名称　莴笋
+分类　蔬菜类及制品
+拉丁学名　Lactuca sativa var.asparagina
+
+【碘】 SAMPLE-007081
+样品名　莴笋
+表序　151
+分类　蔬菜类及制品
+碘含量 [iodine]　Tr　μg ｜ 每100g可食部 ｜ 微量或未检出

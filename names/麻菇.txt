@@ -1,0 +1,19 @@
+麻菇
+
+同组候选，需核实样品
+草菇[大黑头细花草、稻菇] · 大黑头细花草 · 稻菇 ｜ 051001 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051001.html
+草菇[大黑头细花草、稻菇] · 大黑头细花草 · 稻菇 · 北京 · 数罐混合打匀 · 主要原料：鲜草菇、水、盐等。罐装。特供牌 ｜ 051030 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051030.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051030.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051030.html
+草菇（广东） ｜ SAMPLE-003464 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003464.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003464.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003464.html
+草菇（武汉） ｜ SAMPLE-003465 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003465.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003465.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003465.html

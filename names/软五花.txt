@@ -1,0 +1,5 @@
+软五花
+猪肉（奶脯）[软五花、猪夹心] · 软五花 · 猪夹心 ｜ 081107 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081107.html

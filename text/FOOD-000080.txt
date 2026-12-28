@@ -1,0 +1,6 @@
+查询编号　FOOD-000080
+食材ID　FOOD-000080
+名称　仙桃
+分类　蔬菜类
+拉丁学名　Opuntia monacancha Haw.
+仅名称索引，无独立营养数值。

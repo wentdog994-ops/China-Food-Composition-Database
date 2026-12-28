@@ -1,0 +1,5 @@
+鲆
+鲆[片口鱼、比目鱼] · 片口鱼 · 比目鱼 ｜ 121225 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121225.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121225.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121225.html

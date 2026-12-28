@@ -1,0 +1,5 @@
+籼米粉（干，细）
+籼米粉（干，细） · 干制 ｜ 012406 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012406.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012406.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012406.html

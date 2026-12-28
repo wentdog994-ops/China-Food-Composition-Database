@@ -1,0 +1,5 @@
+库尔勒香梨（天津，秋冬）
+库尔勒香梨（天津，秋冬） ｜ SAMPLE-003543 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003543.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003543.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003543.html

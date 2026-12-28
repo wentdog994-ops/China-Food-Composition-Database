@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003693
+食材ID　FOOD-000350
+名称　大豆酸奶
+分类　豆类及制品
+英文名　Soy yogurt
+
+【大豆异黄酮】 SAMPLE-003693
+样品名　大豆酸奶
+表序　I041
+英文名　Soy yogurt
+分类　豆类及制品
+黄豆甙元 [daidzein]　13.77　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　16.59　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　2.80　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　33.17　mg/100g 可食部 ｜ 每100g可食部

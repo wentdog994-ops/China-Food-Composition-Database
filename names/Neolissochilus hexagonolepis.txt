@@ -1,0 +1,5 @@
+Neolissochilus hexagonolepis
+墨脱四须𱇒 ｜ SAMPLE-008428 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008428.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008428.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008428.html

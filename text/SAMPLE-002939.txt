@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002939
+食材ID　FOOD-000276
+名称　圆青椒
+分类　蔬菜类
+
+【植物甾醇】 SAMPLE-002939
+样品名　圆青椒
+表序　Ps045
+分类　蔬菜类
+β-谷甾烷醇 [beta_sitostanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+β-谷甾醇 [beta_sitosterol]　2.11　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　1.07　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　3.18　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出

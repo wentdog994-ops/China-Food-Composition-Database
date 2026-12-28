@@ -1,0 +1,17 @@
+菜心
+白菜薹[菜薹，菜心] · 菜薹 · 菜心 ｜ 045108 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045108.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045108.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045108.html
+菜心［菜苔］ · 菜苔 ｜ SAMPLE-002174 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002174.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002174.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002174.html
+菜心［菜苔］ · 菜苔 ｜ SAMPLE-007055 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007055.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007055.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007055.html
+菜心 · 黑龙江 ｜ SAMPLE-008042 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008042.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008042.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008042.html

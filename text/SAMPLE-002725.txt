@@ -1,0 +1,18 @@
+查询编号　SAMPLE-002725
+食材ID　FOOD-002403
+名称　黑麦粉
+分类　谷类及制品
+英文名　Rye flour, dark
+
+【胆碱分项】 SAMPLE-002725
+样品名　黑麦粉
+表序　Cl 004
+英文名　Rye flour, dark
+分类　谷类及制品
+甜菜碱 [betaine]　150.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　8.3　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　5.8　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.6　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　14.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　1.6　mg ｜ 每100g可食部
+总胆碱 [total_choline]　30.0　mg ｜ 每100g可食部

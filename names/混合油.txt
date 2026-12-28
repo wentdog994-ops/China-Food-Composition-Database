@@ -1,0 +1,5 @@
+混合油
+混合油（菜+棕） ｜ 192008 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192008.html

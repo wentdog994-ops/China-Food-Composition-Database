@@ -1,0 +1,9 @@
+Psidium guajava
+番石榴[鸡矢果，番桃] · 鸡矢果 · 番桃 ｜ 065005 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065005.html
+番石榴（广州，春夏） ｜ SAMPLE-003506 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003506.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003506.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003506.html

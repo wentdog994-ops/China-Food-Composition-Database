@@ -1,0 +1,21 @@
+豆奶粉
+豆奶粉（维维牌） · 江苏 · 数包混合均匀 · 主要原料：大豆、牛奶、白砂糖、奶粉等。商品名：维维豆奶粉 ｜ 031206 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031206.html
+豆奶粉（多力牌） · 江苏 · 数包混合均匀 · 主要原料：大豆、白砂糖、全脂乳粉、全鸡蛋粉等。强化钙。商品名：新一代钙强化豆奶粉 ｜ 031207 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031207.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031207.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031207.html
+豆奶粉（大磨牌） · 黑龙江 · 数包混合均匀 · 主要原料：大豆粉、鲜牛奶、脱盐乳精粉等。强化钙、铁，无糖。商品名：中老年钙+铁无糖豆奶粉 ｜ 031208 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031208.html
+豆奶粉 ｜ 133001 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/133001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/133001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/133001.html
+豆奶粉 ｜ SAMPLE-002912 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002912.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002912.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002912.html

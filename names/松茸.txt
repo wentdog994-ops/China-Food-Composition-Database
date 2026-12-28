@@ -1,0 +1,13 @@
+松茸
+松蘑（干）[松口蘑，松茸] · 松口蘑 · 松茸 · 干制 ｜ 051018 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051018.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051018.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051018.html
+松蘑（干）[松茸、松口蘑] · 松茸 · 松口蘑 · 干制 · 四川 · 数包等量混合磨碎 · 野香牌。见附图 ｜ 051050 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051050.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051050.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051050.html
+松口蘑 ｜ FOOD-000632 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000632.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000632.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000632.html

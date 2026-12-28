@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003104
+食材ID　FOOD-001462
+名称　脱水土豆泥（由土豆切薄片，加全脂牛奶和黄油制成）
+分类　蔬菜类及制品
+英文名　Potatoes, mashed, dehydrated, prepared from flakes without milk, whole milk and butter added
+
+【叶黄素与玉米黄素】 SAMPLE-003104
+样品名　脱水土豆泥（由土豆切薄片，加全脂牛奶和黄油制成）
+表序　LZ061
+英文名　Potatoes, mashed, dehydrated, prepared from flakes without milk, whole milk and butter added
+分类　蔬菜类及制品
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　3.81　μg/100g 可食部 ｜ 每100g可食部

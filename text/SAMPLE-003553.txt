@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003553
+食材ID　FOOD-002264
+名称　鸭梨（天津，秋冬）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003553
+样品名　鸭梨（天津，秋冬）
+表序　P247
+分类　水果类及制品
+芹菜配基 [apigenin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+矢车菊素 [cyanidin]　0.1　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　1.18　mg/100g 鲜重 ｜ 每100g鲜重
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　0.01　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　0.30　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　5.36　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　8.61　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　14　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　3.13　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　86.8　g/100g ｜ 每100g

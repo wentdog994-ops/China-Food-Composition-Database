@@ -1,0 +1,13 @@
+色拉油
+色拉油 ｜ 192014 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192014.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192014.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192014.html
+色拉油 ｜ SAMPLE-007295 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007295.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007295.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007295.html
+色拉油 ｜ SAMPLE-007659 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007659.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007659.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007659.html

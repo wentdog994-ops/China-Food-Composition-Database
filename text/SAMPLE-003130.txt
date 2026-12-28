@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003130
+食材ID　FOOD-002109
+名称　烤土豆（带皮，不加盐）
+分类　蔬菜类及制品
+英文名　Potato, baked, flesh and skin, without salt
+
+【叶黄素与玉米黄素】 SAMPLE-003130
+样品名　烤土豆（带皮，不加盐）
+表序　LZ087
+英文名　Potato, baked, flesh and skin, without salt
+分类　蔬菜类及制品
+状态　带皮
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　30.20　μg/100g 可食部 ｜ 每100g可食部

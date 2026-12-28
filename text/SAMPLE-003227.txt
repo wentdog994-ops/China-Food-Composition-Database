@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003227
+食材ID　FOOD-001661
+名称　葡萄柚汁（白色，冷冻浓缩，未加甜味剂，未稀释）
+分类　水果类及制品
+英文名　Grapefruit juice, white, frozen concentrate, unsweetened, undiluted
+
+【叶黄素与玉米黄素】 SAMPLE-003227
+样品名　葡萄柚汁（白色，冷冻浓缩，未加甜味剂，未稀释）
+表序　LZ184
+英文名　Grapefruit juice, white, frozen concentrate, unsweetened, undiluted
+分类　水果类及制品
+状态　冷冻
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　33.82　μg/100g 可食部 ｜ 每100g可食部

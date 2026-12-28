@@ -1,0 +1,5 @@
+青蒜（球茎和叶子以下部分，不加盐煮熟，沥干水分）
+青蒜（球茎和叶子以下部分，不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003081 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003081.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003081.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003081.html

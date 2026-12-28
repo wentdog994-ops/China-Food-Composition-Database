@@ -1,0 +1,5 @@
+烤豌豆（罐装，用猪肉和番茄酱汁，加热过）
+烤豌豆（罐装，用猪肉和番茄酱汁，加热过） · 罐装 ｜ SAMPLE-002748 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002748.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002748.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002748.html

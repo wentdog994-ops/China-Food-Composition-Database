@@ -1,0 +1,6 @@
+查询编号　FOOD-000309
+食材ID　FOOD-000309
+名称　大嘴鸦
+分类　禽类
+拉丁学名　Corvus macrorhynchos
+仅名称索引，无独立营养数值。

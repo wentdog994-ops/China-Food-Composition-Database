@@ -1,0 +1,5 @@
+香菇（鲜，代表值）
+香菇（鲜，代表值） · 鲜 ｜ SAMPLE-002224 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002224.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002224.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002224.html

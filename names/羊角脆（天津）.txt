@@ -1,0 +1,5 @@
+羊角脆（天津）
+羊角脆（天津） ｜ SAMPLE-003433 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003433.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003433.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003433.html

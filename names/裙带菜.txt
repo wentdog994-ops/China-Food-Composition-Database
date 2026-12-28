@@ -1,0 +1,17 @@
+裙带菜
+裙带菜（干）[海芥菜、海木耳] · 海芥菜 · 海木耳 · 干制 · 辽宁 · 数罐等量混合磨碎 · 海王星牌 ｜ 052010 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052010.html
+裙带菜 ｜ SAMPLE-002526 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002526.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002526.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002526.html
+裙带菜 ｜ SAMPLE-007529 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007529.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007529.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007529.html
+裙带菜（干）[海芥菜] · 海芥菜 · 干制 · 黑龙江 ｜ SAMPLE-008093 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008093.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008093.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008093.html

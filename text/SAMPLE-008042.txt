@@ -1,0 +1,16 @@
+查询编号　SAMPLE-008042
+食材ID　FOOD-001634
+名称　菜心
+分类　蔬菜类及制品
+拉丁学名　Brassica parachinensis
+
+【嘌呤】 SAMPLE-008042
+样品名　菜心
+表序　120
+分类　蔬菜类及制品
+产地　黑龙江
+腺嘌呤 [adenine]　6.3　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　6.7　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　1.1　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　17　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　3.0　mg/100g 可食部 ｜ 每100g可食部

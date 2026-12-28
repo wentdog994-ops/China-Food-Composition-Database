@@ -1,0 +1,5 @@
+龙利鱼
+龙利鱼 ｜ SAMPLE-007227 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007227.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007227.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007227.html

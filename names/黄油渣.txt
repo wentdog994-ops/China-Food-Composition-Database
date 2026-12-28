@@ -1,0 +1,5 @@
+黄油渣
+黄油渣 ｜ 105005 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/105005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/105005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/105005.html

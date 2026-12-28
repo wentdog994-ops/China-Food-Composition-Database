@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003679
+食材ID　FOOD-001739
+名称　蚕豆（生）
+分类　豆类及制品
+英文名　Broadbeans (fava beans), mature seeds, raw
+
+【大豆异黄酮】 SAMPLE-003679
+样品名　蚕豆（生）
+表序　I027
+英文名　Broadbeans (fava beans), mature seeds, raw
+分类　豆类及制品
+状态　生
+黄豆甙元 [daidzein]　0.33　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.15　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.28　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　0.63　mg/100g 可食部 ｜ 每100g可食部

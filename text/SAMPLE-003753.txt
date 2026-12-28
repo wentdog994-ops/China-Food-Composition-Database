@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003753
+食材ID　FOOD-000342
+名称　大豆粉（脱脂）
+分类　提取物和原料类
+英文名　Soy flour, defatted
+
+【大豆异黄酮】 SAMPLE-003753
+样品名　大豆粉（脱脂）
+表序　I101
+英文名　Soy flour, defatted
+分类　提取物和原料类
+黄豆甙元 [daidzein]　64.55　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　87.31　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　15.08　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　150.94　mg/100g 可食部 ｜ 每100g可食部

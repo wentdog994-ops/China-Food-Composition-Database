@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003249
+食材ID　FOOD-000730
+名称　橘子汁（罐装，添加甜味剂）
+分类　水果类及制品
+英文名　Tangerine juice, canned, sweetened
+
+【叶黄素与玉米黄素】 SAMPLE-003249
+样品名　橘子汁（罐装，添加甜味剂）
+表序　LZ206
+英文名　Tangerine juice, canned, sweetened
+分类　水果类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　165.86　μg/100g 可食部 ｜ 每100g可食部

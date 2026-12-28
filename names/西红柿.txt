@@ -1,0 +1,33 @@
+西红柿
+奶柿子[西红柿] · 西红柿 ｜ 043107 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043107.html
+番茄[西红柿] · 西红柿 · 去蒂，数个混合打匀 · 生、鲜。见附图 ｜ 043119 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043119.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043119.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043119.html
+西红柿［番茄］ · 番茄 ｜ SAMPLE-002468 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002468.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002468.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002468.html
+西红柿 ｜ SAMPLE-002935 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002935.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002935.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002935.html
+西红柿 ｜ SAMPLE-003026 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003026.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003026.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003026.html
+西红柿 ｜ SAMPLE-003899 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003899.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003899.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003899.html
+西红柿［番茄］ · 番茄 ｜ SAMPLE-007471 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007471.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007471.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007471.html
+番茄[西红柿] · 西红柿 · 黑龙江 ｜ SAMPLE-008020 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008020.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008020.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008020.html

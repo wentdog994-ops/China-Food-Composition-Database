@@ -1,0 +1,41 @@
+草莓
+草莓[洋莓，凤阳草莓] · 洋莓 · 凤阳草莓 ｜ 063910 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063910.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063910.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063910.html
+草莓［洋莓］ · 洋莓 ｜ SAMPLE-002540 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002540.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002540.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002540.html
+草莓 · 生 ｜ SAMPLE-002839 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002839.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002839.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002839.html
+草莓（生） · 生 ｜ SAMPLE-003270 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003270.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003270.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003270.html
+草莓（冷冻，加甜味剂的，切片） · 冷冻 ｜ SAMPLE-003271 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003271.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003271.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003271.html
+草莓（广州，春夏） ｜ SAMPLE-003492 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003492.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003492.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003492.html
+草莓（武汉，春夏） ｜ SAMPLE-003493 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003493.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003493.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003493.html
+草莓（重庆，秋冬） ｜ SAMPLE-003494 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003494.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003494.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003494.html
+草莓（天津） ｜ SAMPLE-003495 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003495.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003495.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003495.html
+草莓［洋莓］ · 洋莓 ｜ SAMPLE-007543 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007543.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007543.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007543.html

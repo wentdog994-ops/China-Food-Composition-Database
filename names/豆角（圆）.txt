@@ -1,0 +1,9 @@
+豆角（圆）
+豆角（圆） ｜ SAMPLE-002118 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002118.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002118.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002118.html
+豆角（圆） ｜ SAMPLE-006999 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006999.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006999.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006999.html

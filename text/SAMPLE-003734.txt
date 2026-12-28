@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003734
+食材ID　FOOD-001994
+名称　雅培婴儿配方粉（强化铁）
+分类　婴幼儿早餐谷物类和其他
+英文名　Infant formula, ABBOTT NUTRITION, SIMILAC, ISOMIL, with iron, powder, not reconstituted
+
+【大豆异黄酮】 SAMPLE-003734
+样品名　雅培婴儿配方粉（强化铁）
+表序　I082
+英文名　Infant formula, ABBOTT NUTRITION, SIMILAC, ISOMIL, with iron, powder, not reconstituted
+分类　婴幼儿早餐谷物类和其他
+黄豆甙元 [daidzein]　6.03　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　12.23　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　2.73　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　25.82　mg/100g 可食部 ｜ 每100g可食部

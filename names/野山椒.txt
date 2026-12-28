@@ -1,0 +1,9 @@
+野山椒
+野山椒 ｜ SAMPLE-002141 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002141.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002141.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002141.html
+野山椒 ｜ SAMPLE-007022 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007022.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007022.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007022.html

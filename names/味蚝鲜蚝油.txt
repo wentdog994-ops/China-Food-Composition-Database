@@ -1,0 +1,5 @@
+味蚝鲜蚝油
+味蚝鲜蚝油 ｜ SAMPLE-007302 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007302.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007302.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007302.html

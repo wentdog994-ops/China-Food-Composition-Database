@@ -1,0 +1,7 @@
+查询编号　133004
+食物编码　133004
+食材ID　FOOD-001623
+名称　莲子健儿粉
+分类　婴幼儿食品
+英文名　“Lotus” infant formula, mixture of rice, wheat, lotus seed
+仅名称索引，无独立营养数值。

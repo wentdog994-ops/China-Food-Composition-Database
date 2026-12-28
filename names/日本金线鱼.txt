@@ -1,0 +1,5 @@
+日本金线鱼
+日本金线鱼 ｜ SAMPLE-008440 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008440.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008440.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008440.html

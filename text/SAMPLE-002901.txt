@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002901
+食材ID　FOOD-002082
+名称　香米
+分类　谷类及制品
+
+【植物甾醇】 SAMPLE-002901
+样品名　香米
+表序　Ps007
+分类　谷类及制品
+β-谷甾烷醇 [beta_sitostanol]　1.84　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　5.47　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　0.69　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　1.82　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　12.16　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　2.35　mg/100g 可食部 ｜ 每100g可食部

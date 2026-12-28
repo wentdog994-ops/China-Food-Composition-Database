@@ -1,0 +1,5 @@
+海参（水浸）
+海参（水浸） ｜ 129003 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129003.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129003.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129003.html

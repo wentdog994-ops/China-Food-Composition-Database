@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003270
+食材ID　FOOD-001595
+名称　草莓（生）
+分类　水果类及制品
+英文名　Strawberries, raw
+拉丁学名　Fragaria ananassa
+
+【叶黄素与玉米黄素】 SAMPLE-003270
+样品名　草莓（生）
+表序　LZ227
+英文名　Strawberries, raw
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　27.78　μg/100g 可食部 ｜ 每100g可食部

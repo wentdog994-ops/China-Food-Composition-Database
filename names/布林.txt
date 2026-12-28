@@ -1,0 +1,5 @@
+布林
+布林（广州） ｜ SAMPLE-003491 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003491.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003491.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003491.html

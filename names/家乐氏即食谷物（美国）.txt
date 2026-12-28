@@ -1,0 +1,9 @@
+家乐氏即食谷物（美国）
+家乐氏即食谷物（美国） ｜ SAMPLE-003739 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003739.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003739.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003739.html
+家乐氏即食谷物（美国） ｜ SAMPLE-003741 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003741.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003741.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003741.html

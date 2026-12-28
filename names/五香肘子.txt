@@ -1,0 +1,5 @@
+五香肘子
+五香肘子 ｜ SAMPLE-007156 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007156.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007156.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007156.html

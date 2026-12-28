@@ -1,0 +1,13 @@
+橄榄油（特级初榨）
+橄榄油（特级初榨） · 广州（原料） · 数桶混合 · 液态 ｜ 192206 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192206.html
+橄榄油（特级初榨） · 泉州（原料） · 数桶混合 · 液态 ｜ 192207 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192207.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192207.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192207.html
+橄榄油（特级初榨） · 上海（原料） · 数桶混合 · 液态 ｜ 192208 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192208.html

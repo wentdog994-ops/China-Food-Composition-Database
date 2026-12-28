@@ -1,0 +1,5 @@
+鸡枞花
+鸡枞花 · 云南 ｜ 051041 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051041.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051041.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051041.html

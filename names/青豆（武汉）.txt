@@ -1,0 +1,5 @@
+青豆（武汉）
+青豆（武汉） ｜ SAMPLE-003356 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003356.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003356.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003356.html

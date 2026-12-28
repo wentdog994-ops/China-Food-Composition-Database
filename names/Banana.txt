@@ -1,0 +1,5 @@
+Banana
+香蕉[甘蕉] · 甘蕉 ｜ 065033 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065033.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065033.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065033.html

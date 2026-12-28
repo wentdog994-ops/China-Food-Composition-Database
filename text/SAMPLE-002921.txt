@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002921
+食材ID　FOOD-000230
+名称　圆白菜
+分类　蔬菜类
+
+【植物甾醇】 SAMPLE-002921
+样品名　圆白菜
+表序　Ps027
+分类　蔬菜类
+β-谷甾烷醇 [beta_sitostanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+β-谷甾醇 [beta_sitosterol]　11.61　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　2.01　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　13.62　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　10.37　mg/100g 可食部 ｜ 每100g可食部

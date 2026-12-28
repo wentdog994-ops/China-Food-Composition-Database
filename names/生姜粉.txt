@@ -1,0 +1,9 @@
+生姜粉
+生姜粉 ｜ SAMPLE-002313 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002313.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002313.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002313.html
+生姜粉 ｜ SAMPLE-007330 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007330.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007330.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007330.html

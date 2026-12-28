@@ -1,0 +1,5 @@
+番薯（红心，广东）
+番薯（红心，广东） ｜ SAMPLE-003345 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003345.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003345.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003345.html

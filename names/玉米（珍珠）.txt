@@ -1,0 +1,9 @@
+玉米（珍珠）
+玉米（珍珠） ｜ SAMPLE-002069 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002069.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002069.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002069.html
+玉米（珍珠） ｜ SAMPLE-006950 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006950.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006950.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006950.html

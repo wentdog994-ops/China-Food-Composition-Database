@@ -1,0 +1,13 @@
+烤鸭
+烤鸭（老唐牌） · 北京 · 去骨，胸脯肉皮肉混合打匀 · 熟。主要原料：鸭、食盐、香油等 ｜ 092307 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092307.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092307.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092307.html
+烤鸭（全聚德牌） · 北京 · 去骨，胸脯肉皮肉混合打匀 · 熟 ｜ 092308 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092308.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092308.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092308.html
+烤鸭 ｜ SAMPLE-007600 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007600.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007600.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007600.html

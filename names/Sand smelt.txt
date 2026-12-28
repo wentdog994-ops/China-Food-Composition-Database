@@ -1,0 +1,5 @@
+Sand smelt
+沙钻鱼[多鳞𬶮、沙梭鱼、麦穗鱼] · 多鳞𬶮 · 沙梭鱼 · 麦穗鱼 ｜ 121218 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121218.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121218.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121218.html

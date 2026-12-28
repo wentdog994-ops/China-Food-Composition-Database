@@ -1,0 +1,5 @@
+猪脾
+猪脾 ｜ 081206 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081206.html

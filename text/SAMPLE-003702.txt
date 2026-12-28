@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003702
+食材ID　FOOD-000150
+名称　冰豆奶
+分类　豆类及制品
+英文名　Soymilk, iced
+
+【大豆异黄酮】 SAMPLE-003702
+样品名　冰豆奶
+表序　I050
+英文名　Soymilk, iced
+分类　豆类及制品
+黄豆甙元 [daidzein]　1.90　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　2.81　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　4.71　mg/100g 可食部 ｜ 每100g可食部

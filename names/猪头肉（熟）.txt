@@ -1,0 +1,5 @@
+猪头肉（熟）
+猪头肉 ｜ FOOD-001006 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001006.html

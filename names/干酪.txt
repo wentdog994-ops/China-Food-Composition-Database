@@ -1,0 +1,5 @@
+干酪
+奶酪[干酪] · 干酪 ｜ 104001 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104001.html

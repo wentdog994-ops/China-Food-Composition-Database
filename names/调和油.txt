@@ -1,0 +1,37 @@
+调和油
+调和油（鲁花，坚果） · 数桶混合 · 液态 ｜ 192188 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192188.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192188.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192188.html
+调和油（福临门，DHA） · 数桶混合 · 液态 ｜ 192189 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192189.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192189.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192189.html
+调和油（金龙鱼）（添加深海鱼油） · 数桶混合 · 液态 ｜ 192190 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192190.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192190.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192190.html
+调和油（长康，葵花子） · 数桶混合 · 液态 ｜ 192191 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192191.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192191.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192191.html
+调和油（爱厨） · 数桶混合 · 液态 ｜ 192192 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192192.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192192.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192192.html
+调和油（香满园，花生，特香） · 数桶混合 · 液态 ｜ 192193 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192193.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192193.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192193.html
+调和油（口福） · 数桶混合 · 液态 ｜ 192194 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192194.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192194.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192194.html
+调和油（金龙鱼，橄榄油） · 数桶混合 · 液态 ｜ 192195 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192195.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192195.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192195.html
+调和油（丰益研发中心） · 上海（原料） · 数桶混合 · 液态 ｜ 192196 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192196.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192196.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192196.html

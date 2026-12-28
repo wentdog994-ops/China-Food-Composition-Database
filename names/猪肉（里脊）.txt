@@ -1,0 +1,25 @@
+猪肉（里脊）
+猪肉（里脊） · 河北 · 数份等量混合打匀 · 生，瘦 ｜ 081129 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081129.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081129.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081129.html
+猪肉（里脊） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 081143 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081143.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081143.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081143.html
+猪肉（里脊） · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 081164 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081164.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081164.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081164.html
+猪肉（里脊） ｜ 081106 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081106.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081106.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081106.html
+猪肉（里脊） ｜ SAMPLE-007565 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007565.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007565.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007565.html
+猪肉（里脊） · 生 ｜ SAMPLE-007829 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007829.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007829.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007829.html

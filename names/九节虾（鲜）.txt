@@ -1,0 +1,5 @@
+九节虾（鲜）
+九节虾（鲜） · 鲜 · 去壳，样品混合匀样 · 偏青、脚偏长，身上九道斑纹。 ｜ 122118 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122118.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122118.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122118.html

@@ -1,0 +1,9 @@
+大豆油（龙克）
+大豆油（龙克） · 数桶混合 · 液态 ｜ 192043 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192043.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192043.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192043.html
+大豆油（龙克） · 数桶混合 · 液态 ｜ 192044 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192044.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192044.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192044.html

@@ -1,0 +1,5 @@
+南果梨（辽宁，秋冬）
+南果梨（辽宁，秋冬） ｜ SAMPLE-003542 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003542.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003542.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003542.html

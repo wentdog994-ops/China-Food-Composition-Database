@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003139
+食材ID　FOOD-001370
+名称　绿茄果（生）
+分类　蔬菜类及制品
+英文名　Tomatillos, raw
+
+【叶黄素与玉米黄素】 SAMPLE-003139
+样品名　绿茄果（生）
+表序　LZ096
+英文名　Tomatillos, raw
+分类　蔬菜类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　467.65　μg/100g 可食部 ｜ 每100g可食部

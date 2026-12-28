@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003190
+食材ID　FOOD-000004
+名称　100%天然葡萄干燕麦（桂格，低脂型）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, QUAKER, Low Fat 100% Natural Granola with Raisins
+
+【叶黄素与玉米黄素】 SAMPLE-003190
+样品名　100%天然葡萄干燕麦（桂格，低脂型）
+表序　LZ147
+英文名　Cereals ready-to-eat, QUAKER, Low Fat 100% Natural Granola with Raisins
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　224.00　μg/100g 可食部 ｜ 每100g可食部

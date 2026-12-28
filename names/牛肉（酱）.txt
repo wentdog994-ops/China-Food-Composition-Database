@@ -1,0 +1,5 @@
+牛肉（酱）
+牛肉（酱） ｜ SAMPLE-002277 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002277.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002277.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002277.html

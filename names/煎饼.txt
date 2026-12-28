@@ -1,0 +1,17 @@
+煎饼
+煎饼（山东） ｜ SAMPLE-002359 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002359.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002359.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002359.html
+煎饼（山东） ｜ SAMPLE-007362 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007362.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007362.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007362.html
+煎饼（大米味） · 黑龙江 ｜ SAMPLE-007929 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007929.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007929.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007929.html
+煎饼（玉米味） · 黑龙江 ｜ SAMPLE-007959 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007959.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007959.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007959.html

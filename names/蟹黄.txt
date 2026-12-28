@@ -1,0 +1,9 @@
+蟹黄
+蟹黄（大闸蟹，蒸） · 蒸 · 样品混合匀样 · 黄色 ｜ 123304 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123304.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123304.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123304.html
+蟹黄 ｜ SAMPLE-007262 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007262.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007262.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007262.html

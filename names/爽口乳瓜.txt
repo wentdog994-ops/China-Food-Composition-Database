@@ -1,0 +1,9 @@
+爽口乳瓜
+爽口乳瓜 ｜ SAMPLE-002315 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002315.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002315.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002315.html
+爽口乳瓜 ｜ SAMPLE-007313 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007313.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007313.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007313.html

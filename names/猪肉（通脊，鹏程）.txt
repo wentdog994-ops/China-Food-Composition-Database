@@ -1,0 +1,5 @@
+猪肉（通脊，鹏程）
+猪肉（通脊，鹏程） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 081150 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081150.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081150.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081150.html

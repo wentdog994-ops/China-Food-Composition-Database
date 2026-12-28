@@ -1,0 +1,5 @@
+Ulmus pumila
+榆钱（鲜） · 鲜 ｜ 048065 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048065.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048065.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048065.html

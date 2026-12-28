@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003698
+食材ID　FOOD-000530
+名称　成人大豆配方饮料（雅培）
+分类　豆类及制品
+英文名　Soy-based liquid formula for adults, ABBOTT NUTRITION, JEVITY ISOTONIC
+
+【大豆异黄酮】 SAMPLE-003698
+样品名　成人大豆配方饮料（雅培）
+表序　I046
+英文名　Soy-based liquid formula for adults, ABBOTT NUTRITION, JEVITY ISOTONIC
+分类　豆类及制品
+黄豆甙元 [daidzein]　0.03　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.31　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　0.34　mg/100g 可食部 ｜ 每100g可食部

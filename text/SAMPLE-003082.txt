@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003082
+食材ID　FOOD-001628
+名称　莴苣和比布莴苣（生）
+分类　蔬菜类及制品
+英文名　Lettuce, butterhead (includes boston and bibb types), raw
+
+【叶黄素与玉米黄素】 SAMPLE-003082
+样品名　莴苣和比布莴苣（生）
+表序　LZ039
+英文名　Lettuce, butterhead (includes boston and bibb types), raw
+分类　蔬菜类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　1226.67　μg/100g 可食部 ｜ 每100g可食部

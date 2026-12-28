@@ -1,0 +1,5 @@
+莲子（干）
+莲子（干） · 干制 ｜ 072009 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/072009.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072009.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072009.html

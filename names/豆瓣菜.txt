@@ -1,0 +1,13 @@
+豆瓣菜
+豆瓣菜（鲜）[西洋菜，水田芥] · 西洋菜 · 水田芥 · 鲜 ｜ 046002 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/046002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/046002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/046002.html
+豆瓣菜 ｜ SAMPLE-002205 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002205.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002205.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002205.html
+豆瓣菜 ｜ SAMPLE-007086 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007086.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007086.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007086.html

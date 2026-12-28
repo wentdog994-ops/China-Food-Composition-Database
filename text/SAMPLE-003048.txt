@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003048
+食材ID　FOOD-002058
+名称　食荚菜豆（绿色，不加盐煮熟，沥干水分）
+分类　蔬菜类及制品
+英文名　Beans, snap, green, cooked, boiled, drained, without salt
+
+【叶黄素与玉米黄素】 SAMPLE-003048
+样品名　食荚菜豆（绿色，不加盐煮熟，沥干水分）
+表序　LZ005
+英文名　Beans, snap, green, cooked, boiled, drained, without salt
+分类　蔬菜类及制品
+状态　煮、沥干水分
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　708.80　μg/100g 可食部 ｜ 每100g可食部

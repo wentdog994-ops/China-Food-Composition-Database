@@ -1,0 +1,31 @@
+奇异果（黄心奇异果）
+
+同组候选，需核实样品
+奇异果［猕猴桃］ · 猕猴桃 · 生 ｜ SAMPLE-002863 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002863.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002863.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002863.html
+猕猴桃 ｜ SAMPLE-002956 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002956.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002956.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002956.html
+猕猴桃（生） · 生 ｜ SAMPLE-003232 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003232.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003232.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003232.html
+猕猴桃（山西，秋冬） ｜ SAMPLE-003568 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003568.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003568.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003568.html
+猕猴桃（重庆，秋冬） ｜ SAMPLE-003569 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003569.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003569.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003569.html
+猕猴桃（武汉，秋冬） ｜ SAMPLE-003570 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003570.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003570.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003570.html
+猕猴桃 ｜ SAMPLE-003915 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003915.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003915.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003915.html

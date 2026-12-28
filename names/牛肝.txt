@@ -1,0 +1,9 @@
+牛肝
+牛肝 ｜ 082205 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082205.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082205.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082205.html
+牛肝 · 黑龙江 ｜ SAMPLE-008165 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008165.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008165.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008165.html

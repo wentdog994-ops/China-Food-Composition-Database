@@ -1,0 +1,7 @@
+查询编号　131001
+食物编码　131001
+食材ID　FOOD-000745
+名称　母乳化奶粉
+分类　婴幼儿食品
+英文名　Infant formula, simulated breast milk
+仅名称索引，无独立营养数值。

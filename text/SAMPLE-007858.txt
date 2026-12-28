@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007858
+食材ID　FOOD-002236
+名称　鸡翅（蜜炙，烤肉风味，微波烹调）
+分类　禽肉类及制品
+英文名　Chicken, wings, frozen, barbecue flavored, glazed, microwaved
+
+【胆碱分项】 SAMPLE-007858
+样品名　鸡翅（蜜炙，烤肉风味，微波烹调）
+表序　CI 034
+英文名　Chicken, wings, frozen, barbecue flavored, glazed, microwaved
+分类　禽肉类及制品
+状态　冷冻
+甜菜碱 [betaine]　17.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　5.7　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.4　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.5　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　52.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　14.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　74.0　mg ｜ 每100g可食部

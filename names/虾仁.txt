@@ -1,0 +1,21 @@
+虾仁
+虾米[海米、虾仁] · 海米 · 虾仁 ｜ 122201 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122201.html
+虾仁（红） · 浙江 · 冷冻。宏基牌 ｜ 122204 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122204.html
+虾仁 · 去壳，样品混合匀样 · 冷冻 ｜ 122206 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122206.html
+虾米［海米，虾仁］ · 海米 · 虾仁 ｜ SAMPLE-002297 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002297.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002297.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002297.html
+虾米［海米、虾仁］ · 海米 · 虾仁 ｜ SAMPLE-007627 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007627.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007627.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007627.html

@@ -1,0 +1,5 @@
+熟豆浆（甜）
+熟豆浆（甜） · 黑龙江 ｜ SAMPLE-007997 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007997.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007997.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007997.html

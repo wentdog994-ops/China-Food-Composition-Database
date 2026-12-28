@@ -1,0 +1,5 @@
+油麦菜（天津，春夏）
+油麦菜（天津，春夏） ｜ SAMPLE-003417 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003417.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003417.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003417.html

@@ -1,0 +1,5 @@
+红提子葡萄
+红提子葡萄 ｜ 063911 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063911.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063911.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063911.html

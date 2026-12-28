@@ -1,0 +1,5 @@
+龙芽草
+龙芽草 ｜ FOOD-002407 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002407.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002407.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002407.html

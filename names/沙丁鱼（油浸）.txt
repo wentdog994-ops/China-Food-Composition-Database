@@ -1,0 +1,5 @@
+沙丁鱼（油浸）
+沙丁鱼（油浸） ｜ 121419 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121419.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121419.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121419.html

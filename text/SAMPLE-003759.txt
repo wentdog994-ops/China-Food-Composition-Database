@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003759
+食材ID　FOOD-000837
+名称　浓缩大豆蛋白（水洗）
+分类　提取物和原料类
+英文名　Soy protein concentrate, aqueous washed
+
+【大豆异黄酮】 SAMPLE-003759
+样品名　浓缩大豆蛋白（水洗）
+表序　I107
+英文名　Soy protein concentrate, aqueous washed
+分类　提取物和原料类
+黄豆甙元 [daidzein]　38.25　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　52.81　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　4.94　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　94.65　mg/100g 可食部 ｜ 每100g可食部

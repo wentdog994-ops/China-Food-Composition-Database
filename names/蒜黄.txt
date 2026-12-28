@@ -1,0 +1,5 @@
+蒜黄
+蒜黄（黄色） ｜ 044105 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044105.html

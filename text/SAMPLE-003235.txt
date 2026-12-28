@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003235
+食材ID　FOOD-000657
+名称　柠檬汁（罐装或瓶装）
+分类　水果类及制品
+英文名　Lemon juice, canned or bottled
+
+【叶黄素与玉米黄素】 SAMPLE-003235
+样品名　柠檬汁（罐装或瓶装）
+表序　LZ192
+英文名　Lemon juice, canned or bottled
+分类　水果类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　11.07　μg/100g 可食部 ｜ 每100g可食部

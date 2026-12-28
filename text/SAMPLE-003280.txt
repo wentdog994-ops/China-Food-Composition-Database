@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003280
+食材ID　FOOD-002343
+名称　黄芥
+分类　调味品类
+英文名　Mustard, prepared, yellow
+
+【叶黄素与玉米黄素】 SAMPLE-003280
+样品名　黄芥
+表序　LZ237
+英文名　Mustard, prepared, yellow
+分类　调味品类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　20.00　μg/100g 可食部 ｜ 每100g可食部

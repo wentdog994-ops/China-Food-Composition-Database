@@ -1,0 +1,5 @@
+青萝卜
+青萝卜 · 去蒂，数个混合打匀 · 生、鲜，青绿色皮、绿心。见附图 ｜ 041113 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041113.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041113.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041113.html

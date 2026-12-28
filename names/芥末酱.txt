@@ -1,0 +1,9 @@
+芥末酱
+芥末酱 ｜ SAMPLE-002308 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002308.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002308.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002308.html
+芥末酱 ｜ SAMPLE-007310 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007310.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007310.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007310.html

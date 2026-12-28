@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002907
+食材ID　FOOD-001514
+名称　花江豆
+分类　豆类及制品
+
+【植物甾醇】 SAMPLE-002907
+样品名　花江豆
+表序　Ps013
+分类　豆类及制品
+β-谷甾烷醇 [beta_sitostanol]　4.46　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　16.37　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　7.14　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　35.61　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　7.62　mg/100g 可食部 ｜ 每100g可食部

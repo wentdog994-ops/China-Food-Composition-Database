@@ -1,0 +1,6 @@
+查询编号　FOOD-000090
+食材ID　FOOD-000090
+名称　佛座
+分类　蔬菜类
+拉丁学名　Lamium amplexicaule L.
+仅名称索引，无独立营养数值。

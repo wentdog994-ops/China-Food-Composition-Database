@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003415
+食材ID　FOOD-000816
+名称　油菜（重庆，春夏）
+分类　蔬菜类及制品
+拉丁学名　Brassica campestris
+
+【植物化学物】 SAMPLE-003415
+样品名　油菜（重庆，春夏）
+表序　P109
+分类　蔬菜类及制品
+芹菜配基 [apigenin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+矢车菊素 [cyanidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　0.48　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　2.04　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+白藜芦醇苷 [polydatin]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+槲皮素 [quercetin]　0.71　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　5　μg/100g 鲜重 ｜ 每100g鲜重
+水分 [water]　96.0　g/100g ｜ 每100g

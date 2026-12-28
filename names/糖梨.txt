@@ -1,0 +1,9 @@
+糖梨
+糖梨 ｜ SAMPLE-002531 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002531.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002531.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002531.html
+糖梨 ｜ SAMPLE-007534 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007534.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007534.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007534.html

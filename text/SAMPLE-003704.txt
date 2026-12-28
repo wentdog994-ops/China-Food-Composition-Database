@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003704
+食材ID　FOOD-001816
+名称　豆奶（原味，香草味）
+分类　豆类及制品
+英文名　Soymilk, original and vanilla, fortified or unfortified
+
+【大豆异黄酮】 SAMPLE-003704
+样品名　豆奶（原味，香草味）
+表序　I052
+英文名　Soymilk, original and vanilla, fortified or unfortified
+分类　豆类及制品
+黄豆甙元 [daidzein]　4.84　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　6.07　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.93　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　10.73　mg/100g 可食部 ｜ 每100g可食部

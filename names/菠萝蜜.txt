@@ -1,0 +1,13 @@
+菠萝蜜
+菠萝蜜[木菠萝] · 木菠萝 ｜ 065003 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065003.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065003.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065003.html
+菠萝蜜 ｜ 071002 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071002.html
+菠萝蜜（广东，春夏） ｜ SAMPLE-003490 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003490.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003490.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003490.html

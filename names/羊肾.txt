@@ -1,0 +1,13 @@
+羊肾
+羊肾 ｜ 083207 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083207.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083207.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083207.html
+羊肾（河南） ｜ SAMPLE-007183 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007183.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007183.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007183.html
+羊肾（河北） ｜ SAMPLE-007184 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007184.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007184.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007184.html

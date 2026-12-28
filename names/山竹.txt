@@ -1,0 +1,13 @@
+山竹
+山竹 · 去壳、去核，数份数斤混合打匀 · 见附图 ｜ 065030 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065030.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065030.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065030.html
+山竹（泰国进口，春夏） ｜ SAMPLE-003607 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003607.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003607.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003607.html
+山竹（重庆，秋冬） ｜ SAMPLE-003608 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003608.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003608.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003608.html

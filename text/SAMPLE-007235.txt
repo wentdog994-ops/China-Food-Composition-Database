@@ -1,0 +1,11 @@
+查询编号　SAMPLE-007235
+食材ID　FOOD-000461
+名称　小黄鱼
+分类　鱼虾蟹贝类
+拉丁学名　Pseudosciaena polyactis
+
+【碘】 SAMPLE-007235
+样品名　小黄鱼
+表序　305
+分类　鱼虾蟹贝类
+碘含量 [iodine]　19.0　μg ｜ 每100g可食部

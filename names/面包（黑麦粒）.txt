@@ -1,0 +1,5 @@
+面包（黑麦粒）
+面包（黑麦粒） ｜ SAMPLE-003970 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003970.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003970.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003970.html

@@ -1,0 +1,6 @@
+查询编号　FOOD-000557
+食材ID　FOOD-000557
+名称　文冠果
+分类　水果类
+拉丁学名　Xanthoceras sorbifolia
+仅名称索引，无独立营养数值。

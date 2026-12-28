@@ -1,0 +1,5 @@
+茄子（代表值，长）
+茄子（代表值，长） ｜ SAMPLE-007013 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007013.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007013.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007013.html

@@ -1,0 +1,9 @@
+白灵菇
+白灵菇（干） · 干制 · 黑龙江 ｜ SAMPLE-008069 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008069.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008069.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008069.html
+白灵菇（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008086 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008086.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008086.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008086.html

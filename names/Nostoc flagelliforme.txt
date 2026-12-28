@@ -1,0 +1,5 @@
+Nostoc flagelliforme
+发菜（干）[仙菜] · 仙菜 · 干制 ｜ 052001 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052001.html

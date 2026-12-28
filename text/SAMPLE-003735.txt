@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003735
+食材ID　FOOD-001415
+名称　美赞臣婴儿配方豆粉
+分类　婴幼儿早餐谷物类和其他
+英文名　Infant formula, ENFAMIL NEXT STEP, powder, soy formula, not reconstituted
+
+【大豆异黄酮】 SAMPLE-003735
+样品名　美赞臣婴儿配方豆粉
+表序　I083
+英文名　Infant formula, ENFAMIL NEXT STEP, powder, soy formula, not reconstituted
+分类　婴幼儿早餐谷物类和其他
+黄豆甙元 [daidzein]　7.23　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　14.75　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　3.00　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　25.00　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003705
+食材ID　FOOD-001825
+名称　豆片（脱脂）
+分类　豆类及制品
+英文名　Soybeans, flakes, defatted
+
+【大豆异黄酮】 SAMPLE-003705
+样品名　豆片（脱脂）
+表序　I053
+英文名　Soybeans, flakes, defatted
+分类　豆类及制品
+黄豆甙元 [daidzein]　37.47　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　91.22　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　14.23　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　131.53　mg/100g 可食部 ｜ 每100g可食部

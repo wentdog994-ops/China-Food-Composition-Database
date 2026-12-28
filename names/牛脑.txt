@@ -1,0 +1,5 @@
+牛脑
+牛脑 ｜ 082206 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082206.html

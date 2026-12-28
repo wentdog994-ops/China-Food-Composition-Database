@@ -1,0 +1,5 @@
+即食谷物（通用磨坊 TRIX）
+即食谷物（通用磨坊 TRIX） ｜ SAMPLE-003178 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003178.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003178.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003178.html

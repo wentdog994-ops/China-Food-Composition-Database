@@ -1,0 +1,5 @@
+牛骨头汤（火锅后）
+牛骨头汤（火锅后） · 黑龙江 ｜ SAMPLE-008171 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008171.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008171.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008171.html

@@ -1,0 +1,5 @@
+薤白
+薤白（鲜）[小根蒜，山蒜，团蒜] · 小根蒜 · 山蒜 · 团蒜 · 鲜 ｜ 044502 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044502.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044502.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044502.html

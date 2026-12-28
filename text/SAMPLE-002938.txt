@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002938
+食材ID　FOOD-001150
+名称　白萝卜
+分类　蔬菜类
+
+【植物甾醇】 SAMPLE-002938
+样品名　白萝卜
+表序　Ps044
+分类　蔬菜类
+β-谷甾烷醇 [beta_sitostanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+β-谷甾醇 [beta_sitosterol]　4.28　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　0.05　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　1.36　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　5.77　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　0.09　mg/100g 可食部 ｜ 每100g可食部

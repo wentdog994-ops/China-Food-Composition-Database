@@ -1,0 +1,37 @@
+大葱
+大葱（红皮） ｜ 044202 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044202.html
+大葱 · 去根、粗叶和外皮，十余根混合打匀 · 生、鲜。见附图 ｜ 044206 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044206.html
+大葱（代表值） ｜ SAMPLE-002157 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002157.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002157.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002157.html
+大葱 ｜ SAMPLE-002478 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002478.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002478.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002478.html
+大葱 ｜ SAMPLE-002947 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002947.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002947.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002947.html
+大葱 ｜ SAMPLE-003043 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003043.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003043.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003043.html
+大葱（代表值） ｜ SAMPLE-007038 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007038.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007038.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007038.html
+大葱 ｜ SAMPLE-007481 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007481.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007481.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007481.html
+大葱 · 黑龙江 ｜ SAMPLE-008030 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008030.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008030.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008030.html

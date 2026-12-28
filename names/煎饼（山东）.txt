@@ -1,0 +1,9 @@
+煎饼（山东）
+煎饼（山东） ｜ SAMPLE-002359 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002359.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002359.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002359.html
+煎饼（山东） ｜ SAMPLE-007362 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007362.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007362.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007362.html

@@ -1,0 +1,5 @@
+火腿肠（洛阳）
+火腿肠（洛阳） ｜ SAMPLE-002273 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002273.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002273.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002273.html

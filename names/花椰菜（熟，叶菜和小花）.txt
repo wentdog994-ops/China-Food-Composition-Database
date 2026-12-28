@@ -1,0 +1,5 @@
+花椰菜（熟，叶菜和小花）
+花椰菜（熟，叶菜和小花） · 熟 ｜ SAMPLE-002778 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002778.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002778.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002778.html

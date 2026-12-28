@@ -1,0 +1,25 @@
+葵花子油（丰益研发中心）
+葵花子油 · 昌吉（原料） · 数桶混合 · 液态 ｜ 192156 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192156.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192156.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192156.html
+葵花子油 · 重庆（原料） · 数桶混合 · 液态 ｜ 192157 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192157.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192157.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192157.html
+葵花子油 · 广州（原料） · 数桶混合 · 液态 ｜ 192158 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192158.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192158.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192158.html
+葵花子油 · 上海（原料） · 数桶混合 · 液态 ｜ 192159 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192159.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192159.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192159.html
+葵花子油 · 深圳（原料） · 数桶混合 · 液态 ｜ 192160 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192160.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192160.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192160.html
+葵花子油 · 天津（原料） · 数桶混合 · 液态 ｜ 192161 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192161.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192161.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192161.html

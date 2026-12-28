@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003196
+食材ID　FOOD-000227
+名称　即食谷物（通用磨房，BASIC 4）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, GENERAL MILLS, BASIC 4
+
+【叶黄素与玉米黄素】 SAMPLE-003196
+样品名　即食谷物（通用磨房，BASIC 4）
+表序　LZ153
+英文名　Cereals ready-to-eat, GENERAL MILLS, BASIC 4
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　356.36　μg/100g 可食部 ｜ 每100g可食部

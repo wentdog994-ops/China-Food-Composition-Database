@@ -1,0 +1,17 @@
+雪里蕻
+芥菜［雪里蕻，雪菜］ · 雪里蕻 · 雪菜 ｜ SAMPLE-002177 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002177.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002177.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002177.html
+雪里蕻［芥菜，雪菜］ · 芥菜 · 雪菜 ｜ SAMPLE-002500 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002500.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002500.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002500.html
+芥菜［雪里蕻、雪菜］ · 雪里蕻 · 雪菜 ｜ SAMPLE-007058 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007058.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007058.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007058.html
+雪里蕻［芥菜、雪菜］ · 芥菜 · 雪菜 ｜ SAMPLE-007503 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007503.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007503.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007503.html

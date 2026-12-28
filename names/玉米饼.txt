@@ -1,0 +1,5 @@
+玉米饼
+玉米饼 ｜ SAMPLE-003812 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003812.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003812.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003812.html

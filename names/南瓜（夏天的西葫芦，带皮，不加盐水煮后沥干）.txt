@@ -1,0 +1,5 @@
+南瓜（夏天的西葫芦，带皮，不加盐水煮后沥干）
+南瓜（夏天的西葫芦，带皮，不加盐水煮后沥干） · 带皮、煮 ｜ SAMPLE-002821 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002821.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002821.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002821.html

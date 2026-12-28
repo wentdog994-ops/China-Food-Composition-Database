@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003112
+食材ID　FOOD-001114
+名称　番茄（红色，成熟的）
+分类　蔬菜类及制品
+英文名　Tomatoes, red, ripe, raw, year round average
+拉丁学名　Lycopersicon esculentum
+
+【叶黄素与玉米黄素】 SAMPLE-003112
+样品名　番茄（红色，成熟的）
+表序　LZ069
+英文名　Tomatoes, red, ripe, raw, year round average
+分类　蔬菜类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　122.78　μg/100g 可食部 ｜ 每100g可食部

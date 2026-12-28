@@ -1,0 +1,25 @@
+火腿
+火腿（fat 27g） ｜ 081420 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081420.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081420.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081420.html
+火腿（fat 3g） · 上海 · 数罐混合打匀 · 熟。主要原料：猪肉、食盐等。梅林牌 ｜ 081426 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081426.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081426.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081426.html
+火腿（宣威牌） · 云南 · 熟，罐装。商品名：宣威火腿 ｜ 081427 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081427.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081427.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081427.html
+火腿（罐头） · 罐头 ｜ SAMPLE-002275 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002275.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002275.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002275.html
+火腿（罐头） · 罐头 ｜ SAMPLE-007167 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007167.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007167.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007167.html
+火腿 ｜ SAMPLE-007576 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007576.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007576.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007576.html

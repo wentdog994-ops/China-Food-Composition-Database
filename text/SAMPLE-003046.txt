@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003046
+食材ID　FOOD-001507
+名称　芦笋（罐装，沥干水分）
+分类　蔬菜类及制品
+英文名　Asparagus, canned, drained solids
+
+【叶黄素与玉米黄素】 SAMPLE-003046
+样品名　芦笋（罐装，沥干水分）
+表序　LZ003
+英文名　Asparagus, canned, drained solids
+分类　蔬菜类及制品
+状态　罐装、沥干水分
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　630.56　μg/100g 可食部 ｜ 每100g可食部

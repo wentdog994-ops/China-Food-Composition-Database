@@ -1,0 +1,35 @@
+油脂类（动物）
+牛油（板油） ｜ 191001 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/191001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/191001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/191001.html
+
+牛油（炼） ｜ 191002 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/191002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/191002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/191002.html
+
+鸭油（炼） ｜ 191003 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/191003.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/191003.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/191003.html
+
+羊油（板油） ｜ 191004 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/191004.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/191004.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/191004.html
+
+羊油（炼） ｜ 191005 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/191005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/191005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/191005.html
+
+猪油（板油） ｜ 191006 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/191006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/191006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/191006.html
+
+猪油（炼） ｜ 191007 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/191007.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/191007.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/191007.html

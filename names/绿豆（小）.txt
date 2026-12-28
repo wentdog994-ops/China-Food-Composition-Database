@@ -1,0 +1,9 @@
+绿豆（小）
+绿豆（小） ｜ SAMPLE-002437 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002437.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002437.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002437.html
+绿豆（小） ｜ SAMPLE-007440 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007440.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007440.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007440.html

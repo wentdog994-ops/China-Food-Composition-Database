@@ -1,0 +1,9 @@
+燕麦仁
+燕麦仁 ｜ SAMPLE-002394 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002394.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002394.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002394.html
+燕麦仁 ｜ SAMPLE-007397 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007397.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007397.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007397.html

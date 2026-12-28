@@ -1,0 +1,9 @@
+南瓜（代表值）
+南瓜（代表值） ｜ SAMPLE-002152 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002152.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002152.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002152.html
+南瓜（代表值） ｜ SAMPLE-007033 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007033.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007033.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007033.html

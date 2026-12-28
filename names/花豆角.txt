@@ -1,0 +1,9 @@
+花豆角
+花豆角 ｜ SAMPLE-002120 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002120.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002120.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002120.html
+花豆角 ｜ SAMPLE-007001 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007001.html

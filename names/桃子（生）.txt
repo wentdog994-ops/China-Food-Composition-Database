@@ -1,0 +1,5 @@
+桃子（生）
+桃子（生） · 生 ｜ SAMPLE-003251 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003251.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003251.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003251.html

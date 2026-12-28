@@ -1,0 +1,5 @@
+儿童配方奶粉（适体健，美赞臣）
+儿童配方奶粉（适体健，美赞臣） · 广东 · 主要原料：脱脂奶粉、全脂奶粉、玉米糖浆固体、蔗糖、植脂末、矿物质、维生素等。商品名：适体健儿童营养奶粉。适于3岁以上儿童 ｜ 102303 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102303.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102303.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102303.html

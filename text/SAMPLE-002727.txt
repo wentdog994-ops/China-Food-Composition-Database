@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002727
+食材ID　FOOD-001195
+名称　碎荞麦片（烤，干的）
+分类　谷类及制品
+英文名　Buckwheat groats, roasted, dry
+
+【胆碱分项】 SAMPLE-002727
+样品名　碎荞麦片（烤，干的）
+表序　Cl 006
+英文名　Buckwheat groats, roasted, dry
+分类　谷类及制品
+状态　烤、干制
+甜菜碱 [betaine]　2.6　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　32.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.1　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.7　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　21.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　0.4　mg ｜ 每100g可食部
+总胆碱 [total_choline]　54.0　mg ｜ 每100g可食部

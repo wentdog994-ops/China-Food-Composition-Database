@@ -1,0 +1,9 @@
+黄萝卜
+黄萝卜 ｜ SAMPLE-002114 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002114.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002114.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002114.html
+黄萝卜 ｜ SAMPLE-006995 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006995.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006995.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006995.html

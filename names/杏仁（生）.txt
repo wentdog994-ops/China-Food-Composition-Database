@@ -1,0 +1,17 @@
+杏仁（生）
+杏仁（生） · 生 ｜ SAMPLE-002263 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002263.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002263.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002263.html
+杏仁（生） · 生 ｜ SAMPLE-002551 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002551.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002551.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002551.html
+杏仁（生） · 生 ｜ SAMPLE-007149 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007149.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007149.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007149.html
+杏仁（生） · 生 ｜ SAMPLE-007554 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007554.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007554.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007554.html

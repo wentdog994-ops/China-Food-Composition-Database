@@ -1,0 +1,5 @@
+西梅干（煨熟，未加糖）
+西梅干（煨熟，未加糖） · 干制 ｜ SAMPLE-003265 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003265.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003265.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003265.html

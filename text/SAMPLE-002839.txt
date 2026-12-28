@@ -1,0 +1,20 @@
+查询编号　SAMPLE-002839
+食材ID　FOOD-001595
+名称　草莓
+分类　水果类及制品
+英文名　Strawberries, raw
+拉丁学名　Fragaria ananassa
+
+【胆碱分项】 SAMPLE-002839
+样品名　草莓
+表序　Cl 118
+英文名　Strawberries, raw
+分类　水果类及制品
+状态　生
+甜菜碱 [betaine]　0.2　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　0.6　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.9　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.0　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　4.2　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　5.7　mg ｜ 每100g可食部

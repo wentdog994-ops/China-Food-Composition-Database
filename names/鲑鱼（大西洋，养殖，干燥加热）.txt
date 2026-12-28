@@ -1,0 +1,5 @@
+鲑鱼（大西洋，养殖，干燥加热）
+鲑鱼（大西洋，养殖，干燥加热） · 熟 ｜ SAMPLE-007872 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007872.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007872.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007872.html

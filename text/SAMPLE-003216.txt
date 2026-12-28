@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003216
+食材ID　FOOD-000740
+名称　欧洲酸樱桃（罐装，红色，包括 USDA 红酸樱桃）
+分类　水果类及制品
+英文名　Cherries, sour, red, canned, water pack, solids and liquids (includes USDA commodity red tart cherries, canned)
+拉丁学名　Prunus cerasus
+
+【叶黄素与玉米黄素】 SAMPLE-003216
+样品名　欧洲酸樱桃（罐装，红色，包括 USDA 红酸樱桃）
+表序　LZ173
+英文名　Cherries, sour, red, canned, water pack, solids and liquids (includes USDA commodity red tart cherries, canned)
+分类　水果类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　56.97　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,23 @@
+扁贝
+
+同组候选，需核实样品
+扇贝（鲜） · 鲜 ｜ 124111 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124111.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124111.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124111.html
+扇贝（干）[干贝] · 干贝 · 干制 ｜ 124112 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124112.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124112.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124112.html
+扇贝（鲜） · 鲜 · 深圳 · 清洗、去壳、去内脏 · 黄色外壳，像扇面，肉呈黄色 ｜ 124122 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124122.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124122.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124122.html
+扇贝（焯） · 焯 ｜ SAMPLE-007271 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007271.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007271.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007271.html
+扇贝 · 黑龙江 ｜ SAMPLE-008316 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008316.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008316.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008316.html

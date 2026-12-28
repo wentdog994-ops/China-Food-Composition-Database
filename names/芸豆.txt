@@ -1,0 +1,105 @@
+芸豆
+芸豆（干，白） · 干制 ｜ 034103 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034103.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034103.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034103.html
+芸豆（干，红） · 干制 ｜ 034104 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034104.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034104.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034104.html
+芸豆（干，虎皮） · 干制 ｜ 034105 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034105.html
+芸豆（干，杂，带皮） · 干制、带皮 ｜ 034106 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034106.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034106.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034106.html
+芸豆（鲜） · 鲜 ｜ 042115 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042115.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042115.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042115.html
+四季豆[菜豆、芸豆] · 菜豆 · 芸豆 · 去蒂、去筋，数斤混合打匀 · 生、鲜。见附图 ｜ 042120 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042120.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042120.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042120.html
+芸豆 ｜ SAMPLE-002102 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002102.html
+芸豆（白） ｜ SAMPLE-002450 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002450.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002450.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002450.html
+芸豆（大） ｜ SAMPLE-002451 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002451.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002451.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002451.html
+芸豆（黑） ｜ SAMPLE-002452 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002452.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002452.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002452.html
+芸豆（红） ｜ SAMPLE-002453 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002453.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002453.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002453.html
+芸豆（红，花） ｜ SAMPLE-002454 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002454.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002454.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002454.html
+芸豆（紫花） ｜ SAMPLE-002455 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002455.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002455.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002455.html
+芸豆（天津） ｜ SAMPLE-003361 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003361.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003361.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003361.html
+芸豆（重庆） ｜ SAMPLE-003362 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003362.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003362.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003362.html
+芸豆（红，煮，不加盐） · 煮 ｜ SAMPLE-003668 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003668.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003668.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003668.html
+芸豆（红，生） · 生 ｜ SAMPLE-003669 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003669.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003669.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003669.html
+芸豆 ｜ SAMPLE-003880 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003880.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003880.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003880.html
+芸豆 ｜ SAMPLE-006983 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006983.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006983.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006983.html
+芸豆（白） ｜ SAMPLE-007453 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007453.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007453.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007453.html
+芸豆（大） ｜ SAMPLE-007454 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007454.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007454.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007454.html
+芸豆（黑） ｜ SAMPLE-007455 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007455.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007455.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007455.html
+芸豆（红） ｜ SAMPLE-007456 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007456.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007456.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007456.html
+芸豆（红，花） ｜ SAMPLE-007457 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007457.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007457.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007457.html
+芸豆（紫花） ｜ SAMPLE-007458 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007458.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007458.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007458.html
+菜豆 ｜ FOOD-001639 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001639.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001639.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001639.html

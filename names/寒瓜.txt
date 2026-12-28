@@ -1,0 +1,55 @@
+寒瓜
+
+同组候选，需核实样品
+西瓜（代表值） ｜ 066201x ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066201x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066201x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066201x.html
+西瓜（京欣一号） ｜ 066202 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066202.html
+西瓜（郑州三号） ｜ 066203 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066203.html
+西瓜（忠于6号，黑皮） ｜ 066204 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066204.html
+西瓜 ｜ SAMPLE-002547 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002547.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002547.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002547.html
+西瓜 · 生 ｜ SAMPLE-002842 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002842.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002842.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002842.html
+西瓜 · 生 ｜ SAMPLE-003272 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003272.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003272.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003272.html
+西瓜（北京） ｜ SAMPLE-003483 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003483.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003483.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003483.html
+西瓜（天津，春夏） ｜ SAMPLE-003484 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003484.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003484.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003484.html
+西瓜（黄壤，海南） ｜ SAMPLE-003485 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003485.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003485.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003485.html
+西瓜 ｜ SAMPLE-003924 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003924.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003924.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003924.html
+西瓜 ｜ SAMPLE-007550 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007550.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007550.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007550.html
+西瓜 · 黑龙江 ｜ SAMPLE-008124 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008124.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008124.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008124.html

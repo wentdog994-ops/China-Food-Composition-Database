@@ -1,0 +1,5 @@
+Dandelion greens
+蒲公英叶（鲜）[黄花苗叶，孛孛丁叶] · 黄花苗叶 · 孛孛丁叶 · 鲜 ｜ 048040 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048040.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048040.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048040.html

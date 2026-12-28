@@ -1,0 +1,5 @@
+玉米糠
+玉米糠（粗） ｜ SAMPLE-002730 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002730.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002730.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002730.html

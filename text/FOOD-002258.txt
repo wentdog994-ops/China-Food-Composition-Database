@@ -1,0 +1,6 @@
+查询编号　FOOD-002258
+食材ID　FOOD-002258
+名称　鸦葱
+分类　蔬菜类
+拉丁学名　Scorzonera austriaca L.
+仅名称索引，无独立营养数值。

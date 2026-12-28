@@ -1,0 +1,9 @@
+生蚝
+生蚝 ｜ 124109 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124109.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124109.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124109.html
+生蚝 · 黑龙江 ｜ SAMPLE-008312 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008312.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008312.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008312.html

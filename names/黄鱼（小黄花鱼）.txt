@@ -1,0 +1,13 @@
+黄鱼（小黄花鱼）
+黄鱼（小黄花鱼） · 浙江 · 去鳞、头、刺和内脏，数公斤混合打匀 · 生，冷冻 ｜ 121242 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121242.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121242.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121242.html
+黄鱼（小黄花鱼） · 深圳 · 清洗、去骨、去内脏 · 体背侧灰褐色，两侧及腹侧为黄色 ｜ 121274 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121274.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121274.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121274.html
+黄鱼（小黄花鱼） ｜ 121212 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121212.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121212.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121212.html

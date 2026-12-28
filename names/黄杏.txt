@@ -1,0 +1,5 @@
+黄杏
+黄杏（天津，春夏） ｜ SAMPLE-003620 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003620.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003620.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003620.html

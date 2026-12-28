@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003128
+食材ID　FOOD-001379
+名称　绿辣椒（生）
+分类　蔬菜类及制品
+英文名　Peppers, hot chili, green, raw
+
+【叶黄素与玉米黄素】 SAMPLE-003128
+样品名　绿辣椒（生）
+表序　LZ085
+英文名　Peppers, hot chili, green, raw
+分类　蔬菜类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　724.44　μg/100g 可食部 ｜ 每100g可食部

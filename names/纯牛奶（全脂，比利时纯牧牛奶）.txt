@@ -1,0 +1,5 @@
+纯牛奶（全脂，比利时纯牧牛奶）
+纯牛奶（全脂，比利时纯牧牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101124 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101124.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101124.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101124.html

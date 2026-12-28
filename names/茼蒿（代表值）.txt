@@ -1,0 +1,9 @@
+茼蒿（代表值）
+茼蒿（代表值） ｜ SAMPLE-002202 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002202.html
+茼蒿（代表值） ｜ SAMPLE-007083 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007083.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007083.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007083.html

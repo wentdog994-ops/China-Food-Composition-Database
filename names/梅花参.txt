@@ -1,0 +1,5 @@
+梅花参
+梅花参（泡发） · 泡发 · 三沙 · 泡发，样品混合匀样 · 干，短粗圆柱形，去内脏，表皮具梅花状凸起 ｜ 129021 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129021.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129021.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129021.html

@@ -1,0 +1,5 @@
+Sour pear
+酸梨 ｜ 061219 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061219.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061219.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061219.html

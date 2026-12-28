@@ -1,0 +1,9 @@
+糯米粉
+糯米粉 ｜ SAMPLE-002370 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002370.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002370.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002370.html
+糯米粉 ｜ SAMPLE-007373 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007373.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007373.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007373.html

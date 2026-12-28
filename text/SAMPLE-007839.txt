@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007839
+食材ID　FOOD-000955
+名称　牛排（颈脊肉）
+分类　畜肉类及制品
+英文名　Beef, chuck, shoulder clod, shoulder tender, medallion, separable lean and fat, trimmed to 0" fat, choice, raw
+
+【胆碱分项】 SAMPLE-007839
+样品名　牛排（颈脊肉）
+表序　CI 015
+英文名　Beef, chuck, shoulder clod, shoulder tender, medallion, separable lean and fat, trimmed to 0" fat, choice, raw
+分类　畜肉类及制品
+状态　生
+甜菜碱 [betaine]　12.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　1.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　6.1　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.5　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　59.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　7.2　mg ｜ 每100g可食部
+总胆碱 [total_choline]　75.0　mg ｜ 每100g可食部

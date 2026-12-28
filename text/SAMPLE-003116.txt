@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003116
+食材ID　FOOD-001384
+名称　罐装番茄酱
+分类　蔬菜类及制品
+英文名　Tomato products, canned, sauce
+
+【叶黄素与玉米黄素】 SAMPLE-003116
+样品名　罐装番茄酱
+表序　LZ073
+英文名　Tomato products, canned, sauce
+分类　蔬菜类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　22.86　μg/100g 可食部 ｜ 每100g可食部

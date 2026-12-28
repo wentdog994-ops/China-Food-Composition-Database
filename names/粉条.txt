@@ -1,0 +1,9 @@
+粉条
+粉条 ｜ 022203 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/022203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/022203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/022203.html
+粉条 · 黑龙江 ｜ SAMPLE-007980 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007980.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007980.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007980.html

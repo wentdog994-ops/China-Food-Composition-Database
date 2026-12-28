@@ -1,0 +1,5 @@
+Puffball
+牛眼睛菌（鲜）[马勃菌] · 马勃菌 · 鲜 · 云南 ｜ 051047 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051047.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051047.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051047.html

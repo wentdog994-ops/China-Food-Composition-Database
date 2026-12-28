@@ -1,0 +1,5 @@
+麒麟菜
+麒麟菜 ｜ FOOD-002306 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002306.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002306.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002306.html

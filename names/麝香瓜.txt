@@ -1,0 +1,5 @@
+麝香瓜
+麝香瓜 ｜ SAMPLE-003884 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003884.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003884.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003884.html

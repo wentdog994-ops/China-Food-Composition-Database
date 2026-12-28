@@ -1,0 +1,5 @@
+调制乳（全脂，巧克力味，三元牌）
+调制乳（全脂，巧克力味，三元牌） · 北京 · 数盒混合均匀 · 主要原料：鲜牛奶、白砂糖等。利乐包装，超高温灭菌 ｜ 101169 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101169.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101169.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101169.html

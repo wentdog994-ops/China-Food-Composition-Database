@@ -1,0 +1,5 @@
+培根切片
+培根切片 ｜ SAMPLE-007165 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007165.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007165.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007165.html

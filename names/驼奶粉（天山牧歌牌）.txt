@@ -1,0 +1,5 @@
+驼奶粉（天山牧歌牌）
+驼奶粉（天山牧歌牌） · 新疆 · 数罐混合均匀 ｜ 102222 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102222.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102222.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102222.html

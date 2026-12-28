@@ -1,0 +1,5 @@
+全脂奶粉（雀巢）
+全脂奶粉（雀巢） · 主要原料：鲜牛奶、白砂糖、大豆磷脂、维生素 A、维生素 D₃ 等 ｜ 102105 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102105.html

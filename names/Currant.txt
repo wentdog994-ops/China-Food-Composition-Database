@@ -1,0 +1,5 @@
+Currant
+黑醋栗[黑加仑] · 黑加仑 ｜ 063906 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063906.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063906.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063906.html

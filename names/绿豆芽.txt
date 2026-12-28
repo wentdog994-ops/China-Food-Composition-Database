@@ -1,0 +1,29 @@
+绿豆芽
+绿豆芽 · 去根，数斤混合打匀 · 生、鲜。见附图 ｜ 042206 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042206.html
+绿豆芽（代表值） ｜ SAMPLE-002129 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002129.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002129.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002129.html
+绿豆芽 ｜ SAMPLE-002466 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002466.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002466.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002466.html
+绿豆芽（生） · 生 ｜ SAMPLE-003745 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003745.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003745.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003745.html
+绿豆芽（代表值） ｜ SAMPLE-007010 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007010.html
+绿豆芽 ｜ SAMPLE-007469 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007469.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007469.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007469.html
+绿豆芽 · 黑龙江 ｜ SAMPLE-008016 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008016.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008016.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008016.html

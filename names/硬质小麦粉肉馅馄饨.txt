@@ -1,0 +1,5 @@
+硬质小麦粉肉馅馄饨
+硬质小麦粉肉馅馄饨 ｜ SAMPLE-004008 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004008.html

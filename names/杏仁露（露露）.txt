@@ -1,0 +1,9 @@
+杏仁露（露露）
+杏仁露（露露） ｜ SAMPLE-002327 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002327.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002327.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002327.html
+杏仁露（露露） ｜ SAMPLE-007290 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007290.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007290.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007290.html

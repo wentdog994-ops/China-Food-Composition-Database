@@ -1,0 +1,5 @@
+家乐氏即食坚果玉米片
+家乐氏即食坚果玉米片（英国） ｜ SAMPLE-003740 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003740.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003740.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003740.html

@@ -1,0 +1,57 @@
+苹果
+苹果（代表值） ｜ 061101x ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061101x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061101x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061101x.html
+苹果（罐头） · 罐头 ｜ 061119 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061119.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061119.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061119.html
+苹果 ｜ SAMPLE-002246 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002246.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002246.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002246.html
+苹果 ｜ SAMPLE-002529 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002529.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002529.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002529.html
+苹果（带皮，生） · 带皮、生 ｜ SAMPLE-002828 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002828.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002828.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002828.html
+苹果（生，带皮） · 生、带皮 ｜ SAMPLE-003201 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003201.html
+苹果（去皮，生） · 去皮、生 ｜ SAMPLE-003202 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003202.html
+苹果（干燥，硫化，生的） · 干制、生 ｜ SAMPLE-003203 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003203.html
+苹果（广州，春夏） ｜ SAMPLE-003586 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003586.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003586.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003586.html
+苹果（重庆，春夏） ｜ SAMPLE-003588 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003588.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003588.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003588.html
+苹果 ｜ SAMPLE-003902 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003902.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003902.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003902.html
+苹果（代表值） ｜ SAMPLE-007129 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007129.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007129.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007129.html
+苹果 ｜ SAMPLE-007532 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007532.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007532.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007532.html
+苹果 · 黑龙江 ｜ SAMPLE-008098 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008098.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008098.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008098.html

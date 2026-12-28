@@ -1,0 +1,5 @@
+伊丽莎白瓜
+伊丽莎白瓜 · 黑龙江 ｜ SAMPLE-008123 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008123.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008123.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008123.html

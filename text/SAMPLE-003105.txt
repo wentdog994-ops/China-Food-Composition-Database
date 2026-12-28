@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003105
+食材ID　FOOD-000279
+名称　土豆泡芙（冷冻，微波加热）
+分类　蔬菜类及制品
+英文名　Potato puffs, frozen, oven-heated
+
+【叶黄素与玉米黄素】 SAMPLE-003105
+样品名　土豆泡芙（冷冻，微波加热）
+表序　LZ062
+英文名　Potato puffs, frozen, oven-heated
+分类　蔬菜类及制品
+状态　冷冻
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　16.46　μg/100g 可食部 ｜ 每100g可食部

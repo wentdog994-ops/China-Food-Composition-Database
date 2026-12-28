@@ -1,0 +1,5 @@
+灯笼果
+醋栗[灯笼果] · 灯笼果 ｜ 063905 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063905.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063905.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063905.html

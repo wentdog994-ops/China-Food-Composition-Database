@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003113
+食材ID　FOOD-001114
+名称　番茄（红色，成熟的，罐装，配以番茄汁包装）
+分类　蔬菜类及制品
+英文名　Tomatoes, red, ripe, canned, packed in tomato juice
+拉丁学名　Lycopersicon esculentum
+
+【叶黄素与玉米黄素】 SAMPLE-003113
+样品名　番茄（红色，成熟的，罐装，配以番茄汁包装）
+表序　LZ070
+英文名　Tomatoes, red, ripe, canned, packed in tomato juice
+分类　蔬菜类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　85.83　μg/100g 可食部 ｜ 每100g可食部

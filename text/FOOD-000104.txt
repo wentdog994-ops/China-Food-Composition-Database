@@ -1,0 +1,6 @@
+查询编号　FOOD-000104
+食材ID　FOOD-000104
+名称　兔儿伞
+分类　蔬菜类
+拉丁学名　Cacalia aconitifolia Bge.
+仅名称索引，无独立营养数值。

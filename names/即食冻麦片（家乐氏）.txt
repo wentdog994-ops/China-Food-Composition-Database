@@ -1,0 +1,5 @@
+即食冻麦片（家乐氏）
+即食冻麦片（家乐氏） ｜ SAMPLE-003176 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003176.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003176.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003176.html

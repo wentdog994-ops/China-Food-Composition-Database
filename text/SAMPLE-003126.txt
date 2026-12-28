@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003126
+食材ID　FOOD-000280
+名称　土豆泥（家庭制法，加入全脂奶）
+分类　蔬菜类及制品
+英文名　Potatoes, mashed, home-prepared, whole milk added
+
+【叶黄素与玉米黄素】 SAMPLE-003126
+样品名　土豆泥（家庭制法，加入全脂奶）
+表序　LZ083
+英文名　Potatoes, mashed, home-prepared, whole milk added
+分类　蔬菜类及制品
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　8.10　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+紫薯
+紫薯 ｜ SAMPLE-002984 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002984.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002984.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002984.html

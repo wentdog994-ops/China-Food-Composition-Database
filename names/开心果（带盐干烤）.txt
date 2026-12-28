@@ -1,0 +1,5 @@
+开心果（带盐干烤）
+开心果（带盐干烤） · 烤 ｜ SAMPLE-002886 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002886.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002886.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002886.html

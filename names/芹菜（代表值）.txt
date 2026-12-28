@@ -1,0 +1,9 @@
+芹菜（代表值）
+芹菜（代表值） ｜ SAMPLE-002184 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002184.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002184.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002184.html
+芹菜（代表值） ｜ SAMPLE-007065 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007065.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007065.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007065.html

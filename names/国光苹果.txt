@@ -1,0 +1,5 @@
+国光苹果
+国光苹果 ｜ 061103 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061103.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061103.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061103.html

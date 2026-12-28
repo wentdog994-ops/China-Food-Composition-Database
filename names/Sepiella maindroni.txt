@@ -1,0 +1,29 @@
+Sepiella maindroni
+墨鱼（鲜，曼氏无针乌贼） · 鲜 ｜ 129006 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129006.html
+墨鱼（干，曼氏无针乌贼） · 干制 ｜ 129007 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129007.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129007.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129007.html
+墨鱼（干） · 干制 · 三沙 · 样品混合匀样 · 干，去内脏，整只，质坚硬 ｜ 129022 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129022.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129022.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129022.html
+墨鱼［曼氏无针乌贼］ · 曼氏无针乌贼 ｜ SAMPLE-002300 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002300.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002300.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002300.html
+墨鱼（曼氏无针乌贼） ｜ SAMPLE-007230 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007230.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007230.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007230.html
+墨鱼 ｜ SAMPLE-007231 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007231.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007231.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007231.html
+墨鱼（曼氏无针乌贼） ｜ SAMPLE-007630 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007630.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007630.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007630.html

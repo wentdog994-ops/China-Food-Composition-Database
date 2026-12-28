@@ -1,0 +1,5 @@
+桃子（冷冻，切成片状，添加甜味剂）
+桃子（冷冻，切成片状，添加甜味剂） · 冷冻 ｜ SAMPLE-003255 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003255.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003255.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003255.html

@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007850
+食材ID　FOOD-002232
+名称　鸡皮（熟）
+分类　禽肉类及制品
+英文名　Chicken, broilers or fryers, skin only, cooked, rotisserie
+
+【胆碱分项】 SAMPLE-007850
+样品名　鸡皮（熟）
+表序　CI 026
+英文名　Chicken, broilers or fryers, skin only, cooked, rotisserie
+分类　禽肉类及制品
+状态　熟
+甜菜碱 [betaine]　6.1　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　5.1　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.4　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.8　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　25.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　13.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　46.0　mg ｜ 每100g可食部

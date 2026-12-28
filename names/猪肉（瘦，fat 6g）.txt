@@ -1,0 +1,5 @@
+猪肉（瘦，fat 6g）
+猪肉（瘦） · 瘦猪肉 · 猪瘦肉 ｜ 081110 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081110.html

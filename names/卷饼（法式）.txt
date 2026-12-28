@@ -1,0 +1,9 @@
+卷饼（法式）
+卷饼（法式） ｜ SAMPLE-002360 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002360.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002360.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002360.html
+卷饼（法式） ｜ SAMPLE-007363 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007363.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007363.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007363.html

@@ -1,0 +1,5 @@
+八家子小米
+八家子小米 · 黑龙江 ｜ SAMPLE-007965 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007965.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007965.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007965.html

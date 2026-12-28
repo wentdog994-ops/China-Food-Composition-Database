@@ -1,0 +1,25 @@
+Sardinops melanosticte
+沙丁鱼[沙鲻] · 沙鲻 ｜ 121217 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121217.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121217.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121217.html
+沙丁鱼（茄汁，熟） · 熟 · 辽宁 · 熟，罐装。主要原料：沙丁鱼、水、植物油、番茄酱、食数罐混合打匀盐等。商品名：茄汁沙丁鱼。红塔牌 ｜ 121417 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121417.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121417.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121417.html
+沙丁鱼（盐水浸） ｜ 121418 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121418.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121418.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121418.html
+沙丁鱼（油浸） ｜ 121419 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121419.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121419.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121419.html
+沙丁鱼（代表值） ｜ SAMPLE-007233 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007233.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007233.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007233.html
+沙丁鱼 · 黑龙江 ｜ SAMPLE-008280 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008280.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008280.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008280.html

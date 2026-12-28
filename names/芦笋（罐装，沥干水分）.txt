@@ -1,0 +1,5 @@
+芦笋（罐装，沥干水分）
+芦笋（罐装，沥干水分） · 罐装、沥干水分 ｜ SAMPLE-003046 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003046.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003046.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003046.html

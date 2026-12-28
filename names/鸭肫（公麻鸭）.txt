@@ -1,0 +1,5 @@
+鸭肫（公麻鸭）
+鸭肫（公麻鸭） ｜ 092212 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092212.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092212.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092212.html

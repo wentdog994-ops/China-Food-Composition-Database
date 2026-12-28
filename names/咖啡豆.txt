@@ -1,0 +1,25 @@
+咖啡豆
+咖啡豆 ｜ SAMPLE-007648 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007648.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007648.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007648.html
+咖啡豆（阿拉伯） ｜ SAMPLE-007649 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007649.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007649.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007649.html
+咖啡豆（阿拉伯，焙烤前） ｜ SAMPLE-007650 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007650.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007650.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007650.html
+咖啡豆（阿拉伯，焙烤后） ｜ SAMPLE-007651 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007651.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007651.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007651.html
+咖啡豆（罗巴斯塔，焙烤前） ｜ SAMPLE-007652 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007652.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007652.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007652.html
+咖啡豆（罗巴斯塔，焙烤后） ｜ SAMPLE-007653 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007653.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007653.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007653.html

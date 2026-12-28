@@ -1,0 +1,25 @@
+冬枣
+冬枣 · 山东 · 去核，数斤混合打匀 · 见附图 ｜ 062312 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062312.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062312.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062312.html
+冬枣 ｜ SAMPLE-002259 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002259.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002259.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002259.html
+冬枣（河北黄骅） ｜ SAMPLE-003501 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003501.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003501.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003501.html
+冬枣（天津，秋冬） ｜ SAMPLE-003502 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003502.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003502.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003502.html
+冬枣（山东，秋冬） ｜ SAMPLE-003503 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003503.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003503.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003503.html
+冬枣 ｜ SAMPLE-007145 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007145.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007145.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007145.html

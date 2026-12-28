@@ -1,0 +1,5 @@
+面包（小麦粉，去面筋）
+面包（小麦粉，去面筋） ｜ SAMPLE-003964 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003964.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003964.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003964.html

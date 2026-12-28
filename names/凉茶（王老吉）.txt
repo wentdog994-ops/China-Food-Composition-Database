@@ -1,0 +1,5 @@
+凉茶（王老吉）
+凉茶（王老吉） · 黑龙江 ｜ SAMPLE-008369 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008369.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008369.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008369.html

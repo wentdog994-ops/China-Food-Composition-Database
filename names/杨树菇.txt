@@ -1,0 +1,5 @@
+杨树菇
+杨树菇 ｜ FOOD-000628 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000628.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000628.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000628.html

@@ -1,0 +1,5 @@
+青甜瓜（天津，春夏）
+青甜瓜（天津，春夏） ｜ SAMPLE-003477 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003477.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003477.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003477.html

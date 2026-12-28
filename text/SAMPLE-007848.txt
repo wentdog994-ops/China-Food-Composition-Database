@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007848
+食材ID　FOOD-002222
+名称　鸡大腿肉（去皮，烤）
+分类　禽肉类及制品
+英文名　Chicken, broilers or fryers, thigh, meat only, cooked, rotisserie
+
+【胆碱分项】 SAMPLE-007848
+样品名　鸡大腿肉（去皮，烤）
+表序　CI 024
+英文名　Chicken, broilers or fryers, thigh, meat only, cooked, rotisserie
+分类　禽肉类及制品
+状态　去皮、烤
+甜菜碱 [betaine]　8.4　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　5.8　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.8　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　2.8　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　46.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　9.7　mg ｜ 每100g可食部
+总胆碱 [total_choline]　65.0　mg ｜ 每100g可食部

@@ -1,0 +1,5 @@
+蔬菜骨泥
+蔬菜骨泥（亨氏蔬菜骨泥2阶段） · 青岛 · 超市购买 ｜ 135010 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/135010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/135010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/135010.html

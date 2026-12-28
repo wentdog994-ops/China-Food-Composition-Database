@@ -1,0 +1,6 @@
+查询编号　FOOD-001791
+食材ID　FOOD-001791
+名称　裂叶马尾藻
+分类　菌藻类
+拉丁学名　Sargassum siliquastrum
+仅名称索引，无独立营养数值。

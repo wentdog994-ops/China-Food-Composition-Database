@@ -1,0 +1,13 @@
+水蜜桃
+水蜜桃（北京） ｜ SAMPLE-003615 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003615.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003615.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003615.html
+水蜜桃（天津，春夏） ｜ SAMPLE-003616 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003616.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003616.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003616.html
+水蜜桃（重庆，春夏） ｜ SAMPLE-003617 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003617.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003617.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003617.html

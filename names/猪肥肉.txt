@@ -1,0 +1,5 @@
+猪肥肉
+猪肥肉（肥，fat 89g） ｜ 081102 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081102.html

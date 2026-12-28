@@ -1,0 +1,5 @@
+木叶鲽
+鲽[比目鱼、凸眼鱼] · 比目鱼 · 凸眼鱼 ｜ 121236 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121236.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121236.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121236.html

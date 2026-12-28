@@ -1,0 +1,17 @@
+猴头菇
+猴头菇（罐装） · 罐装 ｜ 051005 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051005.html
+猴头菇（干） · 干制 · 黑龙江 ｜ SAMPLE-008071 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008071.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008071.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008071.html
+猴头菇（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008081 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008081.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008081.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008081.html
+猴头菇（鲜，熟） · 鲜、熟 · 黑龙江 ｜ SAMPLE-008084 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008084.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008084.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008084.html

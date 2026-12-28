@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003666
+食材ID　FOOD-001385
+名称　罐装豆子（烤，普通或素食）
+分类　豆类及制品
+英文名　Beans, baked, canned, plain or vegetarian
+
+【大豆异黄酮】 SAMPLE-003666
+样品名　罐装豆子（烤，普通或素食）
+表序　I014
+英文名　Beans, baked, canned, plain or vegetarian
+分类　豆类及制品
+状态　烤、罐装
+黄豆甙元 [daidzein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.01　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　0.01　mg/100g 可食部 ｜ 每100g可食部

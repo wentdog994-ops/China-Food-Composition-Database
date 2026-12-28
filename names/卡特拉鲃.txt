@@ -1,0 +1,5 @@
+卡特拉鲃
+卡特拉鲃 ｜ SAMPLE-008416 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008416.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008416.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008416.html

@@ -1,0 +1,13 @@
+鸭梨
+鸭梨 ｜ 061224 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061224.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061224.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061224.html
+鸭梨 ｜ SAMPLE-002954 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002954.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002954.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002954.html
+鸭梨（天津，秋冬） ｜ SAMPLE-003553 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003553.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003553.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003553.html

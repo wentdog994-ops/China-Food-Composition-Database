@@ -1,0 +1,9 @@
+Papaya
+木瓜[番木瓜] · 番木瓜 ｜ 065012 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065012.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065012.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065012.html
+木瓜[番木瓜] · 番木瓜 · 云南 · 见附图 ｜ 065027 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065027.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065027.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065027.html

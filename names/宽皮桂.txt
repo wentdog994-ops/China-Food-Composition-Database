@@ -1,0 +1,5 @@
+宽皮桂
+橘柑子[宽皮桂] · 宽皮桂 ｜ 064203 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/064203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/064203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/064203.html

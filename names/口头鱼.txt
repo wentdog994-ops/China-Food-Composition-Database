@@ -1,0 +1,5 @@
+口头鱼
+口头鱼 ｜ 121110 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121110.html

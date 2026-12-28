@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003303
+食材ID　FOOD-001755
+名称　蛋黄（生，新鲜）
+分类　蛋类及制品
+英文名　Egg, yolk, raw, fresh
+
+【叶黄素与玉米黄素】 SAMPLE-003303
+样品名　蛋黄（生，新鲜）
+表序　LZ260
+英文名　Egg, yolk, raw, fresh
+分类　蛋类及制品
+状态　生、鲜
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　1096.39　μg/100g 可食部 ｜ 每100g可食部

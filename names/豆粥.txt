@@ -1,0 +1,9 @@
+豆粥
+豆粥 ｜ SAMPLE-002380 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002380.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002380.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002380.html
+豆粥 ｜ SAMPLE-007383 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007383.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007383.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007383.html

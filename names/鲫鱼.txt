@@ -1,0 +1,21 @@
+鲫鱼
+鲫鱼[喜头鱼、海附鱼] · 喜头鱼 · 海附鱼 ｜ 121123 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121123.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121123.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121123.html
+鲫鱼[喜头鱼、海附鱼] · 喜头鱼 · 海附鱼 · 天津 · 鲜活鱼去鳞、鳍、头、刺和内脏，数条鱼肉打匀 · 鲜 ｜ 121133 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121133.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121133.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121133.html
+鲫鱼［喜头鱼、海附鱼］ · 喜头鱼 · 海附鱼 ｜ SAMPLE-007615 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007615.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007615.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007615.html
+鲫鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008230 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008230.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008230.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008230.html
+鲫鱼 · 黑龙江 ｜ SAMPLE-008247 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008247.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008247.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008247.html

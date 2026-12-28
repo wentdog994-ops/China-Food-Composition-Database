@@ -1,0 +1,5 @@
+胡萝卜（新疆）
+胡萝卜（新疆） ｜ SAMPLE-003021 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003021.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003021.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003021.html

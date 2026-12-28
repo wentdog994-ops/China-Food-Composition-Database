@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003622
+食材ID　FOOD-000630
+名称　杨梅（广东，春夏）
+分类　水果类及制品
+拉丁学名　Myrica rubra
+
+【植物化学物】 SAMPLE-003622
+样品名　杨梅（广东，春夏）
+表序　P316
+分类　水果类及制品
+芹菜配基 [apigenin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+矢车菊素 [cyanidin]　60.3　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　0.13　mg/100g 鲜重 ｜ 每100g鲜重
+飞燕草素 [delphinidin]　1.8　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　0.07　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆黄素 [glycitein]　0.03　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　0.29　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+杨梅黄酮 [myricetin]　8.49　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　0.9　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　3.07　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　86.8　g/100g ｜ 每100g

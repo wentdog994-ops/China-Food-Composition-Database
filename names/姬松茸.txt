@@ -1,0 +1,5 @@
+姬松茸
+姬松茸（干） · 干制 · 黑龙江 ｜ SAMPLE-008067 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008067.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008067.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008067.html

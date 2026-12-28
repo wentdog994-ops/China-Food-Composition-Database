@@ -1,0 +1,5 @@
+菜籽油（道道全）
+菜籽油（道道全） · 数桶混合 · 液态 ｜ 192112 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192112.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192112.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192112.html

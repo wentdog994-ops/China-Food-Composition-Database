@@ -1,0 +1,5 @@
+火鸡腿肉
+火鸡腿肉 ｜ 094101 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/094101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/094101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/094101.html

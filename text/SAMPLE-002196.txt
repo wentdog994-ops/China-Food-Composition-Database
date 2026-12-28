@@ -1,0 +1,11 @@
+查询编号　SAMPLE-002196
+食材ID　FOOD-001539
+名称　苋菜（绿）
+分类　蔬菜类及制品
+拉丁学名　Amaranthus caudatus var.atropur pureus
+
+【碘】 SAMPLE-002196
+样品名　苋菜（绿）
+表序　147
+分类　蔬菜类及制品
+碘含量 [iodine]　7.0　μg ｜ 每100g可食部

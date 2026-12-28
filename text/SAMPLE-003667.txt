@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003667
+食材ID　FOOD-001638
+名称　菜豆（生）
+分类　豆类及制品
+英文名　Beans, common, raw (Phaseolus vulgaris)
+
+【大豆异黄酮】 SAMPLE-003667
+样品名　菜豆（生）
+表序　I015
+英文名　Beans, common, raw (Phaseolus vulgaris)
+分类　豆类及制品
+状态　生
+黄豆甙元 [daidzein]　0.29　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.30　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　0.59　mg/100g 可食部 ｜ 每100g可食部

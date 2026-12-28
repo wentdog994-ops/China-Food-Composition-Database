@@ -1,0 +1,5 @@
+鸭豉片
+鸭豉片 · 广东 · 数包混合打匀 · 生。主要原料：鸭肉、白砂糖、食盐、曲酒等 ｜ 092214 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092214.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092214.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092214.html

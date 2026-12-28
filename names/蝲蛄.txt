@@ -1,0 +1,5 @@
+蝲蛄
+蝲蛄[刺蛄、大头虾] · 刺蛄 · 大头虾 ｜ 122104 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122104.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122104.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122104.html

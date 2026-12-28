@@ -1,0 +1,5 @@
+苦苦菜（鲜）
+苦苦菜（鲜） · 鲜 ｜ 048028 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048028.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048028.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048028.html

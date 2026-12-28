@@ -1,0 +1,9 @@
+羊蹄筋
+羊蹄筋（生） · 生 ｜ 083111 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083111.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083111.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083111.html
+羊蹄筋（泡发） · 泡发 ｜ 083112 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083112.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083112.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083112.html

@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003058
+食材ID　FOOD-000230
+名称　卷心菜（不加盐煮熟，沥干水分）
+分类　蔬菜类及制品
+英文名　Cabbage, cooked, boiled, drained, without salt
+拉丁学名　Brassica oleracea var.capitata capitata
+
+【叶黄素与玉米黄素】 SAMPLE-003058
+样品名　卷心菜（不加盐煮熟，沥干水分）
+表序　LZ015
+英文名　Cabbage, cooked, boiled, drained, without salt
+分类　蔬菜类及制品
+状态　煮、沥干水分
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　27.33　μg/100g 可食部 ｜ 每100g可食部

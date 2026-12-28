@@ -1,0 +1,5 @@
+火龙果（越南进口，春夏）
+火龙果（越南进口，春夏） ｜ SAMPLE-003536 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003536.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003536.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003536.html

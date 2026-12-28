@@ -1,0 +1,9 @@
+藜麦粒（青海）
+藜麦粒（青海） ｜ SAMPLE-002410 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002410.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002410.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002410.html
+藜麦粒（青海） ｜ SAMPLE-007413 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007413.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007413.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007413.html

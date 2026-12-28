@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003691
+食材ID　FOOD-001853
+名称　豌豆（绿，生）
+分类　豆类及制品
+英文名　Peas, green, split, mature seeds, raw
+
+【大豆异黄酮】 SAMPLE-003691
+样品名　豌豆（绿，生）
+表序　I039
+英文名　Peas, green, split, mature seeds, raw
+分类　豆类及制品
+状态　生
+黄豆甙元 [daidzein]　0.32　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.11　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　0.44　mg/100g 可食部 ｜ 每100g可食部

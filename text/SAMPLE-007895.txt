@@ -1,0 +1,20 @@
+查询编号　SAMPLE-007895
+食材ID　FOOD-001729
+名称　虹鳟鱼（干制，Shoshone Bannock）
+分类　鱼虾蟹贝类
+英文名　Fish, steelhead trout, dried, flesh (Shoshone Bannock)
+拉丁学名　Oncorhynchus mykiss
+
+【胆碱分项】 SAMPLE-007895
+样品名　虹鳟鱼（干制，Shoshone Bannock）
+表序　CI 071
+英文名　Fish, steelhead trout, dried, flesh (Shoshone Bannock)
+分类　鱼虾蟹贝类
+状态　干制
+甜菜碱 [betaine]　38.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　15.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　190.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　4.1　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　46.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　4.2　mg ｜ 每100g可食部
+总胆碱 [total_choline]　260.0　mg ｜ 每100g可食部

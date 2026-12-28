@@ -1,0 +1,5 @@
+猪肉（预制，肥瘦）
+猪肉（预制，肥瘦） · 生 ｜ SAMPLE-007826 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007826.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007826.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007826.html

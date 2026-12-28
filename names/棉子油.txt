@@ -1,0 +1,5 @@
+棉子油
+棉籽油 ｜ 192013 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192013.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192013.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192013.html

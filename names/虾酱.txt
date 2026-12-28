@@ -1,0 +1,17 @@
+虾酱
+虾酱 · 山东 · 主要原料：海虾酱、植物蛋白、植物油、数瓶混合打匀食糖、食盐等。姑香牌 ｜ 122203 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122203.html
+虾酱（烟台） ｜ SAMPLE-002298 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002298.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002298.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002298.html
+虾酱 ｜ SAMPLE-007256 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007256.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007256.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007256.html
+虾酱 ｜ SAMPLE-007257 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007257.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007257.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007257.html

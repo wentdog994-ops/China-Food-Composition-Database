@@ -1,0 +1,18 @@
+查询编号　SAMPLE-002757
+食材ID　FOOD-001464
+名称　脱脂大豆粉
+分类　豆类及制品
+英文名　Soy flour, defatted
+
+【胆碱分项】 SAMPLE-002757
+样品名　脱脂大豆粉
+表序　Cl 036
+英文名　Soy flour, defatted
+分类　豆类及制品
+甜菜碱 [betaine]　2.8　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　120.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　7.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.5　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　63.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　0.8　mg ｜ 每100g可食部
+总胆碱 [total_choline]　190.0　mg ｜ 每100g可食部

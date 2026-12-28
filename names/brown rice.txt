@@ -1,0 +1,5 @@
+brown rice
+糙米 · 河南 · 三个采样点样品混合粉碎 · 颗粒　见附图 ｜ 012216 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012216.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012216.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012216.html

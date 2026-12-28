@@ -1,0 +1,5 @@
+葡萄皮（巨峰，广州，秋冬）
+葡萄皮（巨峰，广州，秋冬） ｜ SAMPLE-003595 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003595.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003595.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003595.html

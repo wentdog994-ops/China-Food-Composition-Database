@@ -1,0 +1,5 @@
+奶油（酸，人工培制）
+奶油（酸，人工培制） ｜ SAMPLE-007916 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007916.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007916.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007916.html

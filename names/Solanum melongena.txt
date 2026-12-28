@@ -1,0 +1,83 @@
+Solanum melongena
+
+同组候选，需核实样品
+茄子（代表值） ｜ 043101x ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043101x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043101x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043101x.html
+茄子（绿皮） ｜ 043102 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043102.html
+茄子（圆） ｜ 043103 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043103.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043103.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043103.html
+茄子（白皮、长） · 去蒂、去皮，数个混合打匀 · 生、鲜。见附图 ｜ 043115 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043115.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043115.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043115.html
+茄子（紫皮、长） · 去蒂、去皮，数个混合打匀 · 生、鲜。见附图 ｜ 043116 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043116.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043116.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043116.html
+茄子（紫皮、圆） · 去蒂、去皮，数个混合打匀 · 生、鲜。见附图 ｜ 043117 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043117.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043117.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043117.html
+茄子（代表值） ｜ SAMPLE-002130 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002130.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002130.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002130.html
+茄子（圆） ｜ SAMPLE-002131 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002131.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002131.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002131.html
+茄子（长，代表值） ｜ SAMPLE-002132 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002132.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002132.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002132.html
+茄子 ｜ SAMPLE-002467 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002467.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002467.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002467.html
+茄子 ｜ SAMPLE-002940 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002940.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002940.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002940.html
+茄子（圆，紫） ｜ SAMPLE-003031 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003031.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003031.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003031.html
+茄子（长，紫） ｜ SAMPLE-003032 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003032.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003032.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003032.html
+茄子（长，绿） ｜ SAMPLE-003033 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003033.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003033.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003033.html
+茄子 ｜ SAMPLE-003894 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003894.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003894.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003894.html
+茄子（代表值） ｜ SAMPLE-007011 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007011.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007011.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007011.html
+茄子（圆） ｜ SAMPLE-007012 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007012.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007012.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007012.html
+茄子（代表值，长） ｜ SAMPLE-007013 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007013.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007013.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007013.html
+茄子 ｜ SAMPLE-007470 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007470.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007470.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007470.html
+茄子（紫皮，长） · 黑龙江 ｜ SAMPLE-008023 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008023.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008023.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008023.html

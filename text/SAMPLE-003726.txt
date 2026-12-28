@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003726
+食材ID　FOOD-001843
+名称　豆腐，豆渣
+分类　豆类及制品
+英文名　Tofu, okara
+
+【大豆异黄酮】 SAMPLE-003726
+样品名　豆腐，豆渣
+表序　I074
+英文名　Tofu, okara
+分类　豆类及制品
+黄豆甙元 [daidzein]　3.62　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　4.47　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　1.30　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　9.39　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+线面条
+线面条（实心，细） ｜ SAMPLE-003779 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003779.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003779.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003779.html

@@ -1,0 +1,5 @@
+梨罐头（浓汁）
+梨罐头（浓汁） · 罐装 ｜ SAMPLE-002871 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002871.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002871.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002871.html

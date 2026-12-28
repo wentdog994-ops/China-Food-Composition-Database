@@ -1,0 +1,5 @@
+淀粉（小麦）
+淀粉（小麦） ｜ 022108 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/022108.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/022108.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/022108.html

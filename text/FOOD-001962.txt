@@ -1,0 +1,6 @@
+查询编号　FOOD-001962
+食材ID　FOOD-001962
+名称　金银花
+分类　蔬菜类
+拉丁学名　Lonicera japonica Thunb.
+仅名称索引，无独立营养数值。

@@ -1,0 +1,13 @@
+鳄梨
+鳄梨 ｜ 061227 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061227.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061227.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061227.html
+鳄梨（加利福尼亚） · 生 ｜ SAMPLE-002829 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002829.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002829.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002829.html
+鳄梨（生，加利福尼亚） · 生 ｜ SAMPLE-003210 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003210.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003210.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003210.html

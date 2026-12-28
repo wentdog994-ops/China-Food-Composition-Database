@@ -1,0 +1,9 @@
+辣椒（干，红）
+辣椒（干，红） · 干制 ｜ SAMPLE-002137 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002137.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002137.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002137.html
+辣椒（干，红） · 干制 ｜ SAMPLE-007018 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007018.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007018.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007018.html

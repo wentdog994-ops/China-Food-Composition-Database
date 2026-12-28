@@ -1,0 +1,13 @@
+沙葱
+野葱（鲜）[沙葱，麦葱] · 沙葱 · 麦葱 · 鲜 ｜ 048059 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048059.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048059.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048059.html
+沙葱 ｜ SAMPLE-002159 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002159.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002159.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002159.html
+沙葱 ｜ SAMPLE-007040 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007040.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007040.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007040.html

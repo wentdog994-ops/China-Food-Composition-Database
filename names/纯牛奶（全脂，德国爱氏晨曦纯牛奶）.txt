@@ -1,0 +1,5 @@
+纯牛奶（全脂，德国爱氏晨曦纯牛奶）
+纯牛奶（全脂，德国爱氏晨曦纯牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101127 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101127.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101127.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101127.html

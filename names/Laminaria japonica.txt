@@ -1,0 +1,53 @@
+Laminaria japonica
+海带（鲜）[江白菜] · 江白菜 · 鲜 ｜ 052002 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052002.html
+海带[江白菜，昆布] · 江白菜 · 昆布 ｜ 052003 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052003.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052003.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052003.html
+海带（浸）[江白菜，昆布] · 江白菜 · 昆布 ｜ 052004 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052004.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052004.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052004.html
+海带（深海、冷鲜） ｜ SAMPLE-002229 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002229.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002229.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002229.html
+海带（鲜） · 鲜 ｜ SAMPLE-002231 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002231.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002231.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002231.html
+海带（干） · 干制 ｜ SAMPLE-002232 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002232.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002232.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002232.html
+海带 ｜ SAMPLE-002235 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002235.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002235.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002235.html
+海带 ｜ SAMPLE-002523 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002523.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002523.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002523.html
+海带（深海、冷鲜） ｜ SAMPLE-007110 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007110.html
+海带（鲜） · 鲜 ｜ SAMPLE-007112 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007112.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007112.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007112.html
+海带（干） · 干制 ｜ SAMPLE-007113 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007113.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007113.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007113.html
+海带（干） · 干制 ｜ SAMPLE-007116 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007116.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007116.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007116.html
+海带 ｜ SAMPLE-007526 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007526.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007526.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007526.html

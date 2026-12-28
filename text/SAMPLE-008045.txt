@@ -1,0 +1,16 @@
+查询编号　SAMPLE-008045
+食材ID　FOOD-001591
+名称　茼蒿
+分类　蔬菜类及制品
+拉丁学名　Chrysanthemum coronarium
+
+【嘌呤】 SAMPLE-008045
+样品名　茼蒿
+表序　123
+分类　蔬菜类及制品
+产地　黑龙江
+腺嘌呤 [adenine]　5.6　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　6.1　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　3.3　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　15　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出

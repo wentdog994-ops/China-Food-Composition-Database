@@ -1,0 +1,5 @@
+李子（生）
+李子（生） · 生 ｜ SAMPLE-003261 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003261.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003261.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003261.html

@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003595
+食材ID　FOOD-001664
+名称　葡萄皮（巨峰，广州，秋冬）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003595
+样品名　葡萄皮（巨峰，广州，秋冬）
+表序　P289
+分类　水果类及制品
+芹菜配基 [apigenin]　1.99　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆甙元 [daidzein]　0.04　mg/100g 鲜重 ｜ 每100g鲜重
+飞燕草素 [delphinidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+染料木黄酮 [genistein]　0.02　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　4.20　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　37.70　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+白藜芦醇苷 [polydatin]　112　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　3.82　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　268　μg/100g 鲜重 ｜ 每100g鲜重
+水分 [water]　75.8　g/100g ｜ 每100g

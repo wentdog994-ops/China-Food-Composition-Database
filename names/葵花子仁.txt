@@ -1,0 +1,9 @@
+葵花子仁
+葵花子仁 ｜ 072008 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/072008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072008.html
+葵花子仁（干） · 干制 ｜ SAMPLE-002894 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002894.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002894.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002894.html

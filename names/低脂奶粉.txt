@@ -1,0 +1,21 @@
+低脂奶粉
+低脂奶粉（代表值，高钙高铁） ｜ 102150x ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102150x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102150x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102150x.html
+低脂奶粉（高钙高铁，雀巢） · 主要原料：脱脂奶、乳脂、乳酸钙和碳酸钙、焦磷酸铁、大豆磷脂、维生素 C、维生素 E、维生素 A、维生素 D₃ 等。商品名：雀巢高钙高铁奶粉（低脂） ｜ 102151 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102151.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102151.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102151.html
+低脂奶粉（高钙高铁，伊利牌） · 内蒙古 · 数袋等量混合均匀 · 主要原料：鲜牛奶、脱脂奶粉、钙、铁、维生素 C、维生素 A、维生素 D₃ 等。商品名：伊利高钙高铁低脂奶粉 ｜ 102152 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102152.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102152.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102152.html
+低脂奶粉（高钙高铁，可淇牌） · 广东 · 主要原料：鲜牛奶、脱盐乳清粉、脱脂奶粉、矿物质、维生素等 ｜ 102153 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102153.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102153.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102153.html
+低脂奶粉 ｜ SAMPLE-003935 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003935.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003935.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003935.html

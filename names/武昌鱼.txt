@@ -1,0 +1,21 @@
+武昌鱼
+鳊鱼[鲂鱼、武昌鱼] · 鲂鱼 · 武昌鱼 ｜ 121126 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121126.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121126.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121126.html
+鳊鱼[鲂鱼、武昌鱼] · 鲂鱼 · 武昌鱼 · 去刺，带皮，样品混合匀样 · 水池养 ｜ 121146 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121146.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121146.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121146.html
+鳊鱼［武昌鱼］ · 武昌鱼 ｜ SAMPLE-007622 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007622.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007622.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007622.html
+武昌鱼 · 黑龙江 ｜ SAMPLE-008265 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008265.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008265.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008265.html
+鲂 ｜ FOOD-002159 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002159.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002159.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002159.html

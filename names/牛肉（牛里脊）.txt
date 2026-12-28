@@ -1,0 +1,5 @@
+牛肉（牛里脊）
+牛肉（牛里脊） · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 082130 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082130.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082130.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082130.html

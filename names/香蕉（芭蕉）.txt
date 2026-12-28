@@ -1,0 +1,59 @@
+香蕉（芭蕉）
+
+同组候选，需核实样品
+香蕉（红皮） · 海南 · 去皮，数斤混合打匀 · 见附图 ｜ 065031 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065031.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065031.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065031.html
+香蕉（红皮） · 泰国 · 去皮，数斤混合打匀 · 见附图 ｜ 065032 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065032.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065032.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065032.html
+香蕉[甘蕉] · 甘蕉 ｜ 065033 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065033.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065033.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065033.html
+香蕉 ｜ SAMPLE-002258 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002258.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002258.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002258.html
+香蕉 ｜ SAMPLE-002543 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002543.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002543.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002543.html
+香蕉 · 生 ｜ SAMPLE-002830 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002830.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002830.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002830.html
+香蕉（生） · 生 ｜ SAMPLE-003211 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003211.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003211.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003211.html
+香蕉（广东，春夏） ｜ SAMPLE-003470 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003470.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003470.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003470.html
+香蕉 ｜ SAMPLE-003922 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003922.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003922.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003922.html
+香蕉（生） · 生 ｜ SAMPLE-003923 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003923.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003923.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003923.html
+香蕉 ｜ SAMPLE-007143 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007143.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007143.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007143.html
+香蕉（国产） ｜ SAMPLE-007144 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007144.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007144.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007144.html
+香蕉 ｜ SAMPLE-007546 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007546.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007546.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007546.html
+香蕉 · 黑龙江 ｜ SAMPLE-008120 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008120.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008120.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008120.html

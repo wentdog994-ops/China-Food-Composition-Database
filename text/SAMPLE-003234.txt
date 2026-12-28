@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003234
+食材ID　FOOD-000657
+名称　柠檬汁
+分类　水果类及制品
+英文名　Lemon juice, raw
+
+【叶黄素与玉米黄素】 SAMPLE-003234
+样品名　柠檬汁
+表序　LZ191
+英文名　Lemon juice, raw
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　14.89　μg/100g 可食部 ｜ 每100g可食部

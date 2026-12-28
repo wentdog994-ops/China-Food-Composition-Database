@@ -1,0 +1,5 @@
+理氏裂腹鱼
+理氏裂腹鱼 ｜ SAMPLE-008430 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008430.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008430.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008430.html

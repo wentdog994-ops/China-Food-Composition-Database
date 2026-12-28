@@ -1,0 +1,5 @@
+乳酪（契达干酪，普通）
+乳酪（契达干酪，普通） ｜ 104005 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104005.html

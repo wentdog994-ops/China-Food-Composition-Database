@@ -1,0 +1,190 @@
+植物油
+菜籽油[青油] · 青油 ｜ 192001 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192001.html
+
+茶油 ｜ 192002 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192002.html
+
+大麻油[粟米油] · 粟米油 ｜ 192003 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192003.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192003.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192003.html
+
+豆油 ｜ 192004 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192004.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192004.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192004.html
+
+红花油 ｜ 192005 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192005.html
+
+胡麻油 ｜ 192006 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192006.html
+
+花生油 ｜ 192007 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192007.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192007.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192007.html
+
+混合油（菜+棕） ｜ 192008 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192008.html
+
+葵花子油 ｜ 192009 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192009.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192009.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192009.html
+
+辣椒油 ｜ 192010 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192010.html
+
+麻子籽 ｜ 192011 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192011.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192011.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192011.html
+
+麦胚油 ｜ 192012 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192012.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192012.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192012.html
+
+棉籽油 ｜ 192013 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192013.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192013.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192013.html
+
+色拉油 ｜ 192014 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192014.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192014.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192014.html
+
+椰子油 ｜ 192015 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192015.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192015.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192015.html
+
+玉米油 ｜ 192016 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192016.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192016.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192016.html
+
+芝麻油[香油] · 香油 ｜ 192017 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192017.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192017.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192017.html
+
+棕榈油 ｜ 192018 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192018.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192018.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192018.html
+
+橄榄油 ｜ 192019 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192019.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192019.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192019.html
+
+大豆油（代表值） ｜ 192029x ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192029x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192029x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192029x.html
+
+玉米油（代表值） ｜ 192061x ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192061x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192061x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192061x.html
+
+花生油（代表值） ｜ 192083x ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192083x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192083x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192083x.html
+
+菜籽油（代表值） ｜ 192104x ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192104x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192104x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192104x.html
+
+菜籽油（低芥酸，代表值） ｜ 192129x ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192129x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192129x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192129x.html
+
+菜籽油（高芥酸，代表值） ｜ 192136x ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192136x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192136x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192136x.html
+
+葵花子油（代表值） ｜ 192143x ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192143x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192143x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192143x.html
+
+橄榄油（代表值） ｜ 192197x ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192197x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192197x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192197x.html
+
+芝麻油（代表值） ｜ 192213x ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192213x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192213x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192213x.html
+
+花生油 ｜ SAMPLE-002962 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002962.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002962.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002962.html
+
+大豆油 ｜ SAMPLE-002963 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002963.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002963.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002963.html
+
+菜籽油 ｜ SAMPLE-002964 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002964.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002964.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002964.html
+
+芝麻油 ｜ SAMPLE-002965 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002965.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002965.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002965.html
+
+橄榄油 ｜ SAMPLE-002966 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002966.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002966.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002966.html
+
+胡麻油 ｜ SAMPLE-002967 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002967.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002967.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002967.html
+
+葵花子油 ｜ SAMPLE-002968 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002968.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002968.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002968.html
+
+红花籽油 ｜ SAMPLE-002969 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002969.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002969.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002969.html
+
+油茶籽油 ｜ SAMPLE-002970 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002970.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002970.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002970.html
+
+茶油 ｜ SAMPLE-002971 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002971.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002971.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002971.html

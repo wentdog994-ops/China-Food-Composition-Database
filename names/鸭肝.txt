@@ -1,0 +1,17 @@
+鸭肝
+鸭肝 ｜ 092202 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092202.html
+鸭肝（公麻鸭） ｜ 092203 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092203.html
+鸭肝（母麻鸭） ｜ 092204 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092204.html
+鸭肝（熟）（北京） · 熟 · 北京 ｜ SAMPLE-008192 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008192.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008192.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008192.html

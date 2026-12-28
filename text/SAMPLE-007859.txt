@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007859
+食材ID　FOOD-002239
+名称　鸡肉块（冷冻）
+分类　禽肉类及制品
+英文名　Frozen chicken nuggets (uncooked)
+
+【胆碱分项】 SAMPLE-007859
+样品名　鸡肉块（冷冻）
+表序　CI 035
+英文名　Frozen chicken nuggets (uncooked)
+分类　禽肉类及制品
+状态　冷冻
+甜菜碱 [betaine]　23.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　5.5　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　2.1　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.5　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　32.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　4.9　mg ｜ 每100g可食部
+总胆碱 [total_choline]　46.0　mg ｜ 每100g可食部

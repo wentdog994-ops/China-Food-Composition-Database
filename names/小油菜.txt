@@ -1,0 +1,5 @@
+小油菜
+小油菜 ｜ SAMPLE-002918 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002918.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002918.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002918.html

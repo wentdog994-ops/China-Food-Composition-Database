@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003204
+食材ID　FOOD-001571
+名称　苹果汁（罐装或瓶装，未添加甜味剂和抗坏血酸）
+分类　水果类及制品
+英文名　Apple juice, canned or bottled, unsweetened, without added ascorbic acid
+
+【叶黄素与玉米黄素】 SAMPLE-003204
+样品名　苹果汁（罐装或瓶装，未添加甜味剂和抗坏血酸）
+表序　LZ161
+英文名　Apple juice, canned or bottled, unsweetened, without added ascorbic acid
+分类　水果类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　16.13　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+海棠（罐头）
+海棠（罐头） · 罐头 ｜ 061902 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061902.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061902.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061902.html

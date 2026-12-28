@@ -1,0 +1,13 @@
+鸭血
+鸭血（白鸭） ｜ 092207 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092207.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092207.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092207.html
+鸭血（公麻鸭） ｜ 092208 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092208.html
+鸭血（母麻鸭） ｜ 092209 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092209.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092209.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092209.html

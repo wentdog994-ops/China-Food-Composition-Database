@@ -1,0 +1,9 @@
+红油豇豆
+红油豇豆 ｜ SAMPLE-002323 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002323.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002323.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002323.html
+红油豇豆 ｜ SAMPLE-007326 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007326.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007326.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007326.html

@@ -1,0 +1,9 @@
+黄豇豆
+黄豇豆 ｜ SAMPLE-002444 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002444.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002444.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002444.html
+黄豇豆 ｜ SAMPLE-007447 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007447.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007447.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007447.html

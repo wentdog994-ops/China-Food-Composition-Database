@@ -1,0 +1,5 @@
+白雪菇（重庆）
+白雪菇（重庆） ｜ SAMPLE-003462 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003462.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003462.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003462.html

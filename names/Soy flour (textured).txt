@@ -1,0 +1,5 @@
+Soy flour (textured)
+大豆粉 ｜ SAMPLE-003752 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003752.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003752.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003752.html

@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003211
+食材ID　FOOD-002095
+名称　香蕉（生）
+分类　水果类及制品
+英文名　Bananas, raw
+拉丁学名　Musa nana
+
+【叶黄素与玉米黄素】 SAMPLE-003211
+样品名　香蕉（生）
+表序　LZ168
+英文名　Bananas, raw
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　22.00　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,6 @@
+查询编号　FOOD-000515
+食材ID　FOOD-000515
+名称　康氏马鲛
+分类　鱼虾蟹贝类
+拉丁学名　Scomberomorus commersoni
+仅名称索引，无独立营养数值。

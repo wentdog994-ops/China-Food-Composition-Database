@@ -1,0 +1,13 @@
+玉米渣
+玉米渣（黄色，常规速食，强化的，不加盐用水煮熟） · 煮 ｜ SAMPLE-003185 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003185.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003185.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003185.html
+玉米渣（天津） ｜ SAMPLE-003325 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003325.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003325.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003325.html
+玉米渣（重庆） ｜ SAMPLE-003326 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003326.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003326.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003326.html

@@ -1,0 +1,5 @@
+裸麦
+裸麦 ｜ FOOD-001794 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001794.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001794.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001794.html

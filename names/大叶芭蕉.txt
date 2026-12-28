@@ -1,0 +1,15 @@
+大叶芭蕉
+
+同组候选，需核实样品
+芭蕉[甘蕉，板蕉，牙蕉] · 甘蕉 · 板蕉 · 牙蕉 ｜ 065001 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065001.html
+芭蕉（重庆，秋冬） ｜ SAMPLE-003469 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003469.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003469.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003469.html
+芭蕉（甘蕉板蕉） ｜ SAMPLE-003921 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003921.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003921.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003921.html

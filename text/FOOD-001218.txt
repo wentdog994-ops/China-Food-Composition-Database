@@ -1,0 +1,6 @@
+查询编号　FOOD-001218
+食材ID　FOOD-001218
+名称　穴兔
+分类　畜类
+拉丁学名　Oryctolagus cuniculus domestica
+仅名称索引，无独立营养数值。

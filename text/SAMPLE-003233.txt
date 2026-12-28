@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003233
+食材ID　FOOD-000656
+名称　柠檬（去皮，生）
+分类　水果类及制品
+英文名　Lemons, raw, without peel
+拉丁学名　Citrus limonia
+
+【叶黄素与玉米黄素】 SAMPLE-003233
+样品名　柠檬（去皮，生）
+表序　LZ190
+英文名　Lemons, raw, without peel
+分类　水果类及制品
+状态　去皮、生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　10.34　μg/100g 可食部 ｜ 每100g可食部

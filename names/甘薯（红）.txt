@@ -1,0 +1,9 @@
+甘薯（红）
+甘薯（红） ｜ SAMPLE-002086 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002086.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002086.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002086.html
+甘薯（红） ｜ SAMPLE-006967 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006967.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006967.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006967.html

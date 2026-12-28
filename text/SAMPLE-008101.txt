@@ -1,0 +1,16 @@
+查询编号　SAMPLE-008101
+食材ID　FOOD-000721
+名称　樱桃
+分类　水果类及制品
+拉丁学名　Prunus pseudocerasus
+
+【嘌呤】 SAMPLE-008101
+样品名　樱桃
+表序　179
+分类　水果类及制品
+产地　黑龙江
+腺嘌呤 [adenine]　3.5　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　4.0　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　1.8　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　11　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　1.4　mg/100g 可食部 ｜ 每100g可食部

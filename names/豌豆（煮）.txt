@@ -1,0 +1,5 @@
+豌豆（煮）
+豌豆（煮） · 煮 ｜ 039303 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039303.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039303.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039303.html

@@ -1,0 +1,5 @@
+牡蛎（肉）
+牡蛎（肉） · 深圳 · 清洗、去壳、去内脏 · 深灰色 ｜ 124119 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124119.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124119.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124119.html

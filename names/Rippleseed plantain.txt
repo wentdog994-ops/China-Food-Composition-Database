@@ -1,0 +1,5 @@
+Rippleseed plantain
+大玻璃草叶（鲜）[大车前] · 大车前 · 鲜 ｜ 048015 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048015.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048015.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048015.html

@@ -1,0 +1,5 @@
+草莓（广州，春夏）
+草莓（广州，春夏） ｜ SAMPLE-003492 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003492.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003492.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003492.html

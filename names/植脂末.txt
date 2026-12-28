@@ -1,0 +1,5 @@
+植脂末
+植脂末（添加豆粉或大豆蛋白） ｜ SAMPLE-003750 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003750.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003750.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003750.html

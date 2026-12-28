@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003760
+食材ID　FOOD-000837
+名称　浓缩大豆蛋白（乙醇提取）
+分类　提取物和原料类
+英文名　Soy protein concentrate, produced by alcohol extraction
+
+【大豆异黄酮】 SAMPLE-003760
+样品名　浓缩大豆蛋白（乙醇提取）
+表序　I108
+英文名　Soy protein concentrate, produced by alcohol extraction
+分类　提取物和原料类
+黄豆甙元 [daidzein]　5.78　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　5.26　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　1.57　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　11.49　mg/100g 可食部 ｜ 每100g可食部

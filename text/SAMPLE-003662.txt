@@ -1,0 +1,17 @@
+查询编号　SAMPLE-003662
+食材ID　FOOD-002352
+名称　大豆（生，中国台湾）
+分类　豆类及制品
+英文名　Soybeans, mature seeds, raw (Taiwan)
+拉丁学名　Glycine max
+
+【大豆异黄酮】 SAMPLE-003662
+样品名　大豆（生，中国台湾）
+表序　I010
+英文名　Soybeans, mature seeds, raw (Taiwan)
+分类　豆类及制品
+状态　生
+黄豆甙元 [daidzein]　27.77　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　45.88　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　13.24　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　85.68　mg/100g 可食部 ｜ 每100g可食部

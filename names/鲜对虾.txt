@@ -1,0 +1,5 @@
+鲜对虾
+鲜对虾 · 黑龙江 ｜ SAMPLE-008291 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008291.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008291.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008291.html

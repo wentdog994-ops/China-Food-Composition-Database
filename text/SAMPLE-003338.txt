@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003338
+食材ID　FOOD-002109
+名称　马铃薯（天津，春夏）
+分类　薯类及制品
+拉丁学名　Solanum tuberosum
+
+【植物化学物】 SAMPLE-003338
+样品名　马铃薯（天津，春夏）
+表序　P032
+分类　薯类及制品
+芹菜配基 [apigenin]　2.33　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　1.93　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　0.87　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　21.78　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　3.75　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　82.1　g/100g ｜ 每100g

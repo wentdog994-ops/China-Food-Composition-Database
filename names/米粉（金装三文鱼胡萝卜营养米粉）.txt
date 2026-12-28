@@ -1,0 +1,5 @@
+米粉（金装三文鱼胡萝卜营养米粉）
+米粉（金装三文鱼胡萝卜营养米粉） · 齐齐哈尔 · 超市购买 ｜ 134029 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134029.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134029.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134029.html

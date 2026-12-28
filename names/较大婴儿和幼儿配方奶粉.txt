@@ -1,0 +1,69 @@
+较大婴儿和幼儿配方奶粉
+较大婴儿和幼儿配方奶粉（爱+婴幼儿配方奶粉3阶段） · 杭州 · 超市购买 ｜ 132401 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132401.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132401.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132401.html
+较大婴儿和幼儿配方奶粉（爱+幼儿配方奶粉4阶段） · 杭州 · 超市购买 ｜ 132402 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132402.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132402.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132402.html
+较大婴儿和幼儿配方奶粉（贝因美较大婴儿配方奶粉） · 杭州 · 超市购买 ｜ 132403 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132403.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132403.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132403.html
+较大婴儿和幼儿配方奶粉（超级能恩较大婴儿及幼儿配方奶粉2段） · 上海 · 超市购买 ｜ 132404 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132404.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132404.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132404.html
+较大婴儿和幼儿配方奶粉（雀巢力多精较大幼儿及幼儿配方奶粉2） · 黑龙江 · 超市购买 ｜ 132405 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132405.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132405.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132405.html
+较大婴儿和幼儿配方奶粉（雀巢能恩全进口奶源较大婴儿及幼儿配方奶粉2） · 黑龙江 · 超市购买 ｜ 132406 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132406.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132406.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132406.html
+较大婴儿和幼儿配方奶粉（三元爱力优较大婴儿及幼儿配方奶粉） · 超市购买 ｜ 132407 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132407.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132407.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132407.html
+较大婴儿和幼儿配方奶粉（三元爱欣宝金装较大婴儿及幼儿配方奶粉） · 超市购买 ｜ 132408 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132408.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132408.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132408.html
+较大婴儿和幼儿配方奶粉（三元金装爱力优较大婴儿及幼儿配方奶粉） · 超市购买 ｜ 132409 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132409.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132409.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132409.html
+较大婴儿和幼儿配方奶粉（圣元优博爱系列2较大婴儿和幼儿配方奶粉） · 青岛 · 超市购买 ｜ 132410 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132410.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132410.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132410.html
+较大婴儿和幼儿配方奶粉（圣元优聪金装较大婴儿和幼儿配方奶粉） · 青岛 · 超市购买 ｜ 132411 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132411.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132411.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132411.html
+较大婴儿和幼儿配方奶粉（特选宝宝成长配方奶粉2阶段） · 宜昌 · 超市购买 ｜ 132412 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132412.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132412.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132412.html
+较大婴儿和幼儿配方奶粉（雅培金装喜康宝较大婴幼儿配方奶粉） · 新西兰 · 超市购买 ｜ 132413 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132413.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132413.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132413.html
+较大婴儿和幼儿配方奶粉（雅培亲护金装较大婴儿和幼儿配方奶粉2阶段） · 西班牙 · 超市购买 ｜ 132414 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132414.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132414.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132414.html
+较大婴儿和幼儿配方奶粉（伊利较大婴幼儿配方奶粉） · 天津 · 超市购买 ｜ 132415 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132415.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132415.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132415.html
+较大婴儿和幼儿配方奶粉（伊利金领冠较大婴儿及幼儿配方奶粉） · 天津 · 超市购买 ｜ 132416 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132416.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132416.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132416.html
+较大婴儿和幼儿配方奶粉（伊利金装较大婴幼儿配方奶粉） · 武汉 · 超市购买 ｜ 132417 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132417.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132417.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132417.html

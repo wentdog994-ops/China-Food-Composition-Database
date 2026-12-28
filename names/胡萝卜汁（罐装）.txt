@@ -1,0 +1,5 @@
+胡萝卜汁（罐装）
+胡萝卜汁（罐装） · 罐装 ｜ SAMPLE-003125 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003125.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003125.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003125.html

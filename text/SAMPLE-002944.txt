@@ -1,0 +1,17 @@
+查询编号　SAMPLE-002944
+食材ID　FOOD-000383
+名称　姜
+分类　蔬菜类
+拉丁学名　Zingiber officinale
+
+【植物甾醇】 SAMPLE-002944
+样品名　姜
+表序　Ps050
+分类　蔬菜类
+β-谷甾烷醇 [beta_sitostanol]　1.95　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　9.88　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　0.25　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　1.38　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　14.94　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　1.48　mg/100g 可食部 ｜ 每100g可食部

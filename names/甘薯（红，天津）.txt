@@ -1,0 +1,5 @@
+甘薯（红，天津）
+甘薯（红，天津） ｜ SAMPLE-003343 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003343.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003343.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003343.html

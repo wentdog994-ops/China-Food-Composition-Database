@@ -1,0 +1,5 @@
+面条（小麦粉，硬，扁粗）
+面条（小麦粉，硬，扁粗） ｜ SAMPLE-003781 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003781.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003781.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003781.html

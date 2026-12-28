@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003276
+食材ID　FOOD-000978
+名称　牛至（干）
+分类　调味品类
+英文名　Spices, oregano, dried
+
+【叶黄素与玉米黄素】 SAMPLE-003276
+样品名　牛至（干）
+表序　LZ233
+英文名　Spices, oregano, dried
+分类　调味品类
+状态　干制
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　1866.67　μg/100g 可食部 ｜ 每100g可食部

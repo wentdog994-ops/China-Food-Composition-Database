@@ -1,0 +1,5 @@
+脱水土豆泥
+脱水土豆泥（由土豆切薄片，加全脂牛奶和黄油制成） ｜ SAMPLE-003104 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003104.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003104.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003104.html

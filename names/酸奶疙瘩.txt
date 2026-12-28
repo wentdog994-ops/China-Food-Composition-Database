@@ -1,0 +1,21 @@
+酸奶疙瘩
+酸奶疙瘩（干，农户家） · 干制 · 新疆 · 数袋混合打碎机搅匀 ｜ 104020 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104020.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104020.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104020.html
+酸奶疙瘩（干，市售） · 干制 · 新疆 · 数袋混合打碎机搅匀 ｜ 104021 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104021.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104021.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104021.html
+酸奶疙瘩（干，市售、加盐） · 干制 · 新疆 · 数袋混合打碎机搅匀 ｜ 104022 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104022.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104022.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104022.html
+酸奶疙瘩（瑞缘牌，中脂特硬质干酪） · 新疆 · 数袋混合打碎机搅匀 ｜ 104023 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104023.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104023.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104023.html
+酸奶疙瘩（新鲜） · 鲜 · 新疆 · 数袋混合打碎机搅匀 ｜ 104024 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104024.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104024.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104024.html

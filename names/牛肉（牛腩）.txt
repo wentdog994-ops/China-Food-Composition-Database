@@ -1,0 +1,5 @@
+牛肉（牛腩）
+牛肉（牛腩） · 上海 · 打碎机粉碎 · 鲜肉、冷藏 ｜ 082132 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082132.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082132.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082132.html

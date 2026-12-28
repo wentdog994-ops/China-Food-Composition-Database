@@ -1,0 +1,9 @@
+海参（干）
+海参（干） · 干制 ｜ 129002 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129002.html
+海参（干） · 干制 ｜ 129020 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129020.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129020.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129020.html

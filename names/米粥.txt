@@ -1,0 +1,13 @@
+米粥
+米粥（干）（方广鳕鱼胡萝卜营养雪花粥） · 干制 · 上海 · 超市购买 ｜ 134042 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134042.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134042.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134042.html
+米粥（籼米） ｜ SAMPLE-002379 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002379.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002379.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002379.html
+米粥（籼米） ｜ SAMPLE-007382 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007382.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007382.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007382.html

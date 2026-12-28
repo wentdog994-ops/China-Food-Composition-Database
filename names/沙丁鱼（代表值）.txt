@@ -1,0 +1,5 @@
+沙丁鱼（代表值）
+沙丁鱼（代表值） ｜ SAMPLE-007233 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007233.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007233.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007233.html

@@ -1,0 +1,11 @@
+查询编号　SAMPLE-007225
+食材ID　FOOD-001309
+名称　红娘鱼
+分类　鱼虾蟹贝类
+拉丁学名　Lepidotrigla microptera
+
+【碘】 SAMPLE-007225
+样品名　红娘鱼
+表序　295
+分类　鱼虾蟹贝类
+碘含量 [iodine]　17.7　μg ｜ 每100g可食部

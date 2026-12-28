@@ -1,0 +1,9 @@
+甲鱼蛋
+甲鱼蛋 · 北京 ｜ 129014 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129014.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129014.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129014.html
+甲鱼蛋 ｜ SAMPLE-002325 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002325.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002325.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002325.html

@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003740
+食材ID　FOOD-000402
+名称　家乐氏即食坚果玉米片（英国）
+分类　婴幼儿早餐谷物类和其他
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S CRUNCHY NUT CORN FLAKES (Purchased in the United Kingdom)
+
+【大豆异黄酮】 SAMPLE-003740
+样品名　家乐氏即食坚果玉米片（英国）
+表序　I088
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S CRUNCHY NUT CORN FLAKES (Purchased in the United Kingdom)
+分类　婴幼儿早餐谷物类和其他
+黄豆甙元 [daidzein]　0.01　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.02　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　0.03　mg/100g 可食部 ｜ 每100g可食部

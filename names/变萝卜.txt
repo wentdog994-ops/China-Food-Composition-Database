@@ -1,0 +1,9 @@
+变萝卜
+变萝卜（红皮萝卜） ｜ SAMPLE-002107 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002107.html
+变萝卜（红皮萝卜） ｜ SAMPLE-006988 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006988.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006988.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006988.html

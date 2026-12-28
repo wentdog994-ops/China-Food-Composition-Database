@@ -1,0 +1,5 @@
+Cottage cheese
+酸酪蛋 ｜ 104009 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104009.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104009.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104009.html

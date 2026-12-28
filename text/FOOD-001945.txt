@@ -1,0 +1,6 @@
+查询编号　FOOD-001945
+食材ID　FOOD-001945
+名称　野鸡
+分类　禽类
+拉丁学名　Phasianus colchrcus
+仅名称索引，无独立营养数值。

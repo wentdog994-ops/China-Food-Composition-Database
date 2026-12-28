@@ -1,0 +1,9 @@
+干贝
+扇贝（干）[干贝] · 干贝 · 干制 ｜ 124112 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124112.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124112.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124112.html
+干贝 · 黑龙江 ｜ SAMPLE-008319 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008319.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008319.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008319.html

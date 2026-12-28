@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003212
+食材ID　FOOD-002392
+名称　黑莓（生）
+分类　水果类及制品
+英文名　Blackberries, raw
+
+【叶黄素与玉米黄素】 SAMPLE-003212
+样品名　黑莓（生）
+表序　LZ169
+英文名　Blackberries, raw
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　118.06　μg/100g 可食部 ｜ 每100g可食部

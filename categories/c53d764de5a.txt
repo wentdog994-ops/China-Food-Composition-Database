@@ -1,0 +1,10 @@
+禽肉类
+鸡肉 ｜ SAMPLE-002280 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002280.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002280.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002280.html
+
+鸡肝 ｜ SAMPLE-002281 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002281.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002281.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002281.html

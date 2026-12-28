@@ -1,0 +1,9 @@
+烧饼
+烧饼（加糖） ｜ 011407 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011407.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011407.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011407.html
+烧饼 · 黑龙江 ｜ SAMPLE-007932 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007932.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007932.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007932.html

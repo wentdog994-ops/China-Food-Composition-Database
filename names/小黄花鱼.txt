@@ -1,0 +1,15 @@
+小黄花鱼
+
+同组候选，需核实样品
+小黄鱼 ｜ SAMPLE-007235 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007235.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007235.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007235.html
+小黄鱼（养殖） ｜ SAMPLE-007236 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007236.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007236.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007236.html
+小黄鱼（野生） ｜ SAMPLE-007237 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007237.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007237.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007237.html

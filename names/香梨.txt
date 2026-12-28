@@ -1,0 +1,17 @@
+香梨
+香梨 ｜ 061220 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061220.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061220.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061220.html
+香梨（新疆） ｜ SAMPLE-002953 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002953.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002953.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002953.html
+香梨（新疆） ｜ SAMPLE-003550 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003550.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003550.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003550.html
+香梨 · 黑龙江 ｜ SAMPLE-008096 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008096.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008096.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008096.html

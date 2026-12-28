@@ -1,0 +1,5 @@
+虾仁肉丸
+虾仁肉丸 · 台北 · 熟。主要原料：猪肉、虾仁等 ｜ 122301 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122301.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122301.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122301.html

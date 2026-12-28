@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003706
+食材ID　FOOD-001825
+名称　豆片（全脂）
+分类　豆类及制品
+英文名　Soybeans, flakes, full-fat
+
+【大豆异黄酮】 SAMPLE-003706
+样品名　豆片（全脂）
+表序　I054
+英文名　Soybeans, flakes, full-fat
+分类　豆类及制品
+黄豆甙元 [daidzein]　21.75　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　39.57　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　1.12　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　62.31　mg/100g 可食部 ｜ 每100g可食部

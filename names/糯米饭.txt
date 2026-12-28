@@ -1,0 +1,5 @@
+糯米饭
+糯米饭 ｜ SAMPLE-003802 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003802.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003802.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003802.html

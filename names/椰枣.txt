@@ -1,0 +1,5 @@
+椰枣
+蜜枣[椰枣] · 椰枣 ｜ 062310 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062310.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062310.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062310.html

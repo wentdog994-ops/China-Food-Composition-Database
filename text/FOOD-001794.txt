@@ -1,0 +1,6 @@
+查询编号　FOOD-001794
+食材ID　FOOD-001794
+名称　裸麦
+分类　谷类
+拉丁学名　Hordeum vulgare var.nudum
+仅名称索引，无独立营养数值。

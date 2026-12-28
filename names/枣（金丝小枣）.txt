@@ -1,0 +1,5 @@
+枣（金丝小枣）
+枣（金丝小枣） ｜ 062304 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062304.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062304.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062304.html

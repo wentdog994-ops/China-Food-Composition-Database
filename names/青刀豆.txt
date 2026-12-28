@@ -1,0 +1,13 @@
+青刀豆
+青刀豆（生） · 生 ｜ SAMPLE-003671 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003671.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003671.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003671.html
+青刀豆 ｜ SAMPLE-003872 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003872.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003872.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003872.html
+青刀豆（罐头） · 罐头 ｜ SAMPLE-003873 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003873.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003873.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003873.html

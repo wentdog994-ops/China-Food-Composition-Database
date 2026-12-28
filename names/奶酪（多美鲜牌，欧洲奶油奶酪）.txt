@@ -1,0 +1,5 @@
+奶酪（多美鲜牌，欧洲奶油奶酪）
+奶酪（多美鲜牌，欧洲奶油奶酪） · 德国 · 数袋混合打碎机搅匀 · 主要原料：巴氏杀菌牛奶、食用盐、凝乳酶、水、黄油、牛乳蛋白质、脱脂奶粉、磷酸三钠、六偏磷酸钠 ｜ 104018 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104018.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104018.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104018.html

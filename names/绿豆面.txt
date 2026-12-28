@@ -1,0 +1,21 @@
+绿豆面
+绿豆面 ｜ 032102 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/032102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/032102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/032102.html
+绿豆面 ｜ SAMPLE-002098 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002098.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002098.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002098.html
+绿豆面 ｜ SAMPLE-002436 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002436.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002436.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002436.html
+绿豆面 ｜ SAMPLE-006979 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006979.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006979.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006979.html
+绿豆面 ｜ SAMPLE-007439 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007439.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007439.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007439.html

@@ -1,0 +1,5 @@
+油菜（小）
+油菜（小） ｜ 045115 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045115.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045115.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045115.html

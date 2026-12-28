@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003136
+食材ID　FOOD-001332
+名称　红甜椒（生）
+分类　蔬菜类及制品
+英文名　Peppers, sweet, red, raw
+
+【叶黄素与玉米黄素】 SAMPLE-003136
+样品名　红甜椒（生）
+表序　LZ093
+英文名　Peppers, sweet, red, raw
+分类　蔬菜类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　51.01　μg/100g 可食部 ｜ 每100g可食部

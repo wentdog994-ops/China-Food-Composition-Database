@@ -1,0 +1,5 @@
+Casaba
+甜瓜[香瓜] · 香瓜 ｜ 066108 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066108.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066108.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066108.html

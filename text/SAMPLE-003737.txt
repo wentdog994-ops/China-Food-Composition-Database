@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003737
+食材ID　FOOD-000015
+名称　PBM婴儿配方豆粉
+分类　婴幼儿早餐谷物类和其他
+英文名　Infant formula, PBM PRODUCTS, ULTRA BRIGHT BEGINNINGS, Soy, powder, (formerly WYETH-AYERST)
+
+【大豆异黄酮】 SAMPLE-003737
+样品名　PBM婴儿配方豆粉
+表序　I085
+英文名　Infant formula, PBM PRODUCTS, ULTRA BRIGHT BEGINNINGS, Soy, powder, (formerly WYETH-AYERST)
+分类　婴幼儿早餐谷物类和其他
+黄豆甙元 [daidzein]　5.70　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　13.55　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　2.05　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　28.01　mg/100g 可食部 ｜ 每100g可食部

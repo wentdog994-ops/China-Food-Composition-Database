@@ -1,0 +1,5 @@
+南瓜汁
+南瓜汁 · 黑龙江 ｜ SAMPLE-008365 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008365.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008365.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008365.html

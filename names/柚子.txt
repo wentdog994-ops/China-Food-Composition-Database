@@ -1,0 +1,5 @@
+柚子
+柚子（宜昌） ｜ SAMPLE-003526 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003526.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003526.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003526.html

@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003295
+食材ID　FOOD-000198
+名称　南瓜子（加盐烘烤）
+分类　坚果类
+英文名　Seeds, pumpkin and squash seed kernels, roasted, with salt added
+
+【叶黄素与玉米黄素】 SAMPLE-003295
+样品名　南瓜子（加盐烘烤）
+表序　LZ252
+英文名　Seeds, pumpkin and squash seed kernels, roasted, with salt added
+分类　坚果类
+状态　烤
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　31.75　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003485
+食材ID　FOOD-001802
+名称　西瓜（黄壤，海南）
+分类　水果类及制品
+拉丁学名　Citrullus lanatus
+
+【植物化学物】 SAMPLE-003485
+样品名　西瓜（黄壤，海南）
+表序　P179
+分类　水果类及制品
+芹菜配基 [apigenin]　0.88　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　0.2　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆黄素 [glycitein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+坎二菲醇 [kaempferol]　0.82　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　0.68　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　25.15　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　1.48　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　88.2　g/100g ｜ 每100g

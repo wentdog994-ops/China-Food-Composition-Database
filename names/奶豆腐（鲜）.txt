@@ -1,0 +1,5 @@
+奶豆腐（鲜）
+奶豆腐（鲜） · 鲜 ｜ 104003 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104003.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104003.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104003.html

@@ -1,0 +1,5 @@
+砂糖橘
+砂糖橘 · 黑龙江 ｜ SAMPLE-008112 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008112.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008112.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008112.html

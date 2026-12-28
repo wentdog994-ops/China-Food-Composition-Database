@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002894
+食材ID　FOOD-001678
+名称　葵花子仁（干）
+分类　坚果、种子类及制品
+英文名　Seeds, sunflower seed kernels, dried
+
+【胆碱分项】 SAMPLE-002894
+样品名　葵花子仁（干）
+表序　Cl 173
+英文名　Seeds, sunflower seed kernels, dried
+分类　坚果、种子类及制品
+状态　干制
+甜菜碱 [betaine]　35.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　18.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　5.6　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.3　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　29.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　0.7　mg ｜ 每100g可食部
+总胆碱 [total_choline]　55.0　mg ｜ 每100g可食部

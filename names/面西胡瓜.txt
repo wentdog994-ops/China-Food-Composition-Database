@@ -1,0 +1,5 @@
+面西胡瓜
+面西胡瓜 ｜ 043219 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043219.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043219.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043219.html

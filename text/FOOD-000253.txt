@@ -1,0 +1,6 @@
+查询编号　FOOD-000253
+食材ID　FOOD-000253
+名称　君达菜
+分类　蔬菜类
+拉丁学名　Beta vulgaris var.cicla
+仅名称索引，无独立营养数值。

@@ -1,0 +1,5 @@
+卜卜米
+卜卜米（家乐氏） ｜ SAMPLE-003956 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003956.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003956.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003956.html

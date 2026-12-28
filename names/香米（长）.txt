@@ -1,0 +1,9 @@
+香米（长）
+香米（长） ｜ SAMPLE-002371 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002371.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002371.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002371.html
+香米（长） ｜ SAMPLE-007374 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007374.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007374.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007374.html

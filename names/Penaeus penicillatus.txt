@@ -1,0 +1,5 @@
+Penaeus penicillatus
+长毛对虾[大虾、白露虾] · 大虾 · 白露虾 ｜ 122103 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122103.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122103.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122103.html

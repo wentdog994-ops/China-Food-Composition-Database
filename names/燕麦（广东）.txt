@@ -1,0 +1,5 @@
+燕麦（广东）
+燕麦（广东） ｜ SAMPLE-003331 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003331.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003331.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003331.html

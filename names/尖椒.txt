@@ -1,0 +1,13 @@
+尖椒
+辣椒（代表值）［尖椒］ · 尖椒 ｜ SAMPLE-002135 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002135.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002135.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002135.html
+辣椒（代表值）［尖椒］ · 尖椒 ｜ SAMPLE-007016 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007016.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007016.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007016.html
+尖椒 · 黑龙江 ｜ SAMPLE-008027 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008027.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008027.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008027.html

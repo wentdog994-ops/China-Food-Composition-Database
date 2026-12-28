@@ -1,0 +1,9 @@
+小麦粉（小磨）
+小麦粉（小磨） ｜ SAMPLE-002338 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002338.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002338.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002338.html
+小麦粉（小磨） ｜ SAMPLE-007341 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007341.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007341.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007341.html

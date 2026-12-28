@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003134
+食材ID　FOOD-002058
+名称　食荚菜豆（黄色，罐装，常规包装，沥干水分）
+分类　蔬菜类及制品
+英文名　Beans, snap, yellow, canned, regular pack, drained solids
+
+【叶黄素与玉米黄素】 SAMPLE-003134
+样品名　食荚菜豆（黄色，罐装，常规包装，沥干水分）
+表序　LZ091
+英文名　Beans, snap, yellow, canned, regular pack, drained solids
+分类　蔬菜类及制品
+状态　罐装、沥干水分
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　440.74　μg/100g 可食部 ｜ 每100g可食部

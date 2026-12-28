@@ -1,0 +1,5 @@
+Pea starch noodle
+豌豆粉丝 ｜ 022202 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/022202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/022202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/022202.html

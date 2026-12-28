@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003282
+食材ID　FOOD-000093
+名称　俄式沙拉酱
+分类　调味品类
+英文名　Salad dressing, russian dressing
+
+【叶黄素与玉米黄素】 SAMPLE-003282
+样品名　俄式沙拉酱
+表序　LZ239
+英文名　Salad dressing, russian dressing
+分类　调味品类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　169.93　μg/100g 可食部 ｜ 每100g可食部

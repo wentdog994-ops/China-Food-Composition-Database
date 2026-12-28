@@ -1,0 +1,9 @@
+竹节草
+扁蓄菜（鲜）[竹节草] · 竹节草 · 鲜 ｜ 048009 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048009.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048009.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048009.html
+蓄菜 ｜ FOOD-001691 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001691.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001691.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001691.html

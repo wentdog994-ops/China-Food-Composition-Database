@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003193
+食材ID　FOOD-000525
+名称　总葡萄干麸皮（一种即食谷物）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, GENERAL MILLS, TOTAL Raisin Bran
+
+【叶黄素与玉米黄素】 SAMPLE-003193
+样品名　总葡萄干麸皮（一种即食谷物）
+表序　LZ150
+英文名　Cereals ready-to-eat, GENERAL MILLS, TOTAL Raisin Bran
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　158.18　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,11 @@
+查询编号　SAMPLE-002111
+食材ID　FOOD-001448
+名称　胡萝卜
+分类　蔬菜类及制品
+拉丁学名　Daucus carota var.sativa
+
+【碘】 SAMPLE-002111
+样品名　胡萝卜
+表序　62
+分类　蔬菜类及制品
+碘含量 [iodine]　1.2　μg ｜ 每100g可食部

@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003730
+食材ID　FOOD-001473
+名称　腐乳
+分类　豆类及制品
+英文名　Soybean, curd, fermented
+
+【大豆异黄酮】 SAMPLE-003730
+样品名　腐乳
+表序　I078
+英文名　Soybean, curd, fermented
+分类　豆类及制品
+黄豆甙元 [daidzein]　12.18　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　21.12　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　2.30　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　34.68　mg/100g 可食部 ｜ 每100g可食部

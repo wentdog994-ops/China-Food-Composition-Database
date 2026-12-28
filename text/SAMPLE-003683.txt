@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003683
+食材ID　FOOD-001849
+名称　豇豆（生）
+分类　豆类及制品
+英文名　Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw
+
+【大豆异黄酮】 SAMPLE-003683
+样品名　豇豆（生）
+表序　I031
+英文名　Cowpeas, common (blackeyes, crowder, southern), mature seeds, raw
+分类　豆类及制品
+状态　生
+黄豆甙元 [daidzein]　0.01　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.02　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　0.03　mg/100g 可食部 ｜ 每100g可食部

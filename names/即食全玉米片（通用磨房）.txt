@@ -1,0 +1,5 @@
+即食全玉米片（通用磨房）
+即食全玉米片（通用磨房） ｜ SAMPLE-003192 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003192.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003192.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003192.html

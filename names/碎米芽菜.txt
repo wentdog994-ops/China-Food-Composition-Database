@@ -1,0 +1,9 @@
+碎米芽菜
+碎米芽菜 ｜ SAMPLE-002321 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002321.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002321.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002321.html
+碎米芽菜 ｜ SAMPLE-007321 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007321.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007321.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007321.html

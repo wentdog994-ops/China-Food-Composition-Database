@@ -1,0 +1,5 @@
+Pacific sandperch
+太平洋拟鲈 ｜ SAMPLE-008450 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008450.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008450.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008450.html

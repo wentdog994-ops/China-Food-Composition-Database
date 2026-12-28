@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003272
+食材ID　FOOD-001802
+名称　西瓜
+分类　水果类及制品
+英文名　Watermelon, raw
+拉丁学名　Citrullus lanatus
+
+【叶黄素与玉米黄素】 SAMPLE-003272
+样品名　西瓜
+表序　LZ229
+英文名　Watermelon, raw
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　8.04　μg/100g 可食部 ｜ 每100g可食部

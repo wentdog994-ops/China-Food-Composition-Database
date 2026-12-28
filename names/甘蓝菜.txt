@@ -1,0 +1,13 @@
+甘蓝菜
+芥蓝[甘蓝菜、盖蓝菜] · 甘蓝菜 · 盖蓝菜 · 去老茎，数斤混合打匀 · 生、鲜。见附图 ｜ 045215 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045215.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045215.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045215.html
+芥蓝（代表值）［甘蓝菜，盖蓝菜］ · 甘蓝菜 · 盖蓝菜 ｜ SAMPLE-002178 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002178.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002178.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002178.html
+芥蓝（代表值）［甘蓝菜、盖蓝菜］ · 甘蓝菜 · 盖蓝菜 ｜ SAMPLE-007059 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007059.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007059.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007059.html

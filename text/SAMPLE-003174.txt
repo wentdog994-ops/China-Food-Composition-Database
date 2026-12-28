@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003174
+食材ID　FOOD-001659
+名称　葡萄干麸皮（一种即食谷物，家乐氏 S RAISIN BRAN）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S RAISIN BRAN
+
+【叶黄素与玉米黄素】 SAMPLE-003174
+样品名　葡萄干麸皮（一种即食谷物，家乐氏 S RAISIN BRAN）
+表序　LZ131
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S RAISIN BRAN
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　119.67　μg/100g 可食部 ｜ 每100g可食部

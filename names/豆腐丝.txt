@@ -1,0 +1,17 @@
+豆腐丝
+豆腐丝 ｜ 031501 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031501.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031501.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031501.html
+豆腐丝（干） · 干制 ｜ 031502 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031502.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031502.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031502.html
+豆腐丝（油） ｜ 031503 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031503.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031503.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031503.html
+豆腐丝 ｜ SAMPLE-002911 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002911.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002911.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002911.html

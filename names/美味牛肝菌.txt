@@ -1,0 +1,9 @@
+美味牛肝菌
+牛肝菌（白）[美味牛肝菌] · 美味牛肝菌 · 云南 · 见附图 ｜ 051042 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051042.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051042.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051042.html
+牛肝菌（白、干）[美味牛肝菌] · 美味牛肝菌 · 干制 · 四川 · 数包等量混合磨碎 · 野香牌 ｜ 051043 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051043.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051043.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051043.html

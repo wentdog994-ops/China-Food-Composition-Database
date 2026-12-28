@@ -1,0 +1,13 @@
+油条
+油条 ｜ 011409 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011409.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011409.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011409.html
+油条 ｜ SAMPLE-003790 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003790.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003790.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003790.html
+油条 · 黑龙江 ｜ SAMPLE-007939 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007939.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007939.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007939.html

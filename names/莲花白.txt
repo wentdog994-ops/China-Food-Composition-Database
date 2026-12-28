@@ -1,0 +1,83 @@
+莲花白
+
+同组候选，需核实样品
+圆白菜，卷心菜 · 圆白菜 · 卷心菜 ｜ 045201 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045201.html
+结球甘蓝（绿）[圆白菜] · 圆白菜 · 去粗根，数个各取1/4，混合打匀 · 生、鲜。见附图 ｜ 045210 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045210.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045210.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045210.html
+结球甘蓝（紫）[圆白菜] · 圆白菜 · 去粗根，数个各取1/4，混合打匀 · 生、鲜。见附图 ｜ 045211 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045211.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045211.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045211.html
+甘蓝（绿，代表值）［圆白菜］ · 圆白菜 ｜ SAMPLE-002168 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002168.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002168.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002168.html
+甘蓝［圆白菜］ · 圆白菜 ｜ SAMPLE-002169 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002169.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002169.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002169.html
+结球甘蓝（绿） ｜ SAMPLE-002171 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002171.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002171.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002171.html
+结球甘蓝（紫） ｜ SAMPLE-002172 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002172.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002172.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002172.html
+圆白菜［甘蓝，卷心菜］ · 甘蓝 · 卷心菜 ｜ SAMPLE-002488 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002488.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002488.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002488.html
+包心菜（不加盐水煮后沥干水分） · 煮 ｜ SAMPLE-002781 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002781.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002781.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002781.html
+包心菜（生） · 生 ｜ SAMPLE-002782 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002782.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002782.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002782.html
+圆白菜 ｜ SAMPLE-002921 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002921.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002921.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002921.html
+圆白菜 ｜ SAMPLE-002989 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002989.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002989.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002989.html
+卷心菜（生） · 生 ｜ SAMPLE-003057 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003057.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003057.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003057.html
+卷心菜（不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003058 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003058.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003058.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003058.html
+洋白菜（卷心菜，天津） ｜ SAMPLE-003408 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003408.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003408.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003408.html
+甘蓝（代表值，绿）［圆白菜］ · 圆白菜 ｜ SAMPLE-007049 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007049.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007049.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007049.html
+甘蓝［圆白菜］ · 圆白菜 ｜ SAMPLE-007050 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007050.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007050.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007050.html
+结球甘蓝（绿） ｜ SAMPLE-007052 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007052.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007052.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007052.html
+结球甘蓝（紫） ｜ SAMPLE-007053 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007053.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007053.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007053.html
+圆白菜［甘蓝、卷心菜］ · 甘蓝 · 卷心菜 ｜ SAMPLE-007491 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007491.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007491.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007491.html

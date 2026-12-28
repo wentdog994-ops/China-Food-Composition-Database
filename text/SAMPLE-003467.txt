@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003467
+食材ID　FOOD-001587
+名称　茶树菇（重庆，秋冬）
+分类　菌藻类
+
+【植物化学物】 SAMPLE-003467
+样品名　茶树菇（重庆，秋冬）
+表序　P161
+分类　菌藻类
+芹菜配基 [apigenin]　1.11　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　1.28　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　1.22　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　157　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　0.20　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　586　μg/100g 鲜重 ｜ 每100g鲜重
+水分 [water]　92.0　g/100g ｜ 每100g

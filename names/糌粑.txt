@@ -1,0 +1,9 @@
+糌粑
+糌粑 ｜ SAMPLE-002381 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002381.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002381.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002381.html
+糌粑 ｜ SAMPLE-007384 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007384.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007384.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007384.html

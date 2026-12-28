@@ -1,0 +1,5 @@
+山杨梅
+杨梅[树梅，山杨梅] · 树梅 · 山杨梅 ｜ 065015 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065015.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065015.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065015.html

@@ -1,0 +1,5 @@
+鲅鱼（烤）
+鲅鱼（烤） · 烤 · 黑龙江 ｜ SAMPLE-008218 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008218.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008218.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008218.html

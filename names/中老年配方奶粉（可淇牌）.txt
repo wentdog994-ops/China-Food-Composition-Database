@@ -1,0 +1,5 @@
+中老年配方奶粉（可淇牌）
+中老年配方奶粉（可淇牌） · 广东 · 主要原料：鲜牛奶、脱脂奶粉、脱盐乳清粉、麦芽糊精、矿物质、维生素等 ｜ 102802 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102802.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102802.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102802.html

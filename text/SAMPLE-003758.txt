@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003758
+食材ID　FOOD-000344
+名称　大豆粗粉（脱脂，生）
+分类　提取物和原料类
+英文名　Soy meal, defatted, raw
+
+【大豆异黄酮】 SAMPLE-003758
+样品名　大豆粗粉（脱脂，生）
+表序　I106
+英文名　Soy meal, defatted, raw
+分类　提取物和原料类
+状态　生
+黄豆甙元 [daidzein]　80.77　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　114.71　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　16.12　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　209.58　mg/100g 可食部 ｜ 每100g可食部

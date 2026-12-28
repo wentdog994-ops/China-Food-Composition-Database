@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007855
+食材ID　FOOD-000001
+名称　鸡肝（炖）
+分类　禽肉类及制品
+英文名　Chicken, liver, all classes, cooked, simmered
+
+【胆碱分项】 SAMPLE-007855
+样品名　鸡肝（炖）
+表序　CI 031
+英文名　Chicken, liver, all classes, cooked, simmered
+分类　禽肉类及制品
+状态　炖
+甜菜碱 [betaine]　13.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　48.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　8.8　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　4.9　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　210.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　15.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　290.0　mg ｜ 每100g可食部

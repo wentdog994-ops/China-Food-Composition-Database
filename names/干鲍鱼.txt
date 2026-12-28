@@ -1,0 +1,9 @@
+干鲍鱼
+干鲍鱼 · 黑龙江 ｜ SAMPLE-008323 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008323.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008323.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008323.html
+干鲍鱼（发后） · 黑龙江 ｜ SAMPLE-008331 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008331.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008331.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008331.html

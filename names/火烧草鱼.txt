@@ -1,0 +1,5 @@
+火烧草鱼
+赤眼鳟[金目鱼] · 金目鱼 ｜ 121103 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121103.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121103.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121103.html

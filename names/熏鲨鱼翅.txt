@@ -1,0 +1,5 @@
+熏鲨鱼翅
+熏鲨鱼翅（俄式） · 黑龙江 ｜ SAMPLE-008273 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008273.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008273.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008273.html

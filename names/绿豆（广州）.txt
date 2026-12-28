@@ -1,0 +1,5 @@
+绿豆（广州）
+绿豆（广州） ｜ SAMPLE-003374 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003374.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003374.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003374.html

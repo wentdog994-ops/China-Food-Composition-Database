@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003179
+食材ID　FOOD-000459
+名称　小麦麦片早餐（通用磨坊）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, GENERAL MILLS, Wheat CHEX
+
+【叶黄素与玉米黄素】 SAMPLE-003179
+样品名　小麦麦片早餐（通用磨坊）
+表序　LZ136
+英文名　Cereals ready-to-eat, GENERAL MILLS, Wheat CHEX
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　206.67　μg/100g 可食部 ｜ 每100g可食部

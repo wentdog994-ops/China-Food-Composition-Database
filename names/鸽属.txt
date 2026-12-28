@@ -1,0 +1,5 @@
+鸽属
+鸽 ｜ 099001 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/099001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/099001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/099001.html

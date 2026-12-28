@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002957
+食材ID　FOOD-000606
+名称　木瓜
+分类　水果类
+
+【植物甾醇】 SAMPLE-002957
+样品名　木瓜
+表序　Ps063
+分类　水果类
+β-谷甾烷醇 [beta_sitostanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+β-谷甾醇 [beta_sitosterol]　8.63　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　5.35　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　16.86　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　2.87　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,18 @@
+查询编号　SAMPLE-007906
+食材ID　FOOD-002333
+名称　黄油（含盐）
+分类　乳类及制品
+英文名　Butter, with salt
+
+【胆碱分项】 SAMPLE-007906
+样品名　黄油（含盐）
+表序　CI 082
+英文名　Butter, with salt
+分类　乳类及制品
+甜菜碱 [betaine]　0.3　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　0.6　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.2　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.7　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　11.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　5.4　mg ｜ 每100g可食部
+总胆碱 [total_choline]　19.0　mg ｜ 每100g可食部

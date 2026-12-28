@@ -1,0 +1,5 @@
+葵花子油（古船，压榨，一级）
+葵花子油（古船，压榨，一级） · 数桶混合 · 液态 ｜ 192145 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192145.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192145.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192145.html

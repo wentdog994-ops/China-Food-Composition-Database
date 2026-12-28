@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003694
+食材ID　FOOD-000351
+名称　大豆饮料
+分类　豆类及制品
+英文名　Soy drink
+
+【大豆异黄酮】 SAMPLE-003694
+样品名　大豆饮料
+表序　I042
+英文名　Soy drink
+分类　豆类及制品
+黄豆甙元 [daidzein]　2.75　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　5.10　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　7.85　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+松江肠
+松江肠 ｜ 081411 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081411.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081411.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081411.html

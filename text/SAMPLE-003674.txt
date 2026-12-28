@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003674
+食材ID　FOOD-001341
+名称　红花菜豆（生）
+分类　豆类及制品
+英文名　Beans, scarlet runner, mature seeds, raw
+
+【大豆异黄酮】 SAMPLE-003674
+样品名　红花菜豆（生）
+表序　I022
+英文名　Beans, scarlet runner, mature seeds, raw
+分类　豆类及制品
+状态　生
+黄豆甙元 [daidzein]　0.05　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.07　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　0.12　mg/100g 可食部 ｜ 每100g可食部

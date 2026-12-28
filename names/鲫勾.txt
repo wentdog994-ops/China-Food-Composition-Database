@@ -1,0 +1,5 @@
+鲫勾
+海鳗[鲫勾] · 鲫勾 ｜ 121208 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121208.html

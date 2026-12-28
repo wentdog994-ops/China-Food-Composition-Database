@@ -1,0 +1,19 @@
+鸡腿（鸡大腿）
+
+同组候选，需核实样品
+鸡腿 · 去皮、去骨，数斤混合打匀 · 生，冷冻 ｜ 091113 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091113.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091113.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091113.html
+鸡腿 · 北京 · 去骨，数斤等量混合打匀 · 生、鲜 ｜ 091118 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091118.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091118.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091118.html
+鸡腿（肉鸡，去骨） · 去骨 · 湖北 · 去骨，数斤等量混合打匀 · 生、鲜 ｜ 091119 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091119.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091119.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091119.html
+鸡腿 ｜ 091110 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091110.html

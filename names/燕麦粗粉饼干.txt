@@ -1,0 +1,5 @@
+燕麦粗粉饼干
+燕麦粗粉饼干 ｜ SAMPLE-003976 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003976.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003976.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003976.html

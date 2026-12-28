@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003164
+食材ID　FOOD-000225
+名称　即食玉米片（家乐氏）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes
+
+【叶黄素与玉米黄素】 SAMPLE-003164
+样品名　即食玉米片（家乐氏）
+表序　LZ121
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S Corn Flakes
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　339.29　μg/100g 可食部 ｜ 每100g可食部

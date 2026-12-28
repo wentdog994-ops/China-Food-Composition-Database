@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003265
+食材ID　FOOD-001799
+名称　西梅干（煨熟，未加糖）
+分类　水果类及制品
+英文名　Plums, dried (prunes), stewed, without added sugar
+
+【叶黄素与玉米黄素】 SAMPLE-003265
+样品名　西梅干（煨熟，未加糖）
+表序　LZ222
+英文名　Plums, dried (prunes), stewed, without added sugar
+分类　水果类及制品
+状态　干制
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　64.92　μg/100g 可食部 ｜ 每100g可食部

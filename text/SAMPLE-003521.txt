@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003521
+食材ID　FOOD-000054
+名称　乳橘（武汉，春夏）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003521
+样品名　乳橘（武汉，春夏）
+表序　P215
+分类　水果类及制品
+芹菜配基 [apigenin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+矢车菊素 [cyanidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆甙元 [daidzein]　0.09　mg/100g 鲜重 ｜ 每100g鲜重
+飞燕草素 [delphinidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+染料木黄酮 [genistein]　0.23　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆黄素 [glycitein]　0.09　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　1.17　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+杨梅黄酮 [myricetin]　41.20　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+白藜芦醇苷 [polydatin]　2570　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　5.79　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　68.9　g/100g ｜ 每100g

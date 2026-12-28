@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002790
+食材ID　FOOD-001095
+名称　甜玉米粒（黄色，冷冻，去玉米穗轴，不加盐水煮后沥干）
+分类　蔬菜类及制品
+英文名　Corn, sweet yellow, frozen, kernels cut of cob, boiled, drained, without salt
+
+【胆碱分项】 SAMPLE-002790
+样品名　甜玉米粒（黄色，冷冻，去玉米穗轴，不加盐水煮后沥干）
+表序　Cl 069
+英文名　Corn, sweet yellow, frozen, kernels cut of cob, boiled, drained, without salt
+分类　蔬菜类及制品
+状态　冷冻、煮
+甜菜碱 [betaine]　0.2　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　8.9　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.6　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.7　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　11.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　22.0　mg ｜ 每100g可食部

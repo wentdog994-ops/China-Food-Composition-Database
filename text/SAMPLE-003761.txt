@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003761
+食材ID　FOOD-000346
+名称　大豆蛋白提取物
+分类　提取物和原料类
+英文名　Soy protein isolate
+
+【大豆异黄酮】 SAMPLE-003761
+样品名　大豆蛋白提取物
+表序　I109
+英文名　Soy protein isolate
+分类　提取物和原料类
+黄豆甙元 [daidzein]　30.81　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　57.28　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　8.54　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　91.05　mg/100g 可食部 ｜ 每100g可食部

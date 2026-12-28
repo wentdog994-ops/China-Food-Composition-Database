@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003153
+食材ID　FOOD-001477
+名称　自发面粉（各种用途）
+分类　谷类及制品
+英文名　Wheat flour, white, all-purpose, self-rising, enriched
+
+【叶黄素与玉米黄素】 SAMPLE-003153
+样品名　自发面粉（各种用途）
+表序　LZ110
+英文名　Wheat flour, white, all-purpose, self-rising, enriched
+分类　谷类及制品
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　18.40　μg/100g 可食部 ｜ 每100g可食部

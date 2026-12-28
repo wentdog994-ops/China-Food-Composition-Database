@@ -1,0 +1,5 @@
+花生油（润之家）
+花生油（润之家） · 数桶混合 · 液态 ｜ 192091 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192091.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192091.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192091.html

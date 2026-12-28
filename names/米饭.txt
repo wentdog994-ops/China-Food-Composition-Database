@@ -1,0 +1,25 @@
+米饭
+米饭（蒸，代表值） · 蒸 ｜ 012401x ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012401x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012401x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012401x.html
+米饭（蒸） ｜ 012401 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012401.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012401.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012401.html
+米饭 ｜ SAMPLE-002376 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002376.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002376.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002376.html
+米饭（籼米） ｜ SAMPLE-002377 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002377.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002377.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002377.html
+米饭 ｜ SAMPLE-007379 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007379.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007379.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007379.html
+米饭（籼米） ｜ SAMPLE-007380 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007380.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007380.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007380.html

@@ -1,0 +1,33 @@
+全麦粉
+全麦粉（整粒，中式细纤） ｜ SAMPLE-002346 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002346.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002346.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002346.html
+全麦粉（整粒，烘焙，中高筋） ｜ SAMPLE-002347 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002347.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002347.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002347.html
+全麦粉（黑，整粒，中式，高筋） ｜ SAMPLE-002348 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002348.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002348.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002348.html
+全麦粉 ｜ SAMPLE-002895 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002895.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002895.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002895.html
+全麦粉（整粒，中式细纤） ｜ SAMPLE-007349 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007349.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007349.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007349.html
+全麦粉（整粒，烘焙，中高筋） ｜ SAMPLE-007350 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007350.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007350.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007350.html
+全麦粉（黑，整粒，中式，高筋） ｜ SAMPLE-007351 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007351.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007351.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007351.html
+全麦粉 · 黑龙江 ｜ SAMPLE-007926 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007926.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007926.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007926.html

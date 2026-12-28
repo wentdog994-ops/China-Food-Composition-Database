@@ -1,0 +1,5 @@
+印度苹果
+印度苹果 ｜ 061116 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061116.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061116.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061116.html

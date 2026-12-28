@@ -1,0 +1,6 @@
+查询编号　FOOD-001923
+食材ID　FOOD-001923
+名称　酿酒酵母
+分类　菌藻类
+拉丁学名　Saccharomyces cerevisiae
+仅名称索引，无独立营养数值。

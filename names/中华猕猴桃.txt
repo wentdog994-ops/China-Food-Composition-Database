@@ -1,0 +1,5 @@
+中华猕猴桃
+中华猕猴桃[毛叶猕猴桃] · 毛叶猕猴桃 ｜ 063909 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063909.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063909.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063909.html

@@ -1,0 +1,5 @@
+鸡（土鸡，家养）
+鸡（土鸡，家养） ｜ 091102 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091102.html

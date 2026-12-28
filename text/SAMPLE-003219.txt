@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003219
+食材ID　FOOD-000644
+名称　枣椰子（deglet noor，一种突尼斯水果）
+分类　水果类及制品
+英文名　Dates, deglet noor
+
+【叶黄素与玉米黄素】 SAMPLE-003219
+样品名　枣椰子（deglet noor，一种突尼斯水果）
+表序　LZ176
+英文名　Dates, deglet noor
+分类　水果类及制品
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　75.28　μg/100g 可食部 ｜ 每100g可食部

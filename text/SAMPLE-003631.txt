@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003631
+食材ID　FOOD-000712
+名称　榛子（重庆）
+分类　坚果、种子类
+
+【植物化学物】 SAMPLE-003631
+样品名　榛子（重庆）
+表序　P325
+分类　坚果、种子类
+芹菜配基 [apigenin]　1.54　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　1.64　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+杨梅黄酮 [myricetin]　2.25　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　1.79　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　—　g/100g ｜ 每100g ｜ 未检测

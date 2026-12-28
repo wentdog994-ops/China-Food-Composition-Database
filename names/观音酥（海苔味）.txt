@@ -1,0 +1,5 @@
+观音酥（海苔味）
+观音酥（海苔味） ｜ SAMPLE-007284 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007284.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007284.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007284.html

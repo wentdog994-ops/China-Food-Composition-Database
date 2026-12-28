@@ -1,0 +1,17 @@
+猪肚
+猪肚 ｜ 081202 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081202.html
+猪肚 · 河北 · 数份等量混合打匀 · 生 ｜ 081213 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081213.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081213.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081213.html
+猪肚（代表值） ｜ SAMPLE-007158 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007158.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007158.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007158.html
+猪肚（熟） · 熟 · 黑龙江 ｜ SAMPLE-008147 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008147.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008147.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008147.html

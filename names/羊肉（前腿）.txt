@@ -1,0 +1,9 @@
+羊肉（前腿）
+羊肉（前腿） · 数份等量混合打匀 · 生，瘦 ｜ 083115 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083115.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083115.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083115.html
+羊肉（前腿） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 083119 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083119.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083119.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083119.html

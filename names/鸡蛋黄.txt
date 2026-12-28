@@ -1,0 +1,9 @@
+鸡蛋黄
+鸡蛋黄 ｜ 111107 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111107.html
+鸡蛋黄（乌骨鸡） ｜ 111108 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111108.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111108.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111108.html

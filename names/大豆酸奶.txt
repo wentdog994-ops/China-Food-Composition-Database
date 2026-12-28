@@ -1,0 +1,5 @@
+大豆酸奶
+大豆酸奶 ｜ SAMPLE-003693 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003693.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003693.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003693.html

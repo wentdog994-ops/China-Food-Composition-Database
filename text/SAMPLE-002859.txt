@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002859
+食材ID　FOOD-001347
+名称　红葡萄柚（粉红葡萄柚）
+分类　水果类及制品
+英文名　Grapefruit, raw, pink and red, all areas
+
+【胆碱分项】 SAMPLE-002859
+样品名　红葡萄柚（粉红葡萄柚）
+表序　Cl 138
+英文名　Grapefruit, raw, pink and red, all areas
+分类　水果类及制品
+状态　生
+甜菜碱 [betaine]　0.2　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　3.6　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.2　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.3　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　2.6　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　7.5　mg ｜ 每100g可食部

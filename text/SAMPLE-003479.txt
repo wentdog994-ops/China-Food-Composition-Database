@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003479
+食材ID　FOOD-001096
+名称　甜瓜（青，天津）
+分类　水果类及制品
+拉丁学名　Cucumis melon
+
+【植物化学物】 SAMPLE-003479
+样品名　甜瓜（青，天津）
+表序　P173
+分类　水果类及制品
+芹菜配基 [apigenin]　0.87　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆甙元 [daidzein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+飞燕草素 [delphinidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+染料木黄酮 [genistein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆黄素 [glycitein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+坎二菲醇 [kaempferol]　0.40　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　0.24　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　4.52　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+白藜芦醇苷 [polydatin]　300　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　0.50　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　1380　μg/100g 鲜重 ｜ 每100g鲜重
+水分 [water]　93.1　g/100g ｜ 每100g

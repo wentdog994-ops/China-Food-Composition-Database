@@ -1,0 +1,9 @@
+Button mushroom
+蘑菇（鲜蘑） ｜ 051011 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051011.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051011.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051011.html
+白蘑菇[双孢蘑菇、洋蘑菇] · 双孢蘑菇 · 洋蘑菇 · 中国台湾 ｜ 051028 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051028.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051028.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051028.html

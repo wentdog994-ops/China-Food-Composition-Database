@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003254
+食材ID　FOOD-000675
+名称　桃干（硫化，未烹饪的）
+分类　水果类及制品
+英文名　Peaches, dried, sulfured, uncooked
+
+【叶黄素与玉米黄素】 SAMPLE-003254
+样品名　桃干（硫化，未烹饪的）
+表序　LZ211
+英文名　Peaches, dried, sulfured, uncooked
+分类　水果类及制品
+状态　干制
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　558.97　μg/100g 可食部 ｜ 每100g可食部

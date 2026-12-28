@@ -1,0 +1,5 @@
+智利鳕鱼
+智利鳕鱼 ｜ SAMPLE-008449 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008449.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008449.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008449.html

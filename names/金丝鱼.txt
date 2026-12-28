@@ -1,0 +1,5 @@
+金丝鱼
+金丝鱼 ｜ SAMPLE-007208 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007208.html

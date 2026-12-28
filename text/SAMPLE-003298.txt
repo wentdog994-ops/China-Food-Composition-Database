@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003298
+食材ID　FOOD-000878
+名称　混合果仁（加盐干烤，包括花生）
+分类　坚果类
+英文名　Nuts, mixed nuts, dry roasted, with peanuts, with salt added
+
+【叶黄素与玉米黄素】 SAMPLE-003298
+样品名　混合果仁（加盐干烤，包括花生）
+表序　LZ255
+英文名　Nuts, mixed nuts, dry roasted, with peanuts, with salt added
+分类　坚果类
+状态　烤
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　21.16　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+饺子（猪肉香菇馅）
+饺子（猪肉香菇馅） · 黑龙江 ｜ SAMPLE-008342 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008342.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008342.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008342.html

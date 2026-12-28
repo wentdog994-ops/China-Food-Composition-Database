@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003716
+食材ID　FOOD-001832
+名称　豆腐（熟）
+分类　豆类及制品
+英文名　Tofu, firm, cooked
+
+【大豆异黄酮】 SAMPLE-003716
+样品名　豆腐（熟）
+表序　I064
+英文名　Tofu, firm, cooked
+分类　豆类及制品
+状态　熟
+黄豆甙元 [daidzein]　10.26　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　10.83　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　1.35　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　22.05　mg/100g 可食部 ｜ 每100g可食部

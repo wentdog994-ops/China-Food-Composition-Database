@@ -1,0 +1,5 @@
+泥鳅鱼
+泥鳅鱼 · 黑龙江 ｜ SAMPLE-008222 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008222.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008222.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008222.html

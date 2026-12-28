@@ -1,0 +1,5 @@
+花生酱（添加omega-3，乳脂状）
+花生酱（添加omega-3，乳脂状） ｜ SAMPLE-002767 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002767.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002767.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002767.html

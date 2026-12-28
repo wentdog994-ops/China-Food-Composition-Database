@@ -1,0 +1,5 @@
+腰果（油炸，加盐）
+腰果（油炸，加盐） · 炸 ｜ SAMPLE-002879 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002879.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002879.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002879.html

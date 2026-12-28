@@ -1,0 +1,13 @@
+鲮鱼
+鲮鱼[雪鲮] · 雪鲮 ｜ 121124 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121124.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121124.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121124.html
+鲮鱼（罐头） · 罐头 ｜ 121125 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121125.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121125.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121125.html
+鲮鱼（豆豉，熟） · 熟 · 广东 · 数罐混合打匀 · 熟，罐装。主要原料：鲮鱼、植物油、豆豉、食盐、糖等。商品名：豆豉鲮鱼。甘竹牌 ｜ 121407 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121407.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121407.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121407.html

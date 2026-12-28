@@ -1,0 +1,13 @@
+玉米粒
+玉米粒（黄、干） · 干制 · 混合均匀磨碎 · 生，散装 ｜ 013108 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/013108.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/013108.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/013108.html
+玉米粒（干） · 干制 ｜ SAMPLE-002072 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002072.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002072.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002072.html
+玉米粒（干） · 干制 ｜ SAMPLE-006953 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006953.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006953.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006953.html

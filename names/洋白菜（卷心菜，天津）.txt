@@ -1,0 +1,5 @@
+洋白菜（卷心菜，天津）
+洋白菜（卷心菜，天津） ｜ SAMPLE-003408 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003408.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003408.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003408.html

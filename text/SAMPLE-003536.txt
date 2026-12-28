@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003536
+食材ID　FOOD-000900
+名称　火龙果（越南进口，春夏）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003536
+样品名　火龙果（越南进口，春夏）
+表序　P230
+分类　水果类及制品
+芹菜配基 [apigenin]　0.84　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆甙元 [daidzein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+飞燕草素 [delphinidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+染料木黄酮 [genistein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆黄素 [glycitein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+坎二菲醇 [kaempferol]　0.52　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　0.52　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　14.09　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　1.26　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　87.4　g/100g ｜ 每100g

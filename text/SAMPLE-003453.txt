@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003453
+食材ID　FOOD-002224
+名称　鸡尾菇（广东）
+分类　菌藻类
+
+【植物化学物】 SAMPLE-003453
+样品名　鸡尾菇（广东）
+表序　P147
+分类　菌藻类
+芹菜配基 [apigenin]　0.93　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　0.01　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　0.46　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　0.22　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　0.90　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　3　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　90.7　g/100g ｜ 每100g

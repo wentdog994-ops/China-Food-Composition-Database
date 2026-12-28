@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003291
+食材ID　FOOD-001414
+名称　美洲山核桃
+分类　坚果类
+英文名　Nuts, pecans
+
+【叶黄素与玉米黄素】 SAMPLE-003291
+样品名　美洲山核桃
+表序　LZ248
+英文名　Nuts, pecans
+分类　坚果类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　17.64　μg/100g 可食部 ｜ 每100g可食部

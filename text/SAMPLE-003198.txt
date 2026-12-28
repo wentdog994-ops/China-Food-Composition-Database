@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003198
+食材ID　FOOD-000246
+名称　可可泡芙（即食谷物，通用磨房）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, GENERAL MILLS, COCOA PUFFS
+
+【叶黄素与玉米黄素】 SAMPLE-003198
+样品名　可可泡芙（即食谷物，通用磨房）
+表序　LZ155
+英文名　Cereals ready-to-eat, GENERAL MILLS, COCOA PUFFS
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　183.33　μg/100g 可食部 ｜ 每100g可食部

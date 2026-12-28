@@ -1,0 +1,5 @@
+Palm oil
+棕榈油 ｜ 192018 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192018.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192018.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192018.html

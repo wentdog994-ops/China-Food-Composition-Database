@@ -1,0 +1,5 @@
+草莓（重庆，秋冬）
+草莓（重庆，秋冬） ｜ SAMPLE-003494 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003494.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003494.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003494.html

@@ -1,0 +1,49 @@
+小白菜
+小白菜[青菜] · 青菜 · 去根，数份取数斤混合打匀 · 生、鲜。见附图 ｜ 045120 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045120.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045120.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045120.html
+小白菜（代表值） ｜ SAMPLE-002164 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002164.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002164.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002164.html
+小白菜 ｜ SAMPLE-002165 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002165.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002165.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002165.html
+小白菜 ｜ SAMPLE-002487 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002487.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002487.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002487.html
+小白菜 ｜ SAMPLE-002987 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002987.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002987.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002987.html
+小白菜（广东，秋冬） ｜ SAMPLE-003404 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003404.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003404.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003404.html
+小白菜（天津，春夏） ｜ SAMPLE-003405 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003405.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003405.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003405.html
+小白菜（重庆，秋冬） ｜ SAMPLE-003406 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003406.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003406.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003406.html
+小白菜（代表值） ｜ SAMPLE-007045 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007045.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007045.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007045.html
+小白菜 ｜ SAMPLE-007046 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007046.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007046.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007046.html
+小白菜 ｜ SAMPLE-007490 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007490.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007490.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007490.html
+青菜 ｜ FOOD-002024 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002024.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002024.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002024.html

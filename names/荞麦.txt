@@ -1,0 +1,25 @@
+荞麦
+荞麦 ｜ 019005 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019005.html
+荞麦（带皮） · 带皮 ｜ 019006 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019006.html
+荞麦（广州） ｜ SAMPLE-003335 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003335.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003335.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003335.html
+荞麦（武汉） ｜ SAMPLE-003336 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003336.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003336.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003336.html
+荞麦（黄） ｜ SAMPLE-003818 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003818.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003818.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003818.html
+荞麦 · 黑龙江 ｜ SAMPLE-007969 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007969.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007969.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007969.html

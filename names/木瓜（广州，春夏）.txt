@@ -1,0 +1,5 @@
+木瓜（广州，春夏）
+木瓜（广州，春夏） ｜ SAMPLE-003574 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003574.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003574.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003574.html

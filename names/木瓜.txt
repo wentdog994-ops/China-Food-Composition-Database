@@ -1,0 +1,41 @@
+木瓜
+木瓜[番木瓜] · 番木瓜 ｜ 065012 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065012.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065012.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065012.html
+木瓜[番木瓜] · 番木瓜 · 云南 · 见附图 ｜ 065027 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065027.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065027.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065027.html
+木瓜（野） ｜ SAMPLE-002546 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002546.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002546.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002546.html
+木瓜 ｜ SAMPLE-002957 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002957.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002957.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002957.html
+木瓜（广州，春夏） ｜ SAMPLE-003574 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003574.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003574.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003574.html
+木瓜（重庆，秋冬） ｜ SAMPLE-003575 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003575.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003575.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003575.html
+木瓜（野） ｜ SAMPLE-007549 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007549.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007549.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007549.html
+木瓜 · 广东 ｜ SAMPLE-008026 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008026.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008026.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008026.html
+木瓜 · 黑龙江 ｜ SAMPLE-008121 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008121.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008121.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008121.html
+文冠果 ｜ FOOD-000557 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000557.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000557.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000557.html

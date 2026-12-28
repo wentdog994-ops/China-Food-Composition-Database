@@ -1,0 +1,9 @@
+青白萝卜
+青白萝卜 ｜ SAMPLE-002110 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002110.html
+青白萝卜 ｜ SAMPLE-006991 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006991.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006991.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006991.html

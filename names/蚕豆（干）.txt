@@ -1,0 +1,5 @@
+蚕豆（干）
+蚕豆（干） · 干制 ｜ 035101 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035101.html

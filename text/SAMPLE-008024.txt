@@ -1,0 +1,16 @@
+查询编号　SAMPLE-008024
+食材ID　FOOD-001557
+名称　苦瓜
+分类　蔬菜类及制品
+拉丁学名　Momordica charantia
+
+【嘌呤】 SAMPLE-008024
+样品名　苦瓜
+表序　102
+分类　蔬菜类及制品
+产地　黑龙江
+腺嘌呤 [adenine]　4.2　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　3.9　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　1.3　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　12　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　2.7　mg/100g 可食部 ｜ 每100g可食部

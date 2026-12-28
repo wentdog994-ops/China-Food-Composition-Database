@@ -1,0 +1,18 @@
+查询编号　SAMPLE-002730
+食材ID　FOOD-001060
+名称　玉米糠（粗）
+分类　谷类及制品
+英文名　Corn bran, crude
+
+【胆碱分项】 SAMPLE-002730
+样品名　玉米糠（粗）
+表序　Cl 009
+英文名　Corn bran, crude
+分类　谷类及制品
+甜菜碱 [betaine]　4.6　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　15.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.6　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.3　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　2.2　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　0.2　mg ｜ 每100g可食部
+总胆碱 [total_choline]　18.0　mg ｜ 每100g可食部

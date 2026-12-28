@@ -1,0 +1,5 @@
+葫芦条
+葫芦条（干） · 干制 ｜ 043207 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043207.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043207.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043207.html

@@ -1,0 +1,7 @@
+查询编号　133005
+食物编码　133005
+食材ID　FOOD-000053
+名称　乳儿糕
+分类　婴幼儿食品
+英文名　Infant formula, mixture of rice, wheat and sugar
+仅名称索引，无独立营养数值。

@@ -1,0 +1,46 @@
+黑鱼
+乌鳢[黑鱼、乌鱼、生鱼] · 黑鱼 · 乌鱼 · 生鱼 ｜ 121116 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121116.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121116.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121116.html
+乌鳢（野生）[黑鱼、乌鱼、生鱼] · 黑鱼 · 乌鱼 · 生鱼 · 去刺，带皮，样品混合匀样 · 鲜，野生 ｜ 121135 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121135.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121135.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121135.html
+乌鳢［黑鱼］ · 黑鱼 ｜ SAMPLE-002287 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002287.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002287.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002287.html
+乌鳢［黑鱼］ · 黑鱼 ｜ SAMPLE-007212 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007212.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007212.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007212.html
+乌鳢［黑鱼］ · 黑鱼 ｜ SAMPLE-007623 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007623.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007623.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007623.html
+黑鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008226 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008226.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008226.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008226.html
+黑鱼 · 黑龙江 ｜ SAMPLE-008239 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008239.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008239.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008239.html
+同组候选，需核实样品
+青鱼[青皮鱼、青鳞鱼、青混] · 青皮鱼 · 青鳞鱼 · 青混 ｜ 121115 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121115.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121115.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121115.html
+青鱼［青皮鱼，青混］ · 青皮鱼 · 青混 ｜ SAMPLE-002285 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002285.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002285.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002285.html
+青鱼［青皮鱼、青混］ · 青皮鱼 · 青混 ｜ SAMPLE-007211 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007211.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007211.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007211.html
+青鱼［青皮鱼、青混］ · 青皮鱼 · 青混 ｜ SAMPLE-007617 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007617.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007617.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007617.html

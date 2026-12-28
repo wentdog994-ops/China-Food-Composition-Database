@@ -1,0 +1,5 @@
+茄子（长，绿）
+茄子（长，绿） ｜ SAMPLE-003033 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003033.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003033.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003033.html

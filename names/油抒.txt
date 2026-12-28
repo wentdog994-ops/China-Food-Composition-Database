@@ -1,0 +1,5 @@
+油抒
+油抒[香梭鱼] · 香梭鱼 ｜ 121221 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121221.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121221.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121221.html

@@ -1,0 +1,5 @@
+羊肉（羊腿肉）
+羊肉（羊腿肉） · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 083122 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083122.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083122.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083122.html

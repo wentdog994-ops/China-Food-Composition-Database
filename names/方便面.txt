@@ -1,0 +1,17 @@
+方便面
+方便面 ｜ SAMPLE-002326 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002326.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002326.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002326.html
+方便面 ｜ SAMPLE-007287 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007287.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007287.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007287.html
+方便面 ｜ SAMPLE-007644 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007644.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007644.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007644.html
+方便面 · 黑龙江 ｜ SAMPLE-008343 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008343.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008343.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008343.html

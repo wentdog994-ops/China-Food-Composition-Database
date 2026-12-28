@@ -1,0 +1,5 @@
+大豆蛋白提取物
+大豆蛋白提取物 ｜ SAMPLE-003761 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003761.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003761.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003761.html

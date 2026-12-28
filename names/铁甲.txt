@@ -1,0 +1,5 @@
+铁甲
+鲹鱼[蓝圆鲹、边鱼] · 蓝圆鲹 · 边鱼 ｜ 121202 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121202.html

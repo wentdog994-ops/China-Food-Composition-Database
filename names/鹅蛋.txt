@@ -1,0 +1,21 @@
+鹅蛋
+鹅蛋 ｜ 113101 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/113101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/113101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/113101.html
+鹅蛋（煮） · 煮 ｜ 113104 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/113104.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/113104.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/113104.html
+鹅蛋 · 上海 · 匀浆 · 去壳，新鲜 ｜ 113105 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/113105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/113105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/113105.html
+鹅蛋 ｜ SAMPLE-007204 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007204.html
+鹅蛋（熟） · 熟 · 黑龙江 ｜ SAMPLE-008216 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008216.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008216.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008216.html

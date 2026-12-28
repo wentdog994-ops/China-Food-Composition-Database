@@ -1,0 +1,5 @@
+小凤尾鱼
+鲚鱼（小）[小凤尾鱼] · 小凤尾鱼 ｜ 121231 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121231.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121231.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121231.html

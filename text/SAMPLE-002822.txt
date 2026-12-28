@@ -1,0 +1,20 @@
+查询编号　SAMPLE-002822
+食材ID　FOOD-000197
+名称　南瓜（冬天的多种类型，不加盐烘烤）
+分类　蔬菜类及制品
+英文名　Squash, winter, all varieties, cooked, baked without salt
+拉丁学名　Cucurbita moschata
+
+【胆碱分项】 SAMPLE-002822
+样品名　南瓜（冬天的多种类型，不加盐烘烤）
+表序　Cl 101
+英文名　Squash, winter, all varieties, cooked, baked without salt
+分类　蔬菜类及制品
+状态　熟
+甜菜碱 [betaine]　0.2　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　2.1　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.6　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　2.6　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　5.3　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　11.0　mg ｜ 每100g可食部

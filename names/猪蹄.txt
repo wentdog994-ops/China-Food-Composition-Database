@@ -1,0 +1,17 @@
+猪蹄
+猪蹄 ｜ 081116 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081116.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081116.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081116.html
+猪蹄（熟） · 熟 ｜ 081312 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081312.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081312.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081312.html
+猪蹄 · 上海 · 剪碎 · 鲜肉、冷藏 ｜ 081167 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081167.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081167.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081167.html
+猪蹄（腌） · 腌 ｜ SAMPLE-007837 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007837.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007837.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007837.html

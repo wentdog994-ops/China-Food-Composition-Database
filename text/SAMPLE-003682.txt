@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003682
+食材ID　FOOD-002304
+名称　鹰嘴豆泥
+分类　豆类及制品
+英文名　Hummus, commercial
+
+【大豆异黄酮】 SAMPLE-003682
+样品名　鹰嘴豆泥
+表序　I030
+英文名　Hummus, commercial
+分类　豆类及制品
+黄豆甙元 [daidzein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.01　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　0.01　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+大豆粗粉
+大豆粗粉（脱脂，生） · 生 ｜ SAMPLE-003758 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003758.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003758.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003758.html

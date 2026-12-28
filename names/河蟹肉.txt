@@ -1,0 +1,9 @@
+河蟹肉
+河蟹肉（生） · 生 · 黑龙江 ｜ SAMPLE-008305 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008305.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008305.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008305.html
+河蟹肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008307 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008307.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008307.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008307.html

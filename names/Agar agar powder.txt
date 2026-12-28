@@ -1,0 +1,5 @@
+Agar agar powder
+琼脂[紫菜胶洋粉] · 紫菜胶洋粉 ｜ 052006 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052006.html

@@ -1,0 +1,5 @@
+枸杞叶
+枸杞叶 · 广西 · 三个采样点样品混合匀浆 · 鲜，嫩茎叶。见附图 ｜ 048086 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048086.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048086.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048086.html

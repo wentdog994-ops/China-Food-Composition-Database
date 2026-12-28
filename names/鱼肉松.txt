@@ -1,0 +1,5 @@
+鱼肉松
+鱼肉松 · 黑龙江 ｜ SAMPLE-008261 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008261.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008261.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008261.html

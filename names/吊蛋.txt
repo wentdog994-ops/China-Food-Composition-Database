@@ -1,0 +1,5 @@
+吊蛋
+吊蛋 ｜ 061904 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061904.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061904.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061904.html

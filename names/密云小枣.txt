@@ -1,0 +1,5 @@
+密云小枣
+密云小枣 ｜ 062306 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062306.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062306.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062306.html

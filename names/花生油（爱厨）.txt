@@ -1,0 +1,5 @@
+花生油（爱厨）
+花生油（爱厨） · 数桶混合 · 液态 ｜ 192093 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192093.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192093.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192093.html

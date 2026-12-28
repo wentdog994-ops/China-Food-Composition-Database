@@ -1,0 +1,9 @@
+库尔勒香梨
+库尔勒香梨 ｜ 061209 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061209.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061209.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061209.html
+库尔勒香梨（天津，秋冬） ｜ SAMPLE-003543 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003543.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003543.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003543.html

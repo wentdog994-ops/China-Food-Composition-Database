@@ -1,0 +1,9 @@
+香芹（叶）
+香芹（叶） ｜ SAMPLE-002191 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002191.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002191.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002191.html
+香芹（叶） ｜ SAMPLE-007072 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007072.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007072.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007072.html

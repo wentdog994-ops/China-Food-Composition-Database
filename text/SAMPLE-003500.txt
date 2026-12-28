@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003500
+食材ID　FOOD-000316
+名称　大枣（天津）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003500
+样品名　大枣（天津）
+表序　P194
+分类　水果类及制品
+芹菜配基 [apigenin]　4.85　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆甙元 [daidzein]　0.02　mg/100g 鲜重 ｜ 每100g鲜重
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　0.01　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆黄素 [glycitein]　0.13　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　2.83　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　1.56　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　51.00　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+槲皮素 [quercetin]　5.79　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　66.6　g/100g ｜ 每100g

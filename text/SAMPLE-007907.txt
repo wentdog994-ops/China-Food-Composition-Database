@@ -1,0 +1,18 @@
+查询编号　SAMPLE-007907
+食材ID　FOOD-000381
+名称　奶酪（瑞士）
+分类　乳类及制品
+英文名　Cheese, swiss
+
+【胆碱分项】 SAMPLE-007907
+样品名　奶酪（瑞士）
+表序　CI 083
+英文名　Cheese, swiss
+分类　乳类及制品
+甜菜碱 [betaine]　0.6　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　4.5　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.6　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.0　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　6.3　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　4.2　mg ｜ 每100g可食部
+总胆碱 [total_choline]　16.0　mg ｜ 每100g可食部

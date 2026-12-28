@@ -1,0 +1,5 @@
+米粉（圣元营养米粉1段）
+米粉（圣元营养米粉1段） · 青岛 · 超市购买 ｜ 134040 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134040.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134040.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134040.html

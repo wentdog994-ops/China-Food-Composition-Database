@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003533
+食材ID　FOOD-002398
+名称　黑加仑（美国进口）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003533
+样品名　黑加仑（美国进口）
+表序　P227
+分类　水果类及制品
+芹菜配基 [apigenin]　2.20　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　6.7　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　0.16　mg/100g 鲜重 ｜ 每100g鲜重
+飞燕草素 [delphinidin]　6.4　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　0.03　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆黄素 [glycitein]　0.02　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+杨梅黄酮 [myricetin]　45.30　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　32.4　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇苷 [polydatin]　109　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　0.38　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　253　μg/100g 鲜重 ｜ 每100g鲜重
+水分 [water]　80.0　g/100g ｜ 每100g

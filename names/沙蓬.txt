@@ -1,0 +1,5 @@
+沙蓬
+沙蓬 ｜ FOOD-000797 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000797.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000797.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000797.html

@@ -1,0 +1,5 @@
+白芝麻（武汉）
+白芝麻（武汉） ｜ SAMPLE-003633 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003633.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003633.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003633.html

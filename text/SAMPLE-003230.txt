@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003230
+食材ID　FOOD-001654
+名称　葡萄（红色或绿色，欧洲品种，如汤姆生无核，生）
+分类　水果类及制品
+英文名　Grapes, red or green (European type, such as Thompson seedless), raw
+拉丁学名　Vitis vinifera
+
+【叶黄素与玉米黄素】 SAMPLE-003230
+样品名　葡萄（红色或绿色，欧洲品种，如汤姆生无核，生）
+表序　LZ187
+英文名　Grapes, red or green (European type, such as Thompson seedless), raw
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　71.88　μg/100g 可食部 ｜ 每100g可食部

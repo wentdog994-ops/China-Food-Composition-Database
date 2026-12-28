@@ -1,0 +1,5 @@
+调制乳（全脂，强化VA，VD）
+调制乳（全脂，强化VA，VD） ｜ 101166 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101166.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101166.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101166.html

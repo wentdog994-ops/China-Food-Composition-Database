@@ -1,0 +1,6 @@
+查询编号　FOOD-000632
+食材ID　FOOD-000632
+名称　松口蘑
+分类　菌藻类
+拉丁学名　Tricholoma matsutake
+仅名称索引，无独立营养数值。

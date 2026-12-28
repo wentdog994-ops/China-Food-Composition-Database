@@ -1,0 +1,5 @@
+牛奶（蒙牛）
+牛奶（蒙牛） · 黑龙江 ｜ SAMPLE-008205 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008205.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008205.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008205.html

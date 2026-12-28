@@ -1,0 +1,9 @@
+小麦粉（黑，烘焙，高筋）
+小麦粉（黑，烘焙，高筋） ｜ SAMPLE-002345 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002345.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002345.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002345.html
+小麦粉（黑，烘焙，高筋） ｜ SAMPLE-007348 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007348.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007348.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007348.html

@@ -1,0 +1,5 @@
+花生油（胡姬花，压榨）
+花生油（胡姬花，压榨） · 数桶混合 · 液态 ｜ 192085 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192085.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192085.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192085.html

@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003055
+食材ID　FOOD-000546
+名称　小圆白菜（不加盐煮熟，沥干水分）
+分类　蔬菜类及制品
+英文名　Brussels sprouts, cooked, boiled, drained, without salt
+
+【叶黄素与玉米黄素】 SAMPLE-003055
+样品名　小圆白菜（不加盐煮熟，沥干水分）
+表序　LZ012
+英文名　Brussels sprouts, cooked, boiled, drained, without salt
+分类　蔬菜类及制品
+状态　煮、沥干水分
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　1289.74　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003222
+食材ID　FOOD-000764
+名称　水果鸡尾酒（桃、菠萝、梨、葡萄和樱桃，浓浆罐装）
+分类　水果类及制品
+英文名　Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, heavy syrup, solids and liquids
+
+【叶黄素与玉米黄素】 SAMPLE-003222
+样品名　水果鸡尾酒（桃、菠萝、梨、葡萄和樱桃，浓浆罐装）
+表序　LZ179
+英文名　Fruit cocktail, (peach and pineapple and pear and grape and cherry), canned, heavy syrup, solids and liquids
+分类　水果类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　75.00　μg/100g 可食部 ｜ 每100g可食部

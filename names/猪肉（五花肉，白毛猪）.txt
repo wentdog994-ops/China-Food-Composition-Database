@@ -1,0 +1,5 @@
+猪肉（五花肉，白毛猪）
+猪肉（五花肉，白毛猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081152 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081152.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081152.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081152.html

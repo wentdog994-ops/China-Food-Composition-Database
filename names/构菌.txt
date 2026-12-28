@@ -1,0 +1,43 @@
+构菌
+
+同组候选，需核实样品
+金针菇（鲜）[智力菇] · 智力菇 · 鲜 ｜ 051008 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051008.html
+金针菇（罐装） · 罐装 ｜ 051009 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051009.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051009.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051009.html
+金针菇（代表值） ｜ SAMPLE-002218 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002218.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002218.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002218.html
+金针菇 ｜ SAMPLE-002219 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002219.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002219.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002219.html
+金针菇（上海，秋冬） ｜ SAMPLE-003447 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003447.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003447.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003447.html
+金针菇（天津，春夏） ｜ SAMPLE-003448 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003448.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003448.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003448.html
+金针菇（重庆，秋冬） ｜ SAMPLE-003449 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003449.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003449.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003449.html
+金针菇（代表值） ｜ SAMPLE-007099 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007099.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007099.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007099.html
+金针菇 ｜ SAMPLE-007100 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007100.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007100.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007100.html
+金针菇（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008079 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008079.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008079.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008079.html

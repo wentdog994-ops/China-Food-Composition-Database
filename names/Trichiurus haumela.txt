@@ -1,0 +1,29 @@
+Trichiurus haumela
+带鱼[白带鱼、刀鱼] · 白带鱼 · 刀鱼 ｜ 121203 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121203.html
+带鱼（切段） · 浙江 · 去刺，数公斤鱼段混合打匀 · 生，冷冻 ｜ 121241 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121241.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121241.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121241.html
+带鱼 · 深圳 · 清洗、去骨、去内脏 · 体型侧扁如带，呈银灰色，背鳍及胸鳍浅灰色。头尖口大，至尾部逐渐变细 ｜ 121281 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121281.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121281.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121281.html
+带鱼［白带鱼，刀鱼］ · 白带鱼 · 刀鱼 ｜ SAMPLE-002288 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002288.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002288.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002288.html
+带鱼 ｜ SAMPLE-007218 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007218.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007218.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007218.html
+带鱼 ｜ SAMPLE-007219 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007219.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007219.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007219.html
+带鱼（白带鱼，刀鱼） ｜ SAMPLE-007624 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007624.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007624.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007624.html

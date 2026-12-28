@@ -1,0 +1,35 @@
+禽肉及制品
+樟茶鸭 ｜ FOOD-000720 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000720.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000720.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000720.html
+
+盐焗鸡 ｜ FOOD-001177 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001177.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001177.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001177.html
+
+育青鸡 ｜ FOOD-001440 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001440.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001440.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001440.html
+
+鸡脖 ｜ FOOD-002245 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002245.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002245.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002245.html
+
+鸭边腿 ｜ FOOD-002283 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002283.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002283.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002283.html
+
+鹅腿 ｜ FOOD-002294 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002294.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002294.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002294.html
+
+麻辣鸭翅 ｜ FOOD-002324 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002324.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002324.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002324.html

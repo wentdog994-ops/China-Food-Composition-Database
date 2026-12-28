@@ -1,0 +1,7 @@
+查询编号　101103
+食物编码　101103
+食材ID　FOOD-001360
+名称　纯牛奶（强化 VA，VD）
+分类　乳类及制品
+英文名　Milk, fortified with vitamins A and D
+仅名称索引，无独立营养数值。

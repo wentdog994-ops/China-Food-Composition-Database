@@ -1,0 +1,5 @@
+酸奶（娃哈哈营养快线）
+酸奶（娃哈哈营养快线） · 黑龙江 ｜ SAMPLE-008209 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008209.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008209.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008209.html

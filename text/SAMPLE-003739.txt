@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003739
+食材ID　FOOD-000403
+名称　家乐氏即食谷物（美国）
+分类　婴幼儿早餐谷物类和其他
+英文名　Cereals ready-to-eat, KASHI GOLEAN by Kellogg
+
+【大豆异黄酮】 SAMPLE-003739
+样品名　家乐氏即食谷物（美国）
+表序　I087
+英文名　Cereals ready-to-eat, KASHI GOLEAN by Kellogg
+分类　婴幼儿早餐谷物类和其他
+黄豆甙元 [daidzein]　8.40　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　7.70　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　1.40　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　17.40　mg/100g 可食部 ｜ 每100g可食部

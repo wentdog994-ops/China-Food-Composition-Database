@@ -1,0 +1,13 @@
+挂面（精制龙须面）
+挂面（精制龙须面） ｜ 011304 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011304.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011304.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011304.html
+挂面（精制龙须面） ｜ SAMPLE-002353 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002353.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002353.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002353.html
+挂面（精制龙须面） ｜ SAMPLE-007356 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007356.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007356.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007356.html

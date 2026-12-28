@@ -1,0 +1,53 @@
+菜花
+菜花（脱水）[脱水花椰菜] · 脱水花椰菜 · 干制 ｜ 045203 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045203.html
+菜花（白色）[花椰菜] · 花椰菜 · 去粗茎，数个各取1/4、混合打匀 · 生、鲜。见附图 ｜ 045216 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045216.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045216.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045216.html
+菜花（代表值）［花椰菜］ · 花椰菜 ｜ SAMPLE-002206 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002206.html
+菜花［花椰菜］ · 花椰菜 ｜ SAMPLE-002489 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002489.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002489.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002489.html
+菜花（不加盐水煮后沥干水分，白色） · 煮 ｜ SAMPLE-002788 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002788.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002788.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002788.html
+菜花 ｜ SAMPLE-002931 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002931.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002931.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002931.html
+菜花 ｜ SAMPLE-003002 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003002.html
+菜花（不加盐煮熟，沥干） · 煮 ｜ SAMPLE-003066 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003066.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003066.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003066.html
+菜花（冷冻，不加盐煮熟，沥干） · 冷冻、煮 ｜ SAMPLE-003067 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003067.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003067.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003067.html
+菜花 ｜ SAMPLE-003891 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003891.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003891.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003891.html
+菜花（代表值）［花椰菜］ · 花椰菜 ｜ SAMPLE-007087 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007087.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007087.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007087.html
+菜花［花椰菜］ · 花椰菜 ｜ SAMPLE-007492 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007492.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007492.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007492.html
+菜花[花椰菜] · 花椰菜 · 黑龙江 ｜ SAMPLE-008033 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008033.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008033.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008033.html

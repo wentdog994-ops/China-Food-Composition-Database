@@ -1,0 +1,5 @@
+红皮花生
+红皮花生（武汉） ｜ SAMPLE-003646 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003646.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003646.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003646.html

@@ -1,0 +1,5 @@
+小豆粥
+小豆粥 ｜ 033201 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/033201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/033201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/033201.html

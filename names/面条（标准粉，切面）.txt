@@ -1,0 +1,5 @@
+面条（标准粉，切面）
+面条（标准粉，切面） ｜ 011306 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011306.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011306.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011306.html

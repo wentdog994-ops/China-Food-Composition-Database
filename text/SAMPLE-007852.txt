@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007852
+食材ID　FOOD-000395
+名称　嫩鸡肉（冷冻，熟）
+分类　禽肉类及制品
+英文名　Chicken tenders, frozen, (cooked)
+
+【胆碱分项】 SAMPLE-007852
+样品名　嫩鸡肉（冷冻，熟）
+表序　CI 028
+英文名　Chicken tenders, frozen, (cooked)
+分类　禽肉类及制品
+状态　冷冻、熟
+甜菜碱 [betaine]　29.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　3.8　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.4　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.1　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　28.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　5.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　39.0　mg ｜ 每100g可食部

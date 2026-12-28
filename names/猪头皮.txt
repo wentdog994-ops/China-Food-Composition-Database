@@ -1,0 +1,5 @@
+猪头皮
+猪头皮 ｜ 081118 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081118.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081118.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081118.html

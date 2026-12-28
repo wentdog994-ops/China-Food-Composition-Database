@@ -1,0 +1,5 @@
+长把梨
+长把梨 ｜ 061203 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061203.html

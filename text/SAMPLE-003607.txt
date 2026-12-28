@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003607
+食材ID　FOOD-000473
+名称　山竹（泰国进口，春夏）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003607
+样品名　山竹（泰国进口，春夏）
+表序　P301
+分类　水果类及制品
+芹菜配基 [apigenin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+矢车菊素 [cyanidin]　1.1　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　1.00　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　1.32　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　30.98　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　4.44　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　79.9　g/100g ｜ 每100g

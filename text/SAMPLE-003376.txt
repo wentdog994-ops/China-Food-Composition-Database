@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003376
+食材ID　FOOD-001372
+名称　绿豆（武汉）
+分类　干豆类及制品
+拉丁学名　Phaseolus radiatus
+
+【植物化学物】 SAMPLE-003376
+样品名　绿豆（武汉）
+表序　P070
+分类　干豆类及制品
+芹菜配基 [apigenin]　10.00　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　0.5　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+飞燕草素 [delphinidin]　0.3　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆黄素 [glycitein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+杨梅黄酮 [myricetin]　20.23　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　7　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇 [resveratrol]　1　μg/100g 鲜重 ｜ 每100g鲜重
+水分 [water]　—　g/100g ｜ 每100g ｜ 未检测

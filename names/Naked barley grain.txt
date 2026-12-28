@@ -1,0 +1,5 @@
+Naked barley grain
+青稞 ｜ 014202 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/014202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/014202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/014202.html

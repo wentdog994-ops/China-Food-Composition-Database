@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003152
+食材ID　FOOD-000456
+名称　小麦粉（漂白过的，各种用途）
+分类　谷类及制品
+英文名　Wheat flour, white, all-purpose, enriched, bleached
+
+【叶黄素与玉米黄素】 SAMPLE-003152
+样品名　小麦粉（漂白过的，各种用途）
+表序　LZ109
+英文名　Wheat flour, white, all-purpose, enriched, bleached
+分类　谷类及制品
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　18.40　μg/100g 可食部 ｜ 每100g可食部

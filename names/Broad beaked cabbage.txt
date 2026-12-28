@@ -1,0 +1,5 @@
+Broad beaked cabbage
+乌菜[乌塌菜，塌棵菜] · 乌塌菜 · 塌棵菜 ｜ 045111 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045111.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045111.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045111.html

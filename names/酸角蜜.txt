@@ -1,0 +1,5 @@
+酸角蜜
+酸角蜜（罐装） · 罐装 ｜ SAMPLE-002840 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002840.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002840.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002840.html

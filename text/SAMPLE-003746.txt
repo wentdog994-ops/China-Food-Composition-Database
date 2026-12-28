@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003746
+食材ID　FOOD-001853
+名称　豌豆（绿，冷冻）
+分类　婴幼儿早餐谷物类和其他
+英文名　Peas, green, frozen, unprepared
+
+【大豆异黄酮】 SAMPLE-003746
+样品名　豌豆（绿，冷冻）
+表序　I094
+英文名　Peas, green, frozen, unprepared
+分类　婴幼儿早餐谷物类和其他
+状态　冷冻
+黄豆甙元 [daidzein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.01　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　0.01　mg/100g 可食部 ｜ 每100g可食部

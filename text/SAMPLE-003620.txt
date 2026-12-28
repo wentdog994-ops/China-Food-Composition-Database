@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003620
+食材ID　FOOD-002330
+名称　黄杏（天津，春夏）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003620
+样品名　黄杏（天津，春夏）
+表序　P314
+分类　水果类及制品
+芹菜配基 [apigenin]　0.95　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　1.0　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆黄素 [glycitein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　0.35　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　5.06　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　0.2　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇苷 [polydatin]　1000　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　3.02　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　240　μg/100g 鲜重 ｜ 每100g鲜重
+水分 [water]　90.9　g/100g ｜ 每100g

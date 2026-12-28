@@ -1,0 +1,5 @@
+鲈花
+鲈鱼[鲈花] · 鲈花 ｜ 121226 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121226.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121226.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121226.html

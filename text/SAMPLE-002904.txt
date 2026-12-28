@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002904
+食材ID　FOOD-002033
+名称　青豆
+分类　豆类及制品
+
+【植物甾醇】 SAMPLE-002904
+样品名　青豆
+表序　Ps010
+分类　豆类及制品
+β-谷甾烷醇 [beta_sitostanol]　4.61　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　56.36　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　1.02　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　14.64　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　86.12　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　9.48　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003240
+食材ID　FOOD-000726
+名称　橄榄（成熟的，罐装，大小不一的）
+分类　水果类及制品
+英文名　Olives, ripe, canned (small-extra large)
+
+【叶黄素与玉米黄素】 SAMPLE-003240
+样品名　橄榄（成熟的，罐装，大小不一的）
+表序　LZ197
+英文名　Olives, ripe, canned (small-extra large)
+分类　水果类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　509.10　μg/100g 可食部 ｜ 每100g可食部

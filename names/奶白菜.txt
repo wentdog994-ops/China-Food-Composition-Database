@@ -1,0 +1,13 @@
+奶白菜
+奶白菜 · 北京 · 数份取数斤混合打匀 · 生、鲜。见附图 ｜ 045121 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045121.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045121.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045121.html
+奶白菜［抖白菜］ · 抖白菜 ｜ SAMPLE-002167 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002167.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002167.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002167.html
+奶白菜［抖白菜］ · 抖白菜 ｜ SAMPLE-007048 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007048.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007048.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007048.html

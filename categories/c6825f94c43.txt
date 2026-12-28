@@ -1,0 +1,50 @@
+畜肉及制品
+毛肚 ｜ FOOD-000754 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000754.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000754.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000754.html
+
+牛杂 ｜ FOOD-000956 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000956.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000956.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000956.html
+
+猪头肉 ｜ FOOD-001006 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001006.html
+
+猪肋排 ｜ FOOD-001022 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001022.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001022.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001022.html
+
+羊杂 ｜ FOOD-001396 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001396.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001396.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001396.html
+
+羊板筋串 ｜ FOOD-001397 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001397.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001397.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001397.html
+
+肥牛片 ｜ FOOD-001437 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001437.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001437.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001437.html
+
+育青肠 ｜ FOOD-001439 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001439.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001439.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001439.html
+
+麻辣肠 ｜ FOOD-002323 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002323.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002323.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002323.html
+
+黄喉 ｜ FOOD-002328 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002328.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002328.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002328.html

@@ -1,0 +1,9 @@
+白酒
+白酒 ｜ SAMPLE-007654 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007654.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007654.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007654.html
+白酒 · 黑龙江 ｜ SAMPLE-008392 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008392.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008392.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008392.html

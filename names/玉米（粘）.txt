@@ -1,0 +1,5 @@
+玉米（粘）
+玉米（粘） ｜ SAMPLE-002068 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002068.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002068.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002068.html

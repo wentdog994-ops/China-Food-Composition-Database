@@ -1,0 +1,5 @@
+Stinging nettles
+荨麻 ｜ SAMPLE-002849 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002849.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002849.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002849.html

@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003299
+食材ID　FOOD-000878
+名称　混合果仁（加盐油炸，包括花生）
+分类　坚果类
+英文名　Nuts, mixed nuts, oil roasted, with peanuts, with salt added
+
+【叶黄素与玉米黄素】 SAMPLE-003299
+样品名　混合果仁（加盐油炸，包括花生）
+表序　LZ256
+英文名　Nuts, mixed nuts, oil roasted, with peanuts, with salt added
+分类　坚果类
+状态　炸
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　7.05　μg/100g 可食部 ｜ 每100g可食部

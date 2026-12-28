@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003177
+食材ID　FOOD-000119
+名称　全麦谷物（通用磨坊）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, GENERAL MILLS, Whole Grain TOTAL
+
+【叶黄素与玉米黄素】 SAMPLE-003177
+样品名　全麦谷物（通用磨坊）
+表序　LZ134
+英文名　Cereals ready-to-eat, GENERAL MILLS, Whole Grain TOTAL
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　173.33　μg/100g 可食部 ｜ 每100g可食部

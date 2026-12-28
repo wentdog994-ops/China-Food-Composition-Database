@@ -1,0 +1,5 @@
+菠菜（冷冻，切块或叶子，未经预处理）
+菠菜（冷冻，切块或叶子，未经预处理） · 冷冻 ｜ SAMPLE-002819 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002819.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002819.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002819.html

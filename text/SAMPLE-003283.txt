@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003283
+食材ID　FOOD-000491
+名称　市售千岛酱（普通型）
+分类　调味品类
+英文名　Salad dressing, thousand island, commercial, regular
+
+【叶黄素与玉米黄素】 SAMPLE-003283
+样品名　市售千岛酱（普通型）
+表序　LZ240
+英文名　Salad dressing, thousand island, commercial, regular
+分类　调味品类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　32.05　μg/100g 可食部 ｜ 每100g可食部

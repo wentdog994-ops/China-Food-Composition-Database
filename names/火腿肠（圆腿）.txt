@@ -1,0 +1,5 @@
+火腿肠（圆腿）
+火腿肠（圆腿） ｜ 081422 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081422.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081422.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081422.html

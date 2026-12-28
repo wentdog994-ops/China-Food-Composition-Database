@@ -1,0 +1,5 @@
+韭黄（韭芽，黄色）
+韭黄（韭芽，黄色） ｜ 044402 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044402.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044402.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044402.html

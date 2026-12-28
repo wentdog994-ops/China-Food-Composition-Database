@@ -1,0 +1,9 @@
+珍珠麦
+珍珠麦（生） · 生 ｜ SAMPLE-003141 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003141.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003141.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003141.html
+珍珠麦（熟） · 熟 ｜ SAMPLE-003142 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003142.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003142.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003142.html

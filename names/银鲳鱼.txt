@@ -1,0 +1,5 @@
+银鲳鱼
+银鲳鱼 ｜ SAMPLE-007240 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007240.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007240.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007240.html

@@ -1,0 +1,5 @@
+玉蔓菁
+苤蓝[玉蔓菁，球茎甘蓝，大头菜] · 玉蔓菁 · 球茎甘蓝 · 大头菜 ｜ 041302 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041302.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041302.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041302.html

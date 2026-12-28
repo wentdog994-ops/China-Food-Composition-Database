@@ -1,0 +1,5 @@
+标准粉
+标准粉 ｜ SAMPLE-002896 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002896.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002896.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002896.html

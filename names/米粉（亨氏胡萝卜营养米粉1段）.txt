@@ -1,0 +1,5 @@
+米粉（亨氏胡萝卜营养米粉1段）
+米粉（亨氏胡萝卜营养米粉1段） · 广州 · 超市购买 ｜ 134005 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134005.html

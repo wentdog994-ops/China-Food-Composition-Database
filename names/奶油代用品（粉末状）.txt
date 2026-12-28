@@ -1,0 +1,5 @@
+奶油代用品（粉末状）
+奶油代用品（粉末状） ｜ SAMPLE-007917 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007917.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007917.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007917.html

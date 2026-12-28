@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003226
+食材ID　FOOD-001152
+名称　白葡萄柚汁（罐装，加甜味剂）
+分类　水果类及制品
+英文名　Grapefruit juice, white, canned, sweetened
+
+【叶黄素与玉米黄素】 SAMPLE-003226
+样品名　白葡萄柚汁（罐装，加甜味剂）
+表序　LZ183
+英文名　Grapefruit juice, white, canned, sweetened
+分类　水果类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　10.00　μg/100g 可食部 ｜ 每100g可食部

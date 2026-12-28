@@ -1,0 +1,5 @@
+甘蓝（紫，代表值）
+甘蓝（紫，代表值） ｜ SAMPLE-002170 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002170.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002170.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002170.html

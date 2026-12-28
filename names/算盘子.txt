@@ -1,0 +1,9 @@
+算盘子
+小水萝卜[算盘子，红皮萝卜] · 算盘子 · 红皮萝卜 ｜ 041109 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041109.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041109.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041109.html
+萝卜 ｜ FOOD-001645 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001645.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001645.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001645.html

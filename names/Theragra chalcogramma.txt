@@ -1,0 +1,31 @@
+Theragra chalcogramma
+
+同组候选，需核实样品
+鳕鱼[鳕狭、明太鱼] · 鳕狭 · 明太鱼 ｜ 121239 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121239.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121239.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121239.html
+鳕鱼（烤） · 烤 · 鱼片加上黄油后烤制 ｜ 121421 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121421.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121421.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121421.html
+鳕鱼（炸） · 炸 · 裹面包屑冷冻，混合油煎炸 ｜ 121422 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121422.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121422.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121422.html
+鳕鱼 ｜ SAMPLE-007239 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007239.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007239.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007239.html
+鳕鱼（大西洋，干燥加热） · 熟 ｜ SAMPLE-007869 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007869.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007869.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007869.html
+鳕鱼（烤） · 烤 · 黑龙江 ｜ SAMPLE-008223 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008223.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008223.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008223.html
+鳕鱼 · 黑龙江 ｜ SAMPLE-008282 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008282.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008282.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008282.html

@@ -1,0 +1,9 @@
+Sesame oil
+大麻油[粟米油] · 粟米油 ｜ 192003 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192003.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192003.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192003.html
+芝麻油[香油] · 香油 ｜ 192017 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192017.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192017.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192017.html

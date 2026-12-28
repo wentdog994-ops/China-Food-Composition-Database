@@ -1,0 +1,5 @@
+猪耳朵（熟）
+猪耳朵（熟） · 熟 · 黑龙江 ｜ SAMPLE-008158 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008158.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008158.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008158.html

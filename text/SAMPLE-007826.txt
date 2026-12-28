@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007826
+食材ID　FOOD-001016
+名称　猪肉（预制，肥瘦）
+分类　畜肉类及制品
+英文名　Pork, fresh, enhanced, separable fat, raw
+
+【胆碱分项】 SAMPLE-007826
+样品名　猪肉（预制，肥瘦）
+表序　CI 002
+英文名　Pork, fresh, enhanced, separable fat, raw
+分类　畜肉类及制品
+状态　生
+甜菜碱 [betaine]　1.7　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　2.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　6.9　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.6　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　19.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　5.5　mg ｜ 每100g可食部
+总胆碱 [total_choline]　34.0　mg ｜ 每100g可食部

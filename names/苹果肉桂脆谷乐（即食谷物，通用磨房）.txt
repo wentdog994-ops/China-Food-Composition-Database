@@ -1,0 +1,5 @@
+苹果肉桂脆谷乐（即食谷物，通用磨房）
+苹果肉桂脆谷乐（即食谷物，通用磨房） ｜ SAMPLE-003197 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003197.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003197.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003197.html

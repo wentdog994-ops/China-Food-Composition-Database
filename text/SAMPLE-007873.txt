@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007873
+食材ID　FOOD-002169
+名称　鲑鱼（大西洋，养殖）
+分类　鱼虾蟹贝类
+英文名　Fish, salmon, Atlantic, farmed, raw
+
+【胆碱分项】 SAMPLE-007873
+样品名　鲑鱼（大西洋，养殖）
+表序　CI 049
+英文名　Fish, salmon, Atlantic, farmed, raw
+分类　鱼虾蟹贝类
+状态　生
+甜菜碱 [betaine]　3.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　9.9　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　43.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.0　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　22.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　3.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　79.0　mg ｜ 每100g可食部

@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003158
+食材ID　FOOD-000009
+名称　APPLE JACKS 早餐营养麦片（三种谷物混合，苹果肉桂味，家乐氏）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S APPLE JACKS
+
+【叶黄素与玉米黄素】 SAMPLE-003158
+样品名　APPLE JACKS 早餐营养麦片（三种谷物混合，苹果肉桂味，家乐氏）
+表序　LZ115
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S APPLE JACKS
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　243.33　μg/100g 可食部 ｜ 每100g可食部

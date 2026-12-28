@@ -1,0 +1,6 @@
+查询编号　FOOD-000766
+食材ID　FOOD-000766
+名称　水紫萼
+分类　蔬菜类
+拉丁学名　Hosta lancifolia Engler.
+仅名称索引，无独立营养数值。

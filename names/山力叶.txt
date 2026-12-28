@@ -1,0 +1,27 @@
+山力叶
+
+同组候选，需核实样品
+石榴（代表值） ｜ 063201x ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063201x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063201x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063201x.html
+石榴（红粉皮） ｜ 063202 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063202.html
+石榴（玛瑙） ｜ 063203 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063203.html
+石榴（青皮） ｜ 063204 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063204.html
+石榴（天津，秋冬） ｜ SAMPLE-003611 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003611.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003611.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003611.html
+石榴（广州，秋冬） ｜ SAMPLE-003612 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003612.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003612.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003612.html

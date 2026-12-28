@@ -1,0 +1,5 @@
+海苔麻花
+海苔麻花 ｜ SAMPLE-007282 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007282.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007282.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007282.html

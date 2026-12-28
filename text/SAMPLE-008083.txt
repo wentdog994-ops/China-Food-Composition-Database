@@ -1,0 +1,17 @@
+查询编号　SAMPLE-008083
+食材ID　FOOD-000242
+名称　口蘑（鲜）
+分类　菌藻类
+拉丁学名　Tricholoma gambosum
+
+【嘌呤】 SAMPLE-008083
+样品名　口蘑（鲜）
+表序　161
+分类　菌藻类
+状态　鲜
+产地　黑龙江
+腺嘌呤 [adenine]　12.5　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　8.7　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　24.2　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　50　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　5.2　mg/100g 可食部 ｜ 每100g可食部

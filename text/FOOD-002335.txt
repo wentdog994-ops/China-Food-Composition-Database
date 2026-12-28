@@ -1,0 +1,6 @@
+查询编号　FOOD-002335
+食材ID　FOOD-002335
+名称　黄牛
+分类　畜类
+拉丁学名　Bos taurus domestica
+仅名称索引，无独立营养数值。

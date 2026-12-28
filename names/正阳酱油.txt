@@ -1,0 +1,5 @@
+正阳酱油
+正阳酱油 · 黑龙江 ｜ SAMPLE-008399 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008399.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008399.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008399.html

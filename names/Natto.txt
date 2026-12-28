@@ -1,0 +1,5 @@
+Natto
+纳豆 ｜ SAMPLE-003727 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003727.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003727.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003727.html

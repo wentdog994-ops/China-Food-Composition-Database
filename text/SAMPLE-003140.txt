@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003140
+食材ID　FOOD-001114
+名称　番茄（晒干）
+分类　蔬菜类及制品
+英文名　Tomatoes, sun-dried
+拉丁学名　Lycopersicon esculentum
+
+【叶黄素与玉米黄素】 SAMPLE-003140
+样品名　番茄（晒干）
+表序　LZ097
+英文名　Tomatoes, sun-dried
+分类　蔬菜类及制品
+状态　干制
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　1400.00　μg/100g 可食部 ｜ 每100g可食部

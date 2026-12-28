@@ -1,0 +1,9 @@
+白面包
+白面包 ｜ SAMPLE-003827 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003827.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003827.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003827.html
+白面包 ｜ SAMPLE-003959 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003959.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003959.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003959.html

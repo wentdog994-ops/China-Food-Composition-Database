@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003707
+食材ID　FOOD-001824
+名称　豆浆糕（干）
+分类　豆类及制品
+英文名　Soymilk curd, dried
+
+【大豆异黄酮】 SAMPLE-003707
+样品名　豆浆糕（干）
+表序　I055
+英文名　Soymilk curd, dried
+分类　豆类及制品
+状态　干制
+黄豆甙元 [daidzein]　40.85　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　42.45　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　83.30　mg/100g 可食部 ｜ 每100g可食部

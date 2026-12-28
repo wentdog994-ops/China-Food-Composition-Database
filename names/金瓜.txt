@@ -1,0 +1,5 @@
+金瓜
+金瓜 ｜ 043210 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043210.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043210.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043210.html

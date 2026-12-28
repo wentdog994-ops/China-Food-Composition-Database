@@ -1,0 +1,5 @@
+Yambean
+豆薯（鲜）[凉薯，地瓜，沙葛] · 凉薯 · 地瓜 · 沙葛 · 鲜 ｜ 047102 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/047102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/047102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/047102.html

@@ -1,0 +1,9 @@
+山羊肉
+山羊肉（生） · 生 ｜ 083110 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083110.html
+山羊肉（酱） ｜ 083308 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083308.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083308.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083308.html

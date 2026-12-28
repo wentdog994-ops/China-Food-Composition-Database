@@ -1,0 +1,5 @@
+食荚菜豆（绿色，罐装，常规包装，沥干水分）
+食荚菜豆（绿色，罐装，常规包装，沥干水分） · 罐装、沥干水分 ｜ SAMPLE-003049 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003049.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003049.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003049.html

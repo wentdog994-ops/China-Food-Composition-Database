@@ -1,0 +1,100 @@
+谷类
+大米 ｜ SAMPLE-002972 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002972.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002972.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002972.html
+
+红米 ｜ SAMPLE-002973 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002973.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002973.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002973.html
+
+小麦 ｜ SAMPLE-002974 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002974.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002974.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002974.html
+
+玉米（老玉米） ｜ SAMPLE-002975 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002975.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002975.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002975.html
+
+玉米（白玉米） ｜ SAMPLE-002976 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002976.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002976.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002976.html
+
+玉米（珍珠玉米） ｜ SAMPLE-002977 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002977.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002977.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002977.html
+
+玉米（甜玉米） ｜ SAMPLE-002978 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002978.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002978.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002978.html
+
+玉米（粘玉米） ｜ SAMPLE-002979 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002979.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002979.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002979.html
+
+小米 ｜ SAMPLE-002980 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002980.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002980.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002980.html
+
+糜子 ｜ SAMPLE-002981 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002981.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002981.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002981.html
+
+三叉大麦 ｜ FOOD-000021 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000021.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000021.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000021.html
+
+波兰小麦 ｜ FOOD-000828 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000828.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000828.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000828.html
+
+硬粒小麦 ｜ FOOD-001190 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001190.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001190.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001190.html
+
+稻 ｜ FOOD-001213 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001213.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001213.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001213.html
+
+肿胀小麦 ｜ FOOD-001441 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001441.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001441.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001441.html
+
+苦荞麦 ｜ FOOD-001562 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001562.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001562.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001562.html
+
+薏苡 ｜ FOOD-001710 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001710.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001710.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001710.html
+
+裸麦 ｜ FOOD-001794 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001794.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001794.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001794.html
+
+高粱 ｜ FOOD-002130 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002130.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002130.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002130.html
+
+黍 ｜ FOOD-002372 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002372.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002372.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002372.html

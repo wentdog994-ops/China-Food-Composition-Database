@@ -1,0 +1,5 @@
+花生（烤，勤俭牌）
+花生（烤，勤俭牌） · 烤 · 四川 · 去壳，数包混合磨碎 · 带壳，加盐。商品名：美味花生 ｜ 072020 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/072020.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072020.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072020.html

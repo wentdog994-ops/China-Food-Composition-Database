@@ -1,0 +1,9 @@
+马蹄
+荸荠（鲜）[马蹄，地栗] · 马蹄 · 地栗 · 鲜 ｜ 046008 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/046008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/046008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/046008.html
+马蹄（广东） ｜ SAMPLE-003564 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003564.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003564.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003564.html

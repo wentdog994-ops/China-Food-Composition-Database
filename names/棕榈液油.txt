@@ -1,0 +1,25 @@
+棕榈液油
+棕榈液油 · 重庆（原料） · 数桶混合 ｜ 192247 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192247.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192247.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192247.html
+棕榈液油（26℃） · 广州（原料） · 数桶混合 ｜ 192248 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192248.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192248.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192248.html
+棕榈液油（28℃） · 连云港（原料） · 数桶混合 ｜ 192249 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192249.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192249.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192249.html
+棕榈液油（30℃） · 秦皇岛（原料） · 数桶混合 ｜ 192250 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192250.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192250.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192250.html
+棕榈液油（32℃） · 深圳（原料） · 数桶混合 ｜ 192251 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192251.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192251.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192251.html
+棕榈液油（36℃） · 西安（原料） · 数桶混合 ｜ 192252 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192252.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192252.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192252.html

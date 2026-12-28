@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003471
+食材ID　FOOD-000338
+名称　大蕉（广东）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003471
+样品名　大蕉（广东）
+表序　P165
+分类　水果类及制品
+芹菜配基 [apigenin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+矢车菊素 [cyanidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　0.5　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　0.05　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　0.76　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　0.84　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　21.37　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　170　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　2.57　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　74.0　g/100g ｜ 每100g

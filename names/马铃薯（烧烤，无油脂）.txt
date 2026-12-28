@@ -1,0 +1,5 @@
+马铃薯（烧烤，无油脂）
+马铃薯（烧烤，无油脂） ｜ SAMPLE-003841 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003841.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003841.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003841.html

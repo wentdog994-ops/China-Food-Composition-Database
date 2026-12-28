@@ -1,0 +1,9 @@
+红花子油
+红花子油 · 昌吉（原料） · 数桶混合 · 液态 ｜ 192243 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192243.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192243.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192243.html
+红花子油 · 兖州（原料） · 数桶混合 · 液态 ｜ 192244 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192244.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192244.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192244.html

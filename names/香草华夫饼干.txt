@@ -1,0 +1,5 @@
+香草华夫饼干
+香草华夫饼干 ｜ SAMPLE-003984 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003984.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003984.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003984.html

@@ -1,0 +1,18 @@
+查询编号　SAMPLE-002851
+食材ID　FOOD-001935
+名称　野生覆盆子
+分类　水果类及制品
+英文名　Wild raspberries
+
+【胆碱分项】 SAMPLE-002851
+样品名　野生覆盆子
+表序　Cl 130
+英文名　Wild raspberries
+分类　水果类及制品
+甜菜碱 [betaine]　0.5　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　2.4　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.4　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.2　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　4.4　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　9.5　mg ｜ 每100g可食部

@@ -1,0 +1,5 @@
+皱叶包菜（生）
+皱叶包菜（生） · 生 ｜ SAMPLE-003060 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003060.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003060.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003060.html

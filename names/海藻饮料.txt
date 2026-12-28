@@ -1,0 +1,9 @@
+海藻饮料
+海藻饮料 ｜ SAMPLE-002331 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002331.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002331.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002331.html
+海藻饮料 ｜ SAMPLE-007294 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007294.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007294.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007294.html

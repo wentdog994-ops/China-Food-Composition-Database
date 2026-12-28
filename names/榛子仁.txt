@@ -1,0 +1,13 @@
+榛子仁
+榛子仁（熟） · 熟 · 广东 · 数包混合磨碎 · 加盐。商品名：五香榛子仁 ｜ 071038 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071038.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071038.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071038.html
+榛子仁 ｜ SAMPLE-002264 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002264.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002264.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002264.html
+榛子仁 ｜ SAMPLE-007150 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007150.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007150.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007150.html

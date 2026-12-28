@@ -1,0 +1,5 @@
+Summer bamboo shoot
+鞭笋（鲜）[马鞭笋] · 马鞭笋 · 鲜 ｜ 045403 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045403.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045403.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045403.html

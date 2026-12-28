@@ -1,0 +1,5 @@
+鸡肫（华都）
+鸡肫（华都） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 091207 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091207.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091207.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091207.html

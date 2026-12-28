@@ -1,0 +1,5 @@
+食用大黄（冷冻，加糖烹调）
+食用大黄（冷冻，加糖烹调） · 冷冻、熟 ｜ SAMPLE-003269 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003269.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003269.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003269.html

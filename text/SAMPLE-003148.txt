@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003148
+食材ID　FOOD-001067
+名称　玉米麦片（无胚强化，黄色）
+分类　谷类及制品
+英文名　Cornmeal, degermed, enriched, yellow
+
+【叶黄素与玉米黄素】 SAMPLE-003148
+样品名　玉米麦片（无胚强化，黄色）
+表序　LZ105
+英文名　Cornmeal, degermed, enriched, yellow
+分类　谷类及制品
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　　μg/100g 可食部 ｜ 每100g可食部 ｜ 空白

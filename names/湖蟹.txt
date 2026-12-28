@@ -1,0 +1,15 @@
+湖蟹
+
+同组候选，需核实样品
+河蟹 ｜ 123002 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123002.html
+河蟹（公） ｜ SAMPLE-007258 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007258.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007258.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007258.html
+河蟹（生） · 生 · 黑龙江 ｜ SAMPLE-008306 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008306.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008306.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008306.html

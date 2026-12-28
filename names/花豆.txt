@@ -1,0 +1,29 @@
+花豆
+花豆（干，红） · 干制 ｜ 034101 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034101.html
+花豆（干，紫） · 干制 ｜ 034102 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034102.html
+花豆（不加盐煮熟） · 煮 ｜ SAMPLE-002753 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002753.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002753.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002753.html
+花豆（生） · 生 ｜ SAMPLE-002754 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002754.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002754.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002754.html
+花豆（天津） ｜ SAMPLE-003365 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003365.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003365.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003365.html
+花豆（武汉） ｜ SAMPLE-003366 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003366.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003366.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003366.html
+花豆（重庆） ｜ SAMPLE-003367 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003367.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003367.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003367.html

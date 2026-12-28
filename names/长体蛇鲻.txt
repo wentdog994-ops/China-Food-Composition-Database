@@ -1,0 +1,5 @@
+长体蛇鲻
+蛇鲻[沙梭鱼] · 沙梭鱼 ｜ 121219 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121219.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121219.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121219.html

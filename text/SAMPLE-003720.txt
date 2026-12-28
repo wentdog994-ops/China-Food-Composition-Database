@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003720
+食材ID　FOOD-001832
+名称　豆腐
+分类　豆类及制品
+英文名　Tofu, MORI-NU, silken, firm
+
+【大豆异黄酮】 SAMPLE-003720
+样品名　豆腐
+表序　I068
+英文名　Tofu, MORI-NU, silken, firm
+分类　豆类及制品
+黄豆甙元 [daidzein]　12.42　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　16.95　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　2.40　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　29.97　mg/100g 可食部 ｜ 每100g可食部

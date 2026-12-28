@@ -1,0 +1,9 @@
+荔枝（干）
+荔枝（干） · 干制 · 福建 · 去皮、去核，加水浸湿混合打匀 · 干制荔枝，带壳 ｜ 065024 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065024.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065024.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065024.html
+荔枝（干） · 干制 · 黑龙江 ｜ SAMPLE-008114 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008114.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008114.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008114.html

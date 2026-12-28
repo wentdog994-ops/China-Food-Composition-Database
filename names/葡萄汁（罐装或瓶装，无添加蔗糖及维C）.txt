@@ -1,0 +1,5 @@
+葡萄汁（罐装或瓶装，无添加蔗糖及维C）
+葡萄汁（罐装或瓶装，无添加蔗糖及维C） · 罐装 ｜ SAMPLE-002876 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002876.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002876.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002876.html

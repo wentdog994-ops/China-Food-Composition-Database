@@ -1,0 +1,5 @@
+全麸即食谷物
+全麸即食谷物（家乐氏） ｜ SAMPLE-003157 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003157.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003157.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003157.html

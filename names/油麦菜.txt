@@ -1,0 +1,37 @@
+油麦菜
+油麦菜 · 去根，数斤混合打匀 · 生、鲜。见附图 ｜ 045334 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045334.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045334.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045334.html
+油麦菜（代表值） ｜ SAMPLE-002175 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002175.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002175.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002175.html
+油麦菜 ｜ SAMPLE-002917 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002917.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002917.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002917.html
+油麦菜 ｜ SAMPLE-002985 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002985.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002985.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002985.html
+油麦菜（广州，春夏） ｜ SAMPLE-003416 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003416.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003416.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003416.html
+油麦菜（天津，春夏） ｜ SAMPLE-003417 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003417.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003417.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003417.html
+油麦菜（广州，秋冬） ｜ SAMPLE-003418 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003418.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003418.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003418.html
+油麦菜（代表值） ｜ SAMPLE-007056 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007056.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007056.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007056.html
+油麦菜 · 黑龙江 ｜ SAMPLE-008048 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008048.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008048.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008048.html

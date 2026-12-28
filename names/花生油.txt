@@ -1,0 +1,89 @@
+花生油
+花生油 ｜ 192007 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192007.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192007.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192007.html
+花生油（代表值） ｜ 192083x ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192083x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192083x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192083x.html
+花生油（鲁花牌，压榨，一级） · 数桶混合 · 液态 ｜ 192084 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192084.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192084.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192084.html
+花生油（胡姬花，压榨） · 数桶混合 · 液态 ｜ 192085 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192085.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192085.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192085.html
+花生油（龙大，压榨，一级） · 数桶混合 · 液态 ｜ 192086 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192086.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192086.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192086.html
+花生油（火鸟） · 数桶混合 · 液态 ｜ 192087 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192087.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192087.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192087.html
+花生油（金龙鱼） · 数桶混合 · 液态 ｜ 192088 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192088.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192088.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192088.html
+花生油（第一坊） · 数桶混合 · 液态 ｜ 192089 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192089.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192089.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192089.html
+花生油（福临门，压榨，一级） · 数桶混合 · 液态 ｜ 192090 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192090.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192090.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192090.html
+花生油（润之家） · 数桶混合 · 液态 ｜ 192091 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192091.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192091.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192091.html
+花生油（星河，压榨，一级） · 数桶混合 · 液态 ｜ 192092 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192092.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192092.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192092.html
+花生油（爱厨） · 数桶混合 · 液态 ｜ 192093 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192093.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192093.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192093.html
+花生油（花生花，醇香） · 数桶混合 · 液态 ｜ 192095 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192095.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192095.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192095.html
+花生油（汇福，压榨，一级） · 数桶混合 · 液态 ｜ 192096 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192096.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192096.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192096.html
+花生油（淳金，压榨，浓香） · 数桶混合 · 液态 ｜ 192097 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192097.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192097.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192097.html
+花生油（绿宝） · 数桶混合 · 液态 ｜ 192098 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192098.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192098.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192098.html
+花生油 · 昌吉（原料） · 数桶混合 · 液态 ｜ 192099 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192099.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192099.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192099.html
+花生油 · 广州（原料） · 数桶混合 · 液态 ｜ 192100 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192100.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192100.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192100.html
+花生油 · 石家庄（原料） · 数桶混合 · 液态 ｜ 192101 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192101.html
+花生油 · 武汉（原料） · 数桶混合 · 液态 ｜ 192102 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192102.html
+花生油 · 西安（原料） · 数桶混合 · 液态 ｜ 192103 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192103.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192103.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192103.html
+花生油 ｜ SAMPLE-002962 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002962.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002962.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002962.html

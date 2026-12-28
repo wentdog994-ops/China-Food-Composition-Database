@@ -1,0 +1,5 @@
+水饺
+水饺（三鲜馅） · 黑龙江 ｜ SAMPLE-008339 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008339.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008339.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008339.html

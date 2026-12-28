@@ -1,0 +1,13 @@
+西梅干
+西梅干 · 干制 ｜ SAMPLE-002865 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002865.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002865.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002865.html
+西梅干（未烹调） · 干制 ｜ SAMPLE-003264 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003264.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003264.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003264.html
+西梅干（煨熟，未加糖） · 干制 ｜ SAMPLE-003265 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003265.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003265.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003265.html

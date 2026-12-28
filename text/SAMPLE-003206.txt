@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003206
+食材ID　FOOD-001579
+名称　苹果酱（罐装，加甜味剂，不加盐，US 商品）
+分类　水果类及制品
+英文名　Applesauce, canned, sweetened, without salt (includes USDA commodity)
+
+【叶黄素与玉米黄素】 SAMPLE-003206
+样品名　苹果酱（罐装，加甜味剂，不加盐，US 商品）
+表序　LZ163
+英文名　Applesauce, canned, sweetened, without salt (includes USDA commodity)
+分类　水果类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　18.04　μg/100g 可食部 ｜ 每100g可食部

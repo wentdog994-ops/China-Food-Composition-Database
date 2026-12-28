@@ -1,0 +1,25 @@
+香芹
+香芹（代表值） ｜ SAMPLE-002189 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002189.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002189.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002189.html
+香芹（茎，代表值） ｜ SAMPLE-002190 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002190.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002190.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002190.html
+香芹（叶） ｜ SAMPLE-002191 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002191.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002191.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002191.html
+香芹（代表值） ｜ SAMPLE-007070 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007070.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007070.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007070.html
+香芹（代表值，茎） ｜ SAMPLE-007071 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007071.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007071.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007071.html
+香芹（叶） ｜ SAMPLE-007072 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007072.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007072.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007072.html

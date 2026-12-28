@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002969
+食材ID　FOOD-001340
+名称　红花籽油
+分类　植物油
+
+【植物甾醇】 SAMPLE-002969
+样品名　红花籽油
+表序　Ps075
+分类　植物油
+β-谷甾烷醇 [beta_sitostanol]　23.29　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　168.34　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　3.39　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　50.00　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　270.45　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　25.43　mg/100g 可食部 ｜ 每100g可食部

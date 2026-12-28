@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002793
+食材ID　FOOD-000760
+名称　毛豆（冷冻，加工）
+分类　蔬菜类及制品
+英文名　Edamame, frozen, prepared
+
+【胆碱分项】 SAMPLE-002793
+样品名　毛豆（冷冻，加工）
+表序　Cl 072
+英文名　Edamame, frozen, prepared
+分类　蔬菜类及制品
+状态　冷冻
+甜菜碱 [betaine]　4.5　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　6.9　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.5　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　2.0　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　46.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　56.0　mg ｜ 每100g可食部

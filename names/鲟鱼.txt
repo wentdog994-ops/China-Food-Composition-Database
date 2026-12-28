@@ -1,0 +1,13 @@
+鲟鱼
+鲟鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121147 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121147.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121147.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121147.html
+鲟鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008228 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008228.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008228.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008228.html
+鲟鱼 · 黑龙江 ｜ SAMPLE-008275 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008275.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008275.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008275.html

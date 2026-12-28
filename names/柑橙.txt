@@ -1,0 +1,9 @@
+柑橙
+柑橙 ｜ SAMPLE-002541 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002541.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002541.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002541.html
+柑橙 ｜ SAMPLE-007544 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007544.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007544.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007544.html

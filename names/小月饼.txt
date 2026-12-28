@@ -1,0 +1,5 @@
+小月饼
+小月饼 ｜ FOOD-000419 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000419.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000419.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000419.html

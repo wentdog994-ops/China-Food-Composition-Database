@@ -1,0 +1,9 @@
+赤贝
+赤贝 ｜ 124105 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124105.html
+赤贝 ｜ SAMPLE-007265 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007265.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007265.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007265.html

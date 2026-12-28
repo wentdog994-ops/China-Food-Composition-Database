@@ -1,0 +1,5 @@
+龙头鱼
+龙头鱼 ｜ SAMPLE-008437 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008437.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008437.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008437.html

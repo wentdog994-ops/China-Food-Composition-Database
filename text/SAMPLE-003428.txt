@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003428
+食材ID　FOOD-000412
+名称　小南瓜（金皮，广东）
+分类　蔬菜类及制品
+
+【植物化学物】 SAMPLE-003428
+样品名　小南瓜（金皮，广东）
+表序　P122
+分类　蔬菜类及制品
+芹菜配基 [apigenin]　0.74　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆甙元 [daidzein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆黄素 [glycitein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+坎二菲醇 [kaempferol]　0.54　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　0.31　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　13.43　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　2.31　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　91.5　g/100g ｜ 每100g

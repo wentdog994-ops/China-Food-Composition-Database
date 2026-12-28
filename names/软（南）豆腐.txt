@@ -1,0 +1,5 @@
+软（南）豆腐
+软（南）豆腐（用硫酸钙和氯化镁制成） ｜ SAMPLE-002762 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002762.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002762.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002762.html

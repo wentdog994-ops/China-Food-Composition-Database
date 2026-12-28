@@ -1,0 +1,6 @@
+查询编号　FOOD-002159
+食材ID　FOOD-002159
+名称　鲂
+分类　鱼虾蟹贝类
+拉丁学名　Megalobrama amblycephala
+仅名称索引，无独立营养数值。

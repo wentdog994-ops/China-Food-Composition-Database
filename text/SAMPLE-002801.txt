@@ -1,0 +1,20 @@
+查询编号　SAMPLE-002801
+食材ID　FOOD-001725
+名称　蘑菇（生）
+分类　蔬菜类及制品
+英文名　Mushrooms, raw
+拉丁学名　Agaricus campestris
+
+【胆碱分项】 SAMPLE-002801
+样品名　蘑菇（生）
+表序　Cl 080
+英文名　Mushrooms, raw
+分类　蔬菜类及制品
+状态　生
+甜菜碱 [betaine]　11.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　5.9　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　5.1　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.4　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　4.5　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　17.0　mg ｜ 每100g可食部

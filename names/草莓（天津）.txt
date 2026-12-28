@@ -1,0 +1,5 @@
+草莓（天津）
+草莓（天津） ｜ SAMPLE-003495 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003495.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003495.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003495.html

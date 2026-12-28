@@ -1,0 +1,5 @@
+蛏子（焯）
+蛏子（焯） · 焯 · 去壳，样品混合匀样 · 黑色、深海 ｜ 124310 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124310.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124310.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124310.html

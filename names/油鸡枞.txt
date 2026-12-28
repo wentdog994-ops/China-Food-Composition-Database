@@ -1,0 +1,5 @@
+油鸡枞
+鸡枞（油炸）[油鸡枞] · 油鸡枞 · 炸 · 云南 · 油浸，加盐 ｜ 051040 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051040.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051040.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051040.html

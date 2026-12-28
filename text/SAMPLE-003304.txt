@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003304
+食材ID　FOOD-002250
+名称　鸡蛋（整个，煎）
+分类　蛋类及制品
+英文名　Egg, whole, cooked, fried
+
+【叶黄素与玉米黄素】 SAMPLE-003304
+样品名　鸡蛋（整个，煎）
+表序　LZ261
+英文名　Egg, whole, cooked, fried
+分类　蛋类及制品
+状态　煎
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　543.48　μg/100g 可食部 ｜ 每100g可食部

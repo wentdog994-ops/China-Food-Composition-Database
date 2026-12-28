@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003755
+食材ID　FOOD-000342
+名称　大豆粉（全脂，熟）
+分类　提取物和原料类
+英文名　Soy flour, full-fat, roasted
+
+【大豆异黄酮】 SAMPLE-003755
+样品名　大豆粉（全脂，熟）
+表序　I103
+英文名　Soy flour, full-fat, roasted
+分类　提取物和原料类
+状态　熟、烤
+黄豆甙元 [daidzein]　89.46　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　85.12　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　16.40　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　165.04　mg/100g 可食部 ｜ 每100g可食部

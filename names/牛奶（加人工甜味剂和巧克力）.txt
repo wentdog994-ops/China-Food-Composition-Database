@@ -1,0 +1,5 @@
+牛奶（加人工甜味剂和巧克力）
+牛奶（加人工甜味剂和巧克力） ｜ SAMPLE-003932 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003932.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003932.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003932.html

@@ -1,0 +1,13 @@
+地瓜秧
+地瓜秧 ｜ SAMPLE-002213 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002213.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002213.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002213.html
+地瓜秧 ｜ SAMPLE-003017 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003017.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003017.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003017.html
+地瓜秧 ｜ SAMPLE-007094 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007094.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007094.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007094.html

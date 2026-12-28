@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003156
+食材ID　FOOD-001934
+名称　野生稻（熟）
+分类　谷类及制品
+英文名　Wild rice, cooked
+
+【叶黄素与玉米黄素】 SAMPLE-003156
+样品名　野生稻（熟）
+表序　LZ113
+英文名　Wild rice, cooked
+分类　谷类及制品
+状态　熟
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　64.02　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002971
+食材ID　FOOD-001588
+名称　茶油
+分类　植物油
+
+【植物甾醇】 SAMPLE-002971
+样品名　茶油
+表序　Ps077
+分类　植物油
+β-谷甾烷醇 [beta_sitostanol]　116.97　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　38.72　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　13.04　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　180.63　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　11.91　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003170
+食材ID　FOOD-000670
+名称　桂格燕麦粥（即食麦片）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, QUAKER, QUAKER OAT LIFE, plain
+
+【叶黄素与玉米黄素】 SAMPLE-003170
+样品名　桂格燕麦粥（即食麦片）
+表序　LZ127
+英文名　Cereals ready-to-eat, QUAKER, QUAKER OAT LIFE, plain
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　100.00　μg/100g 可食部 ｜ 每100g可食部

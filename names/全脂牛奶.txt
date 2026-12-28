@@ -1,0 +1,9 @@
+全脂牛奶
+全脂牛奶 ｜ SAMPLE-003933 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003933.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003933.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003933.html
+全脂牛奶（3.25%乳脂） ｜ SAMPLE-007898 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007898.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007898.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007898.html

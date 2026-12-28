@@ -1,0 +1,18 @@
+查询编号　SAMPLE-007904
+食材ID　FOOD-000086
+名称　低脂水果酸奶（每8盎司含10g蛋白质）
+分类　乳类及制品
+英文名　Yogurt, fruit, low fat, 10 grams protein per 8 ounce
+
+【胆碱分项】 SAMPLE-007904
+样品名　低脂水果酸奶（每8盎司含10g蛋白质）
+表序　CI 080
+英文名　Yogurt, fruit, low fat, 10 grams protein per 8 ounce
+分类　乳类及制品
+甜菜碱 [betaine]　0.8　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　2.1　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　7.8　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.6　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　1.5　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　1.1　mg ｜ 每100g可食部
+总胆碱 [total_choline]　14.0　mg ｜ 每100g可食部

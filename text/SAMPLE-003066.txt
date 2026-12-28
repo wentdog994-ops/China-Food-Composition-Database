@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003066
+食材ID　FOOD-001637
+名称　菜花（不加盐煮熟，沥干）
+分类　蔬菜类及制品
+英文名　Cauliflower, cooked, boiled, drained, without salt
+
+【叶黄素与玉米黄素】 SAMPLE-003066
+样品名　菜花（不加盐煮熟，沥干）
+表序　LZ023
+英文名　Cauliflower, cooked, boiled, drained, without salt
+分类　蔬菜类及制品
+状态　煮
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　29.03　μg/100g 可食部 ｜ 每100g可食部

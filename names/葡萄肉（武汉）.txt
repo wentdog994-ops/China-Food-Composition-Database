@@ -1,0 +1,5 @@
+葡萄肉（武汉）
+葡萄肉（武汉） ｜ SAMPLE-003597 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003597.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003597.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003597.html

@@ -1,0 +1,29 @@
+冬瓜
+冬瓜 · 去皮、去瓤，数个等量混合打匀 · 生、鲜。见附图 ｜ 043221 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043221.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043221.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043221.html
+冬瓜（代表值） ｜ SAMPLE-002153 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002153.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002153.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002153.html
+冬瓜 ｜ SAMPLE-002475 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002475.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002475.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002475.html
+冬瓜 ｜ SAMPLE-002941 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002941.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002941.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002941.html
+冬瓜（代表值） ｜ SAMPLE-007034 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007034.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007034.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007034.html
+冬瓜 ｜ SAMPLE-007478 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007478.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007478.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007478.html
+冬瓜 · 黑龙江 ｜ SAMPLE-008029 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008029.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008029.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008029.html

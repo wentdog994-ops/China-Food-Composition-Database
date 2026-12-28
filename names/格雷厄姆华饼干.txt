@@ -1,0 +1,5 @@
+格雷厄姆华饼干
+格雷厄姆华饼干 ｜ SAMPLE-003982 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003982.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003982.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003982.html

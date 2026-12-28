@@ -1,0 +1,5 @@
+麦芽糖
+麦芽糖 ｜ SAMPLE-003767 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003767.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003767.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003767.html

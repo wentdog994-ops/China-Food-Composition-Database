@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003175
+食材ID　FOOD-000225
+名称　即食玉米片（家乐氏 CORN POPS）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S CORN POPS
+
+【叶黄素与玉米黄素】 SAMPLE-003175
+样品名　即食玉米片（家乐氏 CORN POPS）
+表序　LZ132
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S CORN POPS
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　921.90　μg/100g 可食部 ｜ 每100g可食部

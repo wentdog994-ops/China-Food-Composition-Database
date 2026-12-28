@@ -1,0 +1,5 @@
+小麦粉（富强粉，特一粉）
+小麦粉（富强粉，特一粉） ｜ 011202 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011202.html

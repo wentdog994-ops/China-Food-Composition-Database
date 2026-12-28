@@ -1,0 +1,5 @@
+江虾（生）
+江虾（生） · 生 · 黑龙江 ｜ SAMPLE-008295 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008295.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008295.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008295.html

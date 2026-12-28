@@ -1,0 +1,9 @@
+小麦粉（红芒）
+小麦粉（红芒） ｜ SAMPLE-002335 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002335.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002335.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002335.html
+小麦粉（红芒） ｜ SAMPLE-007338 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007338.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007338.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007338.html

@@ -1,0 +1,5 @@
+金塔寺瓜
+金塔寺瓜 ｜ 066105 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066105.html

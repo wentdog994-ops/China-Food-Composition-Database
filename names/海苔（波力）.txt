@@ -1,0 +1,9 @@
+海苔（波力）
+海苔（波力） ｜ SAMPLE-002241 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002241.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002241.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002241.html
+海苔（波力） ｜ SAMPLE-007123 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007123.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007123.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007123.html

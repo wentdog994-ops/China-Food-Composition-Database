@@ -1,0 +1,5 @@
+南瓜子（加盐烘烤）
+南瓜子（加盐烘烤） · 烤 ｜ SAMPLE-003295 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003295.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003295.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003295.html

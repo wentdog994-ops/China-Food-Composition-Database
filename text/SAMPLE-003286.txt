@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003286
+食材ID　FOOD-000789
+名称　沙拉酱（由蛋黄酱，大豆油，盐制成）
+分类　调味品类
+英文名　Salad dressing, mayonnaise, soybean oil, with salt
+
+【叶黄素与玉米黄素】 SAMPLE-003286
+样品名　沙拉酱（由蛋黄酱，大豆油，盐制成）
+表序　LZ243
+英文名　Salad dressing, mayonnaise, soybean oil, with salt
+分类　调味品类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　188.41　μg/100g 可食部 ｜ 每100g可食部

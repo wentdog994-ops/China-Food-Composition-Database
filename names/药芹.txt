@@ -1,0 +1,17 @@
+药芹
+芹菜（茎）[旱芹，药芹] · 旱芹 · 药芹 · 去根、去叶，十余棵混合打匀 · 生、鲜。见附图 ｜ 045331 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045331.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045331.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045331.html
+芹菜［旱芹，药芹］ · 旱芹 · 药芹 ｜ SAMPLE-002493 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002493.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002493.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002493.html
+芹菜［旱芹、药芹］ · 旱芹 · 药芹 ｜ SAMPLE-007496 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007496.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007496.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007496.html
+旱芹 ｜ FOOD-000587 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000587.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000587.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000587.html

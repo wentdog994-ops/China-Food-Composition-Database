@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003292
+食材ID　FOOD-000633
+名称　松子（干）
+分类　坚果类
+英文名　Nuts, pine nuts, dried
+拉丁学名　Pinus koraiensis
+
+【叶黄素与玉米黄素】 SAMPLE-003292
+样品名　松子（干）
+表序　LZ249
+英文名　Nuts, pine nuts, dried
+分类　坚果类
+状态　干制
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　11.63　μg/100g 可食部 ｜ 每100g可食部

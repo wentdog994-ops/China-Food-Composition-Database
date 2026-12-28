@@ -1,0 +1,5 @@
+酸奶（加糖）
+酸奶（加糖） ｜ SAMPLE-003939 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003939.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003939.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003939.html

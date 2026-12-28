@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003342
+食材ID　FOOD-001085
+名称　甘薯（紫，广州，春夏）
+分类　薯类及制品
+拉丁学名　Ipomoea batatas
+
+【植物化学物】 SAMPLE-003342
+样品名　甘薯（紫，广州，春夏）
+表序　P036
+分类　薯类及制品
+芹菜配基 [apigenin]　1.45　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　0.9　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　0.3　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　0.06　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　1.07　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　0.78　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　34.05　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　6.2　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇苷 [polydatin]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+槲皮素 [quercetin]　4.83　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　71.7　g/100g ｜ 每100g

@@ -1,0 +1,13 @@
+鸡
+鸡（代表值） ｜ 091101x ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091101x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091101x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091101x.html
+鸡（土鸡，家养） ｜ 091102 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091102.html
+鸡（乌骨鸡） ｜ 091107 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091107.html

@@ -1,0 +1,9 @@
+荷包蛋
+荷包蛋（油煎） · 煎 ｜ 111206 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111206.html
+荷包蛋（煮） · 煮 ｜ 111207 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111207.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111207.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111207.html

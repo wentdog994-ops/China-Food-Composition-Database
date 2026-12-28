@@ -1,0 +1,5 @@
+麻醉瓜
+麻醉瓜 ｜ 066107 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066107.html

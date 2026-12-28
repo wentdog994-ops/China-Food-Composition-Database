@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003470
+食材ID　FOOD-002095
+名称　香蕉（广东，春夏）
+分类　水果类及制品
+拉丁学名　Musa nana
+
+【植物化学物】 SAMPLE-003470
+样品名　香蕉（广东，春夏）
+表序　P164
+分类　水果类及制品
+芹菜配基 [apigenin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+矢车菊素 [cyanidin]　0.1　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+飞燕草素 [delphinidin]　0.1　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆黄素 [glycitein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+坎二菲醇 [kaempferol]　1.43　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　1.23　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　39.52　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　2.97　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　77.1　g/100g ｜ 每100g

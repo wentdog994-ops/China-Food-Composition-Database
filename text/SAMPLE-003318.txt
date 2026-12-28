@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003318
+食材ID　FOOD-001049
+名称　玉米（武汉）
+分类　谷类及制品
+拉丁学名　Zea mays
+
+【植物化学物】 SAMPLE-003318
+样品名　玉米（武汉）
+表序　P012
+分类　谷类及制品
+芹菜配基 [apigenin]　0.61　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆甙元 [daidzein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆黄素 [glycitein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+坎二菲醇 [kaempferol]　0.50　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　5.98　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　21　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　—　g/100g ｜ 每100g ｜ 未检测

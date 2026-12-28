@@ -1,0 +1,5 @@
+鱼子酱
+鱼子酱 · 山东 · 数瓶混合打匀 · 主要原料：海鲭鱼子、番茄酱、植物油、碘盐等。姑香牌 ｜ 121306 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121306.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121306.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121306.html

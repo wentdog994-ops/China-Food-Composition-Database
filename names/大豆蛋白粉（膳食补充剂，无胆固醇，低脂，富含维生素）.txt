@@ -1,0 +1,5 @@
+大豆蛋白粉（膳食补充剂，无胆固醇，低脂，富含维生素）
+大豆蛋白粉（膳食补充剂，无胆固醇，低脂，富含维生素） ｜ SAMPLE-002759 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002759.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002759.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002759.html

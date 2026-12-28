@@ -1,0 +1,5 @@
+猪肥肠
+猪肥肠（熟） · 熟 · 黑龙江 ｜ SAMPLE-008144 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008144.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008144.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008144.html

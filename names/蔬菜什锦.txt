@@ -1,0 +1,9 @@
+蔬菜什锦
+蔬菜什锦（罐装，沥干水分） · 罐装、沥干水分 ｜ SAMPLE-003120 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003120.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003120.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003120.html
+蔬菜什锦（冷冻，不加盐煮熟，沥干水分） · 冷冻、煮、沥干水分 ｜ SAMPLE-003121 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003121.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003121.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003121.html

@@ -1,0 +1,9 @@
+风味酸牛奶
+风味酸牛奶（安慕希） ｜ SAMPLE-007195 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007195.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007195.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007195.html
+风味酸牛奶（蒙牛） ｜ SAMPLE-007196 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007196.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007196.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007196.html

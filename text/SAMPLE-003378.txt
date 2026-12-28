@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003378
+食材ID　FOOD-001350
+名称　红豆（广州）
+分类　干豆类及制品
+
+【植物化学物】 SAMPLE-003378
+样品名　红豆（广州）
+表序　P072
+分类　干豆类及制品
+芹菜配基 [apigenin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+矢车菊素 [cyanidin]　20.3　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　20.3　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　0.19　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+玉米黄酮 [luteolin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+杨梅黄酮 [myricetin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+槲皮素 [quercetin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　—　g/100g ｜ 每100g ｜ 未检测

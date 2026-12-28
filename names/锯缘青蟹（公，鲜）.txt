@@ -1,0 +1,5 @@
+锯缘青蟹（公，鲜）
+锯缘青蟹（公，鲜） · 鲜 · 去壳，样品混合匀样 · 头胸甲略呈椭圆形，表面光滑，中央稍隆起，分区不明显。甲面及附肢呈青缘色。背面胃区与心区之间有明显的“H”形凹痕，肚脐圆形 ｜ 123007 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123007.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123007.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123007.html

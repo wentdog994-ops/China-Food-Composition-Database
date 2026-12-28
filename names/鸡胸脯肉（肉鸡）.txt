@@ -1,0 +1,5 @@
+鸡胸脯肉（肉鸡）
+鸡胸脯肉（肉鸡） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 091121 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091121.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091121.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091121.html

@@ -1,0 +1,9 @@
+玉米（水地）
+玉米（水地） ｜ SAMPLE-002071 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002071.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002071.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002071.html
+玉米（水地） ｜ SAMPLE-006952 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006952.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006952.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006952.html

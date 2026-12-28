@@ -1,0 +1,5 @@
+大豆（生，日本）
+大豆（生，日本） · 生 ｜ SAMPLE-003660 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003660.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003660.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003660.html

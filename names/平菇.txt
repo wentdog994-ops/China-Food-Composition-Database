@@ -1,0 +1,37 @@
+平菇
+平菇[糙皮侧耳，青蘑] · 糙皮侧耳 · 青蘑 ｜ 051015 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051015.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051015.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051015.html
+平菇[糙皮侧耳、青蘑] · 糙皮侧耳 · 青蘑 · 数份数斤混合打匀 ｜ 051048 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051048.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051048.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051048.html
+平菇（鲜；代表值） · 鲜 ｜ SAMPLE-002221 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002221.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002221.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002221.html
+平菇（广东，秋冬） ｜ SAMPLE-003459 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003459.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003459.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003459.html
+平菇（天津，秋冬） ｜ SAMPLE-003460 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003460.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003460.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003460.html
+平菇（武汉） ｜ SAMPLE-003461 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003461.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003461.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003461.html
+平菇（代表值，鲜） · 鲜 ｜ SAMPLE-007102 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007102.html
+平菇（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008075 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008075.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008075.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008075.html
+粗皮侧耳 ｜ FOOD-001260 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001260.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001260.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001260.html

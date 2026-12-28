@@ -1,0 +1,17 @@
+查询编号　SAMPLE-002906
+食材ID　FOOD-001372
+名称　绿豆
+分类　豆类及制品
+拉丁学名　Phaseolus radiatus
+
+【植物甾醇】 SAMPLE-002906
+样品名　绿豆
+表序　Ps012
+分类　豆类及制品
+β-谷甾烷醇 [beta_sitostanol]　10.93　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　38.92　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　4.64　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　7.03　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　64.07　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　2.55　mg/100g 可食部 ｜ 每100g可食部

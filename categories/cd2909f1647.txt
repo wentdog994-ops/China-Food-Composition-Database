@@ -1,0 +1,170 @@
+其他
+蜂蛹[蜂胚、蜂仔] · 蜂胚 · 蜂仔 ｜ 219014 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219014.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219014.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219014.html
+
+蜂蛹（油蜂，干） · 干制 ｜ 219015 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219015.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219015.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219015.html
+
+蜂蛹（大黄蜂） ｜ 219016 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219016.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219016.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219016.html
+
+牛蛙 · 云南 · 人工养殖 ｜ 219022 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219022.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219022.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219022.html
+
+鸡内金 · 打碎机打碎 · 杀鸡后取出砂囊，立即剥下内壁，去净内容物，洗净干燥 ｜ 219028 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219028.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219028.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219028.html
+
+乌梢蛇 · 打碎机打碎 · 剖开腹部或先剥皮留头尾，除去内脏，盘成圆盘状，干燥 ｜ 219029 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219029.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219029.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219029.html
+
+团螵蛸 · 打碎机打碎 · 除去杂质，蒸至虫卵死后，晒干或烤干，干燥。用时剪碎 ｜ 219030 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219030.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219030.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219030.html
+
+阿胶 · 打碎机打碎 · 将驴皮浸泡去毛，切块洗净，分次水煎过滤，合并滤液，浓缩至膏状，冷凝，切块，晾干 ｜ 219031 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219031.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219031.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219031.html
+
+珍珠 · 打碎机打碎 ｜ 219032 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219032.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219032.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219032.html
+
+牛黄 · 打碎机打碎 · 宰牛时检查胆夹，胆管，肝管等有无结石，如发现，立即取出，去净附着的薄膜，用纱布包好，阴至半干，用线扎好，阴干 ｜ 219033 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219033.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219033.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219033.html
+
+马鹿胎（粉） ｜ 219034 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219034.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219034.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219034.html
+
+蛤蚧 · 将竹签取下，去除头和爪，打碎机打碎 · 去头，去爪 ｜ 219035 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219035.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219035.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219035.html
+
+燕窝 ｜ 219036 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219036.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219036.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219036.html
+
+蜂胶液 · 打开包装瓶的盖子即可 · 温暖季节，每10天左右刮取蜂巢中黄褐色或黑褐色的黏性物质，紧捏成球形，包上蜡纸，这是蜂胶的粗原料，供进一步加工制作 ｜ 219037 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219037.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219037.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219037.html
+
+蛤蟆油 · 9～11月，以霜降期捕捉最好，处死后风干，70度热水浸润，剖开腹部取出输卵管，去尽卵子及内脏，阴干 ｜ 219038 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219038.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219038.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219038.html
+
+龟甲 · 打碎机打碎 · 捕捉后，沸水烫死，剥取背甲，腹甲，除去残肉，晒干或晾干，锅内将沙子炒熟后，加入净龟甲，炒至表面淡黄色，取出，醋淬，干燥，用时捣碎 ｜ 219039 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219039.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219039.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219039.html
+
+刺猬皮 · 打碎机打碎 · 杀死工烫死刺猬，取其皮囊，晒干 ｜ 219040 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219040.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219040.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219040.html
+
+蜂王浆 · 打开包装瓶的盖子即可 ｜ 219041 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219041.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219041.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219041.html
+
+裙边（干） · 干制 · 缅甸 · 200g样品用蒸馏水冲洗后，加水1400ml煮沸后，小火炜85分钟。总称重480g。用刀剁碎。样品占41.67% ｜ 219042 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219042.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219042.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219042.html
+
+鱼肚（干） · 干制 · 巴基斯坦 · 200g样品加水1000ml，煮沸后小火煨25分钟。总称重760g。打碎机打碎。样品占26.32% ｜ 219043 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219043.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219043.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219043.html
+
+鱼唇（干） · 干制 · 大西洋 · 180g样品加水1250ml，煮沸小火煨10分钟，总重680g。打碎机打碎。样品占26.47% ｜ 219044 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219044.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219044.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219044.html
+
+仙人掌果实 ｜ 219023 ｜ 胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219023.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219023.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219023.html
+
+仙人掌叶片 ｜ 219024 ｜ 胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219024.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219024.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219024.html
+
+仙人掌种子 ｜ 219025 ｜ 胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219025.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219025.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219025.html
+
+玛卡（生，干粉） · 生 ｜ 219026 ｜ 胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219026.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219026.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219026.html
+
+玛卡（熟，干粉） · 熟 ｜ 219027 ｜ 胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219027.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219027.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219027.html
+
+甲鱼蛋 ｜ SAMPLE-002325 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002325.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002325.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002325.html
+
+方便面 ｜ SAMPLE-002326 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002326.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002326.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002326.html
+
+杏仁露（露露） ｜ SAMPLE-002327 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002327.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002327.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002327.html
+
+草莓汁（蓝源） ｜ SAMPLE-002328 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002328.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002328.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002328.html
+
+桃汁（蓝源） ｜ SAMPLE-002329 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002329.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002329.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002329.html
+
+中华可乐 ｜ SAMPLE-002330 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002330.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002330.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002330.html
+
+海藻饮料 ｜ SAMPLE-002331 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002331.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002331.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002331.html
+
+海带浓缩液 ｜ SAMPLE-002332 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002332.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002332.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002332.html

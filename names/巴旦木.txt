@@ -1,0 +1,9 @@
+巴旦木
+巴旦木 ｜ SAMPLE-002553 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002553.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002553.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002553.html
+巴旦木 ｜ SAMPLE-007556 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007556.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007556.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007556.html

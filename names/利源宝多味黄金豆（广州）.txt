@@ -1,0 +1,5 @@
+利源宝多味黄金豆（广州）
+利源宝多味黄金豆（广州） ｜ SAMPLE-003373 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003373.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003373.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003373.html

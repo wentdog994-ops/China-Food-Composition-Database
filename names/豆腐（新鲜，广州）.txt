@@ -1,0 +1,5 @@
+豆腐（新鲜，广州）
+豆腐（新鲜，广州） · 鲜 ｜ SAMPLE-003388 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003388.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003388.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003388.html

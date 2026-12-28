@@ -1,0 +1,5 @@
+沙拉酱（由蛋黄酱，大豆油，盐制成）
+沙拉酱（由蛋黄酱，大豆油，盐制成） ｜ SAMPLE-003286 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003286.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003286.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003286.html

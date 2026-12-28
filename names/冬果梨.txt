@@ -1,0 +1,9 @@
+冬果梨
+冬果梨 ｜ 061204 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061204.html
+冬果梨（罐头） · 罐头 ｜ 061228 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061228.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061228.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061228.html

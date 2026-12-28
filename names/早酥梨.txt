@@ -1,0 +1,5 @@
+早酥梨
+早酥梨 ｜ 061225 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061225.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061225.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061225.html

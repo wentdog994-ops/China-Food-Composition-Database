@@ -1,0 +1,5 @@
+地衣
+地衣（水浸） ｜ 051003 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051003.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051003.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051003.html

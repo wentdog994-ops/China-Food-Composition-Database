@@ -1,0 +1,5 @@
+山葵（制好）
+山葵（制好） ｜ SAMPLE-003281 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003281.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003281.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003281.html

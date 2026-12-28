@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003143
+食材ID　FOOD-001195
+名称　碎荞麦片（烤熟）
+分类　谷类及制品
+英文名　Buckwheat groats, roasted, cooked
+
+【叶黄素与玉米黄素】 SAMPLE-003143
+样品名　碎荞麦片（烤熟）
+表序　LZ100
+英文名　Buckwheat groats, roasted, cooked
+分类　谷类及制品
+状态　烤
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　60.12　μg/100g 可食部 ｜ 每100g可食部

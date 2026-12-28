@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003237
+食材ID　FOOD-001391
+名称　罗马甜瓜（生）
+分类　水果类及制品
+英文名　Melons, cantaloupe, raw
+
+【叶黄素与玉米黄素】 SAMPLE-003237
+样品名　罗马甜瓜（生）
+表序　LZ194
+英文名　Melons, cantaloupe, raw
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　26.25　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,9 @@
+小米（沁州黄）
+小米（沁州黄） ｜ SAMPLE-002389 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002389.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002389.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002389.html
+小米（沁州黄） ｜ SAMPLE-007392 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007392.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007392.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007392.html

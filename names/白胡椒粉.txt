@@ -1,0 +1,9 @@
+白胡椒粉
+白胡椒粉 ｜ SAMPLE-002312 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002312.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002312.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002312.html
+白胡椒粉 ｜ SAMPLE-007329 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007329.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007329.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007329.html

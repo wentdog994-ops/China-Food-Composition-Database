@@ -1,0 +1,13 @@
+南豆腐
+豆腐（南）［南豆腐］ · 南豆腐 ｜ SAMPLE-002428 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002428.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002428.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002428.html
+南豆腐 ｜ SAMPLE-002913 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002913.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002913.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002913.html
+豆腐（南）［南豆腐］ · 南豆腐 ｜ SAMPLE-007431 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007431.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007431.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007431.html

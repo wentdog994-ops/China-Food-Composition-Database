@@ -1,0 +1,17 @@
+Eleocharis dulcis
+荸荠（鲜）[马蹄，地栗] · 马蹄 · 地栗 · 鲜 ｜ 046008 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/046008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/046008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/046008.html
+荸荠（天津，秋冬） ｜ SAMPLE-003486 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003486.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003486.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003486.html
+荸荠（武汉，秋冬） ｜ SAMPLE-003487 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003487.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003487.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003487.html
+荸荠（重庆，秋冬） ｜ SAMPLE-003488 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003488.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003488.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003488.html

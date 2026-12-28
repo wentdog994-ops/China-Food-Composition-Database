@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003137
+食材ID　FOOD-001332
+名称　红甜椒（不加盐煮熟，沥干水分）
+分类　蔬菜类及制品
+英文名　Peppers, sweet, red, cooked, boiled, drained, without salt
+
+【叶黄素与玉米黄素】 SAMPLE-003137
+样品名　红甜椒（不加盐煮熟，沥干水分）
+表序　LZ094
+英文名　Peppers, sweet, red, cooked, boiled, drained, without salt
+分类　蔬菜类及制品
+状态　煮、沥干水分
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　47.06　μg/100g 可食部 ｜ 每100g可食部

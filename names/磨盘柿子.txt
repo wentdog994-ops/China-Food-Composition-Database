@@ -1,0 +1,5 @@
+磨盘柿子
+磨盘柿子（天津，秋冬） ｜ SAMPLE-003571 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003571.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003571.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003571.html

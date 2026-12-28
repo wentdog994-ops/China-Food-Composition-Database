@@ -1,0 +1,13 @@
+甜面酱
+甜面酱 ｜ SAMPLE-002307 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002307.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002307.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002307.html
+甜面酱 ｜ SAMPLE-007309 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007309.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007309.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007309.html
+甜面酱 · 黑龙江 ｜ SAMPLE-008407 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008407.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008407.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008407.html

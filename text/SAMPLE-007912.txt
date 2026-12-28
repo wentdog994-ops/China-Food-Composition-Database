@@ -1,0 +1,18 @@
+查询编号　SAMPLE-007912
+食材ID　FOOD-000371
+名称　奶油奶酪
+分类　乳类及制品
+英文名　Cheese, cream
+
+【胆碱分项】 SAMPLE-007912
+样品名　奶油奶酪
+表序　CI 088
+英文名　Cheese, cream
+分类　乳类及制品
+甜菜碱 [betaine]　0.7　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　3.6　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　9.3　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.5　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　7.3　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　5.6　mg ｜ 每100g可食部
+总胆碱 [total_choline]　27.0　mg ｜ 每100g可食部

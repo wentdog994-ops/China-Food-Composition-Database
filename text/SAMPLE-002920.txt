@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002920
+食材ID　FOOD-000274
+名称　圆生菜
+分类　蔬菜类
+
+【植物甾醇】 SAMPLE-002920
+样品名　圆生菜
+表序　Ps026
+分类　蔬菜类
+β-谷甾烷醇 [beta_sitostanol]　1.34　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　10.45　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　1.29　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　17.39　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　4.31　mg/100g 可食部 ｜ 每100g可食部

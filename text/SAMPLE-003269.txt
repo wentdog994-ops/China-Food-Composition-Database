@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003269
+食材ID　FOOD-002056
+名称　食用大黄（冷冻，加糖烹调）
+分类　水果类及制品
+英文名　Rhubarb, frozen, cooked, with sugar
+
+【叶黄素与玉米黄素】 SAMPLE-003269
+样品名　食用大黄（冷冻，加糖烹调）
+表序　LZ226
+英文名　Rhubarb, frozen, cooked, with sugar
+分类　水果类及制品
+状态　冷冻、熟
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　122.92　μg/100g 可食部 ｜ 每100g可食部

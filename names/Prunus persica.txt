@@ -1,0 +1,57 @@
+Prunus persica
+桃（代表值） ｜ 062101x ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062101x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062101x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062101x.html
+桃（黄桃） ｜ 062105 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062105.html
+桃（久保桃） ｜ 062107 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062107.html
+桃（糖水罐头） · 河北 · 数罐混合打匀 · 主要原料：桃、水、白砂糖等。佳康牌 ｜ 062116 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062116.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062116.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062116.html
+桃 ｜ SAMPLE-002252 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002252.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002252.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002252.html
+桃 ｜ SAMPLE-002533 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002533.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002533.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002533.html
+桃 ｜ SAMPLE-002961 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002961.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002961.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002961.html
+桃 ｜ SAMPLE-003904 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003904.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003904.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003904.html
+桃（罐头，含果汁） · 罐头 ｜ SAMPLE-003905 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003905.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003905.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003905.html
+桃（罐头，含糖浓度低） · 罐头 ｜ SAMPLE-003906 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003906.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003906.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003906.html
+桃（罐头，含糖浓度高） · 罐头 ｜ SAMPLE-003907 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003907.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003907.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003907.html
+桃 ｜ SAMPLE-007137 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007137.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007137.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007137.html
+桃 ｜ SAMPLE-007536 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007536.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007536.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007536.html
+桃 · 黑龙江 ｜ SAMPLE-008099 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008099.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008099.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008099.html

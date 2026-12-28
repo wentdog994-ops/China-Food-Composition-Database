@@ -1,0 +1,25 @@
+查询编号　SAMPLE-003438
+食材ID　FOOD-000536
+名称　扁豆（鲜，武汉，春夏）
+分类　蔬菜类及制品
+拉丁学名　Dolichos lablab
+
+【植物化学物】 SAMPLE-003438
+样品名　扁豆（鲜，武汉，春夏）
+表序　P132
+分类　蔬菜类及制品
+状态　鲜
+芹菜配基 [apigenin]　2.41　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　0.8　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆黄素 [glycitein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+坎二菲醇 [kaempferol]　0.35　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　0.60　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　3.82　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　0.4　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　4.38　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　90.4　g/100g ｜ 每100g

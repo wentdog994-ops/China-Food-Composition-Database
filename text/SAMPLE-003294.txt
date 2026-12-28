@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003294
+食材ID　FOOD-000738
+名称　欧洲板栗（烤）
+分类　坚果类
+英文名　Nuts, chestnuts, european, roasted
+
+【叶黄素与玉米黄素】 SAMPLE-003294
+样品名　欧洲板栗（烤）
+表序　LZ251
+英文名　Nuts, chestnuts, european, roasted
+分类　坚果类
+状态　烤
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　13.29　μg/100g 可食部 ｜ 每100g可食部

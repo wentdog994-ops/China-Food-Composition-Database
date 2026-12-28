@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003700
+食材ID　FOOD-001816
+名称　豆奶（脱脂，添加钙、维生素A和维生素D）
+分类　豆类及制品
+英文名　Soymilk (all flavors), nonfat, with added calcium, vitamins A and D
+
+【大豆异黄酮】 SAMPLE-003700
+样品名　豆奶（脱脂，添加钙、维生素A和维生素D）
+表序　I048
+英文名　Soymilk (all flavors), nonfat, with added calcium, vitamins A and D
+分类　豆类及制品
+黄豆甙元 [daidzein]　0.30　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.41　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　0.70　mg/100g 可食部 ｜ 每100g可食部

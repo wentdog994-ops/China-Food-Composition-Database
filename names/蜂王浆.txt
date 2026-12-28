@@ -1,0 +1,9 @@
+蜂王浆
+蜂王浆 · 打开包装瓶的盖子即可 ｜ 219041 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219041.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219041.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219041.html
+蜂王浆 ｜ SAMPLE-007656 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007656.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007656.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007656.html

@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003723
+食材ID　FOOD-001832
+名称　豆腐（熏）
+分类　豆类及制品
+英文名　Tofu, smoked
+
+【大豆异黄酮】 SAMPLE-003723
+样品名　豆腐（熏）
+表序　I071
+英文名　Tofu, smoked
+分类　豆类及制品
+黄豆甙元 [daidzein]　7.50　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　5.60　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　13.10　mg/100g 可食部 ｜ 每100g可食部

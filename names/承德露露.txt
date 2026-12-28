@@ -1,0 +1,5 @@
+承德露露
+承德露露 · 黑龙江 ｜ SAMPLE-008366 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008366.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008366.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008366.html

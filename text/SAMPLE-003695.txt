@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003695
+食材ID　FOOD-000348
+名称　大豆蛋白饮料
+分类　豆类及制品
+英文名　Soy Protein Drink
+
+【大豆异黄酮】 SAMPLE-003695
+样品名　大豆蛋白饮料
+表序　I043
+英文名　Soy Protein Drink
+分类　豆类及制品
+黄豆甙元 [daidzein]　27.98　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　42.91　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　10.76　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　81.65　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,13 @@
+鹅肝
+鹅肝 ｜ 093201 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/093201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/093201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/093201.html
+鹅肝（熟） · 熟 · 黑龙江 ｜ SAMPLE-008198 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008198.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008198.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008198.html
+鹅肝 · 黑龙江 ｜ SAMPLE-008199 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008199.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008199.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008199.html

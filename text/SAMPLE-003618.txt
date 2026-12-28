@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003618
+食材ID　FOOD-002331
+名称　黄桃（广州，春夏）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003618
+样品名　黄桃（广州，春夏）
+表序　P312
+分类　水果类及制品
+芹菜配基 [apigenin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+矢车菊素 [cyanidin]　1.1　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　0.93　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　0.29　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　27.23　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　0.2　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　4.11　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　87.9　g/100g ｜ 每100g

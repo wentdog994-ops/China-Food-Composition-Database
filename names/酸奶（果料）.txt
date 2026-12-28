@@ -1,0 +1,5 @@
+酸奶（果料）
+酸奶（果料） ｜ 103005 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103005.html

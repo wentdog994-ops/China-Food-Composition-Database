@@ -1,0 +1,13 @@
+葱头
+洋葱（鲜）[葱头] · 葱头 · 鲜 ｜ 044301 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044301.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044301.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044301.html
+洋葱［葱头］ · 葱头 ｜ SAMPLE-002479 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002479.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002479.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002479.html
+洋葱［葱头］ · 葱头 ｜ SAMPLE-007482 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007482.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007482.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007482.html

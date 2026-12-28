@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003712
+食材ID　FOOD-001832
+名称　豆腐（煮）
+分类　豆类及制品
+英文名　Tofu, AZUMAYA, firm, cooked
+
+【大豆异黄酮】 SAMPLE-003712
+样品名　豆腐（煮）
+表序　I060
+英文名　Tofu, AZUMAYA, firm, cooked
+分类　豆类及制品
+状态　煮
+黄豆甙元 [daidzein]　12.80　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　16.15　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　2.40　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　31.35　mg/100g 可食部 ｜ 每100g可食部

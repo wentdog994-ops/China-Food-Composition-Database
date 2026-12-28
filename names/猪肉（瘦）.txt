@@ -1,0 +1,13 @@
+猪肉（瘦）
+猪肉（瘦） · 瘦猪肉 · 猪瘦肉 ｜ 081110 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081110.html
+猪肉（瘦） ｜ SAMPLE-002267 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002267.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002267.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002267.html
+猪肉（瘦） ｜ SAMPLE-007566 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007566.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007566.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007566.html

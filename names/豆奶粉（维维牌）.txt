@@ -1,0 +1,5 @@
+豆奶粉（维维牌）
+豆奶粉（维维牌） · 江苏 · 数包混合均匀 · 主要原料：大豆、牛奶、白砂糖、奶粉等。商品名：维维豆奶粉 ｜ 031206 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031206.html

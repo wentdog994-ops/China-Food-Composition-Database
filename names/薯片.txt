@@ -1,0 +1,9 @@
+薯片
+薯片 · 黑龙江 ｜ SAMPLE-008349 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008349.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008349.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008349.html
+薯片 · 黑龙江 ｜ SAMPLE-008351 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008351.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008351.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008351.html

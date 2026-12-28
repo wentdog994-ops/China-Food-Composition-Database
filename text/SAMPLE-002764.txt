@@ -1,0 +1,18 @@
+查询编号　SAMPLE-002764
+食材ID　FOOD-000349
+名称　大豆酱油（大豆和小麦制成）
+分类　豆类及制品
+英文名　Soy sauce made from soy and wheat (shoyu)
+
+【胆碱分项】 SAMPLE-002764
+样品名　大豆酱油（大豆和小麦制成）
+表序　Cl 043
+英文名　Soy sauce made from soy and wheat (shoyu)
+分类　豆类及制品
+甜菜碱 [betaine]　30.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　18.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.2　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.3　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　18.0　mg ｜ 每100g可食部

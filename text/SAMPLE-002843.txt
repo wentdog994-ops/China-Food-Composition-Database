@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002843
+食材ID　FOOD-002392
+名称　黑莓（生，阿拉斯加本土的）
+分类　水果类及制品
+英文名　Blackberries, raw (Alaska Native)
+
+【胆碱分项】 SAMPLE-002843
+样品名　黑莓（生，阿拉斯加本土的）
+表序　Cl 122
+英文名　Blackberries, raw (Alaska Native)
+分类　水果类及制品
+状态　生
+甜菜碱 [betaine]　0.2　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　1.4　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.1　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.1　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　3.2　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　0.1　mg ｜ 每100g可食部
+总胆碱 [total_choline]　4.9　mg ｜ 每100g可食部

@@ -1,0 +1,5 @@
+油豆角（天津）
+油豆角（天津） ｜ SAMPLE-003437 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003437.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003437.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003437.html

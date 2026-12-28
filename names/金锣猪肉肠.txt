@@ -1,0 +1,5 @@
+金锣猪肉肠
+金锣猪肉肠 · 黑龙江 ｜ SAMPLE-008156 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008156.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008156.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008156.html

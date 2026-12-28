@@ -1,0 +1,5 @@
+榴莲（重庆，秋冬）
+榴莲（重庆，秋冬） ｜ SAMPLE-003562 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003562.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003562.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003562.html

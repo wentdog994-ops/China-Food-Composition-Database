@@ -1,0 +1,5 @@
+西红柿汤
+西红柿汤 ｜ SAMPLE-004017 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004017.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004017.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004017.html

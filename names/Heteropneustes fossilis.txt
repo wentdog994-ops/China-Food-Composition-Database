@@ -1,0 +1,5 @@
+Heteropneustes fossilis
+印度囊鳃鲶 ｜ SAMPLE-008423 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008423.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008423.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008423.html

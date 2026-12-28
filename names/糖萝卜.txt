@@ -1,0 +1,26 @@
+糖萝卜
+甜菜根（鲜）[甜菜头，糖萝卜] · 甜菜头 · 糖萝卜 · 鲜 ｜ 041401 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041401.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041401.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041401.html
+同组候选，需核实样品
+甜菜 ｜ SAMPLE-002504 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002504.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002504.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002504.html
+甜菜（罐装，排出水分的固体） · 罐装 ｜ SAMPLE-002774 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002774.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002774.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002774.html
+甜菜（生） · 生 ｜ SAMPLE-002775 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002775.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002775.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002775.html
+甜菜 ｜ SAMPLE-003881 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003881.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003881.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003881.html
+甜菜 ｜ SAMPLE-007507 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007507.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007507.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007507.html

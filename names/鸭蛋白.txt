@@ -1,0 +1,5 @@
+鸭蛋白
+鸭蛋白 ｜ 112102 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/112102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/112102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/112102.html

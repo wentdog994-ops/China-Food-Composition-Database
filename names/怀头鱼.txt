@@ -1,0 +1,5 @@
+怀头鱼
+怀头鱼 · 黑龙江 ｜ SAMPLE-008250 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008250.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008250.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008250.html

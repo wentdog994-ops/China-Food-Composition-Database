@@ -1,0 +1,5 @@
+瓢儿白
+瓢儿白[瓢儿菜] · 瓢儿菜 ｜ 045110 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045110.html

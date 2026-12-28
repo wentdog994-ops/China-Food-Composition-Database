@@ -1,0 +1,17 @@
+鹌鹑蛋
+鹌鹑蛋 ｜ 114101 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/114101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/114101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/114101.html
+鹌鹑蛋（五香罐头） ｜ 114201 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/114201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/114201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/114201.html
+鹌鹑蛋（代表值） ｜ SAMPLE-007203 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007203.html
+鹌鹑蛋（熟） · 熟 · 黑龙江 ｜ SAMPLE-008217 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008217.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008217.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008217.html

@@ -1,0 +1,15 @@
+查询编号　SAMPLE-002996
+食材ID　FOOD-001539
+名称　苋菜（绿）
+分类　蔬菜类 叶、茎菜类
+拉丁学名　Amaranthus caudatus var.atropur pureus
+
+【胡萝卜素】 SAMPLE-002996
+样品名　苋菜（绿）
+表序　C025
+分类　蔬菜类 叶、茎菜类
+α-胡萝卜素 [alpha_carotene]　9.6　μg/100g 可食部 ｜ 每100g可食部
+β-胡萝卜素 [beta_carotene]　1127.0　μg/100g 可食部 ｜ 每100g可食部
+总胡萝卜素 [carotene_total]　1137.0　μg/100g 可食部 ｜ 每100g可食部
+视黄醇活性当量 [rae]　94.5　μgRAE/100g 可食部 ｜ 每100g可食部
+视黄醇当量 [re]　189.0　μgRE/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,11 @@
+查询编号　SAMPLE-007270
+食材ID　FOOD-000990
+名称　牡蛎
+分类　鱼虾蟹贝类
+拉丁学名　Crassostrea Madrasensis / Ostrea rivularis
+
+【碘】 SAMPLE-007270
+样品名　牡蛎
+表序　340
+分类　鱼虾蟹贝类
+碘含量 [iodine]　66.0　μg ｜ 每100g可食部

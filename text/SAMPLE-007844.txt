@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007844
+食材ID　FOOD-002238
+名称　鸡肉（去皮，烤）
+分类　禽肉类及制品
+英文名　Chicken, broilers and fryers, meat only, roasted
+
+【胆碱分项】 SAMPLE-007844
+样品名　鸡肉（去皮，烤）
+表序　CI 020
+英文名　Chicken, broilers and fryers, meat only, roasted
+分类　禽肉类及制品
+状态　去皮、烤
+甜菜碱 [betaine]　5.7　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　5.7　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.1　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　3.7　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　54.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　15.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　79.0　mg ｜ 每100g可食部

@@ -1,0 +1,5 @@
+埃塞俄比亚画眉草
+埃塞俄比亚画眉草（一种粮食作物，如小米的谷类，未烹调的） ｜ SAMPLE-002743 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002743.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002743.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002743.html

@@ -1,0 +1,5 @@
+枣椰子（deglet noor，一种突尼斯水果）
+枣椰子（deglet noor，一种突尼斯水果） ｜ SAMPLE-003219 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003219.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003219.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003219.html

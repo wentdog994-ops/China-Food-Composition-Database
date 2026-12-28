@@ -1,0 +1,9 @@
+玉米（糁）
+玉米（糁） ｜ SAMPLE-002386 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002386.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002386.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002386.html
+玉米（糁） ｜ SAMPLE-007389 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007389.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007389.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007389.html

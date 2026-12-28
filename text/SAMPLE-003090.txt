@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003090
+食材ID　FOOD-000833
+名称　洋葱（不加盐煮熟，沥干水分）
+分类　蔬菜类及制品
+英文名　Onions, cooked, boiled, drained, without salt
+拉丁学名　Allium cepa
+
+【叶黄素与玉米黄素】 SAMPLE-003090
+样品名　洋葱（不加盐煮熟，沥干水分）
+表序　LZ047
+英文名　Onions, cooked, boiled, drained, without salt
+分类　蔬菜类及制品
+状态　煮、沥干水分
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　3.81　μg/100g 可食部 ｜ 每100g可食部

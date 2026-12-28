@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003142
+食材ID　FOOD-001074
+名称　珍珠麦（熟）
+分类　谷类及制品
+英文名　Barley, pearled, cooked
+
+【叶黄素与玉米黄素】 SAMPLE-003142
+样品名　珍珠麦（熟）
+表序　LZ099
+英文名　Barley, pearled, cooked
+分类　谷类及制品
+状态　熟
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　56.05　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+猪小肠
+猪小肠 ｜ 081210 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081210.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081210.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081210.html

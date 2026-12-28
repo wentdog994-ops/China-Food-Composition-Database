@@ -1,0 +1,5 @@
+大米糯米粥
+大米糯米粥 ｜ SAMPLE-003803 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003803.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003803.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003803.html

@@ -1,0 +1,5 @@
+藤椒油（友加，鲜榨）
+藤椒油（友加，鲜榨） · 数桶混合 · 液态 ｜ 192238 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192238.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192238.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192238.html

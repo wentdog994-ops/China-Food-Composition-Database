@@ -1,0 +1,5 @@
+松花蛋（熟，鸭蛋，皮蛋）
+松花蛋（熟，鸭蛋，皮蛋） · 熟 · 黑龙江 ｜ SAMPLE-008214 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008214.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008214.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008214.html

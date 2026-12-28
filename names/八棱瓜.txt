@@ -1,0 +1,9 @@
+八棱瓜
+八棱瓜 ｜ SAMPLE-002154 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002154.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002154.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002154.html
+八棱瓜 ｜ SAMPLE-007035 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007035.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007035.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007035.html

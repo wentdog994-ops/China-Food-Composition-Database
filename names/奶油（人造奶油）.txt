@@ -1,0 +1,23 @@
+奶油（人造奶油）
+
+同组候选，需核实样品
+奶油 ｜ 105001 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/105001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/105001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/105001.html
+奶油（焦克） ｜ 105002 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/105002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/105002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/105002.html
+奶油（食品工业） ｜ 105003 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/105003.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/105003.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/105003.html
+奶油 · 上海 · 数盒混合打匀 · 主要原料：乳脂肪等。光明牌 ｜ 105008 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/105008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/105008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/105008.html
+奶油（酸，人工培制） ｜ SAMPLE-007916 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007916.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007916.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007916.html

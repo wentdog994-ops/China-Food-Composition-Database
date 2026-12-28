@@ -1,0 +1,9 @@
+鲜贝
+鲜贝 ｜ 124113 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124113.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124113.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124113.html
+鲜贝 · 黑龙江 ｜ SAMPLE-008324 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008324.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008324.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008324.html

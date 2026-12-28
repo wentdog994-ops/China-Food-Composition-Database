@@ -1,0 +1,6 @@
+查询编号　FOOD-000627
+食材ID　FOOD-000627
+名称　条浒苔
+分类　菌藻类
+拉丁学名　Enteromor pha clathrata
+仅名称索引，无独立营养数值。

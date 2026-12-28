@@ -1,0 +1,6 @@
+查询编号　FOOD-001991
+食材ID　FOOD-001991
+名称　阔口真鲨
+分类　鱼虾蟹贝类
+拉丁学名　Carcharhinus latisiomus
+仅名称索引，无独立营养数值。

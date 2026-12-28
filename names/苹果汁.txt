@@ -1,0 +1,21 @@
+苹果汁
+苹果汁（亨氏苹果汁1阶段） · 青岛 · 超市购买 ｜ 135802 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/135802.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/135802.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/135802.html
+苹果汁（强化，钙和维C） ｜ SAMPLE-002874 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002874.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002874.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002874.html
+苹果汁（罐装或瓶装，未添加甜味剂和抗坏血酸） · 罐装 ｜ SAMPLE-003204 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003204.html
+苹果汁 ｜ SAMPLE-003990 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003990.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003990.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003990.html
+苹果汁 · 黑龙江 ｜ SAMPLE-008363 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008363.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008363.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008363.html

@@ -1,0 +1,9 @@
+牛柳
+牛肉（里脊肉）[牛柳] · 牛柳 ｜ 082105 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082105.html
+牛肉（里脊肉）[牛柳] · 牛柳 · 河北 · 数份等量混合打匀 · 生，瘦 ｜ 082112 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082112.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082112.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082112.html

@@ -1,0 +1,9 @@
+Penaeus monodon
+斑节对虾[草虾] · 草虾 ｜ 122102 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122102.html
+斑节对虾 ｜ SAMPLE-008456 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008456.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008456.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008456.html

@@ -1,0 +1,25 @@
+Luffa cylindrica
+丝瓜 · 去蒂、去皮，数个混合打匀 · 生、鲜。见附图 ｜ 043228 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043228.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043228.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043228.html
+丝瓜 ｜ SAMPLE-002150 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002150.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002150.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002150.html
+丝瓜 ｜ SAMPLE-002476 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002476.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002476.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002476.html
+丝瓜 ｜ SAMPLE-007031 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007031.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007031.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007031.html
+丝瓜 ｜ SAMPLE-007479 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007479.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007479.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007479.html
+丝瓜 · 黑龙江 ｜ SAMPLE-008022 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008022.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008022.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008022.html

@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003715
+食材ID　FOOD-001832
+名称　豆腐（炖）
+分类　豆类及制品
+英文名　Tofu, firm, braised
+
+【大豆异黄酮】 SAMPLE-003715
+样品名　豆腐（炖）
+表序　I063
+英文名　Tofu, firm, braised
+分类　豆类及制品
+状态　炖
+黄豆甙元 [daidzein]　7.28　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　8.22　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　1.28　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　16.79　mg/100g 可食部 ｜ 每100g可食部

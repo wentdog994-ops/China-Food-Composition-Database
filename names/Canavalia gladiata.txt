@@ -1,0 +1,5 @@
+Canavalia gladiata
+刀豆（鲜） · 鲜 ｜ 042103 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042103.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042103.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042103.html

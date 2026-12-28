@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002903
+食材ID　FOOD-002352
+名称　黄豆
+分类　豆类及制品
+
+【植物甾醇】 SAMPLE-002903
+样品名　黄豆
+表序　Ps009
+分类　豆类及制品
+β-谷甾烷醇 [beta_sitostanol]　5.15　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　64.98　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　1.11　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　25.55　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　114.54　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　17.18　mg/100g 可食部 ｜ 每100g可食部

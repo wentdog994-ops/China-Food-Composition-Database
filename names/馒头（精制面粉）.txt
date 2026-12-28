@@ -1,0 +1,9 @@
+馒头（精制面粉）
+馒头（精制面粉） ｜ SAMPLE-002355 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002355.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002355.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002355.html
+馒头（精制面粉） ｜ SAMPLE-007358 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007358.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007358.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007358.html

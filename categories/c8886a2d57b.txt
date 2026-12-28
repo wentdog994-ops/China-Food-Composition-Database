@@ -1,0 +1,30 @@
+蔬菜类 根及块茎类
+胡萝卜 ｜ SAMPLE-003020 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003020.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003020.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003020.html
+
+胡萝卜（新疆） ｜ SAMPLE-003021 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003021.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003021.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003021.html
+
+黄胡萝卜 ｜ SAMPLE-003022 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003022.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003022.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003022.html
+
+樱桃萝卜 ｜ SAMPLE-003023 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003023.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003023.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003023.html
+
+白萝卜 ｜ SAMPLE-003024 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003024.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003024.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003024.html
+
+苤蓝（切莲） ｜ SAMPLE-003025 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003025.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003025.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003025.html

@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003708
+食材ID　FOOD-001474
+名称　腐竹（熟）
+分类　豆类及制品
+英文名　Soymilk skin or film (Foo jook or yuba), cooked
+
+【大豆异黄酮】 SAMPLE-003708
+样品名　腐竹（熟）
+表序　I056
+英文名　Soymilk skin or film (Foo jook or yuba), cooked
+分类　豆类及制品
+状态　熟
+黄豆甙元 [daidzein]　17.81　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　25.15　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　2.69　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　44.67　mg/100g 可食部 ｜ 每100g可食部

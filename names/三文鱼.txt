@@ -1,0 +1,21 @@
+三文鱼
+鲑鱼[大马哈鱼、三文鱼] · 大马哈鱼 · 三文鱼 ｜ 121228 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121228.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121228.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121228.html
+鲑鱼（鱼肉）[大马哈鱼、三文鱼] · 大马哈鱼 · 三文鱼 · 深圳 · 清洗、去骨、去内脏 · 橙色条纹。鲑鱼肉质紧密鲜美，肉色为粉红色并具有弹性 ｜ 121282 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121282.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121282.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121282.html
+三文鱼 ｜ SAMPLE-007618 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007618.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007618.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007618.html
+三文鱼 ｜ SAMPLE-007637 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007637.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007637.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007637.html
+三文鱼 · 黑龙江 ｜ SAMPLE-008240 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008240.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008240.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008240.html

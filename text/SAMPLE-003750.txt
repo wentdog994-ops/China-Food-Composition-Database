@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003750
+食材ID　FOOD-000701
+名称　植脂末（添加豆粉或大豆蛋白）
+分类　提取物和原料类
+英文名　Non-dairy creamer, with added soy flour or soy protein
+
+【大豆异黄酮】 SAMPLE-003750
+样品名　植脂末（添加豆粉或大豆蛋白）
+表序　I098
+英文名　Non-dairy creamer, with added soy flour or soy protein
+分类　提取物和原料类
+黄豆甙元 [daidzein]　0.06　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.14　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　0.21　mg/100g 可食部 ｜ 每100g可食部

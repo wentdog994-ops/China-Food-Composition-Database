@@ -1,0 +1,5 @@
+猪肉（代表值，五花肉）
+猪肉（代表值，五花肉） ｜ SAMPLE-007154 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007154.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007154.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007154.html

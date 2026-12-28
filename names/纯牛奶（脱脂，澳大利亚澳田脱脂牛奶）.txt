@@ -1,0 +1,5 @@
+纯牛奶（脱脂，澳大利亚澳田脱脂牛奶）
+纯牛奶（脱脂，澳大利亚澳田脱脂牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101162 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101162.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101162.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101162.html

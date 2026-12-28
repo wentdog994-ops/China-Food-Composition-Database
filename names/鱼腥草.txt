@@ -1,0 +1,21 @@
+鱼腥草
+鱼腥草（叶）[蕺菜、臭菜] · 蕺菜 · 臭菜 · 北京 · 数斤混合打匀 · 生、鲜。见附图 ｜ 048083 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048083.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048083.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048083.html
+鱼腥草（根） · 北京 · 去根须、数斤混合打匀 · 生、鲜。见附图 ｜ 048084 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048084.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048084.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048084.html
+鱼腥草（武汉） ｜ SAMPLE-003440 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003440.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003440.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003440.html
+鱼腥草（重庆） ｜ SAMPLE-003441 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003441.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003441.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003441.html
+蕺菜 ｜ FOOD-001705 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001705.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001705.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001705.html

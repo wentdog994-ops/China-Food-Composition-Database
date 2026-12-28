@@ -1,0 +1,5 @@
+苏打饼干
+苏打饼干 ｜ SAMPLE-003981 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003981.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003981.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003981.html

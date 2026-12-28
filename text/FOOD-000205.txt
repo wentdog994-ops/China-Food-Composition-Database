@@ -1,0 +1,6 @@
+查询编号　FOOD-000205
+食材ID　FOOD-000205
+名称　南苜蓿
+分类　蔬菜类
+拉丁学名　Medicago hispida Gaertn
+仅名称索引，无独立营养数值。

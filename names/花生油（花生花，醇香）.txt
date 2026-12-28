@@ -1,0 +1,5 @@
+花生油（花生花，醇香）
+花生油（花生花，醇香） · 数桶混合 · 液态 ｜ 192095 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192095.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192095.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192095.html

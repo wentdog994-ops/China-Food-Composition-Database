@@ -1,0 +1,5 @@
+儿童配方奶粉（可淇牌）
+儿童配方奶粉（可淇牌） · 广东 · 主要原料：鲜牛奶、脱脂乳清粉、脱脂奶粉、维生素和矿物质等。商品名：可淇成长奶粉。适于3岁以上儿童 ｜ 102305 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102305.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102305.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102305.html

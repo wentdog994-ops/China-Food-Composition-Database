@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003236
+食材ID　FOOD-001487
+名称　芒果（生）
+分类　水果类及制品
+英文名　Mangos, raw
+拉丁学名　Mangifera indica
+
+【叶黄素与玉米黄素】 SAMPLE-003236
+样品名　芒果（生）
+表序　LZ193
+英文名　Mangos, raw
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　23.19　μg/100g 可食部 ｜ 每100g可食部

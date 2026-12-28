@@ -1,0 +1,5 @@
+菊花菜
+菊花菜（乌塌菜） ｜ SAMPLE-003011 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003011.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003011.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003011.html

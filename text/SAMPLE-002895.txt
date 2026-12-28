@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002895
+食材ID　FOOD-000115
+名称　全麦粉
+分类　谷类及制品
+
+【植物甾醇】 SAMPLE-002895
+样品名　全麦粉
+表序　Ps001
+分类　谷类及制品
+β-谷甾烷醇 [beta_sitostanol]　14.66　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　48.08　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　7.49　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　13.46　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　85.49　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　1.81　mg/100g 可食部 ｜ 每100g可食部

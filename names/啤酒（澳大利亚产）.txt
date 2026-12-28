@@ -1,0 +1,5 @@
+啤酒（澳大利亚产）
+啤酒（澳大利亚产） ｜ SAMPLE-003999 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003999.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003999.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003999.html

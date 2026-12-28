@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003255
+食材ID　FOOD-000674
+名称　桃子（冷冻，切成片状，添加甜味剂）
+分类　水果类及制品
+英文名　Peaches, frozen, sliced, sweetened
+
+【叶黄素与玉米黄素】 SAMPLE-003255
+样品名　桃子（冷冻，切成片状，添加甜味剂）
+表序　LZ212
+英文名　Peaches, frozen, sliced, sweetened
+分类　水果类及制品
+状态　冷冻
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　77.20　μg/100g 可食部 ｜ 每100g可食部

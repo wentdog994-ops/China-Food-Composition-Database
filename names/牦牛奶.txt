@@ -1,0 +1,5 @@
+牦牛奶
+牛奶（牦牛） ｜ SAMPLE-007605 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007605.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007605.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007605.html

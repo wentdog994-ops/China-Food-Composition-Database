@@ -1,0 +1,67 @@
+大白菜（黄芽白）
+
+同组候选，需核实样品
+大白菜（代表值） ｜ 045101x ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045101x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045101x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045101x.html
+大白菜（白梗）[黄芽白] · 黄芽白 ｜ 045102 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045102.html
+大白菜（青白口） ｜ 045103 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045103.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045103.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045103.html
+大白菜（小白口） ｜ 045104 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045104.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045104.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045104.html
+大白菜（白口） · 去粗根、老帮儿，数棵各取1/4、混合打匀 · 生、鲜。见附图 ｜ 045117 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045117.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045117.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045117.html
+大白菜（青口） · 去粗根、老帮儿，数棵各取1/4、混合打匀 · 生、鲜。见附图 ｜ 045118 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045118.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045118.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045118.html
+大白菜（代表值） ｜ SAMPLE-002163 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002163.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002163.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002163.html
+大白菜（北京） ｜ SAMPLE-002485 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002485.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002485.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002485.html
+大白菜（鲜） · 鲜 ｜ SAMPLE-002486 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002486.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002486.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002486.html
+大白菜 ｜ SAMPLE-002924 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002924.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002924.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002924.html
+大白菜 ｜ SAMPLE-002988 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002988.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002988.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002988.html
+大白菜（不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003061 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003061.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003061.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003061.html
+大白菜（代表值） ｜ SAMPLE-007044 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007044.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007044.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007044.html
+大白菜（北京） ｜ SAMPLE-007488 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007488.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007488.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007488.html
+大白菜（鲜） · 鲜 ｜ SAMPLE-007489 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007489.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007489.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007489.html
+大白菜 · 黑龙江 ｜ SAMPLE-008047 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008047.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008047.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008047.html

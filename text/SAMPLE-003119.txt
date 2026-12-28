@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003119
+食材ID　FOOD-001700
+名称　蔬菜汁鸡尾酒（罐装）
+分类　蔬菜类及制品
+英文名　Vegetable juice cocktail, canned
+
+【叶黄素与玉米黄素】 SAMPLE-003119
+样品名　蔬菜汁鸡尾酒（罐装）
+表序　LZ076
+英文名　Vegetable juice cocktail, canned
+分类　蔬菜类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　80.17　μg/100g 可食部 ｜ 每100g可食部

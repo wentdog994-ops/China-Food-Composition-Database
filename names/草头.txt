@@ -1,0 +1,17 @@
+草头
+苜蓿[草头、金花菜] · 草头 · 金花菜 · 上海 · 生、鲜 ｜ 048082 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048082.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048082.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048082.html
+苜蓿［草头、金花菜］ · 草头 · 金花菜 ｜ SAMPLE-002515 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002515.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002515.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002515.html
+苜蓿［草头、金花菜］ · 草头 · 金花菜 ｜ SAMPLE-007518 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007518.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007518.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007518.html
+南苜蓿 ｜ FOOD-000205 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000205.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000205.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000205.html

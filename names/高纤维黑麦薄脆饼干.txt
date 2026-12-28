@@ -1,0 +1,5 @@
+高纤维黑麦薄脆饼干
+高纤维黑麦薄脆饼干 ｜ SAMPLE-003978 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003978.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003978.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003978.html

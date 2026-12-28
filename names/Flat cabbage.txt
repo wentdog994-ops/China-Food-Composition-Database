@@ -1,0 +1,5 @@
+Flat cabbage
+乌塌菜[塌菜、塌棵菜] · 塌菜 · 塌棵菜 · 北京 · 去根，数份数斤混合打匀 · 生、鲜。见附图 ｜ 045124 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045124.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045124.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045124.html

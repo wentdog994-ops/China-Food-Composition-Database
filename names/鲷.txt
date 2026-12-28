@@ -1,0 +1,5 @@
+鲷
+鲷[黑鲷、铜盆鱼、大目鱼] · 黑鲷 · 铜盆鱼 · 大目鱼 ｜ 121234 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121234.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121234.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121234.html

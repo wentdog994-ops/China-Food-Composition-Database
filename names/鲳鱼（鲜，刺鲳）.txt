@@ -1,0 +1,5 @@
+鲳鱼（鲜，刺鲳）
+鲳鱼（鲜，刺鲳） · 鲜 · 去刺，带皮，样品混合匀样 · 黑色，深海 ｜ 121248 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121248.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121248.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121248.html

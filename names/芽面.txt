@@ -1,0 +1,9 @@
+芽面
+芽面 ｜ SAMPLE-002053 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002053.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002053.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002053.html
+芽面 ｜ SAMPLE-006934 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006934.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006934.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006934.html

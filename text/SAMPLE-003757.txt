@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003757
+食材ID　FOOD-000340
+名称　大豆卵磷脂
+分类　提取物和原料类
+英文名　Soy lecithin
+
+【大豆异黄酮】 SAMPLE-003757
+样品名　大豆卵磷脂
+表序　I105
+英文名　Soy lecithin
+分类　提取物和原料类
+黄豆甙元 [daidzein]　5.40　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　10.30　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　15.70　mg/100g 可食部 ｜ 每100g可食部

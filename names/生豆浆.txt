@@ -1,0 +1,21 @@
+生豆浆
+生豆浆（20%，无糖） · 黑龙江 ｜ SAMPLE-007994 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007994.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007994.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007994.html
+生豆浆（15%，无糖） · 黑龙江 ｜ SAMPLE-007995 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007995.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007995.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007995.html
+生豆浆（10%，无糖） · 黑龙江 ｜ SAMPLE-007996 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007996.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007996.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007996.html
+生豆浆（5%，无糖） · 黑龙江 ｜ SAMPLE-007998 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007998.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007998.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007998.html
+生豆浆（2.5%，无糖） · 黑龙江 ｜ SAMPLE-007999 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007999.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007999.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007999.html

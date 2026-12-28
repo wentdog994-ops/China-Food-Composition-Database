@@ -1,0 +1,5 @@
+Lizardfish
+狗母鱼[大头狗母鱼] · 大头狗母鱼 ｜ 121206 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121206.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121206.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121206.html

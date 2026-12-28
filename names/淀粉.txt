@@ -1,0 +1,17 @@
+淀粉
+淀粉（小麦） ｜ 022108 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/022108.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/022108.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/022108.html
+淀粉（大米） ｜ 022109 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/022109.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/022109.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/022109.html
+淀粉（马铃薯） ｜ 022110 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/022110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/022110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/022110.html
+淀粉（甘薯） ｜ 022111 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/022111.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/022111.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/022111.html

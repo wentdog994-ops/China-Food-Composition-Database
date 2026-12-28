@@ -1,0 +1,5 @@
+卷心菜（生）
+卷心菜（生） · 生 ｜ SAMPLE-003057 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003057.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003057.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003057.html

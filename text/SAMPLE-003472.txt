@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003472
+食材ID　FOOD-001173
+名称　皇帝蕉（广州，秋冬）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003472
+样品名　皇帝蕉（广州，秋冬）
+表序　P166
+分类　水果类及制品
+芹菜配基 [apigenin]　4.99　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　0.2　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　0.23　mg/100g 鲜重 ｜ 每100g鲜重
+飞燕草素 [delphinidin]　2.2　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　0.02　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　5.35　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　43.46　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+槲皮素 [quercetin]　2.01　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　64.0　g/100g ｜ 每100g

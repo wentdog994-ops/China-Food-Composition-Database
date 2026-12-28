@@ -1,0 +1,5 @@
+甘蒲
+蒲菜（鲜）[香蒲，甘蒲，野茭白] · 香蒲 · 甘蒲 · 野茭白 · 鲜 ｜ 046005 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/046005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/046005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/046005.html

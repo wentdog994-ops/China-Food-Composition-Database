@@ -1,0 +1,6 @@
+查询编号　FOOD-000278
+食材ID　FOOD-000278
+名称　土当归花
+分类　蔬菜类
+拉丁学名　Heracleum lanatum Michx.
+仅名称索引，无独立营养数值。

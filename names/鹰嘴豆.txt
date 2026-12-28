@@ -1,0 +1,21 @@
+鹰嘴豆
+鹰嘴豆[桃豆] · 桃豆 · 北京 · 数袋等量混合均匀磨碎 · 干 ｜ 039401 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039401.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039401.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039401.html
+鹰嘴豆（熟，煮，不加盐） · 熟、煮 ｜ SAMPLE-003680 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003680.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003680.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003680.html
+鹰嘴豆（生） · 生 ｜ SAMPLE-003681 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003681.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003681.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003681.html
+鹰嘴豆 ｜ SAMPLE-003869 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003869.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003869.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003869.html
+鹰嘴豆（罐头） · 罐头 ｜ SAMPLE-003870 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003870.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003870.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003870.html

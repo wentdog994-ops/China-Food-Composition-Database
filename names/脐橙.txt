@@ -1,0 +1,25 @@
+脐橙
+脐橙 · 生 ｜ SAMPLE-002835 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002835.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002835.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002835.html
+脐橙 ｜ SAMPLE-002948 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002948.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002948.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002948.html
+脐橙（武汉，春夏） ｜ SAMPLE-003510 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003510.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003510.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003510.html
+脐橙（重庆，春夏） ｜ SAMPLE-003511 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003511.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003511.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003511.html
+脐橙（广州，春夏） ｜ SAMPLE-003512 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003512.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003512.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003512.html
+脐橙（江西） ｜ SAMPLE-003513 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003513.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003513.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003513.html

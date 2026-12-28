@@ -1,0 +1,31 @@
+鸡翅（翅中）
+
+同组候选，需核实样品
+鸡翅 · 去骨，数斤混合打匀 · 生，冷冻 ｜ 091114 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091114.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091114.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091114.html
+鸡翅 · 北京 · 去骨，数斤等量混合打匀 · 生、鲜 ｜ 091117 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091117.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091117.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091117.html
+鸡翅 · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 091124 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091124.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091124.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091124.html
+鸡翅 ｜ 091109 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091109.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091109.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091109.html
+鸡翅（蜜炙，烤肉风味） · 生、冷冻 ｜ SAMPLE-007856 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007856.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007856.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007856.html
+鸡翅（蜜炙，烤肉风味，传统烹调） · 冷冻 ｜ SAMPLE-007857 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007857.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007857.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007857.html
+鸡翅（蜜炙，烤肉风味，微波烹调） · 冷冻 ｜ SAMPLE-007858 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007858.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007858.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007858.html

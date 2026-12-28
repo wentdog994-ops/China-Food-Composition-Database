@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003203
+食材ID　FOOD-001568
+名称　苹果（干燥，硫化，生的）
+分类　水果类及制品
+英文名　Apples, dried, sulfured, uncooked
+拉丁学名　Malus pumila
+
+【叶黄素与玉米黄素】 SAMPLE-003203
+样品名　苹果（干燥，硫化，生的）
+表序　LZ160
+英文名　Apples, dried, sulfured, uncooked
+分类　水果类及制品
+状态　干制、生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　18.75　μg/100g 可食部 ｜ 每100g可食部

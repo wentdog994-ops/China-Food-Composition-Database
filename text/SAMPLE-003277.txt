@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003277
+食材ID　FOOD-001354
+名称　红辣椒粉
+分类　调味品类
+英文名　Spices, paprika
+
+【叶黄素与玉米黄素】 SAMPLE-003277
+样品名　红辣椒粉
+表序　LZ234
+英文名　Spices, paprika
+分类　调味品类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　18952.38　μg/100g 可食部 ｜ 每100g可食部

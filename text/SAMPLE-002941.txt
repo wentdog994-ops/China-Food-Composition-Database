@@ -1,0 +1,17 @@
+查询编号　SAMPLE-002941
+食材ID　FOOD-000136
+名称　冬瓜
+分类　蔬菜类
+拉丁学名　Benincasa hispida
+
+【植物甾醇】 SAMPLE-002941
+样品名　冬瓜
+表序　Ps047
+分类　蔬菜类
+β-谷甾烷醇 [beta_sitostanol]　-　mg/100g 可食部 ｜ 每100g可食部 ｜ 短横线
+β-谷甾醇 [beta_sitosterol]　0.83　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　0.13　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　1.20　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　0.24　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002755
+食材ID　FOOD-000776
+名称　汉堡（添加大豆蛋白，冷冻）
+分类　豆类及制品
+英文名　Burgers, soy protein, frozen
+
+【胆碱分项】 SAMPLE-002755
+样品名　汉堡（添加大豆蛋白，冷冻）
+表序　Cl 034
+英文名　Burgers, soy protein, frozen
+分类　豆类及制品
+状态　冷冻
+甜菜碱 [betaine]　5.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　9.9　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.8　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.4　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　2.2　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　14.0　mg ｜ 每100g可食部

@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007889
+食材ID　FOOD-002169
+名称　大马哈鱼（红，罐头，烟熏，阿拉斯加天然）
+分类　鱼虾蟹贝类
+英文名　Fish, salmon, red, (sockeye), canned, smoked (Alaska Native)
+
+【胆碱分项】 SAMPLE-007889
+样品名　大马哈鱼（红，罐头，烟熏，阿拉斯加天然）
+表序　CI 065
+英文名　Fish, salmon, red, (sockeye), canned, smoked (Alaska Native)
+分类　鱼虾蟹贝类
+状态　罐头
+甜菜碱 [betaine]　5.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　12.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　42.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　2.8　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　39.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　12.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　110.0　mg ｜ 每100g可食部

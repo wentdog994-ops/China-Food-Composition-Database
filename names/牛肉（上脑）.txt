@@ -1,0 +1,5 @@
+牛肉（上脑）
+牛肉（上脑） ｜ SAMPLE-007584 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007584.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007584.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007584.html

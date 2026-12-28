@@ -1,0 +1,5 @@
+玉米糁粥
+玉米糁粥 ｜ SAMPLE-003811 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003811.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003811.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003811.html

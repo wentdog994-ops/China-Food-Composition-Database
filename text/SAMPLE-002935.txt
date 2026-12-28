@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002935
+食材ID　FOOD-001114
+名称　西红柿
+分类　蔬菜类
+
+【植物甾醇】 SAMPLE-002935
+样品名　西红柿
+表序　Ps041
+分类　蔬菜类
+β-谷甾烷醇 [beta_sitostanol]　0.73　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　2.94　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　0.62　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　6.17　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　1.88　mg/100g 可食部 ｜ 每100g可食部

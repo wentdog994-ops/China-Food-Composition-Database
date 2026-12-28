@@ -1,0 +1,5 @@
+小芒果
+小芒果 · 黑龙江 ｜ SAMPLE-008117 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008117.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008117.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008117.html

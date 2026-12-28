@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002917
+食材ID　FOOD-000825
+名称　油麦菜
+分类　蔬菜类
+
+【植物甾醇】 SAMPLE-002917
+样品名　油麦菜
+表序　Ps023
+分类　蔬菜类
+β-谷甾烷醇 [beta_sitostanol]　3.09　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　16.68　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　0.16　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　3.31　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　31.15　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　7.91　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+玉米片（全麦的黄色的）
+玉米片（全麦的黄色的） ｜ SAMPLE-002733 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002733.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002733.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002733.html

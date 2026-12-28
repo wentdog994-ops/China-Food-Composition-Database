@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003231
+食材ID　FOOD-001662
+名称　葡萄汁（罐装或瓶装，未添加甜味剂及抗坏血酸）
+分类　水果类及制品
+英文名　Grape juice, canned or bottled, unsweetened, without added ascorbic acid
+
+【叶黄素与玉米黄素】 SAMPLE-003231
+样品名　葡萄汁（罐装或瓶装，未添加甜味剂及抗坏血酸）
+表序　LZ188
+英文名　Grape juice, canned or bottled, unsweetened, without added ascorbic acid
+分类　水果类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　35.18　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+白蛤
+白蛤 · 深圳 · 清洗、去壳、去内脏 · 两壳极膨胀，壳顶突出，位于背缘中央略靠前方，尖端向前弯，贝壳顶部黑色 ｜ 124210 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124210.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124210.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124210.html

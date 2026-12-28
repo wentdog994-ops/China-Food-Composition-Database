@@ -1,0 +1,9 @@
+黑加仑
+黑醋栗[黑加仑] · 黑加仑 ｜ 063906 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063906.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063906.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063906.html
+黑加仑（美国进口） ｜ SAMPLE-003533 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003533.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003533.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003533.html

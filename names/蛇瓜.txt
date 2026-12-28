@@ -1,0 +1,9 @@
+蛇瓜
+蛇瓜[蛇豆，大豆角] · 蛇豆 · 大豆角 ｜ 043215 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043215.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043215.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043215.html
+蛇瓜 · 黑龙江 ｜ SAMPLE-008018 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008018.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008018.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008018.html

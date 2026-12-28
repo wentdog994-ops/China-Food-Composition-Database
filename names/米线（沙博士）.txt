@@ -1,0 +1,9 @@
+米线（沙博士）
+米线（沙博士） ｜ SAMPLE-002378 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002378.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002378.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002378.html
+米线（沙博士） ｜ SAMPLE-007381 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007381.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007381.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007381.html

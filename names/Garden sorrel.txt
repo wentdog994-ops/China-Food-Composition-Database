@@ -1,0 +1,9 @@
+Garden sorrel
+酸模（鲜） · 鲜 ｜ 048049 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048049.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048049.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048049.html
+酢浆草（鲜）[酸酸草，酸溜溜] · 酸酸草 · 酸溜溜 · 鲜 ｜ 048080 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048080.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048080.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048080.html

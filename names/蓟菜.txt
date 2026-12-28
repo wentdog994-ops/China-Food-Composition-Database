@@ -1,0 +1,13 @@
+蓟菜
+荠菜（鲜）[蓟菜，菱角菜] · 蓟菜 · 菱角菜 · 鲜 ｜ 045323 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045323.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045323.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045323.html
+荠菜［蓟菜，菱角菜］ · 蓟菜 · 菱角菜 ｜ SAMPLE-002505 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002505.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002505.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002505.html
+荠菜［蓟菜、菱角菜］ · 蓟菜 · 菱角菜 ｜ SAMPLE-007508 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007508.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007508.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007508.html

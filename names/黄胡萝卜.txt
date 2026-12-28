@@ -1,0 +1,5 @@
+黄胡萝卜
+黄胡萝卜 ｜ SAMPLE-003022 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003022.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003022.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003022.html

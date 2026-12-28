@@ -1,0 +1,5 @@
+羊肝（熟）
+羊肝（熟） · 熟 · 黑龙江 ｜ SAMPLE-008175 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008175.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008175.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008175.html

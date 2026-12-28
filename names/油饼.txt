@@ -1,0 +1,9 @@
+油饼
+油饼 ｜ 011408 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011408.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011408.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011408.html
+油饼 · 黑龙江 ｜ SAMPLE-007931 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007931.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007931.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007931.html

@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003213
+食材ID　FOOD-001694
+名称　蓝莓（生）
+分类　水果类及制品
+英文名　Blueberries, raw
+
+【叶黄素与玉米黄素】 SAMPLE-003213
+样品名　蓝莓（生）
+表序　LZ170
+英文名　Blueberries, raw
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　80.00　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,18 @@
+查询编号　SAMPLE-007902
+食材ID　FOOD-000483
+名称　巧克力牛奶（低脂）
+分类　乳类及制品
+英文名　Milk, chocolate, fluid, commercial, reduced fat
+
+【胆碱分项】 SAMPLE-007902
+样品名　巧克力牛奶（低脂）
+表序　CI 078
+英文名　Milk, chocolate, fluid, commercial, reduced fat
+分类　乳类及制品
+甜菜碱 [betaine]　0.7　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　5.4　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　8.2　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.1　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　1.7　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　0.8　mg ｜ 每100g可食部
+总胆碱 [total_choline]　17.0　mg ｜ 每100g可食部

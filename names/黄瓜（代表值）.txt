@@ -1,0 +1,9 @@
+黄瓜（代表值）
+黄瓜（代表值） ｜ SAMPLE-002148 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002148.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002148.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002148.html
+黄瓜（代表值） ｜ SAMPLE-007029 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007029.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007029.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007029.html

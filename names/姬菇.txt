@@ -1,0 +1,9 @@
+姬菇
+姬菇 ｜ SAMPLE-002220 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002220.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002220.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002220.html
+姬菇 ｜ SAMPLE-007101 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007101.html

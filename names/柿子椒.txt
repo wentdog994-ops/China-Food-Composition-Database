@@ -1,0 +1,29 @@
+柿子椒
+甜椒[灯笼椒、柿子椒] · 灯笼椒 · 柿子椒 · 去蒂、去子，数十个混合打匀 · 生、鲜，绿色。见附图 ｜ 043124 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043124.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043124.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043124.html
+柿子椒（代表值）［青椒］ · 青椒 ｜ SAMPLE-002138 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002138.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002138.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002138.html
+柿子椒［青椒］ · 青椒 ｜ SAMPLE-002139 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002139.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002139.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002139.html
+柿子椒［红圆椒］ · 红圆椒 ｜ SAMPLE-002140 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002140.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002140.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002140.html
+柿子椒（代表值）［青椒］ · 青椒 ｜ SAMPLE-007019 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007019.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007019.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007019.html
+柿子椒［青椒］ · 青椒 ｜ SAMPLE-007020 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007020.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007020.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007020.html
+柿子椒［红圆椒］ · 红圆椒 ｜ SAMPLE-007021 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007021.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007021.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007021.html

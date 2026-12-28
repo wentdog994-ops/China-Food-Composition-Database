@@ -1,0 +1,6 @@
+查询编号　FOOD-001681
+食材ID　FOOD-001681
+名称　蒙古口蘑
+分类　菌藻类
+拉丁学名　Tricholoma mongolicum
+仅名称索引，无独立营养数值。

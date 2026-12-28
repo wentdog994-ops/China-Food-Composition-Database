@@ -1,0 +1,9 @@
+竹笋（干）
+竹笋（干） · 干制 ｜ SAMPLE-002507 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002507.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002507.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002507.html
+竹笋（干） · 干制 ｜ SAMPLE-007510 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007510.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007510.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007510.html

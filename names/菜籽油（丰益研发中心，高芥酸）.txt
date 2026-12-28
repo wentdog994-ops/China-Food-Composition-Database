@@ -1,0 +1,25 @@
+菜籽油（丰益研发中心，高芥酸）
+菜籽油（高芥酸） · 成都（原料） · 数桶混合 · 液态 ｜ 192137 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192137.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192137.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192137.html
+菜籽油（高芥酸） · 昌吉（原料） · 数桶混合 · 液态 ｜ 192138 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192138.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192138.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192138.html
+菜籽油（高芥酸） · 重庆（原料） · 数桶混合 · 液态 ｜ 192139 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192139.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192139.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192139.html
+菜籽油（高芥酸） · 广州（原料） · 数桶混合 · 液态 ｜ 192140 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192140.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192140.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192140.html
+菜籽油（高芥酸） · 武汉（原料） · 数桶混合 · 液态 ｜ 192141 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192141.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192141.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192141.html
+菜籽油（高芥酸） · 安徽（原料） · 数桶混合 · 液态 ｜ 192142 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192142.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192142.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192142.html

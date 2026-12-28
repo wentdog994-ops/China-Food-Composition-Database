@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003129
+食材ID　FOOD-001713
+名称　薯仔饼
+分类　蔬菜类及制品
+英文名　Potato pancakes
+
+【叶黄素与玉米黄素】 SAMPLE-003129
+样品名　薯仔饼
+表序　LZ086
+英文名　Potato pancakes
+分类　蔬菜类及制品
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　86.84　μg/100g 可食部 ｜ 每100g可食部

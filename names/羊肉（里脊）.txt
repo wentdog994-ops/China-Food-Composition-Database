@@ -1,0 +1,5 @@
+羊肉（里脊）
+羊肉（里脊） ｜ 083105 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083105.html

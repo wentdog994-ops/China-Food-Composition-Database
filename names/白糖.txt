@@ -1,0 +1,5 @@
+白糖
+白糖 · 黑龙江 ｜ SAMPLE-008394 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008394.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008394.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008394.html

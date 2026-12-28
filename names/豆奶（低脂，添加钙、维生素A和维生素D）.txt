@@ -1,0 +1,5 @@
+豆奶（低脂，添加钙、维生素A和维生素D）
+豆奶（低脂，添加钙、维生素A和维生素D） ｜ SAMPLE-003699 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003699.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003699.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003699.html

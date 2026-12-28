@@ -1,0 +1,45 @@
+西兰花
+西兰花[绿菜花] · 绿菜花 · 西蓝花 · 青花菜 · 去粗茎，数个各取1/4、混合打匀 · 生、鲜。见附图 ｜ 045217 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045217.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045217.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045217.html
+西兰花 ｜ SAMPLE-002207 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002207.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002207.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002207.html
+西兰花（不加盐水煮后沥干水分） · 煮 ｜ SAMPLE-002777 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002777.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002777.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002777.html
+西兰花（生） · 生 ｜ SAMPLE-002779 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002779.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002779.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002779.html
+西兰花 ｜ SAMPLE-002932 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002932.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002932.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002932.html
+西兰花 ｜ SAMPLE-003001 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003001.html
+西兰花（生） · 生 ｜ SAMPLE-003052 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003052.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003052.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003052.html
+西兰花（不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003053 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003053.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003053.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003053.html
+西兰花（冷冻，切碎，不加盐煮熟，沥干水分） · 冷冻、煮、沥干水分 ｜ SAMPLE-003054 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003054.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003054.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003054.html
+西兰花 ｜ SAMPLE-007088 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007088.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007088.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007088.html
+西兰花[绿菜花] · 绿菜花 · 黑龙江 ｜ SAMPLE-008032 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008032.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008032.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008032.html

@@ -1,0 +1,17 @@
+白鲩
+草鱼[白鲩、草包鱼] · 白鲩 · 草包鱼 · 天津 · 鲜活鱼去鳞、鳍、头、刺和内脏，数条鱼肉打匀 · 鲜 ｜ 121131 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121131.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121131.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121131.html
+草鱼［白鲩，草包鱼］ · 白鲩 · 草包鱼 ｜ SAMPLE-002282 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002282.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002282.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002282.html
+草鱼［白鲩、草包鱼］ · 白鲩 · 草包鱼 ｜ SAMPLE-007205 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007205.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007205.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007205.html
+草鱼［白鲩、草包鱼］ · 白鲩 · 草包鱼 ｜ SAMPLE-007613 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007613.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007613.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007613.html

@@ -1,0 +1,9 @@
+胖子
+鲢鱼[白鲢、胖子、连子鱼] · 白鲢 · 胖子 · 连子鱼 ｜ 121122 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121122.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121122.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121122.html
+鲢鱼[白鲢、胖子、连子鱼] · 白鲢 · 胖子 · 连子鱼 · 天津 · 鲜活鱼去鳞、鳍、头、刺和内脏，数条鱼肉打匀 · 鲜 ｜ 121132 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121132.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121132.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121132.html

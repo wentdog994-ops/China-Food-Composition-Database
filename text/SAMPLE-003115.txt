@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003115
+食材ID　FOOD-001115
+名称　番茄汁（罐装，加盐）
+分类　蔬菜类及制品
+英文名　Tomato juice, canned, with salt added
+
+【叶黄素与玉米黄素】 SAMPLE-003115
+样品名　番茄汁（罐装，加盐）
+表序　LZ072
+英文名　Tomato juice, canned, with salt added
+分类　蔬菜类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　60.08　μg/100g 可食部 ｜ 每100g可食部

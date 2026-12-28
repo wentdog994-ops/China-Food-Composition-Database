@@ -1,0 +1,9 @@
+冰淇淋
+冰淇淋 ｜ SAMPLE-003944 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003944.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003944.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003944.html
+冰淇淋 ｜ SAMPLE-004000 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004000.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004000.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004000.html

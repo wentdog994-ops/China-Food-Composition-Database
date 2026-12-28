@@ -1,0 +1,16 @@
+查询编号　SAMPLE-008052
+食材ID　FOOD-001640
+名称　菠菜
+分类　蔬菜类及制品
+拉丁学名　Spinacia oleracea
+
+【嘌呤】 SAMPLE-008052
+样品名　菠菜
+表序　130
+分类　蔬菜类及制品
+产地　黑龙江
+腺嘌呤 [adenine]　1.4　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　2.8　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　2.3　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　8　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　1.4　mg/100g 可食部 ｜ 每100g可食部

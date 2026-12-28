@@ -1,0 +1,9 @@
+菠萝汁
+菠萝汁（不加糖） ｜ SAMPLE-003993 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003993.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003993.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003993.html
+菠萝汁 · 黑龙江 ｜ SAMPLE-008358 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008358.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008358.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008358.html

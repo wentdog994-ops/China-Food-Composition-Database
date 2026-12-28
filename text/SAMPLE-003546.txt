@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003546
+食材ID　FOOD-000147
+名称　冰糖梨（广州，秋冬）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003546
+样品名　冰糖梨（广州，秋冬）
+表序　P240
+分类　水果类及制品
+芹菜配基 [apigenin]　3.61　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　0.3　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　0.01　mg/100g 鲜重 ｜ 每100g鲜重
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　0.01　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　4.40　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　4.40　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　13　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　0.85　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　85.7　g/100g ｜ 每100g

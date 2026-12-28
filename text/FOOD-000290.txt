@@ -1,0 +1,6 @@
+查询编号　FOOD-000290
+食材ID　FOOD-000290
+名称　坛紫菜
+分类　菌藻类
+拉丁学名　Porphyra haitanensis
+仅名称索引，无独立营养数值。

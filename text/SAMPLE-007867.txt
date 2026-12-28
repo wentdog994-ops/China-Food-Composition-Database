@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007867
+食材ID　FOOD-001730
+名称　虾（罐头）
+分类　鱼虾蟹贝类
+英文名　Crustacean, shrimp, mixed species, canned
+
+【胆碱分项】 SAMPLE-007867
+样品名　虾（罐头）
+表序　CI 043
+英文名　Crustacean, shrimp, mixed species, canned
+分类　鱼虾蟹贝类
+状态　罐头
+甜菜碱 [betaine]　23.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　1.5　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　4.9　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.8　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　67.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　6.6　mg ｜ 每100g可食部
+总胆碱 [total_choline]　81.0　mg ｜ 每100g可食部

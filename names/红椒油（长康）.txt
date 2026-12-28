@@ -1,0 +1,5 @@
+红椒油（长康）
+红椒油（长康） · 数桶混合 · 液态 ｜ 192232 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192232.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192232.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192232.html

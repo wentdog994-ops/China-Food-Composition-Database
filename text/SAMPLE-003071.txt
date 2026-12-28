@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003071
+食材ID　FOOD-001418
+名称　羽衣甘蓝叶（不加盐煮熟，沥干水分）
+分类　蔬菜类及制品
+英文名　Collards, cooked, boiled, drained, without salt
+
+【叶黄素与玉米黄素】 SAMPLE-003071
+样品名　羽衣甘蓝叶（不加盐煮熟，沥干水分）
+表序　LZ028
+英文名　Collards, cooked, boiled, drained, without salt
+分类　蔬菜类及制品
+状态　煮、沥干水分
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　7694.21　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,6 @@
+查询编号　FOOD-002407
+食材ID　FOOD-002407
+名称　龙芽草
+分类　蔬菜类
+拉丁学名　Agrimonia pilosa Ledeb.
+仅名称索引，无独立营养数值。

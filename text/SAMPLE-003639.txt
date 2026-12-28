@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003639
+食材ID　FOOD-001197
+名称　碧根果（重庆）
+分类　坚果、种子类
+
+【植物化学物】 SAMPLE-003639
+样品名　碧根果（重庆）
+表序　P333
+分类　坚果、种子类
+芹菜配基 [apigenin]　1.76　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　1.3　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　0.1　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　0.01　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　6.58　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　0.28　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　—　g/100g ｜ 每100g ｜ 未检测

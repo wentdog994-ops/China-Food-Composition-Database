@@ -1,0 +1,5 @@
+扁头哈那鲨
+鲨鱼（真鲨、白斑角鲨） ｜ 121232 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121232.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121232.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121232.html

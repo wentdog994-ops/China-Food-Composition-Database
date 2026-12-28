@@ -1,0 +1,5 @@
+红花籽油
+红花籽油 ｜ SAMPLE-002969 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002969.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002969.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002969.html

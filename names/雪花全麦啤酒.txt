@@ -1,0 +1,5 @@
+雪花全麦啤酒
+雪花全麦啤酒 · 北京 ｜ SAMPLE-008383 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008383.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008383.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008383.html

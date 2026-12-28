@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003166
+食材ID　FOOD-000641
+名称　果脆圈（家乐氏）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S FROOT LOOPS
+
+【叶黄素与玉米黄素】 SAMPLE-003166
+样品名　果脆圈（家乐氏）
+表序　LZ123
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S FROOT LOOPS
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　456.67　μg/100g 可食部 ｜ 每100g可食部

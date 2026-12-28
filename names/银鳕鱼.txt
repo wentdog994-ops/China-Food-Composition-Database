@@ -1,0 +1,5 @@
+银鳕鱼
+银鳕鱼 · 黑龙江 ｜ SAMPLE-008284 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008284.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008284.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008284.html

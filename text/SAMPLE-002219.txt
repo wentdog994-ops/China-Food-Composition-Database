@@ -1,0 +1,11 @@
+查询编号　SAMPLE-002219
+食材ID　FOOD-001960
+名称　金针菇
+分类　菌类
+拉丁学名　Collybia velutipes
+
+【碘】 SAMPLE-002219
+样品名　金针菇
+表序　170
+分类　菌类
+碘含量 [iodine]　Tr　μg ｜ 每100g可食部 ｜ 微量或未检出

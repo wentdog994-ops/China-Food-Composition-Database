@@ -1,0 +1,13 @@
+白菜
+白菜（脱水） · 干制 ｜ 045105 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045105.html
+白菜 ｜ SAMPLE-002484 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002484.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002484.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002484.html
+白菜 ｜ SAMPLE-007487 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007487.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007487.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007487.html

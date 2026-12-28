@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003241
+食材ID　FOOD-000734
+名称　橙（生，所有市售品种）
+分类　水果类及制品
+英文名　Oranges, raw, all commercial varieties
+
+【叶黄素与玉米黄素】 SAMPLE-003241
+样品名　橙（生，所有市售品种）
+表序　LZ198
+英文名　Oranges, raw, all commercial varieties
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　129.01　μg/100g 可食部 ｜ 每100g可食部

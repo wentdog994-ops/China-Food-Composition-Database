@@ -1,0 +1,9 @@
+烤土豆
+烤土豆（带皮，不加盐） · 带皮 ｜ SAMPLE-003100 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003100.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003100.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003100.html
+烤土豆（带皮，不加盐） · 带皮 ｜ SAMPLE-003130 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003130.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003130.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003130.html

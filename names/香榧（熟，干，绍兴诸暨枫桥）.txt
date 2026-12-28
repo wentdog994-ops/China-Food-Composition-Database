@@ -1,0 +1,5 @@
+香榧（熟，干，绍兴诸暨枫桥）
+香榧（熟，干，绍兴诸暨枫桥） · 熟、干制 · 浙江 ｜ SAMPLE-008132 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008132.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008132.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008132.html

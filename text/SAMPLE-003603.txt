@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003603
+食材ID　FOOD-000679
+名称　桑葚（天津，春夏）
+分类　水果类及制品
+拉丁学名　Morus alba
+
+【植物化学物】 SAMPLE-003603
+样品名　桑葚（天津，春夏）
+表序　P297
+分类　水果类及制品
+芹菜配基 [apigenin]　3.05　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆甙元 [daidzein]　0.05　mg/100g 鲜重 ｜ 每100g鲜重
+飞燕草素 [delphinidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+染料木黄酮 [genistein]　0.07　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆黄素 [glycitein]　0.08　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　1.70　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　0.52　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　8.65　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+白藜芦醇苷 [polydatin]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+槲皮素 [quercetin]　4.14　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　104090　μg/100g 鲜重 ｜ 每100g鲜重
+水分 [water]　81.6　g/100g ｜ 每100g

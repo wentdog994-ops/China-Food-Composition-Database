@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003713
+食材ID　FOOD-001832
+名称　豆腐（冻干）
+分类　豆类及制品
+英文名　Tofu, dried-frozen (koyadofu)
+
+【大豆异黄酮】 SAMPLE-003713
+样品名　豆腐（冻干）
+表序　I061
+英文名　Tofu, dried-frozen (koyadofu)
+分类　豆类及制品
+状态　干制、冷冻
+黄豆甙元 [daidzein]　29.59　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　51.04　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　3.44　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　83.20　mg/100g 可食部 ｜ 每100g可食部

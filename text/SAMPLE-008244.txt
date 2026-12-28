@@ -1,0 +1,17 @@
+查询编号　SAMPLE-008244
+食材ID　FOOD-001600
+名称　草鱼（熟）
+分类　鱼虾蟹贝类
+拉丁学名　Ctenopharyngodon idellus
+
+【嘌呤】 SAMPLE-008244
+样品名　草鱼（熟）
+表序　322
+分类　鱼虾蟹贝类
+状态　熟
+产地　黑龙江
+腺嘌呤 [adenine]　38.2　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　49.5　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　72.3　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　162　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　2.2　mg/100g 可食部 ｜ 每100g可食部

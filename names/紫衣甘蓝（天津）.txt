@@ -1,0 +1,5 @@
+紫衣甘蓝（天津）
+紫衣甘蓝（天津） ｜ SAMPLE-003411 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003411.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003411.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003411.html

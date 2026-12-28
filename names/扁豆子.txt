@@ -1,0 +1,9 @@
+扁豆子
+扁豆子 ｜ SAMPLE-002105 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002105.html
+扁豆子 ｜ SAMPLE-006986 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006986.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006986.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006986.html

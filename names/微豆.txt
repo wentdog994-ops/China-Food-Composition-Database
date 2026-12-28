@@ -1,0 +1,5 @@
+微豆
+微豆 · 广东 ｜ SAMPLE-008005 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008005.html

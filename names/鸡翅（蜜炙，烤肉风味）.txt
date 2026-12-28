@@ -1,0 +1,5 @@
+鸡翅（蜜炙，烤肉风味）
+鸡翅（蜜炙，烤肉风味） · 生、冷冻 ｜ SAMPLE-007856 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007856.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007856.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007856.html

@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003246
+食材ID　FOOD-000736
+名称　橙汁（冷冻浓缩，未加甜味剂，加3倍水稀释）
+分类　水果类及制品
+英文名　Orange juice, frozen concentrate, unsweetened, diluted with 3 volume water
+
+【叶黄素与玉米黄素】 SAMPLE-003246
+样品名　橙汁（冷冻浓缩，未加甜味剂，加3倍水稀释）
+表序　LZ203
+英文名　Orange juice, frozen concentrate, unsweetened, diluted with 3 volume water
+分类　水果类及制品
+状态　冷冻
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　114.86　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+石榴（玛瑙）
+石榴（玛瑙） ｜ 063203 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063203.html

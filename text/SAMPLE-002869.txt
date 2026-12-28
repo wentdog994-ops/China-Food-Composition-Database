@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002869
+食材ID　FOOD-000677
+名称　桃罐头（浓糖汁，无水）
+分类　水果类及制品
+英文名　Peaches, canned in heavy syrup, drained liquid
+
+【胆碱分项】 SAMPLE-002869
+样品名　桃罐头（浓糖汁，无水）
+表序　Cl 148
+英文名　Peaches, canned in heavy syrup, drained liquid
+分类　水果类及制品
+状态　罐装
+甜菜碱 [betaine]　0.3　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　0.5　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.5　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　0.4　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　0.2　mg ｜ 每100g可食部
+总胆碱 [total_choline]　2.7　mg ｜ 每100g可食部

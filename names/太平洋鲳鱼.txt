@@ -1,0 +1,5 @@
+太平洋鲳鱼
+太平洋鲳鱼 ｜ SAMPLE-008448 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008448.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008448.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008448.html

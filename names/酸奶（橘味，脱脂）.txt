@@ -1,0 +1,5 @@
+酸奶（橘味，脱脂）
+酸奶（橘味，脱脂） ｜ 103006 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103006.html

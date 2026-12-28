@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003728
+食材ID　FOOD-001473
+名称　腐乳（加盐）
+分类　豆类及制品
+英文名　Tofu, salted and fermented (fuyu)
+
+【大豆异黄酮】 SAMPLE-003728
+样品名　腐乳（加盐）
+表序　I076
+英文名　Tofu, salted and fermented (fuyu)
+分类　豆类及制品
+黄豆甙元 [daidzein]　20.72　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　23.83　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　4.95　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　48.51　mg/100g 可食部 ｜ 每100g可食部

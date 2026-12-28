@@ -1,0 +1,5 @@
+深海鲐鱼
+深海鲐鱼（酱汁） · 黑龙江 ｜ SAMPLE-008234 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008234.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008234.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008234.html

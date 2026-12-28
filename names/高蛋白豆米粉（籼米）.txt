@@ -1,0 +1,5 @@
+高蛋白豆米粉（籼米）
+高蛋白豆米粉（籼米） ｜ 012407 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012407.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012407.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012407.html

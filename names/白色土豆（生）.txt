@@ -1,0 +1,5 @@
+白色土豆（生）
+白色土豆（生） · 生 ｜ SAMPLE-002816 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002816.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002816.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002816.html

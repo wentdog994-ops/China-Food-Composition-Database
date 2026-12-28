@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003440
+食材ID　FOOD-002153
+名称　鱼腥草（武汉）
+分类　蔬菜类及制品
+
+【植物化学物】 SAMPLE-003440
+样品名　鱼腥草（武汉）
+表序　P134
+分类　蔬菜类及制品
+芹菜配基 [apigenin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+矢车菊素 [cyanidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆甙元 [daidzein]　1.06　mg/100g 鲜重 ｜ 每100g鲜重
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　0.79　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆黄素 [glycitein]　0.81　mg/100g 鲜重 ｜ 每100g鲜重
+坎二菲醇 [kaempferol]　0.83　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+杨梅黄酮 [myricetin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+槲皮素 [quercetin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇 [resveratrol]　—　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+水分 [water]　85.3　g/100g ｜ 每100g

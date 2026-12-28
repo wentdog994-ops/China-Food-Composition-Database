@@ -1,0 +1,49 @@
+赤小豆
+赤小豆（干）[小豆，红小豆] · 小豆 · 红小豆 · 干制 ｜ 033101 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/033101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/033101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/033101.html
+赤小豆（代表值） ｜ SAMPLE-002099 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002099.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002099.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002099.html
+赤小豆［红小豆］ · 红小豆 ｜ SAMPLE-002100 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002100.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002100.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002100.html
+赤小豆 ｜ SAMPLE-002438 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002438.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002438.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002438.html
+赤小豆 ｜ SAMPLE-002909 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002909.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002909.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002909.html
+赤小豆（广州） ｜ SAMPLE-003381 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003381.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003381.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003381.html
+赤小豆（天津） ｜ SAMPLE-003382 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003382.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003382.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003382.html
+赤小豆（武汉） ｜ SAMPLE-003383 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003383.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003383.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003383.html
+赤小豆（生） · 生 ｜ SAMPLE-003672 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003672.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003672.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003672.html
+赤小豆（代表值） ｜ SAMPLE-006980 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006980.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006980.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006980.html
+赤小豆［红小豆］ · 红小豆 ｜ SAMPLE-006981 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006981.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006981.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006981.html
+赤小豆 ｜ SAMPLE-007441 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007441.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007441.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007441.html

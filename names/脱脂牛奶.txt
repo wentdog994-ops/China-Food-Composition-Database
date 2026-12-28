@@ -1,0 +1,9 @@
+脱脂牛奶
+脱脂牛奶 ｜ SAMPLE-003934 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003934.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003934.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003934.html
+脱脂牛奶（添加维生素A） ｜ SAMPLE-007901 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007901.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007901.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007901.html

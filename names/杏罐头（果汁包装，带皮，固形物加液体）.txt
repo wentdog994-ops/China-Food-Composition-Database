@@ -1,0 +1,5 @@
+杏罐头（果汁包装，带皮，固形物加液体）
+杏罐头（果汁包装，带皮，固形物加液体） · 带皮、罐装 ｜ SAMPLE-003208 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003208.html

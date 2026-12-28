@@ -1,0 +1,13 @@
+番瓜
+南瓜（鲜）[倭瓜，番瓜] · 倭瓜 · 番瓜 · 鲜 ｜ 043213 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043213.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043213.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043213.html
+南瓜［倭瓜，番瓜］ · 倭瓜 · 番瓜 ｜ SAMPLE-002474 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002474.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002474.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002474.html
+南瓜［倭瓜、番瓜］ · 倭瓜 · 番瓜 ｜ SAMPLE-007477 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007477.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007477.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007477.html

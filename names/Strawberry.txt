@@ -1,0 +1,5 @@
+Strawberry
+草莓[洋莓，凤阳草莓] · 洋莓 · 凤阳草莓 ｜ 063910 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063910.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063910.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063910.html

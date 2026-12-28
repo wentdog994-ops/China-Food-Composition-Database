@@ -1,0 +1,7 @@
+查询编号　133003
+食物编码　133003
+食材ID　FOOD-000098
+名称　健儿粉
+分类　婴幼儿食品
+英文名　Infant formula, mixture of rice, wheat and sugar
+仅名称索引，无独立营养数值。

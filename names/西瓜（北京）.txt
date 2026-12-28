@@ -1,0 +1,5 @@
+西瓜（北京）
+西瓜（北京） ｜ SAMPLE-003483 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003483.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003483.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003483.html

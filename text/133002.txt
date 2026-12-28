@@ -1,0 +1,7 @@
+查询编号　133002
+食物编码　133002
+食材ID　FOOD-001969
+名称　钙质糕粉
+分类　婴幼儿食品
+英文名　Calcium fortified formula, mixture of rice, wheat, sugar
+仅名称索引，无独立营养数值。

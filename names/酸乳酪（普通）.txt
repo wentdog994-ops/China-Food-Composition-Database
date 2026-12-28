@@ -1,0 +1,5 @@
+酸乳酪（普通）
+酸乳酪（普通） ｜ SAMPLE-003940 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003940.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003940.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003940.html

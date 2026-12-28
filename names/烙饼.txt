@@ -1,0 +1,9 @@
+烙饼
+烙饼（标准粉） ｜ 011403 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011403.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011403.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011403.html
+烙饼 ｜ SAMPLE-003789 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003789.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003789.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003789.html

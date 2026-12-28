@@ -1,0 +1,16 @@
+查询编号　SAMPLE-008087
+食材ID　FOOD-000611
+名称　木耳（发后）
+分类　菌藻类
+拉丁学名　Auricularia auricula
+
+【嘌呤】 SAMPLE-008087
+样品名　木耳（发后）
+表序　165
+分类　菌藻类
+产地　黑龙江
+腺嘌呤 [adenine]　15.3　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　18.3　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　2.5　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　38　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　1.8　mg/100g 可食部 ｜ 每100g可食部

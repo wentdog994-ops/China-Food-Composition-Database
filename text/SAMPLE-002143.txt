@@ -1,0 +1,11 @@
+查询编号　SAMPLE-002143
+食材ID　FOOD-001079
+名称　瓠子
+分类　蔬菜类及制品
+拉丁学名　Lagenaria siceraria var.hispita
+
+【碘】 SAMPLE-002143
+样品名　瓠子
+表序　94
+分类　蔬菜类及制品
+碘含量 [iodine]　Tr　μg ｜ 每100g可食部 ｜ 微量或未检出

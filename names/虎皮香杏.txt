@@ -1,0 +1,23 @@
+虎皮香杏
+
+同组候选，需核实样品
+口蘑（白蘑） ｜ 051010 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051010.html
+口蘑 ｜ SAMPLE-002216 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002216.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002216.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002216.html
+口蘑（天津） ｜ SAMPLE-003446 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003446.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003446.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003446.html
+口蘑 ｜ SAMPLE-007097 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007097.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007097.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007097.html
+口蘑（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008083 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008083.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008083.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008083.html

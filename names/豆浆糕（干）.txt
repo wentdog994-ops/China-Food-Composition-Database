@@ -1,0 +1,5 @@
+豆浆糕（干）
+豆浆糕（干） · 干制 ｜ SAMPLE-003707 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003707.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003707.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003707.html

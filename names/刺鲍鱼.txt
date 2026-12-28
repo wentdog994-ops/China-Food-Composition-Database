@@ -1,0 +1,5 @@
+刺鲍鱼
+刺泡鱼[刺鲍鱼] · 刺鲍鱼 · 三沙 · 隔水蒸15分钟，去表皮刺，去刺，带皮，样品混合匀样 · 鲜活，外皮有类刺猬状倒三角刺，触摸气鼓如球，冷冻运输 ｜ 121264 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121264.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121264.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121264.html

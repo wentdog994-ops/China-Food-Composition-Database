@@ -1,0 +1,5 @@
+White peach
+白粉桃 ｜ 062102 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062102.html

@@ -1,0 +1,9 @@
+玉米面（代表值）
+玉米面（代表值） ｜ SAMPLE-002074 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002074.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002074.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002074.html
+玉米面（代表值） ｜ SAMPLE-006955 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006955.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006955.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006955.html

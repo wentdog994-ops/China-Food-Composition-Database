@@ -1,0 +1,17 @@
+黑豆（有机）
+黑豆（有机） ｜ SAMPLE-002091 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002091.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002091.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002091.html
+黑豆（有机） ｜ SAMPLE-002424 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002424.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002424.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002424.html
+黑豆（有机） ｜ SAMPLE-006972 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006972.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006972.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006972.html
+黑豆（有机） ｜ SAMPLE-007427 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007427.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007427.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007427.html

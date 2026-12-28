@@ -1,0 +1,13 @@
+杨桃
+杨桃 ｜ 065016 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065016.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065016.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065016.html
+杨桃（生） · 生 ｜ SAMPLE-003215 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003215.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003215.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003215.html
+杨桃（广东，春夏） ｜ SAMPLE-003625 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003625.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003625.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003625.html

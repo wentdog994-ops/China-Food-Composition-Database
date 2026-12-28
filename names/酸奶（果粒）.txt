@@ -1,0 +1,5 @@
+酸奶（果粒）
+酸奶（果粒） · 上海 · 黄桃、草莓两种口味数盒等量混匀 · 主要原料：鲜牛奶、乳粉、水果等。商品名：果粒酸奶。光明牌 ｜ 103008 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103008.html

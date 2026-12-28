@@ -1,0 +1,5 @@
+纯牛奶（脱脂，新西兰安佳轻欣脱脂牛奶）
+纯牛奶（脱脂，新西兰安佳轻欣脱脂牛奶） · 数盒混合均匀 · 生牛乳、维生素 D ｜ 101165 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101165.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101165.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101165.html

@@ -1,0 +1,5 @@
+猪毛菜
+碱蓬（鲜）[棉蓬，猪毛菜] · 棉蓬 · 猪毛菜 · 鲜 ｜ 048027 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048027.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048027.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048027.html

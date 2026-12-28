@@ -1,0 +1,13 @@
+猪肉松
+猪肉松 ｜ 081327 ｜ 胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081327.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081327.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081327.html
+猪肉松 ｜ 081314x ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081314x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081314x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081314x.html
+猪肉松 · 黑龙江 ｜ SAMPLE-008163 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008163.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008163.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008163.html

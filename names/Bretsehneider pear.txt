@@ -1,0 +1,5 @@
+Bretsehneider pear
+京白梨 ｜ 061208 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061208.html

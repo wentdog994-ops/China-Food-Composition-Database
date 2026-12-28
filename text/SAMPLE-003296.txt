@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003296
+食材ID　FOOD-001475
+名称　腰果（加盐干烤）
+分类　坚果类
+英文名　Nuts, cashew nuts, dry roasted, with salt added
+
+【叶黄素与玉米黄素】 SAMPLE-003296
+样品名　腰果（加盐干烤）
+表序　LZ253
+英文名　Nuts, cashew nuts, dry roasted, with salt added
+分类　坚果类
+状态　烤
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　24.69　μg/100g 可食部 ｜ 每100g可食部

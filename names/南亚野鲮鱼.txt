@@ -1,0 +1,5 @@
+南亚野鲮鱼
+南亚野鲮鱼 ｜ SAMPLE-008425 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008425.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008425.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008425.html

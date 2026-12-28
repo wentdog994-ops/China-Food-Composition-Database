@@ -1,0 +1,5 @@
+Full fat soft cheese
+乳酪（全脂软酪） ｜ 104008 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104008.html

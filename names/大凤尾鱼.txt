@@ -1,0 +1,5 @@
+大凤尾鱼
+鲚鱼（大）[大凤尾鱼] · 大凤尾鱼 ｜ 121230 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121230.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121230.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121230.html

@@ -1,0 +1,9 @@
+蜂蜜坚果早餐
+蜂蜜坚果早餐（即食，通用磨房） ｜ SAMPLE-003172 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003172.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003172.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003172.html
+蜂蜜坚果早餐（即食，通用磨房） ｜ SAMPLE-003191 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003191.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003191.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003191.html

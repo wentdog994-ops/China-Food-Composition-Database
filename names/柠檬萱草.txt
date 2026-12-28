@@ -1,0 +1,23 @@
+柠檬萱草
+
+同组候选，需核实样品
+金针菜（鲜）[黄花菜] · 黄花菜 · 鲜 ｜ 045412 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045412.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045412.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045412.html
+黄花菜［金针菜］ · 金针菜 ｜ SAMPLE-002516 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002516.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002516.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002516.html
+黄花菜［金针菜］ · 金针菜 ｜ SAMPLE-007519 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007519.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007519.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007519.html
+黄花菜（干） · 干制 · 黑龙江 ｜ SAMPLE-008036 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008036.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008036.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008036.html
+黄花菜（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008046 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008046.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008046.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008046.html

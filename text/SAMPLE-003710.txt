@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003710
+食材ID　FOOD-001844
+名称　豆腐酸奶
+分类　豆类及制品
+英文名　Tofu yogurt
+
+【大豆异黄酮】 SAMPLE-003710
+样品名　豆腐酸奶
+表序　I058
+英文名　Tofu yogurt
+分类　豆类及制品
+黄豆甙元 [daidzein]　5.70　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　9.40　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　1.20　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　16.30　mg/100g 可食部 ｜ 每100g可食部

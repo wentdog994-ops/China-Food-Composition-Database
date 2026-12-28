@@ -1,0 +1,5 @@
+红色土豆（烘烤）
+红色土豆（烘烤） ｜ SAMPLE-002811 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002811.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002811.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002811.html

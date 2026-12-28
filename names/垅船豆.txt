@@ -1,0 +1,5 @@
+垅船豆
+垅船豆（鲜） · 鲜 ｜ 042114 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042114.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042114.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042114.html

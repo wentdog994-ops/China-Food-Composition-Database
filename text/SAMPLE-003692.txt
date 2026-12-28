@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003692
+食材ID　FOOD-002286
+名称　鸽子豌豆（生）
+分类　豆类及制品
+英文名　Pigeon peas (red gram), mature seeds, raw
+
+【大豆异黄酮】 SAMPLE-003692
+样品名　鸽子豌豆（生）
+表序　I040
+英文名　Pigeon peas (red gram), mature seeds, raw
+分类　豆类及制品
+状态　生
+黄豆甙元 [daidzein]　0.02　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.54　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　0.56　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,9 @@
+香芹茎
+香芹茎 ｜ SAMPLE-003008 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003008.html
+香芹茎（天津，春夏） ｜ SAMPLE-003401 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003401.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003401.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003401.html

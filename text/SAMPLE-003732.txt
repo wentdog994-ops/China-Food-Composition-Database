@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003732
+食材ID　FOOD-001904
+名称　酱油（大豆、小麦）
+分类　豆类及制品
+英文名　Soy sauce made from soy and wheat (shoyu)
+
+【大豆异黄酮】 SAMPLE-003732
+样品名　酱油（大豆、小麦）
+表序　I080
+英文名　Soy sauce made from soy and wheat (shoyu)
+分类　豆类及制品
+黄豆甙元 [daidzein]　0.78　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.39　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.14　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　1.18　mg/100g 可食部 ｜ 每100g可食部

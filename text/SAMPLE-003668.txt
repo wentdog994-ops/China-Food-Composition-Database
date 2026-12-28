@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003668
+食材ID　FOOD-001532
+名称　芸豆（红，煮，不加盐）
+分类　豆类及制品
+英文名　Beans, kidney, red, mature seeds, cooked, boiled, without salt
+
+【大豆异黄酮】 SAMPLE-003668
+样品名　芸豆（红，煮，不加盐）
+表序　I016
+英文名　Beans, kidney, red, mature seeds, cooked, boiled, without salt
+分类　豆类及制品
+状态　煮
+黄豆甙元 [daidzein]　0.01　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.01　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　0.01　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,29 @@
+红米
+红米 ｜ SAMPLE-002373 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002373.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002373.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002373.html
+红米（香） ｜ SAMPLE-002374 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002374.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002374.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002374.html
+红米 ｜ SAMPLE-002973 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002973.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002973.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002973.html
+红米（广州） ｜ SAMPLE-003316 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003316.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003316.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003316.html
+红米 ｜ SAMPLE-007376 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007376.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007376.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007376.html
+红米（香） ｜ SAMPLE-007377 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007377.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007377.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007377.html
+红米 · 黑龙江 ｜ SAMPLE-007953 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007953.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007953.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007953.html

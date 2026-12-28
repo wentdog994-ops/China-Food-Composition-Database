@@ -1,0 +1,5 @@
+酸奶（万家宝酸奶）
+酸奶（万家宝酸奶） · 黑龙江 ｜ SAMPLE-008208 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008208.html

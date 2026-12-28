@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007881
+食材ID　FOOD-000317
+名称　大比目鱼（阿拉斯加天然）
+分类　鱼虾蟹贝类
+英文名　Fish, halibut, raw, with skin (Alaska Native)
+
+【胆碱分项】 SAMPLE-007881
+样品名　大比目鱼（阿拉斯加天然）
+表序　CI 057
+英文名　Fish, halibut, raw, with skin (Alaska Native)
+分类　鱼虾蟹贝类
+状态　生
+甜菜碱 [betaine]　9.2　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　8.6　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　25.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.4　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　13.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　4.1　mg ｜ 每100g可食部
+总胆碱 [total_choline]　50.0　mg ｜ 每100g可食部

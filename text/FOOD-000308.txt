@@ -1,0 +1,6 @@
+查询编号　FOOD-000308
+食材ID　FOOD-000308
+名称　大叶草藤
+分类　蔬菜类
+拉丁学名　Vicia pseudo-orobus Fisch.et Mey.
+仅名称索引，无独立营养数值。

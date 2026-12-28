@@ -1,0 +1,5 @@
+长青辣椒
+长青辣椒 ｜ SAMPLE-002942 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002942.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002942.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002942.html

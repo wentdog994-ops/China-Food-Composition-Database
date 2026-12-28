@@ -1,0 +1,5 @@
+刺楸（鲜）
+刺楸（鲜） · 鲜 ｜ 048012 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048012.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048012.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048012.html

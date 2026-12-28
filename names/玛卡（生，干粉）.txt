@@ -1,0 +1,5 @@
+玛卡（生，干粉）
+玛卡（生，干粉） · 生 ｜ 219026 ｜ 胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219026.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219026.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219026.html

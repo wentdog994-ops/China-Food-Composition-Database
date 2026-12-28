@@ -1,0 +1,5 @@
+叉烧肉（熟）
+叉烧肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008157 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008157.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008157.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008157.html

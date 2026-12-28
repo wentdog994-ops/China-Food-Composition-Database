@@ -1,0 +1,5 @@
+玉米片（无胚的黄色，强化的）
+玉米片（无胚的黄色，强化的） ｜ SAMPLE-002732 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002732.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002732.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002732.html

@@ -1,0 +1,5 @@
+榛蘑（干）
+榛蘑（干） · 干制 · 黑龙江 ｜ SAMPLE-008070 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008070.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008070.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008070.html

@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003074
+食材ID　FOOD-002342
+名称　黄色甜玉米（罐装，真空包装）
+分类　蔬菜类及制品
+英文名　Corn, sweet, yellow, canned, vacuum pack, regular pack
+
+【叶黄素与玉米黄素】 SAMPLE-003074
+样品名　黄色甜玉米（罐装，真空包装）
+表序　LZ031
+英文名　Corn, sweet, yellow, canned, vacuum pack, regular pack
+分类　蔬菜类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　1045.24　μg/100g 可食部 ｜ 每100g可食部

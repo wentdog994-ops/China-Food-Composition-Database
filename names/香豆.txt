@@ -1,0 +1,9 @@
+香豆
+香豆（黑） ｜ SAMPLE-002448 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002448.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002448.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002448.html
+香豆（黑） ｜ SAMPLE-007451 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007451.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007451.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007451.html

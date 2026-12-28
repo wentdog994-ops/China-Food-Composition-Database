@@ -1,0 +1,5 @@
+百合（脱水）
+百合（脱水） · 干制 ｜ 045411 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045411.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045411.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045411.html

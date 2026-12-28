@@ -1,0 +1,5 @@
+龙牙豆
+龙牙豆（鲜）[玉豆] · 玉豆 · 鲜 ｜ 042108 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042108.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042108.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042108.html

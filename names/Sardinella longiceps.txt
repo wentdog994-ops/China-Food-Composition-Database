@@ -1,0 +1,5 @@
+Sardinella longiceps
+长头小沙丁鱼 ｜ SAMPLE-008442 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008442.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008442.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008442.html

@@ -1,0 +1,5 @@
+酸木瓜
+酸木瓜 · 云南 ｜ 065028 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065028.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065028.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065028.html

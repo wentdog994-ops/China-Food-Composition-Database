@@ -1,0 +1,89 @@
+菠菜
+菠菜（鲜）[赤根菜] · 赤根菜 · 鲜 ｜ 045301 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045301.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045301.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045301.html
+菠菜（脱水） · 干制 ｜ 045302 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045302.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045302.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045302.html
+菠菜（代表值）［赤根菜］ · 赤根菜 ｜ SAMPLE-002179 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002179.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002179.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002179.html
+菠菜（脱水） · 干制 ｜ SAMPLE-002180 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002180.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002180.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002180.html
+菠菜［赤根菜］ · 赤根菜 ｜ SAMPLE-002490 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002490.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002490.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002490.html
+菠菜［赤根菜］ · 赤根菜 ｜ SAMPLE-002491 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002491.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002491.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002491.html
+菠菜（冷冻，切块或叶子，不加盐水煮后沥干） · 冷冻、煮 ｜ SAMPLE-002818 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002818.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002818.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002818.html
+菠菜（冷冻，切块或叶子，未经预处理） · 冷冻 ｜ SAMPLE-002819 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002819.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002819.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002819.html
+菠菜（冷冻，叶子，微波烹调） · 冷冻、熟 ｜ SAMPLE-002820 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002820.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002820.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002820.html
+菠菜 ｜ SAMPLE-002922 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002922.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002922.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002922.html
+菠菜（北京） ｜ SAMPLE-002990 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002990.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002990.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002990.html
+菠菜（河南） ｜ SAMPLE-002991 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002991.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002991.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002991.html
+菠菜（生） · 生 ｜ SAMPLE-003108 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003108.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003108.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003108.html
+菠菜（不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003109 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003109.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003109.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003109.html
+菠菜（罐装，沥干水分） · 罐装、沥干水分 ｜ SAMPLE-003110 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003110.html
+菠菜（冷冻，切碎或叶子，不加盐煮熟，沥干水分） · 冷冻、煮、沥干水分 ｜ SAMPLE-003111 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003111.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003111.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003111.html
+菠菜 ｜ SAMPLE-003900 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003900.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003900.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003900.html
+菠菜（代表值）［赤根菜］ · 赤根菜 ｜ SAMPLE-007060 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007060.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007060.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007060.html
+菠菜（脱水） · 干制 ｜ SAMPLE-007061 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007061.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007061.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007061.html
+菠菜［赤根菜］ · 赤根菜 ｜ SAMPLE-007493 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007493.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007493.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007493.html
+菠菜［赤根菜］ · 赤根菜 ｜ SAMPLE-007494 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007494.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007494.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007494.html
+菠菜 · 黑龙江 ｜ SAMPLE-008052 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008052.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008052.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008052.html

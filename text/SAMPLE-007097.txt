@@ -1,0 +1,11 @@
+查询编号　SAMPLE-007097
+食材ID　FOOD-000242
+名称　口蘑
+分类　菌藻类
+拉丁学名　Tricholoma gambosum
+
+【碘】 SAMPLE-007097
+样品名　口蘑
+表序　167
+分类　菌藻类
+碘含量 [iodine]　1.6　μg ｜ 每100g可食部

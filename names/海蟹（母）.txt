@@ -1,0 +1,5 @@
+海蟹（母）
+海蟹（母） · 去壳，样品混合匀样 · 黑色、深海 ｜ 123011 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123011.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123011.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123011.html

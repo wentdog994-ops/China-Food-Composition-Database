@@ -1,0 +1,7 @@
+查询编号　133001
+食物编码　133001
+食材ID　FOOD-001818
+名称　豆奶粉
+分类　婴幼儿食品
+英文名　Soy milk powder, mixture of soy and cow's milk
+仅名称索引，无独立营养数值。

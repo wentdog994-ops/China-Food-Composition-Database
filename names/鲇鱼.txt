@@ -1,0 +1,5 @@
+鲇鱼
+鲇鱼[胡子鲇、鲢胡、旺虾] · 胡子鲇 · 鲢胡 · 旺虾 ｜ 121120 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121120.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121120.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121120.html

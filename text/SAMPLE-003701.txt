@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003701
+食材ID　FOOD-001816
+名称　豆奶（液态，巧克力，添加钙、维生素A和维生素D）
+分类　豆类及制品
+英文名　Soymilk, fluid, chocolate, with added caclium, vitamins A and D
+
+【大豆异黄酮】 SAMPLE-003701
+样品名　豆奶（液态，巧克力，添加钙、维生素A和维生素D）
+表序　I049
+英文名　Soymilk, fluid, chocolate, with added caclium, vitamins A and D
+分类　豆类及制品
+黄豆甙元 [daidzein]　3.40　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　4.15　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.25　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　7.80　mg/100g 可食部 ｜ 每100g可食部

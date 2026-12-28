@@ -1,0 +1,5 @@
+萝卜缨（小萝卜）
+萝卜缨（小萝卜） ｜ 045309 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045309.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045309.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045309.html

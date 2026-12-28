@@ -1,0 +1,5 @@
+木瓜子
+木瓜子 ｜ SAMPLE-002550 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002550.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002550.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002550.html

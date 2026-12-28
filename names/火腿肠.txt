@@ -1,0 +1,29 @@
+火腿肠
+火腿肠 ｜ 081409 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081409.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081409.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081409.html
+火腿肠（小红肠） ｜ 081415 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081415.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081415.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081415.html
+火腿肠（小泥肠） ｜ 081416 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081416.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081416.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081416.html
+火腿肠（圆腿） ｜ 081422 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081422.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081422.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081422.html
+火腿肠（双汇牌） · 河南 · 数包混合打匀 · 熟。主要原料：猪瘦肉、肥膘、淀粉、分离蛋白、食盐、白砂糖等。双汇牌 ｜ 081425 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081425.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081425.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081425.html
+火腿肠（洛阳） ｜ SAMPLE-002273 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002273.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002273.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002273.html
+火腿肠（代表值） ｜ SAMPLE-007166 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007166.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007166.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007166.html

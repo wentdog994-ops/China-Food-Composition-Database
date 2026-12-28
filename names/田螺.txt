@@ -1,0 +1,9 @@
+田螺
+螺（代表值） ｜ 124301x ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124301x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124301x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124301x.html
+田螺 ｜ 124306 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124306.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124306.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124306.html

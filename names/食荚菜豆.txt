@@ -1,0 +1,25 @@
+食荚菜豆
+食荚菜豆（绿色，不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003048 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003048.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003048.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003048.html
+食荚菜豆（绿色，罐装，常规包装，沥干水分） · 罐装、沥干水分 ｜ SAMPLE-003049 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003049.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003049.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003049.html
+食荚菜豆（绿色，冷冻，不加盐煮熟，沥干水分） · 冷冻、煮、沥干水分 ｜ SAMPLE-003050 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003050.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003050.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003050.html
+食荚菜豆（黄色，不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003132 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003132.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003132.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003132.html
+食荚菜豆（黄色，冷冻，不加盐煮熟，沥干水分） · 冷冻、煮、沥干水分 ｜ SAMPLE-003133 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003133.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003133.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003133.html
+食荚菜豆（黄色，罐装，常规包装，沥干水分） · 罐装、沥干水分 ｜ SAMPLE-003134 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003134.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003134.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003134.html

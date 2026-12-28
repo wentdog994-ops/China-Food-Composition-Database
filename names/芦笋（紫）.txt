@@ -1,0 +1,5 @@
+芦笋（紫）
+芦笋（紫） · 北京 · 去老茎，数斤混合打匀 · 生、鲜，紫色、细长杆状。见附图 ｜ 045416 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045416.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045416.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045416.html

@@ -1,0 +1,5 @@
+植物黄油
+植物黄油（光明牌） · 黑龙江 ｜ SAMPLE-008212 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008212.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008212.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008212.html

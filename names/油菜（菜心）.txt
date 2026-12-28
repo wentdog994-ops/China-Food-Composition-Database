@@ -1,0 +1,5 @@
+油菜（菜心）
+油菜（菜心） ｜ SAMPLE-002994 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002994.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002994.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002994.html

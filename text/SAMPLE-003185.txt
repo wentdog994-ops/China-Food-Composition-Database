@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003185
+食材ID　FOOD-001052
+名称　玉米渣（黄色，常规速食，强化的，不加盐用水煮熟）
+分类　即食谷物类
+英文名　Cereals, corn grits, yellow, regular and quick, enriched, cooked with water, without salt
+
+【叶黄素与玉米黄素】 SAMPLE-003185
+样品名　玉米渣（黄色，常规速食，强化的，不加盐用水煮熟）
+表序　LZ142
+英文名　Cereals, corn grits, yellow, regular and quick, enriched, cooked with water, without salt
+分类　即食谷物类
+状态　煮
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　197.11　μg/100g 可食部 ｜ 每100g可食部

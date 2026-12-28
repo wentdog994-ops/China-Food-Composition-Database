@@ -1,0 +1,10 @@
+软体动物类
+牡蛎 ｜ SAMPLE-008457 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008457.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008457.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008457.html
+
+翡翠贻贝 ｜ SAMPLE-008458 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008458.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008458.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008458.html

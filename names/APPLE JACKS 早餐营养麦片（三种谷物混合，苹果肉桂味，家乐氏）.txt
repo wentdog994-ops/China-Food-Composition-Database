@@ -1,0 +1,5 @@
+APPLE JACKS 早餐营养麦片（三种谷物混合，苹果肉桂味，家乐氏）
+APPLE JACKS 早餐营养麦片（三种谷物混合，苹果肉桂味，家乐氏） ｜ SAMPLE-003158 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003158.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003158.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003158.html

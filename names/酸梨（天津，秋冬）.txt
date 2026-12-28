@@ -1,0 +1,5 @@
+酸梨（天津，秋冬）
+酸梨（天津，秋冬） ｜ SAMPLE-003548 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003548.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003548.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003548.html

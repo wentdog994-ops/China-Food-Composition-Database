@@ -1,0 +1,5 @@
+新鲜欧芹
+新鲜欧芹 ｜ SAMPLE-003093 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003093.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003093.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003093.html

@@ -1,0 +1,5 @@
+梧桐子
+梧桐子（鲜）[瓢儿果] · 瓢儿果 · 鲜 ｜ 048053 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048053.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048053.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048053.html

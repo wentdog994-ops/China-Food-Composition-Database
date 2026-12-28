@@ -1,0 +1,5 @@
+Triticum durum
+硬粒小麦 ｜ FOOD-001190 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001190.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001190.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001190.html

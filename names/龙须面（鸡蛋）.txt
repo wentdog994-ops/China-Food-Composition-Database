@@ -1,0 +1,13 @@
+龙须面（鸡蛋）
+龙须面（鸡蛋） · 天津 · 数包等量混合均匀磨碎 · 主要原料：小麦面粉、鸡蛋粉、食盐等。生。康师傅牌 ｜ 011315 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011315.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011315.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011315.html
+龙须面（鸡蛋） ｜ SAMPLE-002358 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002358.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002358.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002358.html
+龙须面（鸡蛋） ｜ SAMPLE-007361 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007361.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007361.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007361.html

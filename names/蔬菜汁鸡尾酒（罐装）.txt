@@ -1,0 +1,5 @@
+蔬菜汁鸡尾酒（罐装）
+蔬菜汁鸡尾酒（罐装） · 罐装 ｜ SAMPLE-003119 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003119.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003119.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003119.html

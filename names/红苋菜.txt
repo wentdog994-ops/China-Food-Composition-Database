@@ -1,0 +1,9 @@
+红苋菜
+红苋菜 ｜ SAMPLE-002503 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002503.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002503.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002503.html
+红苋菜 ｜ SAMPLE-007506 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007506.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007506.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007506.html

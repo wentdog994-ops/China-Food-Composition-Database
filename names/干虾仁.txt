@@ -1,0 +1,5 @@
+干虾仁
+干虾仁 · 黑龙江 ｜ SAMPLE-008292 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008292.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008292.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008292.html

@@ -1,0 +1,9 @@
+粉豇豆
+粉豇豆 ｜ SAMPLE-002441 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002441.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002441.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002441.html
+粉豇豆 ｜ SAMPLE-007444 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007444.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007444.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007444.html

@@ -1,0 +1,5 @@
+烤麦芽（即食谷物，家常风味）
+烤麦芽（即食谷物，家常风味） ｜ SAMPLE-003180 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003180.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003180.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003180.html

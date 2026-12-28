@@ -1,0 +1,9 @@
+燕麦米
+燕麦米 ｜ SAMPLE-002083 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002083.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002083.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002083.html
+燕麦米 ｜ SAMPLE-006964 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006964.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006964.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006964.html

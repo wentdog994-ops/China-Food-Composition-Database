@@ -1,0 +1,5 @@
+甜瓜（海南，春夏）
+甜瓜（海南，春夏） ｜ SAMPLE-003478 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003478.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003478.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003478.html

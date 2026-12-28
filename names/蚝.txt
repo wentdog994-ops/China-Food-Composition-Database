@@ -1,0 +1,27 @@
+蚝
+
+同组候选，需核实样品
+牡蛎[海蛎子] · 海蛎子 ｜ 124108 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124108.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124108.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124108.html
+牡蛎（肉） · 深圳 · 清洗、去壳、去内脏 · 深灰色 ｜ 124119 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124119.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124119.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124119.html
+牡蛎 ｜ SAMPLE-007270 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007270.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007270.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007270.html
+牡蛎 · 黑龙江 ｜ SAMPLE-008315 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008315.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008315.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008315.html
+牡蛎（熟） · 熟 · 黑龙江 ｜ SAMPLE-008321 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008321.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008321.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008321.html
+牡蛎 ｜ SAMPLE-008457 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008457.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008457.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008457.html

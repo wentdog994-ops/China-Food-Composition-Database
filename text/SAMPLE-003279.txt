@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003279
+食材ID　FOOD-002388
+名称　黑胡椒
+分类　调味品类
+英文名　Spices, pepper, black
+
+【叶黄素与玉米黄素】 SAMPLE-003279
+样品名　黑胡椒
+表序　LZ236
+英文名　Spices, pepper, black
+分类　调味品类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　476.19　μg/100g 可食部 ｜ 每100g可食部

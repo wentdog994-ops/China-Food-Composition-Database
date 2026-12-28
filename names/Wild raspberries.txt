@@ -1,0 +1,5 @@
+Wild raspberries
+野生覆盆子 ｜ SAMPLE-002851 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002851.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002851.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002851.html

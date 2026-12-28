@@ -1,0 +1,91 @@
+山药豆
+
+同组候选，需核实样品
+马铃薯[土豆、洋芋] · 土豆 · 洋芋 ｜ 021101 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021101.html
+马铃薯（烤） · 烤 · 烤熟，去皮 ｜ 021105 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021105.html
+马铃薯（蒸） · 蒸 · 蒸熟，去皮 ｜ 021106 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021106.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021106.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021106.html
+马铃薯（煮） · 煮 · 煮熟，去皮 ｜ 021107 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021107.html
+马铃薯[土豆、洋芋] · 土豆 · 洋芋 ｜ 021104 ｜ 氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021104.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021104.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021104.html
+马铃薯（代表值）［土豆］ · 土豆 ｜ SAMPLE-002085 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002085.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002085.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002085.html
+马铃薯［土豆］ · 土豆 ｜ SAMPLE-002413 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002413.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002413.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002413.html
+土豆 ｜ SAMPLE-002982 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002982.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002982.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002982.html
+烤土豆（带皮，不加盐） · 带皮 ｜ SAMPLE-003100 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003100.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003100.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003100.html
+带皮土豆（不加盐煮熟） · 煮 ｜ SAMPLE-003101 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003101.html
+去皮土豆（不加盐煮熟） · 煮 ｜ SAMPLE-003102 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003102.html
+烤土豆（带皮，不加盐） · 带皮 ｜ SAMPLE-003130 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003130.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003130.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003130.html
+马铃薯（天津，春夏） ｜ SAMPLE-003338 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003338.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003338.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003338.html
+马铃薯 ｜ SAMPLE-003836 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003836.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003836.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003836.html
+马铃薯（煮） · 煮 ｜ SAMPLE-003837 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003837.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003837.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003837.html
+马铃薯（烤） · 烤 ｜ SAMPLE-003838 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003838.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003838.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003838.html
+马铃薯（蒸） · 蒸 ｜ SAMPLE-003839 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003839.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003839.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003839.html
+马铃薯（用微波炉烤） ｜ SAMPLE-003840 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003840.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003840.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003840.html
+马铃薯（烧烤，无油脂） ｜ SAMPLE-003841 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003841.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003841.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003841.html
+马铃薯（代表值）［土豆］ · 土豆 ｜ SAMPLE-006966 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006966.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006966.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006966.html
+马铃薯［土豆］ · 土豆 ｜ SAMPLE-007416 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007416.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007416.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007416.html
+马铃薯 · 黑龙江 ｜ SAMPLE-007975 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007975.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007975.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007975.html

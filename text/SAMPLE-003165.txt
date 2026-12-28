@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003165
+食材ID　FOOD-000121
+名称　全麸小麦片（家乐氏）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S ALL-BRAN COMPLETE Wheat Flakes
+
+【叶黄素与玉米黄素】 SAMPLE-003165
+样品名　全麸小麦片（家乐氏）
+表序　LZ122
+英文名　Cereals ready-to-eat, KELLOGG, KELLOGG'S ALL-BRAN COMPLETE Wheat Flakes
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　158.62　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+白眼棱鱼
+鲻鱼[白眼棱鱼] · 白眼棱鱼 ｜ 121235 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121235.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121235.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121235.html

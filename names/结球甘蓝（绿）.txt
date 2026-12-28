@@ -1,0 +1,9 @@
+结球甘蓝（绿）
+结球甘蓝（绿） ｜ SAMPLE-002171 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002171.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002171.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002171.html
+结球甘蓝（绿） ｜ SAMPLE-007052 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007052.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007052.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007052.html

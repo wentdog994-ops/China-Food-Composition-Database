@@ -1,0 +1,5 @@
+午餐肠
+午餐肠 ｜ 081417 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081417.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081417.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081417.html

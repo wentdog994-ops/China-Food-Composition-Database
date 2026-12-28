@@ -1,0 +1,5 @@
+生抽
+生抽 ｜ SAMPLE-007298 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007298.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007298.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007298.html

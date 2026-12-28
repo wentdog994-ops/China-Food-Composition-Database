@@ -1,0 +1,5 @@
+观音卷（紫菜味）
+观音卷（紫菜味） ｜ SAMPLE-007285 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007285.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007285.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007285.html

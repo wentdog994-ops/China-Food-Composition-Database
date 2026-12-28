@@ -1,0 +1,55 @@
+畜类
+印度水牛 ｜ FOOD-000216 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000216.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000216.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000216.html
+
+家山羊 ｜ FOOD-000404 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000404.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000404.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000404.html
+
+牦牛 ｜ FOOD-000991 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000991.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000991.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000991.html
+
+狗 ｜ FOOD-000997 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000997.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000997.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000997.html
+
+猪 ｜ FOOD-001002 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001002.html
+
+穴兔 ｜ FOOD-001218 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001218.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001218.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001218.html
+
+绵羊 ｜ FOOD-001366 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-001366.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-001366.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-001366.html
+
+马 ｜ FOOD-002099 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002099.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002099.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002099.html
+
+驴 ｜ FOOD-002118 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002118.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002118.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002118.html
+
+骆驼 ｜ FOOD-002124 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002124.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002124.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002124.html
+
+黄牛 ｜ FOOD-002335 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-002335.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-002335.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-002335.html

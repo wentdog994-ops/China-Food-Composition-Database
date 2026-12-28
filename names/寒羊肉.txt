@@ -1,0 +1,5 @@
+寒羊肉
+寒羊肉 ｜ SAMPLE-007591 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007591.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007591.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007591.html

@@ -1,0 +1,20 @@
+查询编号　SAMPLE-002830
+食材ID　FOOD-002095
+名称　香蕉
+分类　水果类及制品
+英文名　Bananas, raw
+拉丁学名　Musa nana
+
+【胆碱分项】 SAMPLE-002830
+样品名　香蕉
+表序　Cl 109
+英文名　Bananas, raw
+分类　水果类及制品
+状态　生
+甜菜碱 [betaine]　0.1　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　3.2　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　5.6　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.5　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　0.4　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　9.8　mg ｜ 每100g可食部

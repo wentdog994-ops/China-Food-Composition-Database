@@ -1,0 +1,17 @@
+桂圆
+桂圆 ｜ 065006 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065006.html
+桂圆（干） · 干制 ｜ 065007 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065007.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065007.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065007.html
+桂圆（干） · 干制 ｜ 065021 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065021.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065021.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065021.html
+龙眼（干）[桂圆] · 桂圆 · 干制 · 黑龙江 ｜ SAMPLE-008119 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008119.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008119.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008119.html

@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003725
+食材ID　FOOD-001268
+名称　精致豆腐（强化维生素）
+分类　豆类及制品
+英文名　Tofu, soft, VITASOY-silken
+
+【大豆异黄酮】 SAMPLE-003725
+样品名　精致豆腐（强化维生素）
+表序　I073
+英文名　Tofu, soft, VITASOY-silken
+分类　豆类及制品
+黄豆甙元 [daidzein]　8.59　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　20.65　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　29.24　mg/100g 可食部 ｜ 每100g可食部

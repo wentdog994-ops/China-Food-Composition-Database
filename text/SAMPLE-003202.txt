@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003202
+食材ID　FOOD-001568
+名称　苹果（去皮，生）
+分类　水果类及制品
+英文名　Apples, raw, without skin
+拉丁学名　Malus pumila
+
+【叶黄素与玉米黄素】 SAMPLE-003202
+样品名　苹果（去皮，生）
+表序　LZ159
+英文名　Apples, raw, without skin
+分类　水果类及制品
+状态　去皮、生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　18.18　μg/100g 可食部 ｜ 每100g可食部

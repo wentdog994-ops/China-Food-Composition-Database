@@ -1,0 +1,5 @@
+Cirrhinus mrigala
+印度鲮鱼 ｜ SAMPLE-008424 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008424.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008424.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008424.html

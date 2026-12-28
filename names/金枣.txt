@@ -1,0 +1,14 @@
+金枣
+橘（金橘）[金枣] · 金枣 ｜ 064204 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/064204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/064204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/064204.html
+同组候选，需核实样品
+金橘（广州，春夏） ｜ SAMPLE-003514 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003514.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003514.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003514.html
+金橘（武汉） ｜ SAMPLE-003515 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003515.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003515.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003515.html

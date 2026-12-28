@@ -1,0 +1,9 @@
+红玫瑰苹果
+红玫瑰苹果 ｜ SAMPLE-002248 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002248.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002248.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002248.html
+红玫瑰苹果 ｜ SAMPLE-007131 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007131.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007131.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007131.html

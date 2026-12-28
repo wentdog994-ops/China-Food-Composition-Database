@@ -1,0 +1,18 @@
+查询编号　SAMPLE-007897
+食材ID　FOOD-001165
+名称　白鲑鱼籽（阿拉斯加天然）
+分类　鱼虾蟹贝类
+英文名　Fish, whitefish, eggs (Alaska Native)
+
+【胆碱分项】 SAMPLE-007897
+样品名　白鲑鱼籽（阿拉斯加天然）
+表序　CI 073
+英文名　Fish, whitefish, eggs (Alaska Native)
+分类　鱼虾蟹贝类
+甜菜碱 [betaine]　8.2　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　12.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　5.1　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.8　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　220.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　13.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　250.0　mg ｜ 每100g可食部

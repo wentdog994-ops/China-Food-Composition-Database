@@ -1,0 +1,9 @@
+花芸豆
+花芸豆 ｜ SAMPLE-002910 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002910.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002910.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002910.html
+花芸豆 · 黑龙江 ｜ SAMPLE-008003 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008003.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008003.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008003.html

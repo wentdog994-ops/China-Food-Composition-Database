@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002829
+食材ID　FOOD-002205
+名称　鳄梨（加利福尼亚）
+分类　水果类及制品
+英文名　Avocados, raw, California
+
+【胆碱分项】 SAMPLE-002829
+样品名　鳄梨（加利福尼亚）
+表序　Cl 108
+英文名　Avocados, raw, California
+分类　水果类及制品
+状态　生
+甜菜碱 [betaine]　0.7　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　8.6　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.7　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　2.5　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　2.2　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　0.1　mg ｜ 每100g可食部
+总胆碱 [total_choline]　14.0　mg ｜ 每100g可食部

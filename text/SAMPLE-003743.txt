@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003743
+食材ID　FOOD-001515
+名称　花生（生）
+分类　婴幼儿早餐谷物类和其他
+英文名　Peanuts, all types, raw
+
+【大豆异黄酮】 SAMPLE-003743
+样品名　花生（生）
+表序　I091
+英文名　Peanuts, all types, raw
+分类　婴幼儿早餐谷物类和其他
+状态　生
+黄豆甙元 [daidzein]　0.02　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.24　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　0.26　mg/100g 可食部 ｜ 每100g可食部

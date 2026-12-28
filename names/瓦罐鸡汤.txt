@@ -1,0 +1,9 @@
+瓦罐鸡汤
+瓦罐鸡汤（肉） ｜ 091305 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091305.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091305.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091305.html
+瓦罐鸡汤（汤） ｜ 091306 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091306.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091306.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091306.html

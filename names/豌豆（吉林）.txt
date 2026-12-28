@@ -1,0 +1,9 @@
+豌豆（吉林）
+豌豆（吉林） ｜ SAMPLE-002458 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002458.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002458.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002458.html
+豌豆（吉林） ｜ SAMPLE-007461 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007461.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007461.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007461.html

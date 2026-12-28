@@ -1,0 +1,73 @@
+豆腐干
+豆腐干（代表值） ｜ 031510x ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031510x.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031510x.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031510x.html
+豆腐干（菜干） ｜ 031511 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031511.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031511.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031511.html
+豆腐干（臭干） ｜ 031512 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031512.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031512.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031512.html
+豆腐干（酱油干） ｜ 031513 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031513.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031513.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031513.html
+豆腐干（卤干） ｜ 031514 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031514.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031514.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031514.html
+豆腐干（蒲包干） ｜ 031515 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031515.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031515.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031515.html
+豆腐干（香干） ｜ 031516 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031516.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031516.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031516.html
+豆腐干（小香干） ｜ 031517 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031517.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031517.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031517.html
+豆腐干（熏干） ｜ 031518 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031518.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031518.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031518.html
+豆腐干 · 浙江 · 数包混合均匀磨碎 · 主要原料：黄豆等。老爸牌 ｜ 031529 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031529.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031529.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031529.html
+豆腐干 ｜ 031510 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031510.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031510.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031510.html
+豆腐干 ｜ SAMPLE-002095 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002095.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002095.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002095.html
+豆腐干（白） ｜ SAMPLE-002431 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002431.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002431.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002431.html
+豆腐干（天津） ｜ SAMPLE-003392 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003392.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003392.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003392.html
+豆腐干（武汉） ｜ SAMPLE-003393 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003393.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003393.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003393.html
+豆腐干 ｜ SAMPLE-003856 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003856.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003856.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003856.html
+豆腐干 ｜ SAMPLE-006976 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006976.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006976.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006976.html
+豆腐干（白） ｜ SAMPLE-007434 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007434.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007434.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007434.html

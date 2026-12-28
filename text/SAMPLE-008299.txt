@@ -1,0 +1,16 @@
+查询编号　SAMPLE-008299
+食材ID　FOOD-002029
+名称　青虾
+分类　鱼虾蟹贝类
+拉丁学名　Macrobrachium nipponensis
+
+【嘌呤】 SAMPLE-008299
+样品名　青虾
+表序　377
+分类　鱼虾蟹贝类
+产地　黑龙江
+腺嘌呤 [adenine]　57.9　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　68.9　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　14.0　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　180　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　39.1　mg/100g 可食部 ｜ 每100g可食部

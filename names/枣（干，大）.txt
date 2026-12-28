@@ -1,0 +1,5 @@
+枣（干，大）
+枣（干，大） · 干制 ｜ 062303 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062303.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062303.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062303.html

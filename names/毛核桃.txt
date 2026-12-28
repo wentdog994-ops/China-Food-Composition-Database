@@ -1,0 +1,5 @@
+毛核桃
+毛核桃 ｜ 071005 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071005.html

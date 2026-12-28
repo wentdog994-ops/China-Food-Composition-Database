@@ -1,0 +1,16 @@
+查询编号　SAMPLE-008029
+食材ID　FOOD-000136
+名称　冬瓜
+分类　蔬菜类及制品
+拉丁学名　Benincasa hispida
+
+【嘌呤】 SAMPLE-008029
+样品名　冬瓜
+表序　107
+分类　蔬菜类及制品
+产地　黑龙江
+腺嘌呤 [adenine]　0.3　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　0.3　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　0.1　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　1　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　0.4　mg/100g 可食部 ｜ 每100g可食部

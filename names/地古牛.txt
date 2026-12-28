@@ -1,0 +1,9 @@
+地古牛
+地笋（鲜）[地古牛，地瓜儿苗叶] · 地古牛 · 地瓜儿苗叶 · 鲜 ｜ 048019 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048019.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048019.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048019.html
+地瓜儿苗 ｜ FOOD-000285 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000285.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000285.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000285.html

@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002899
+食材ID　FOOD-000430
+名称　小站稻
+分类　谷类及制品
+
+【植物甾醇】 SAMPLE-002899
+样品名　小站稻
+表序　Ps005
+分类　谷类及制品
+β-谷甾烷醇 [beta_sitostanol]　1.60　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　9.32　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　2.49　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　15.78　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　2.37　mg/100g 可食部 ｜ 每100g可食部

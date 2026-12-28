@@ -1,0 +1,5 @@
+槟榔芋（鲜）
+槟榔芋（鲜） · 鲜 ｜ 047202 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/047202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/047202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/047202.html

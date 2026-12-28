@@ -1,0 +1,5 @@
+萝卜缨（白）
+萝卜缨（白） ｜ 045307 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045307.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045307.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045307.html

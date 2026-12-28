@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003289
+食材ID　FOOD-000618
+名称　杏仁
+分类　坚果类
+英文名　Nuts, almonds
+
+【叶黄素与玉米黄素】 SAMPLE-003289
+样品名　杏仁
+表序　LZ246
+英文名　Nuts, almonds
+分类　坚果类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　0.00　μg/100g 可食部 ｜ 每100g可食部

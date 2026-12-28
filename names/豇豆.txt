@@ -1,0 +1,49 @@
+豇豆
+豇豆（干） · 干制 ｜ 039202 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039202.html
+豇豆（干，紫） · 干制 ｜ 039203 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039203.html
+豇豆（煮） · 煮 ｜ 039204 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039204.html
+豇豆（长） ｜ 042117 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042117.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042117.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042117.html
+豇豆 · 去蒂、去筋，数斤混合打匀 · 生、鲜。见附图 ｜ 042119 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042119.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042119.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042119.html
+豇豆（代表值） ｜ SAMPLE-002123 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002123.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002123.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002123.html
+豇豆 ｜ SAMPLE-002439 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002439.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002439.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002439.html
+豇豆 ｜ SAMPLE-002929 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002929.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002929.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002929.html
+豇豆 ｜ SAMPLE-003037 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003037.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003037.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003037.html
+豇豆（生） · 生 ｜ SAMPLE-003683 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003683.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003683.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003683.html
+豇豆（代表值） ｜ SAMPLE-007004 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007004.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007004.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007004.html
+豇豆 ｜ SAMPLE-007442 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007442.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007442.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007442.html

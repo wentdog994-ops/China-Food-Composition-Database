@@ -1,0 +1,16 @@
+查询编号　SAMPLE-008043
+食材ID　FOOD-000816
+名称　油菜
+分类　蔬菜类及制品
+拉丁学名　Brassica campestris
+
+【嘌呤】 SAMPLE-008043
+样品名　油菜
+表序　121
+分类　蔬菜类及制品
+产地　黑龙江
+腺嘌呤 [adenine]　7.8　mg/100g 可食部 ｜ 每100g可食部
+鸟嘌呤 [guanine]　7.3　mg/100g 可食部 ｜ 每100g可食部
+次黄嘌呤 [hypoxanthine]　0.4　mg/100g 可食部 ｜ 每100g可食部
+总嘌呤含量 [purine]　17　mg/100g 可食部 ｜ 每100g可食部
+黄嘌呤 [xanthine]　1.1　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+Nutrient enriched infant formula
+营养乳儿糕 ｜ 133008 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/133008.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/133008.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/133008.html

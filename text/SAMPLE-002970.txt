@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002970
+食材ID　FOOD-000815
+名称　油茶籽油
+分类　植物油
+
+【植物甾醇】 SAMPLE-002970
+样品名　油茶籽油
+表序　Ps076
+分类　植物油
+β-谷甾烷醇 [beta_sitostanol]　30.20　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　52.06　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　21.52　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　117.92　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　14.14　mg/100g 可食部 ｜ 每100g可食部

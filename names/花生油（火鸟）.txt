@@ -1,0 +1,5 @@
+花生油（火鸟）
+花生油（火鸟） · 数桶混合 · 液态 ｜ 192087 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192087.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192087.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192087.html

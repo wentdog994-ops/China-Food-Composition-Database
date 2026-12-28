@@ -1,0 +1,5 @@
+子麦
+三叉大麦 ｜ FOOD-000021 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000021.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000021.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000021.html

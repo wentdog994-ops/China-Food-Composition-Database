@@ -1,0 +1,5 @@
+鸡肉（带皮，生）
+鸡肉（带皮，生） · 带皮、生 ｜ SAMPLE-007843 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007843.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007843.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007843.html

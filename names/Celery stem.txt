@@ -1,0 +1,5 @@
+Celery stem
+芹菜茎 ｜ 045312 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045312.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045312.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045312.html

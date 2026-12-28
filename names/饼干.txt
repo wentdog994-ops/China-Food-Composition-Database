@@ -1,0 +1,33 @@
+饼干
+饼干（贝因美营养磨牙棒饼干） · 宜昌 · 超市购买 ｜ 134801 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134801.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134801.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134801.html
+饼干（方广科学配方宝宝机能饼干） · 上海 · 超市购买 ｜ 134802 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134802.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134802.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134802.html
+饼干（格兰宝小二七种蔬菜饼干） · 东莞 · 超市购买 ｜ 134803 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134803.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134803.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134803.html
+饼干（嘉宝草莓苹果味星星泡芙饼干） · 美国 · 超市购买 ｜ 134804 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134804.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134804.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134804.html
+饼干（嘉宝香草圈圈饼干） · 美国 · 超市购买 ｜ 134805 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134805.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134805.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134805.html
+饼干（伊威全机能字母宝宝营养饼干） · 上海 · 超市购买 ｜ 134806 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134806.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134806.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134806.html
+饼干（小麦片） ｜ SAMPLE-003835 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003835.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003835.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003835.html
+饼干 · 黑龙江 ｜ SAMPLE-008345 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008345.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008345.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008345.html

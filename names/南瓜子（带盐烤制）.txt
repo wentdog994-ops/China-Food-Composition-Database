@@ -1,0 +1,5 @@
+南瓜子（带盐烤制）
+南瓜子（带盐烤制） · 烤 ｜ SAMPLE-002892 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002892.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002892.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002892.html

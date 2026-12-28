@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007871
+食材ID　FOOD-002164
+名称　鲈鱼（深海，桔色）
+分类　鱼虾蟹贝类
+英文名　Fish, roughy, orange, raw
+
+【胆碱分项】 SAMPLE-007871
+样品名　鲈鱼（深海，桔色）
+表序　CI 047
+英文名　Fish, roughy, orange, raw
+分类　鱼虾蟹贝类
+状态　生
+甜菜碱 [betaine]　2.1　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　14.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　3.6　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　2.2　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　13.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　1.8　mg ｜ 每100g可食部
+总胆碱 [total_choline]　35.0　mg ｜ 每100g可食部

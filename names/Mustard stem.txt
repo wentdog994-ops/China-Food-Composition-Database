@@ -1,0 +1,5 @@
+Mustard stem
+芥菜（茎用，鲜）[青头菜] · 青头菜 · 鲜 ｜ 045207 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045207.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045207.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045207.html

@@ -1,0 +1,11 @@
+红头雨
+
+同组候选，需核实样品
+红娘鱼[翼红娘鱼] · 翼红娘鱼 ｜ 121209 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121209.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121209.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121209.html
+红娘鱼 ｜ SAMPLE-007225 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007225.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007225.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007225.html

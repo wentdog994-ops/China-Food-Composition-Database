@@ -1,0 +1,21 @@
+蒜薹
+蒜薹（圆） ｜ 044107 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044107.html
+蒜薹 ｜ SAMPLE-002156 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002156.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002156.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002156.html
+蒜薹 ｜ SAMPLE-002945 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002945.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002945.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002945.html
+蒜薹 ｜ SAMPLE-003041 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003041.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003041.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003041.html
+蒜薹 ｜ SAMPLE-007037 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007037.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007037.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007037.html

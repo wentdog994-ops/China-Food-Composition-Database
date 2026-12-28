@@ -1,0 +1,5 @@
+Ailia coila
+巴基斯坦艾利鲶 ｜ SAMPLE-008413 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008413.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008413.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008413.html

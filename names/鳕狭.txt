@@ -1,0 +1,5 @@
+鳕狭
+鳕鱼[鳕狭、明太鱼] · 鳕狭 · 明太鱼 ｜ 121239 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121239.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121239.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121239.html

@@ -1,0 +1,5 @@
+蜂蛹（大黄蜂）
+蜂蛹（大黄蜂） ｜ 219016 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219016.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219016.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219016.html

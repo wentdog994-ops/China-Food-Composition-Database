@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002964
+食材ID　FOOD-001636
+名称　菜籽油
+分类　植物油
+
+【植物甾醇】 SAMPLE-002964
+样品名　菜籽油
+表序　Ps070
+分类　植物油
+β-谷甾烷醇 [beta_sitostanol]　11.36　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　341.50　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　53.02　mg/100g 可食部 ｜ 每100g可食部
+菜油甾烷醇 [campestanol]　3.69　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　155.01　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　570.16　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　8.04　mg/100g 可食部 ｜ 每100g可食部

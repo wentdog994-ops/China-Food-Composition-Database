@@ -1,0 +1,5 @@
+金锣鸡肉肠（肉粒多）
+金锣鸡肉肠（肉粒多） · 黑龙江 ｜ SAMPLE-008188 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008188.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008188.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008188.html

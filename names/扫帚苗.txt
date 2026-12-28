@@ -1,0 +1,9 @@
+扫帚苗
+地肤（鲜）[益明，扫帚苗] · 益明 · 扫帚苗 · 鲜 ｜ 048018 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048018.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048018.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048018.html
+扫帚苗 ｜ FOOD-000543 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000543.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000543.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000543.html

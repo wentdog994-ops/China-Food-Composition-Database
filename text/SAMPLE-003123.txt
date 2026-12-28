@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003123
+食材ID　FOOD-000197
+名称　南瓜（夏天各种品种，不加盐煮熟，沥干水分）
+分类　蔬菜类及制品
+英文名　Squash, summer, all varieties, cooked, boiled, drained, without salt
+拉丁学名　Cucurbita moschata
+
+【叶黄素与玉米黄素】 SAMPLE-003123
+样品名　南瓜（夏天各种品种，不加盐煮熟，沥干水分）
+表序　LZ080
+英文名　Squash, summer, all varieties, cooked, boiled, drained, without salt
+分类　蔬菜类及制品
+状态　煮、沥干水分
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　2248.89　μg/100g 可食部 ｜ 每100g可食部

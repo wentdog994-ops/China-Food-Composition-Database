@@ -1,0 +1,6 @@
+查询编号　FOOD-000555
+食材ID　FOOD-000555
+名称　救军粮
+分类　蔬菜类
+拉丁学名　Pyracattha fortuneana(Maxim)L.
+仅名称索引，无独立营养数值。

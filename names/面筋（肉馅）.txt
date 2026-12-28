@@ -1,0 +1,5 @@
+面筋（肉馅）
+面筋（肉馅） · 江苏 · 数袋混合打匀 · 主要原料：面筋、猪肉、盐、糖、酱油、味精等。熟。三梅牌 ｜ 011503 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011503.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011503.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011503.html

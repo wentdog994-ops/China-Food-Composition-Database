@@ -1,0 +1,5 @@
+Thunnus albacares
+黄鳍金枪鱼 ｜ SAMPLE-008445 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008445.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008445.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008445.html

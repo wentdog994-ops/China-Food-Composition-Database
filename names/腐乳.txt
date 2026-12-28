@@ -1,0 +1,13 @@
+腐乳
+腐乳（加盐） ｜ SAMPLE-003728 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003728.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003728.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003728.html
+腐乳 ｜ SAMPLE-003729 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003729.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003729.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003729.html
+腐乳 ｜ SAMPLE-003730 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003730.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003730.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003730.html

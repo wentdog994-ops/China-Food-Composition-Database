@@ -1,0 +1,27 @@
+尾穗苋
+
+同组候选，需核实样品
+苋菜（绿，鲜） · 鲜 ｜ 045319 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045319.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045319.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045319.html
+苋菜（紫，鲜）[红苋] · 红苋 · 鲜 ｜ 045320 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045320.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045320.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045320.html
+苋菜（绿） ｜ SAMPLE-002196 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002196.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002196.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002196.html
+苋菜（红） ｜ SAMPLE-002995 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002995.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002995.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002995.html
+苋菜（绿） ｜ SAMPLE-002996 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002996.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002996.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002996.html
+苋菜（绿） ｜ SAMPLE-007077 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007077.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007077.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007077.html

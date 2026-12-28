@@ -1,0 +1,5 @@
+猪耳（白毛猪）
+猪耳（白毛猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081161 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081161.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081161.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081161.html

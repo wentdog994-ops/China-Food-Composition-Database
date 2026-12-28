@@ -1,0 +1,6 @@
+查询编号　FOOD-000320
+食材ID　FOOD-000320
+名称　大琉璃草
+分类　蔬菜类
+拉丁学名　Cynoglossum furcatun Wall.
+仅名称索引，无独立营养数值。

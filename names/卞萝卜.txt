@@ -1,0 +1,13 @@
+卞萝卜
+卞萝卜[红皮萝卜] · 红皮萝卜 ｜ 041102 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041102.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041102.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041102.html
+红萝卜[卞萝卜] · 卞萝卜 ｜ 041104 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041104.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041104.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041104.html
+卞萝卜［红皮萝卜］ · 红皮萝卜 ｜ 041114 ｜ 胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041114.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041114.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041114.html

@@ -1,0 +1,37 @@
+青豆
+青豆（干）[青大豆] · 青大豆 · 干制 ｜ 031103 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031103.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031103.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031103.html
+毛豆（鲜）[青豆，菜用大豆] · 青豆 · 菜用大豆 · 鲜 ｜ 042109 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042109.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042109.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042109.html
+青豆［青大豆］ · 青大豆 ｜ SAMPLE-002425 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002425.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002425.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002425.html
+青豆（冷冻，不加盐水煮后沥干水分） · 冷冻、煮 ｜ SAMPLE-002805 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002805.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002805.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002805.html
+青豆 ｜ SAMPLE-002904 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002904.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002904.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002904.html
+青豆（武汉） ｜ SAMPLE-003356 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003356.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003356.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003356.html
+青豆（重庆） ｜ SAMPLE-003357 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003357.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003357.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003357.html
+青豆（盐焗，广州） ｜ SAMPLE-003369 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003369.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003369.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003369.html
+青豆［青大豆］ · 青大豆 ｜ SAMPLE-007428 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007428.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007428.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007428.html

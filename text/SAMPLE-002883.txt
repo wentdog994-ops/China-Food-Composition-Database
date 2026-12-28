@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002883
+食材ID　FOOD-000303
+名称　夏威夷果（带盐干烤）
+分类　坚果、种子类及制品
+英文名　Nuts, macadamia nuts, dry roasted, with salt added
+
+【胆碱分项】 SAMPLE-002883
+样品名　夏威夷果（带盐干烤）
+表序　Cl 162
+英文名　Nuts, macadamia nuts, dry roasted, with salt added
+分类　坚果、种子类及制品
+状态　烤
+甜菜碱 [betaine]　0.3　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　11.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.8　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.1　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　30.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　45.0　mg ｜ 每100g可食部

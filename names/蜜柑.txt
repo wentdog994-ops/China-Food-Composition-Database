@@ -1,0 +1,5 @@
+蜜柑
+蜜柑（广州） ｜ SAMPLE-003523 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003523.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003523.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003523.html

@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003293
+食材ID　FOOD-001566
+名称　英式胡桃
+分类　坚果类
+英文名　Nuts, walnuts, english
+
+【叶黄素与玉米黄素】 SAMPLE-003293
+样品名　英式胡桃
+表序　LZ250
+英文名　Nuts, walnuts, english
+分类　坚果类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　10.58　μg/100g 可食部 ｜ 每100g可食部

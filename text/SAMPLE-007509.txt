@@ -1,0 +1,11 @@
+查询编号　SAMPLE-007509
+食材ID　FOOD-001224
+名称　竹笋
+分类　蔬菜类及制品
+拉丁学名　Phyllostachys pubescens
+
+【叶酸】 SAMPLE-007509
+样品名　竹笋
+表序　174
+分类　蔬菜类及制品
+叶酸 [folate]　2.9　μg ｜ 每100g可食部

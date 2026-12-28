@@ -1,0 +1,5 @@
+梨（重庆，春夏）
+梨（重庆，春夏） ｜ SAMPLE-003544 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003544.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003544.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003544.html

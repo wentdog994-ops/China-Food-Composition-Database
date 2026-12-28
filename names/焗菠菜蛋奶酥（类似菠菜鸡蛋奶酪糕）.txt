@@ -1,0 +1,5 @@
+焗菠菜蛋奶酥（类似菠菜鸡蛋奶酪糕）
+焗菠菜蛋奶酥（类似菠菜鸡蛋奶酪糕） ｜ SAMPLE-003127 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003127.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003127.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003127.html

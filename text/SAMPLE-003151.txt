@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003151
+食材ID　FOOD-000113
+名称　全麦小麦粉
+分类　谷类及制品
+英文名　Wheat flour, whole-grain
+
+【叶黄素与玉米黄素】 SAMPLE-003151
+样品名　全麦小麦粉
+表序　LZ108
+英文名　Wheat flour, whole-grain
+分类　谷类及制品
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　220.00　μg/100g 可食部 ｜ 每100g可食部

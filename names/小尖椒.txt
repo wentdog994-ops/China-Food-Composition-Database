@@ -1,0 +1,5 @@
+小尖椒
+小尖椒（天津，秋冬） ｜ SAMPLE-003423 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003423.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003423.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003423.html

@@ -1,0 +1,5 @@
+猪肉（后腿，土猪）
+猪肉（后腿，土猪） · 北京 · 去骨，数份等量混合打匀 · 生、鲜 ｜ 081134 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081134.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081134.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081134.html

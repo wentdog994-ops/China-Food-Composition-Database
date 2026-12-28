@@ -1,0 +1,9 @@
+白瓜
+白瓜 ｜ 043201 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043201.html
+菜瓜[生瓜，白瓜] · 生瓜 · 白瓜 ｜ 043202 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043202.html

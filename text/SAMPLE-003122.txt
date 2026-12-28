@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003122
+食材ID　FOOD-000197
+名称　南瓜（夏天各种品种，南瓜属，生）
+分类　蔬菜类及制品
+英文名　Squash, summer, all varieties, raw
+拉丁学名　Cucurbita moschata
+
+【叶黄素与玉米黄素】 SAMPLE-003122
+样品名　南瓜（夏天各种品种，南瓜属，生）
+表序　LZ079
+英文名　Squash, summer, all varieties, raw
+分类　蔬菜类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　2124.78　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007866
+食材ID　FOOD-002140
+名称　鱼（鱼块或鱼排，预熟、冷冻）
+分类　鱼虾蟹贝类
+英文名　Fish, fish portions and sticks, frozen, preheated
+
+【胆碱分项】 SAMPLE-007866
+样品名　鱼（鱼块或鱼排，预熟、冷冻）
+表序　CI 042
+英文名　Fish, fish portions and sticks, frozen, preheated
+分类　鱼虾蟹贝类
+状态　冷冻
+甜菜碱 [betaine]　45.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　7.7　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　13.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.7　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　13.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　1.7　mg ｜ 每100g可食部
+总胆碱 [total_choline]　36.0　mg ｜ 每100g可食部

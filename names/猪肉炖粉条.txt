@@ -1,0 +1,5 @@
+猪肉炖粉条
+猪肉炖粉条 ｜ SAMPLE-004016 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-004016.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-004016.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-004016.html

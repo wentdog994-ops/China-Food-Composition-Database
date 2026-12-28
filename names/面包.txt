@@ -1,0 +1,73 @@
+面包
+面包（未发酵小麦） ｜ SAMPLE-003829 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003829.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003829.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003829.html
+面包（全麦粉） ｜ SAMPLE-003960 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003960.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003960.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003960.html
+面包（粗面粉） ｜ SAMPLE-003961 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003961.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003961.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003961.html
+面包（黑麦粉） ｜ SAMPLE-003962 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003962.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003962.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003962.html
+面包（小麦粉，高纤维） ｜ SAMPLE-003963 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003963.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003963.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003963.html
+面包（小麦粉，去面筋） ｜ SAMPLE-003964 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003964.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003964.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003964.html
+面包（小麦粉，含水果干） ｜ SAMPLE-003965 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003965.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003965.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003965.html
+面包（50%～80%碎小麦粒） ｜ SAMPLE-003966 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003966.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003966.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003966.html
+面包（75%～80%大麦粒） ｜ SAMPLE-003967 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003967.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003967.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003967.html
+面包（50%大麦粒） ｜ SAMPLE-003968 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003968.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003968.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003968.html
+面包（80%～100%大麦粉） ｜ SAMPLE-003969 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003969.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003969.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003969.html
+面包（黑麦粒） ｜ SAMPLE-003970 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003970.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003970.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003970.html
+面包（45%～50%燕麦麸） ｜ SAMPLE-003971 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003971.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003971.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003971.html
+面包（80%燕麦粒） ｜ SAMPLE-003972 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003972.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003972.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003972.html
+面包（混合谷物） ｜ SAMPLE-003973 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003973.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003973.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003973.html
+面包 ｜ SAMPLE-007645 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007645.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007645.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007645.html
+面包（带皮） · 带皮 · 黑龙江 ｜ SAMPLE-007923 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007923.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007923.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007923.html
+面包（去皮） · 去皮 · 黑龙江 ｜ SAMPLE-007924 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007924.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007924.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007924.html

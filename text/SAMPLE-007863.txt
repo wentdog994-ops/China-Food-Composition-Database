@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007863
+食材ID　FOOD-000894
+名称　鸡心（火鸡，炖）
+分类　禽肉类及制品
+英文名　Turkey, heart, all classes, cooked, simmered
+
+【胆碱分项】 SAMPLE-007863
+样品名　鸡心（火鸡，炖）
+表序　CI 039
+英文名　Turkey, heart, all classes, cooked, simmered
+分类　禽肉类及制品
+状态　炖
+甜菜碱 [betaine]　3.1　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　3.9　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.4　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　3.4　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　140.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　22.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　170.0　mg ｜ 每100g可食部

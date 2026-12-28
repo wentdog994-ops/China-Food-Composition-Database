@@ -1,0 +1,6 @@
+查询编号　FOOD-001213
+食材ID　FOOD-001213
+名称　稻
+分类　谷类
+拉丁学名　Oryza sativa subsp hsien
+仅名称索引，无独立营养数值。

@@ -1,0 +1,5 @@
+Stolephorus waitei
+魏氏小公鱼 ｜ SAMPLE-008444 ｜ DHA 与 EPA
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008444.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008444.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008444.html

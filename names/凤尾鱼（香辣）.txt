@@ -1,0 +1,5 @@
+凤尾鱼（香辣）
+凤尾鱼（香辣） · 黑龙江 ｜ SAMPLE-008221 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008221.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008221.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008221.html

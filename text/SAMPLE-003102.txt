@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003102
+食材ID　FOOD-002109
+名称　去皮土豆（不加盐煮熟）
+分类　蔬菜类及制品
+英文名　Potatoes, boiled, cooked without skin, flesh, without salt
+
+【叶黄素与玉米黄素】 SAMPLE-003102
+样品名　去皮土豆（不加盐煮熟）
+表序　LZ059
+英文名　Potatoes, boiled, cooked without skin, flesh, without salt
+分类　蔬菜类及制品
+状态　煮
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　8.89　μg/100g 可食部 ｜ 每100g可食部

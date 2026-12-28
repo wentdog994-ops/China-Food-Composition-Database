@@ -1,0 +1,5 @@
+绿辣椒（生）
+绿辣椒（生） · 生 ｜ SAMPLE-003128 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003128.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003128.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003128.html

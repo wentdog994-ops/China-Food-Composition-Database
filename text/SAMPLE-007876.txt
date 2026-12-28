@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007876
+食材ID　FOOD-002169
+名称　大马哈鱼（红大马哈鱼，干燥加热）
+分类　鱼虾蟹贝类
+英文名　Fish, salmon, sockeye, cooked, dry heat
+
+【胆碱分项】 SAMPLE-007876
+样品名　大马哈鱼（红大马哈鱼，干燥加热）
+表序　CI 052
+英文名　Fish, salmon, sockeye, cooked, dry heat
+分类　鱼虾蟹贝类
+状态　熟
+甜菜碱 [betaine]　2.1　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　8.6　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　5.9　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.1　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　48.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　1.8　mg ｜ 每100g可食部
+总胆碱 [total_choline]　66.0　mg ｜ 每100g可食部

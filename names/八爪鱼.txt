@@ -1,0 +1,17 @@
+八爪鱼
+章鱼（章鱼肉）[八爪鱼] · 八爪鱼 ｜ 129012 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129012.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129012.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129012.html
+章鱼[八爪鱼] · 八爪鱼 ｜ 129013 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129013.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129013.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129013.html
+八爪鱼 · 黑龙江 ｜ SAMPLE-008333 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008333.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008333.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008333.html
+八角鱼 ｜ FOOD-000125 ｜ 仅目录
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/FOOD-000125.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/FOOD-000125.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/FOOD-000125.html

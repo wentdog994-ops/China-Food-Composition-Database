@@ -1,0 +1,21 @@
+丁香萝卜
+胡萝卜（红）[金笋，丁香萝卜] · 金笋 · 丁香萝卜 ｜ 041201 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041201.html
+胡萝卜［金笋，丁香萝卜］ · 金笋 · 丁香萝卜 ｜ SAMPLE-002112 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002112.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002112.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002112.html
+胡萝卜［金笋，丁香萝卜］ · 金笋 · 丁香萝卜 ｜ SAMPLE-002463 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002463.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002463.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002463.html
+胡萝卜［金笋，丁香萝卜］ · 金笋 · 丁香萝卜 ｜ SAMPLE-006993 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006993.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006993.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006993.html
+胡萝卜［金笋、丁香萝卜］ · 金笋 · 丁香萝卜 ｜ SAMPLE-007466 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007466.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007466.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007466.html

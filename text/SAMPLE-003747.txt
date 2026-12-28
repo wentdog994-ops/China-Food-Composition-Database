@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003747
+食材ID　FOOD-002031
+名称　青大豆（生，包括毛豆）
+分类　婴幼儿早餐谷物类和其他
+英文名　Soybeans, green, raw (includes edamame)
+
+【大豆异黄酮】 SAMPLE-003747
+样品名　青大豆（生，包括毛豆）
+表序　I095
+英文名　Soybeans, green, raw (includes edamame)
+分类　婴幼儿早餐谷物类和其他
+状态　生
+黄豆甙元 [daidzein]　20.34　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　22.57　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　7.57　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　48.95　mg/100g 可食部 ｜ 每100g可食部

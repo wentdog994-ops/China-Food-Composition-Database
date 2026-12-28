@@ -1,0 +1,5 @@
+Feta
+乳酪（羊乳酪） ｜ 104010 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104010.html

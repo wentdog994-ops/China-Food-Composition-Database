@@ -1,0 +1,6 @@
+查询编号　FOOD-001124
+食材ID　FOOD-001124
+名称　白梨
+分类　水果类
+拉丁学名　Pyrus bretschneideri
+仅名称索引，无独立营养数值。

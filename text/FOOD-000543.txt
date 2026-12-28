@@ -1,0 +1,6 @@
+查询编号　FOOD-000543
+食材ID　FOOD-000543
+名称　扫帚苗
+分类　蔬菜类
+拉丁学名　Kochia scoparia (L.)Schrad.
+仅名称索引，无独立营养数值。

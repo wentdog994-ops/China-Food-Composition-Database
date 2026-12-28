@@ -1,0 +1,9 @@
+鸡蛋白
+鸡蛋白 ｜ 111105 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111105.html
+鸡蛋白（乌骨鸡） ｜ 111106 ｜ 常规营养、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111106.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111106.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111106.html

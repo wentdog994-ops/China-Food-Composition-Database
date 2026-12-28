@@ -1,0 +1,11 @@
+君迁子
+
+同组候选，需核实样品
+黑枣（无核）[乌枣] · 乌枣 ｜ 062307 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062307.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062307.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062307.html
+黑枣（有核） ｜ 062308 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062308.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062308.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062308.html

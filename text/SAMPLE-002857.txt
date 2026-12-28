@@ -1,0 +1,18 @@
+查询编号　SAMPLE-002857
+食材ID　FOOD-000644
+名称　枣椰子（蜜枣）
+分类　水果类及制品
+英文名　Dates, deglet noor
+
+【胆碱分项】 SAMPLE-002857
+样品名　枣椰子（蜜枣）
+表序　Cl 136
+英文名　Dates, deglet noor
+分类　水果类及制品
+甜菜碱 [betaine]　0.4　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　6.1　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.1　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　0.1　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　6.3　mg ｜ 每100g可食部

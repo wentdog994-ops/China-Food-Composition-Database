@@ -1,0 +1,17 @@
+查询编号　SAMPLE-003687
+食材ID　FOOD-001372
+名称　绿豆（熟，煮，不加盐）
+分类　豆类及制品
+英文名　Mung beans, mature seeds, cooked, boiled, without salt
+拉丁学名　Phaseolus radiatus
+
+【大豆异黄酮】 SAMPLE-003687
+样品名　绿豆（熟，煮，不加盐）
+表序　I035
+英文名　Mung beans, mature seeds, cooked, boiled, without salt
+分类　豆类及制品
+状态　熟、煮
+黄豆甙元 [daidzein]　0.01　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.01　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　0.01　mg/100g 可食部 ｜ 每100g可食部

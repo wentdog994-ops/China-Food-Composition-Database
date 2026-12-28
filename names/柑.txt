@@ -1,0 +1,22 @@
+柑
+柑（橘子） ｜ SAMPLE-003916 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003916.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003916.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003916.html
+同组候选，需核实样品
+橘（金橘）[金枣] · 金枣 ｜ 064204 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/064204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/064204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/064204.html
+橘（四川红橘） ｜ 064208 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/064208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/064208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/064208.html
+橘 ｜ SAMPLE-002542 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002542.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002542.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002542.html
+橘 ｜ SAMPLE-007545 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007545.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007545.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007545.html

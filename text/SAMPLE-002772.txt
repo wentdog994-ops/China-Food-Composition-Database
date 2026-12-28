@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002772
+食材ID　FOOD-001507
+名称　芦笋（生）
+分类　蔬菜类及制品
+英文名　Asparagus, raw
+
+【胆碱分项】 SAMPLE-002772
+样品名　芦笋（生）
+表序　Cl 051
+英文名　Asparagus, raw
+分类　蔬菜类及制品
+状态　生
+甜菜碱 [betaine]　0.6　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　12.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.6　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　2.4　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　0.9　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　16.0　mg ｜ 每100g可食部

@@ -1,0 +1,5 @@
+鸡翅（蜜炙，烤肉风味，微波烹调）
+鸡翅（蜜炙，烤肉风味，微波烹调） · 冷冻 ｜ SAMPLE-007858 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007858.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007858.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007858.html

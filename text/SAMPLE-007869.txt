@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007869
+食材ID　FOOD-002211
+名称　鳕鱼（大西洋，干燥加热）
+分类　鱼虾蟹贝类
+英文名　Fish, cod, Atlantic, cooked, dry heat
+
+【胆碱分项】 SAMPLE-007869
+样品名　鳕鱼（大西洋，干燥加热）
+表序　CI 045
+英文名　Fish, cod, Atlantic, cooked, dry heat
+分类　鱼虾蟹贝类
+状态　熟
+甜菜碱 [betaine]　9.7　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　18.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　30.0　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　1.6　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　33.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　1.4　mg ｜ 每100g可食部
+总胆碱 [total_choline]　84.0　mg ｜ 每100g可食部

@@ -1,0 +1,17 @@
+籼米
+籼米（标一） ｜ 012201 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012201.html
+籼米（标准）[机米] · 机米 ｜ 012202 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012202.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012202.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012202.html
+籼米（优标） ｜ 012203 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012203.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012203.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012203.html
+籼米 · 混合均匀磨碎 · 生，散装 ｜ 012214 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012214.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012214.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012214.html

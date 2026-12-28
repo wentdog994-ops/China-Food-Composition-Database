@@ -1,0 +1,9 @@
+梭鱼
+梭鱼 ｜ SAMPLE-007234 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007234.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007234.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007234.html
+梭鱼 · 黑龙江 ｜ SAMPLE-008255 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008255.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008255.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008255.html

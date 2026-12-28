@@ -1,0 +1,5 @@
+杏仁（烤干，不加盐）
+杏仁（烤干，不加盐） ｜ 071020 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071020.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071020.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071020.html

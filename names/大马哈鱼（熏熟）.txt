@@ -1,0 +1,5 @@
+大马哈鱼（熏熟）
+大马哈鱼（熏熟） · 黑龙江 ｜ SAMPLE-008251 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008251.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008251.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008251.html

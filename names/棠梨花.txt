@@ -1,0 +1,5 @@
+棠梨花
+棠梨花 · 云南 · 三个采样点样品混合匀浆 · 伞状花。见附图 ｜ 045423 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045423.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045423.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045423.html

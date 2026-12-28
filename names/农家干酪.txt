@@ -1,0 +1,9 @@
+农家干酪
+农家干酪（低脂，含2%乳脂） ｜ SAMPLE-007910 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007910.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007910.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007910.html
+农家干酪（无奶油、脱脂，大或小块） ｜ SAMPLE-007911 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007911.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007911.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007911.html

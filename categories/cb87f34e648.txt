@@ -1,0 +1,150 @@
+菌类
+口蘑 ｜ SAMPLE-002216 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002216.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002216.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002216.html
+
+蘑菇 ｜ SAMPLE-002217 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002217.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002217.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002217.html
+
+金针菇（代表值） ｜ SAMPLE-002218 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002218.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002218.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002218.html
+
+金针菇 ｜ SAMPLE-002219 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002219.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002219.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002219.html
+
+姬菇 ｜ SAMPLE-002220 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002220.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002220.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002220.html
+
+平菇（鲜；代表值） · 鲜 ｜ SAMPLE-002221 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002221.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002221.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002221.html
+
+杏鲍菇（代表值） ｜ SAMPLE-002222 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002222.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002222.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002222.html
+
+香菇（代表值） ｜ SAMPLE-002223 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002223.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002223.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002223.html
+
+香菇（鲜，代表值） · 鲜 ｜ SAMPLE-002224 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002224.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002224.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002224.html
+
+蟹味菇［蛋白菇］ · 蛋白菇 ｜ SAMPLE-002225 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002225.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002225.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002225.html
+
+木耳（黑，鲜，代表值）［云耳］ · 云耳 · 鲜 ｜ SAMPLE-002226 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002226.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002226.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002226.html
+
+木耳（黑，干） · 干制 ｜ SAMPLE-002227 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002227.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002227.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002227.html
+
+银耳 ｜ SAMPLE-002228 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002228.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002228.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002228.html
+
+海带（深海、冷鲜） ｜ SAMPLE-002229 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002229.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002229.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002229.html
+
+海带丝（鲜） · 鲜 ｜ SAMPLE-002230 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002230.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002230.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002230.html
+
+海带（鲜） · 鲜 ｜ SAMPLE-002231 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002231.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002231.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002231.html
+
+海带（干） · 干制 ｜ SAMPLE-002232 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002232.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002232.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002232.html
+
+海带结（干） · 干制 ｜ SAMPLE-002233 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002233.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002233.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002233.html
+
+海带丝（干，禾绿） · 干制 ｜ SAMPLE-002234 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002234.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002234.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002234.html
+
+海带 ｜ SAMPLE-002235 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002235.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002235.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002235.html
+
+紫菜（干） · 干制 ｜ SAMPLE-002236 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002236.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002236.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002236.html
+
+紫菜（干） · 干制 ｜ SAMPLE-002237 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002237.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002237.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002237.html
+
+紫菜（干） · 干制 ｜ SAMPLE-002238 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002238.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002238.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002238.html
+
+紫菜（干） · 干制 ｜ SAMPLE-002239 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002239.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002239.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002239.html
+
+海苔（美好时光） ｜ SAMPLE-002240 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002240.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002240.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002240.html
+
+海苔（波力） ｜ SAMPLE-002241 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002241.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002241.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002241.html
+
+海苔 ｜ SAMPLE-002242 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002242.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002242.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002242.html
+
+苔菜 ｜ SAMPLE-002243 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002243.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002243.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002243.html
+
+海草 ｜ SAMPLE-002244 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002244.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002244.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002244.html
+
+螺旋藻 ｜ SAMPLE-002245 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002245.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002245.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002245.html

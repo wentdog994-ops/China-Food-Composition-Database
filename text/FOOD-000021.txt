@@ -1,0 +1,6 @@
+查询编号　FOOD-000021
+食材ID　FOOD-000021
+名称　三叉大麦
+分类　谷类
+拉丁学名　Hordeum vulgare var. trifurcatumm
+仅名称索引，无独立营养数值。

@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007847
+食材ID　FOOD-002223
+名称　鸡小腿肉（去皮，烤）
+分类　禽肉类及制品
+英文名　Chicken, broilers or fryers, drumstick, meat only, cooked, rotisserie
+
+【胆碱分项】 SAMPLE-007847
+样品名　鸡小腿肉（去皮，烤）
+表序　CI 023
+英文名　Chicken, broilers or fryers, drumstick, meat only, cooked, rotisserie
+分类　禽肉类及制品
+状态　去皮、烤
+甜菜碱 [betaine]　12.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　6.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　1.1　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　3.0　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　62.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　12.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　84.0　mg ｜ 每100g可食部

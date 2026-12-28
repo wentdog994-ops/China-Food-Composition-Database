@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002967
+食材ID　FOOD-001453
+名称　胡麻油
+分类　植物油
+
+【植物甾醇】 SAMPLE-002967
+样品名　胡麻油
+表序　Ps073
+分类　植物油
+β-谷甾烷醇 [beta_sitostanol]　29.59　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　237.50　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　9.33　mg/100g 可食部 ｜ 每100g可食部
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　112.06　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　441.83　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　53.53　mg/100g 可食部 ｜ 每100g可食部

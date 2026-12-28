@@ -1,0 +1,49 @@
+高粱米
+高粱米 ｜ 019001 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019001.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019001.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019001.html
+高粱米（有机） ｜ SAMPLE-002081 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002081.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002081.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002081.html
+高粱米 ｜ SAMPLE-002400 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002400.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002400.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002400.html
+高粱米（新疆） ｜ SAMPLE-002401 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002401.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002401.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002401.html
+高粱米（有机，广西） ｜ SAMPLE-002402 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002402.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002402.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002402.html
+高粱米（天津） ｜ SAMPLE-003333 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003333.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003333.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003333.html
+高粱米（重庆） ｜ SAMPLE-003334 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003334.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003334.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003334.html
+高粱米（有机） ｜ SAMPLE-006962 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006962.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006962.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006962.html
+高粱米 ｜ SAMPLE-007403 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007403.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007403.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007403.html
+高粱米（新疆） ｜ SAMPLE-007404 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007404.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007404.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007404.html
+高粱米（有机，广西） ｜ SAMPLE-007405 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007405.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007405.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007405.html
+高粱米 · 黑龙江 ｜ SAMPLE-007971 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007971.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007971.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007971.html

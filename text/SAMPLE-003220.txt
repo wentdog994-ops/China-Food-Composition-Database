@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003220
+食材ID　FOOD-000576
+名称　无花果干（生）
+分类　水果类及制品
+英文名　Figs, dried, uncooked
+
+【叶黄素与玉米黄素】 SAMPLE-003220
+样品名　无花果干（生）
+表序　LZ177
+英文名　Figs, dried, uncooked
+分类　水果类及制品
+状态　生、干制
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　31.58　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003505
+食材ID　FOOD-000643
+名称　枣（重庆）
+分类　水果类及制品
+拉丁学名　Ziziphus jujuba
+
+【植物化学物】 SAMPLE-003505
+样品名　枣（重庆）
+表序　P199
+分类　水果类及制品
+芹菜配基 [apigenin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+矢车菊素 [cyanidin]　1.6　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　1.20　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+杨梅黄酮 [myricetin]　9.81　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　13　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　5.42　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　9　μg/100g 鲜重 ｜ 每100g鲜重
+水分 [water]　82.3　g/100g ｜ 每100g

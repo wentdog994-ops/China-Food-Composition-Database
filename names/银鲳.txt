@@ -1,0 +1,35 @@
+银鲳
+
+同组候选，需核实样品
+鲳鱼（银鲳鱼）[平鱼] · 平鱼 ｜ 121233 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121233.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121233.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121233.html
+鲳鱼（鲜，刺鲳） · 鲜 · 去刺，带皮，样品混合匀样 · 黑色，深海 ｜ 121248 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121248.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121248.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121248.html
+鲳鱼（银鲳鱼）[平鱼] · 平鱼 · 深圳 · 清洗、去骨、去内脏 · 体形侧偏，呈卵圆形，头小，吻圆，体披细小的园鳞，颜色银白 ｜ 121266 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121266.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121266.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121266.html
+鲳鱼（金鲳） · 深圳 · 清洗、去骨、去内脏 · 大的成鱼大部分金橘色的，尤其腹 ｜ 121273 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121273.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121273.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121273.html
+鲳鱼（花鲳） · 深圳 · 清洗、去骨、去内脏 · 体甚高而侧扁，口中大。背部有黑色斑点 ｜ 121280 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121280.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121280.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121280.html
+鲳鱼［平鱼］ · 平鱼 ｜ SAMPLE-002286 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002286.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002286.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002286.html
+鲳鱼［平鱼］ · 平鱼 ｜ SAMPLE-007216 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007216.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007216.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007216.html
+鲳鱼［平鱼］ · 平鱼 ｜ SAMPLE-007619 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007619.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007619.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007619.html

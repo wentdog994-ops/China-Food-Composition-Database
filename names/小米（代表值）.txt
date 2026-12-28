@@ -1,0 +1,9 @@
+小米（代表值）
+小米（代表值） ｜ SAMPLE-002076 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002076.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002076.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002076.html
+小米（代表值） ｜ SAMPLE-006957 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006957.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006957.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006957.html

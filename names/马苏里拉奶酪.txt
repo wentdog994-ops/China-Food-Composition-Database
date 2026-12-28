@@ -1,0 +1,5 @@
+马苏里拉奶酪
+马苏里拉奶酪（部分脱脂，低水分含量） ｜ SAMPLE-007913 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007913.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007913.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007913.html

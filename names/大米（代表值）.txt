@@ -1,0 +1,9 @@
+大米（代表值）
+大米（代表值） ｜ SAMPLE-002054 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002054.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002054.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002054.html
+大米（代表值） ｜ SAMPLE-006935 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006935.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006935.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006935.html

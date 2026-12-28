@@ -1,0 +1,17 @@
+查询编号　SAMPLE-002929
+食材ID　FOOD-001851
+名称　豇豆
+分类　蔬菜类
+拉丁学名　Vigna sinensis
+
+【植物甾醇】 SAMPLE-002929
+样品名　豇豆
+表序　Ps035
+分类　蔬菜类
+β-谷甾烷醇 [beta_sitostanol]　0.56　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　19.40　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　3.76　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　29.77　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　6.05　mg/100g 可食部 ｜ 每100g可食部

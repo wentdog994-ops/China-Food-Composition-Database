@@ -1,0 +1,5 @@
+Tonguefish
+舌鳎[花纹舌头、舌头鱼] · 花纹舌头 · 舌头鱼 ｜ 121220 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121220.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121220.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121220.html

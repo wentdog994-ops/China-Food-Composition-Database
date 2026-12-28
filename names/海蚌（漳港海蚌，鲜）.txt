@@ -1,0 +1,5 @@
+海蚌（漳港海蚌，鲜）
+海蚌（漳港海蚌，鲜） · 鲜 · 去壳，样品混合匀样 · 壳体略呈三角形，壳长通常有7～9厘米，壳顶在中央稍偏前方，腹缘圆形。壳厚，壳表光洁，生长轮脉明显，壳顶呈淡紫色，其余部分呈米黄色或灰白色 ｜ 124309 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124309.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124309.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124309.html

@@ -1,0 +1,13 @@
+成人大豆配方饮料
+成人大豆配方饮料（雅培） ｜ SAMPLE-003696 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003696.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003696.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003696.html
+成人大豆配方饮料（雅培） ｜ SAMPLE-003697 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003697.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003697.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003697.html
+成人大豆配方饮料（雅培） ｜ SAMPLE-003698 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003698.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003698.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003698.html

@@ -1,0 +1,6 @@
+查询编号　FOOD-002194
+食材ID　FOOD-002194
+名称　鲬
+分类　鱼虾蟹贝类
+拉丁学名　Platycephalus indicus
+仅名称索引，无独立营养数值。

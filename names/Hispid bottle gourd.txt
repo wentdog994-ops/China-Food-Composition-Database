@@ -1,0 +1,5 @@
+Hispid bottle gourd
+葫子 ｜ 043113 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043113.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043113.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043113.html

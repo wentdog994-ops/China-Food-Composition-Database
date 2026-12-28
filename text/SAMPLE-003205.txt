@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003205
+食材ID　FOOD-001579
+名称　苹果酱（罐装，不添加甜味剂和抗坏血酸，US 商品）
+分类　水果类及制品
+英文名　Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity)
+
+【叶黄素与玉米黄素】 SAMPLE-003205
+样品名　苹果酱（罐装，不添加甜味剂和抗坏血酸，US 商品）
+表序　LZ162
+英文名　Applesauce, canned, unsweetened, without added ascorbic acid (includes USDA commodity)
+分类　水果类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　18.03　μg/100g 可食部 ｜ 每100g可食部

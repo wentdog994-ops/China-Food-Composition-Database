@@ -1,0 +1,5 @@
+葵花子油（金龙鱼）
+葵花子油（金龙鱼） · 数桶混合 · 液态 ｜ 192149 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192149.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192149.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192149.html

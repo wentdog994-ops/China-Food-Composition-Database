@@ -1,0 +1,9 @@
+意大利面
+意大利面（精制面粉） ｜ SAMPLE-003832 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003832.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003832.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003832.html
+意大利面（全麦） ｜ SAMPLE-003833 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003833.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003833.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003833.html

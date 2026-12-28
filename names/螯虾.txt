@@ -1,0 +1,5 @@
+螯虾
+螯虾 ｜ 122116 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122116.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122116.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122116.html

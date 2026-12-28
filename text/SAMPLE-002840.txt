@@ -1,0 +1,19 @@
+查询编号　SAMPLE-002840
+食材ID　FOOD-001920
+名称　酸角蜜（罐装）
+分类　水果类及制品
+英文名　Tamarind nectar, canned
+
+【胆碱分项】 SAMPLE-002840
+样品名　酸角蜜（罐装）
+表序　Cl 119
+英文名　Tamarind nectar, canned
+分类　水果类及制品
+状态　罐装
+甜菜碱 [betaine]　0.1　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　0.3　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.9　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.1　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+神经鞘磷脂 [sm]　Tr　mg ｜ 每100g可食部 ｜ 微量或未检出
+总胆碱 [total_choline]　1.3　mg ｜ 每100g可食部

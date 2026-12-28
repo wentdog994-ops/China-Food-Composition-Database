@@ -1,0 +1,5 @@
+平菇（鲜）
+平菇（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008075 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008075.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008075.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008075.html

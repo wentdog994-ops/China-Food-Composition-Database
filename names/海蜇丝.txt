@@ -1,0 +1,5 @@
+海蜇丝
+海蜇丝 · 黑龙江 ｜ SAMPLE-008337 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008337.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008337.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008337.html

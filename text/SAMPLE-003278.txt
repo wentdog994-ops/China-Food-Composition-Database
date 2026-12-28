@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003278
+食材ID　FOOD-000741
+名称　欧芹（干）
+分类　调味品类
+英文名　Spices, parsley, dried
+
+【叶黄素与玉米黄素】 SAMPLE-003278
+样品名　欧芹（干）
+表序　LZ235
+英文名　Spices, parsley, dried
+分类　调味品类
+状态　干制
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　2461.54　μg/100g 可食部 ｜ 每100g可食部

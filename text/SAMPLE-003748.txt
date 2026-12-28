@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003748
+食材ID　FOOD-002356
+名称　黄豆芽（蒸）
+分类　婴幼儿早餐谷物类和其他
+英文名　Soybeans, mature seeds, sprouted, cooked, steamed
+
+【大豆异黄酮】 SAMPLE-003748
+样品名　黄豆芽（蒸）
+表序　I096
+英文名　Soybeans, mature seeds, sprouted, cooked, steamed
+分类　婴幼儿早餐谷物类和其他
+状态　蒸
+黄豆甙元 [daidzein]　5.00　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　6.70　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.80　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　12.50　mg/100g 可食部 ｜ 每100g可食部

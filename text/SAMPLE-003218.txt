@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003218
+食材ID　FOOD-001697
+名称　蔓越莓果酱（罐装，添加甜味剂的）
+分类　水果类及制品
+英文名　Cranberry sauce, canned, sweetened
+
+【叶黄素与玉米黄素】 SAMPLE-003218
+样品名　蔓越莓果酱（罐装，添加甜味剂的）
+表序　LZ175
+英文名　Cranberry sauce, canned, sweetened
+分类　水果类及制品
+状态　罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　63.16　μg/100g 可食部 ｜ 每100g可食部

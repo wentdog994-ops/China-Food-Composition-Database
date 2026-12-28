@@ -1,0 +1,6 @@
+查询编号　FOOD-002138
+食材ID　FOOD-002138
+名称　魔芋
+分类　蔬菜类
+拉丁学名　Amorphophallus rivieri
+仅名称索引，无独立营养数值。

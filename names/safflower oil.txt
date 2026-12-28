@@ -1,0 +1,5 @@
+safflower oil
+红花油 ｜ 192005 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192005.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192005.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192005.html

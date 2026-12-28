@@ -1,0 +1,9 @@
+Carya cathayensis
+山核桃（干） · 干制 ｜ 071006 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071006.html
+山核桃（熟）[小核桃] · 小核桃 · 熟 · 浙江 · 去壳，数包混合磨碎 · 带壳，加盐。商品名：椒盐山核桃。勤俭牌 ｜ 071026 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071026.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071026.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071026.html

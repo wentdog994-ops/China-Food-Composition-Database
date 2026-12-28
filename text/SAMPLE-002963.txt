@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002963
+食材ID　FOOD-000341
+名称　大豆油
+分类　植物油
+
+【植物甾醇】 SAMPLE-002963
+样品名　大豆油
+表序　Ps069
+分类　植物油
+β-谷甾烷醇 [beta_sitostanol]　15.92　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　180.90　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　1.82　mg/100g 可食部 ｜ 每100g可食部
+菜油甾醇 [campesterol]　60.72　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　317.12　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　58.34　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,17 @@
+花生酱
+花生酱（块状，含盐） ｜ SAMPLE-002765 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002765.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002765.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002765.html
+花生酱（流状，含盐） ｜ SAMPLE-002766 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002766.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002766.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002766.html
+花生酱（添加omega-3，乳脂状） ｜ SAMPLE-002767 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002767.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002767.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002767.html
+花生酱（减脂） ｜ SAMPLE-003744 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003744.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003744.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003744.html

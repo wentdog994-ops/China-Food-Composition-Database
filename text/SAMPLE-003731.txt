@@ -1,0 +1,15 @@
+查询编号　SAMPLE-003731
+食材ID　FOOD-001904
+名称　酱油（水解蔬菜蛋白）
+分类　豆类及制品
+英文名　Soy sauce made from hydrolyzed vegetable protein
+
+【大豆异黄酮】 SAMPLE-003731
+样品名　酱油（水解蔬菜蛋白）
+表序　I079
+英文名　Soy sauce made from hydrolyzed vegetable protein
+分类　豆类及制品
+黄豆甙元 [daidzein]　0.10　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+总计 [isoflavone_total]　0.10　mg/100g 可食部 ｜ 每100g可食部

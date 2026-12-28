@@ -1,0 +1,20 @@
+蔬菜类 葱蒜类
+韭菜 ｜ SAMPLE-003040 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003040.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003040.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003040.html
+
+蒜薹 ｜ SAMPLE-003041 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003041.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003041.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003041.html
+
+香葱 ｜ SAMPLE-003042 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003042.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003042.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003042.html
+
+大葱 ｜ SAMPLE-003043 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003043.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003043.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003043.html

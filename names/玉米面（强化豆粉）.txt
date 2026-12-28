@@ -1,0 +1,5 @@
+玉米面（强化豆粉）
+玉米面（强化豆粉） ｜ 013106 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/013106.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/013106.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/013106.html

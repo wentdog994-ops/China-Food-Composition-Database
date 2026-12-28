@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007920
+食材ID　FOOD-002250
+名称　鸡蛋（煮）
+分类　蛋类及制品
+英文名　Egg, whole, cooked, hard boiled
+
+【胆碱分项】 SAMPLE-007920
+样品名　鸡蛋（煮）
+表序　CI 096
+英文名　Egg, whole, cooked, hard boiled
+分类　蛋类及制品
+状态　煮
+甜菜碱 [betaine]　0.6　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　0.7　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.5　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　0.5　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　210.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　14.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　230.0　mg ｜ 每100g可食部

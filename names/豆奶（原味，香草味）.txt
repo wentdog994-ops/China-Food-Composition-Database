@@ -1,0 +1,5 @@
+豆奶（原味，香草味）
+豆奶（原味，香草味） ｜ SAMPLE-003704 ｜ 大豆异黄酮
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003704.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003704.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003704.html

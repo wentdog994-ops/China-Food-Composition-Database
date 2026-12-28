@@ -1,0 +1,13 @@
+人参果
+蕨麻（干）[鹅绒委陵菜] · 鹅绒委陵菜 · 干制 ｜ 048078 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048078.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048078.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048078.html
+人参果 ｜ 065013 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/065013.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/065013.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/065013.html
+人参果（广州，春夏） ｜ SAMPLE-003602 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003602.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003602.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003602.html

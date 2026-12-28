@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003208
+食材ID　FOOD-000623
+名称　杏罐头（果汁包装，带皮，固形物加液体）
+分类　水果类及制品
+英文名　Apricots, canned, juice pack, with skin, solids and liquids
+
+【叶黄素与玉米黄素】 SAMPLE-003208
+样品名　杏罐头（果汁包装，带皮，固形物加液体）
+表序　LZ165
+英文名　Apricots, canned, juice pack, with skin, solids and liquids
+分类　水果类及制品
+状态　带皮、罐装
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　25.82　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003149
+食材ID　FOOD-000030
+名称　中东米（熟）
+分类　谷类及制品
+英文名　Couscous, cooked
+
+【叶黄素与玉米黄素】 SAMPLE-003149
+样品名　中东米（熟）
+表序　LZ106
+英文名　Couscous, cooked
+分类　谷类及制品
+状态　熟
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　24.84　μg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+通心面（管状，粗）
+通心面（管状，粗） ｜ SAMPLE-003780 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003780.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003780.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003780.html

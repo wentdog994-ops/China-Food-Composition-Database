@@ -1,0 +1,16 @@
+查询编号　SAMPLE-003690
+食材ID　FOOD-001853
+名称　豌豆（绿，熟，煮，不加盐）
+分类　豆类及制品
+英文名　Peas, green, split, mature seeds, cooked, boiled, without salt
+
+【大豆异黄酮】 SAMPLE-003690
+样品名　豌豆（绿，熟，煮，不加盐）
+表序　I038
+英文名　Peas, green, split, mature seeds, cooked, boiled, without salt
+分类　豆类及制品
+状态　熟、煮
+黄豆甙元 [daidzein]　0.00　mg/100g 可食部 ｜ 每100g可食部
+染料木黄酮 [genistein]　0.01　mg/100g 可食部 ｜ 每100g可食部
+黄豆黄素 [glycitein]　　mg/100g 可食部 ｜ 每100g可食部 ｜ 空白
+总计 [isoflavone_total]　0.02　mg/100g 可食部 ｜ 每100g可食部

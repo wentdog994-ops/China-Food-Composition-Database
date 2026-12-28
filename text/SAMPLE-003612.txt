@@ -1,0 +1,24 @@
+查询编号　SAMPLE-003612
+食材ID　FOOD-001185
+名称　石榴（广州，秋冬）
+分类　水果类及制品
+拉丁学名　Punica granatum
+
+【植物化学物】 SAMPLE-003612
+样品名　石榴（广州，秋冬）
+表序　P306
+分类　水果类及制品
+芹菜配基 [apigenin]　3.64　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　3.7　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+飞燕草素 [delphinidin]　0.7　mg/100g 鲜重 ｜ 每100g鲜重
+染料木黄酮 [genistein]　0.01　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆黄素 [glycitein]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+坎二菲醇 [kaempferol]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+玉米黄酮 [luteolin]　5.63　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　67.40　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　8　μg/100g 鲜重 ｜ 每100g鲜重
+槲皮素 [quercetin]　0.91　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　1　μg/100g 鲜重 ｜ 每100g鲜重
+水分 [water]　80.0　g/100g ｜ 每100g

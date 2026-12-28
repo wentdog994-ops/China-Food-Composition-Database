@@ -1,0 +1,5 @@
+香菇（干，花菇）
+香菇（干，花菇） · 干制 · 黑龙江 ｜ SAMPLE-008063 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008063.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008063.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008063.html

@@ -1,0 +1,13 @@
+查询编号　SAMPLE-003210
+食材ID　FOOD-002205
+名称　鳄梨（生，加利福尼亚）
+分类　水果类及制品
+英文名　Avocados, raw, California
+
+【叶黄素与玉米黄素】 SAMPLE-003210
+样品名　鳄梨（生，加利福尼亚）
+表序　LZ167
+英文名　Avocados, raw, California
+分类　水果类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　271.60　μg/100g 可食部 ｜ 每100g可食部

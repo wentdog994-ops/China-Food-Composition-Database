@@ -1,0 +1,5 @@
+搅丝瓜
+笋瓜[生瓜] · 生瓜 ｜ 043217 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043217.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043217.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043217.html

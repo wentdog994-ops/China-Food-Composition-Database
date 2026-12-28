@@ -1,0 +1,17 @@
+雪花梨
+雪花梨 ｜ 061221 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/061221.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/061221.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/061221.html
+雪花梨 ｜ SAMPLE-002955 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002955.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002955.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002955.html
+雪花梨（广州，秋冬） ｜ SAMPLE-003551 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003551.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003551.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003551.html
+雪花梨（天津，秋冬） ｜ SAMPLE-003552 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003552.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003552.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003552.html

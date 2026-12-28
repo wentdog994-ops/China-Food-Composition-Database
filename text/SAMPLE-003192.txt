@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003192
+食材ID　FOOD-000220
+名称　即食全玉米片（通用磨房）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, GENERAL MILLS, TOTAL Corn Flakes
+
+【叶黄素与玉米黄素】 SAMPLE-003192
+样品名　即食全玉米片（通用磨房）
+表序　LZ149
+英文名　Cereals ready-to-eat, GENERAL MILLS, TOTAL Corn Flakes
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　976.67　μg/100g 可食部 ｜ 每100g可食部

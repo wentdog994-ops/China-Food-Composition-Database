@@ -1,0 +1,5 @@
+大米饭（粳米，糙米）
+大米饭（粳米，糙米） ｜ SAMPLE-003795 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003795.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003795.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003795.html

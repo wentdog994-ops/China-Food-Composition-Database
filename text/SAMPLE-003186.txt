@@ -1,0 +1,12 @@
+查询编号　SAMPLE-003186
+食材ID　FOOD-000016
+名称　REESE 泡芙（通用磨坊）
+分类　即食谷物类
+英文名　Cereals ready-to-eat, GENERAL MILLS, REESE'S PUFFS
+
+【叶黄素与玉米黄素】 SAMPLE-003186
+样品名　REESE 泡芙（通用磨坊）
+表序　LZ143
+英文名　Cereals ready-to-eat, GENERAL MILLS, REESE'S PUFFS
+分类　即食谷物类
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　456.67　μg/100g 可食部 ｜ 每100g可食部

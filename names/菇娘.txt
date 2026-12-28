@@ -1,0 +1,5 @@
+菇娘
+菇娘 · 黑龙江 ｜ SAMPLE-008106 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008106.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008106.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008106.html

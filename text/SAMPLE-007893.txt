@@ -1,0 +1,19 @@
+查询编号　SAMPLE-007893
+食材ID　FOOD-001972
+名称　银白鱼（干制，阿拉斯加天然）
+分类　鱼虾蟹贝类
+英文名　Fish, smelt, dried (Alaska Native)
+
+【胆碱分项】 SAMPLE-007893
+样品名　银白鱼（干制，阿拉斯加天然）
+表序　CI 069
+英文名　Fish, smelt, dried (Alaska Native)
+分类　鱼虾蟹贝类
+状态　干制
+甜菜碱 [betaine]　15.0　mg ｜ 每100g可食部
+游离胆碱 [free_choline]　170.0　mg ｜ 每100g可食部
+甘油磷酸胆碱 [gpc]　0.1　mg ｜ 每100g可食部
+磷酸胆碱 [pcho]　3.5　mg ｜ 每100g可食部
+卵磷脂 [ptdcho]　96.0　mg ｜ 每100g可食部
+神经鞘磷脂 [sm]　25.0　mg ｜ 每100g可食部
+总胆碱 [total_choline]　300.0　mg ｜ 每100g可食部

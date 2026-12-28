@@ -1,0 +1,5 @@
+胭脂鱼（养殖）
+胭脂鱼（养殖） · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121149 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121149.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121149.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121149.html

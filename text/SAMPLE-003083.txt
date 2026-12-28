@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003083
+食材ID　FOOD-001982
+名称　长叶莴苣（生）
+分类　蔬菜类及制品
+英文名　Lettuce, cos or romaine, raw
+拉丁学名　Lactuca sativa var.lonifolia
+
+【叶黄素与玉米黄素】 SAMPLE-003083
+样品名　长叶莴苣（生）
+表序　LZ040
+英文名　Lettuce, cos or romaine, raw
+分类　蔬菜类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　2310.00　μg/100g 可食部 ｜ 每100g可食部

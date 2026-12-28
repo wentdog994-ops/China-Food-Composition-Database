@@ -1,0 +1,5 @@
+蚕豆（烤）
+蚕豆（烤） · 烤 ｜ 035201 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035201.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035201.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035201.html

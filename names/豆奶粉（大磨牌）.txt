@@ -1,0 +1,5 @@
+豆奶粉（大磨牌）
+豆奶粉（大磨牌） · 黑龙江 · 数包混合均匀 · 主要原料：大豆粉、鲜牛奶、脱盐乳精粉等。强化钙、铁，无糖。商品名：中老年钙+铁无糖豆奶粉 ｜ 031208 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031208.html

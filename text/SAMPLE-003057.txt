@@ -1,0 +1,14 @@
+查询编号　SAMPLE-003057
+食材ID　FOOD-000230
+名称　卷心菜（生）
+分类　蔬菜类及制品
+英文名　Cabbage, raw
+拉丁学名　Brassica oleracea var.capitata capitata
+
+【叶黄素与玉米黄素】 SAMPLE-003057
+样品名　卷心菜（生）
+表序　LZ014
+英文名　Cabbage, raw
+分类　蔬菜类及制品
+状态　生
+叶黄素＋玉米黄素 [lutein_zeaxanthin]　30.00　μg/100g 可食部 ｜ 每100g可食部

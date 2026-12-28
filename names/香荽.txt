@@ -1,0 +1,47 @@
+香荽
+
+同组候选，需核实样品
+香菜（鲜）[芫荽] · 芫荽 · 鲜 ｜ 045317 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045317.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045317.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045317.html
+香菜（脱水） · 干制 ｜ 045318 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045318.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045318.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045318.html
+香菜（代表值） ｜ SAMPLE-002194 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002194.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002194.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002194.html
+香菜 ｜ SAMPLE-002195 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002195.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002195.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002195.html
+香菜［芫荽］ · 芫荽 ｜ SAMPLE-002495 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002495.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002495.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002495.html
+香菜 ｜ SAMPLE-002926 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002926.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002926.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002926.html
+香菜 ｜ SAMPLE-002998 ｜ 胡萝卜素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002998.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002998.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002998.html
+香菜（代表值） ｜ SAMPLE-007075 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007075.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007075.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007075.html
+香菜 ｜ SAMPLE-007076 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007076.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007076.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007076.html
+香菜［芫荽］ · 芫荽 ｜ SAMPLE-007498 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007498.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007498.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007498.html
+香菜 · 黑龙江 ｜ SAMPLE-008039 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008039.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008039.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008039.html

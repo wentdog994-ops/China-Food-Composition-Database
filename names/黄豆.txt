@@ -1,0 +1,85 @@
+黄豆
+黄豆[大豆] · 大豆 ｜ 031101 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031101.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031101.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031101.html
+黄豆 · 数斤混匀磨碎 ｜ 031104 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031104.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031104.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031104.html
+黄豆（代表值）［大豆］ · 大豆 ｜ SAMPLE-002088 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002088.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002088.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002088.html
+黄豆 ｜ SAMPLE-002089 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002089.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002089.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002089.html
+黄豆［大豆］ · 大豆 ｜ SAMPLE-002416 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002416.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002416.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002416.html
+黄豆（野生，黑河）［大豆］ · 大豆 ｜ SAMPLE-002417 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002417.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002417.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002417.html
+黄豆（小粒） ｜ SAMPLE-002418 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002418.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002418.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002418.html
+黄豆 ｜ SAMPLE-002903 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002903.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002903.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002903.html
+黄豆（广州） ｜ SAMPLE-003346 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003346.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003346.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003346.html
+黄豆（天津） ｜ SAMPLE-003347 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003347.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003347.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003347.html
+黄豆（武汉） ｜ SAMPLE-003348 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003348.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003348.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003348.html
+黄豆（重庆） ｜ SAMPLE-003349 ｜ 植物化学物
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003349.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003349.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003349.html
+黄豆（浸泡） · 浸泡 ｜ SAMPLE-003851 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003851.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003851.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003851.html
+黄豆（罐头） · 罐头 ｜ SAMPLE-003852 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003852.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003852.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003852.html
+黄豆（代表值）［大豆］ · 大豆 ｜ SAMPLE-006969 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006969.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006969.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006969.html
+黄豆 ｜ SAMPLE-006970 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006970.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006970.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006970.html
+黄豆［大豆］ · 大豆 ｜ SAMPLE-007419 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007419.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007419.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007419.html
+黄豆（野生，黑河）［大豆］ · 大豆 ｜ SAMPLE-007420 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007420.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007420.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007420.html
+黄豆（小粒） ｜ SAMPLE-007421 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007421.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007421.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007421.html
+黄豆 · 黑龙江 ｜ SAMPLE-007983 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007983.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007983.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007983.html
+黄豆 · 广东 ｜ SAMPLE-007984 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007984.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007984.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007984.html

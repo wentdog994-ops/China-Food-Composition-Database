@@ -1,0 +1,5 @@
+猪蹄膀
+猪蹄膀 · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 081166 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081166.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081166.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081166.html

@@ -1,0 +1,5 @@
+Yellow peach
+桃（黄桃） ｜ 062105 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062105.html

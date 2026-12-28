@@ -1,0 +1,5 @@
+水案板
+莼菜（瓶装）[花案菜] · 花案菜 ｜ 046009 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/046009.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/046009.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/046009.html

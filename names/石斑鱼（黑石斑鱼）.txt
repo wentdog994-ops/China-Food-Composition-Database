@@ -1,0 +1,5 @@
+石斑鱼（黑石斑鱼）
+石斑鱼（黑石斑鱼） · 三沙 · 去刺，带皮，样品混合匀样 · 鲜，黑色花纹，冷冻运输 ｜ 121256 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121256.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121256.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121256.html

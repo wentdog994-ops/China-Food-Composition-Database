@@ -1,0 +1,49 @@
+青椒
+柿子椒（代表值）［青椒］ · 青椒 ｜ SAMPLE-002138 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002138.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002138.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002138.html
+柿子椒［青椒］ · 青椒 ｜ SAMPLE-002139 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002139.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002139.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002139.html
+青椒 ｜ SAMPLE-002472 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002472.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002472.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002472.html
+青椒（生） · 生 ｜ SAMPLE-002806 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002806.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002806.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002806.html
+青椒（煎炒） ｜ SAMPLE-002807 ｜ 胆碱分项
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002807.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002807.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002807.html
+青椒（生） · 生 ｜ SAMPLE-003098 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003098.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003098.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003098.html
+青椒（不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003099 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003099.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003099.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003099.html
+青椒 ｜ SAMPLE-003898 ｜ 血糖生成指数
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003898.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003898.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003898.html
+柿子椒（代表值）［青椒］ · 青椒 ｜ SAMPLE-007019 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007019.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007019.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007019.html
+柿子椒［青椒］ · 青椒 ｜ SAMPLE-007020 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007020.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007020.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007020.html
+青椒 ｜ SAMPLE-007475 ｜ 叶酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007475.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007475.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007475.html
+青椒 · 黑龙江 ｜ SAMPLE-008028 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008028.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008028.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008028.html

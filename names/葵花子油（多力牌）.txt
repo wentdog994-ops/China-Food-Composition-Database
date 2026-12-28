@@ -1,0 +1,5 @@
+葵花子油（多力牌）
+葵花子油（多力牌） · 数桶混合 · 液态 ｜ 192144 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192144.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192144.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192144.html

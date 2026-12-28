@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002930
+食材ID　FOOD-002356
+名称　黄豆芽
+分类　蔬菜类
+
+【植物甾醇】 SAMPLE-002930
+样品名　黄豆芽
+表序　Ps036
+分类　蔬菜类
+β-谷甾烷醇 [beta_sitostanol]　0.48　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　7.52　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　1.82　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　15.26　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　5.44　mg/100g 可食部 ｜ 每100g可食部

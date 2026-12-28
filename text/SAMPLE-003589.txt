@@ -1,0 +1,23 @@
+查询编号　SAMPLE-003589
+食材ID　FOOD-000790
+名称　沙果（天津，秋冬）
+分类　水果类及制品
+
+【植物化学物】 SAMPLE-003589
+样品名　沙果（天津，秋冬）
+表序　P283
+分类　水果类及制品
+芹菜配基 [apigenin]　3.27　mg/100g 鲜重 ｜ 每100g鲜重
+矢车菊素 [cyanidin]　2.2　mg/100g 鲜重 ｜ 每100g鲜重
+黄豆甙元 [daidzein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+飞燕草素 [delphinidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+染料木黄酮 [genistein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+黄豆黄素 [glycitein]　—　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 未检测
+坎二菲醇 [kaempferol]　1.70　mg/100g 鲜重 ｜ 每100g鲜重
+玉米黄酮 [luteolin]　0.95　mg/100g 鲜重 ｜ 每100g鲜重
+杨梅黄酮 [myricetin]　32.30　mg/100g 鲜重 ｜ 每100g鲜重
+芍药素 [peonidin]　Tr　mg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+白藜芦醇苷 [polydatin]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+槲皮素 [quercetin]　4.54　mg/100g 鲜重 ｜ 每100g鲜重
+白藜芦醇 [resveratrol]　Tr　μg/100g 鲜重 ｜ 每100g鲜重 ｜ 微量或未检出
+水分 [water]　83.4　g/100g ｜ 每100g

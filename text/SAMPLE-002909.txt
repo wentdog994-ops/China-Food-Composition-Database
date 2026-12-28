@@ -1,0 +1,16 @@
+查询编号　SAMPLE-002909
+食材ID　FOOD-001869
+名称　赤小豆
+分类　豆类及制品
+
+【植物甾醇】 SAMPLE-002909
+样品名　赤小豆
+表序　Ps015
+分类　豆类及制品
+β-谷甾烷醇 [beta_sitostanol]　5.81　mg/100g 可食部 ｜ 每100g可食部
+β-谷甾醇 [beta_sitosterol]　9.36　mg/100g 可食部 ｜ 每100g可食部
+菜子甾醇 [brassicasterol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾烷醇 [campestanol]　Tr　mg/100g 可食部 ｜ 每100g可食部 ｜ 微量或未检出
+菜油甾醇 [campesterol]　4.92　mg/100g 可食部 ｜ 每100g可食部
+总含量 [phytosterol_total]　23.56　mg/100g 可食部 ｜ 每100g可食部
+豆甾醇 [stigmasterol]　3.74　mg/100g 可食部 ｜ 每100g可食部

@@ -1,0 +1,5 @@
+Squirting cucumber
+喷瓜 ｜ 048037 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048037.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048037.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048037.html

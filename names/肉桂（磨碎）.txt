@@ -1,0 +1,5 @@
+肉桂（磨碎）
+肉桂（磨碎） ｜ SAMPLE-003275 ｜ 叶黄素与玉米黄素
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003275.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003275.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003275.html

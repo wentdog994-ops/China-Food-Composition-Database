@@ -1,0 +1,5 @@
+黄鳍棘鲷
+黄鳍棘鲷 · 深圳 · 清洗、去骨、去内脏 · 体长椭圆形，侧扁，背面狭窄，腹面钝圆。体高，头部尖。腹鳍、臀鳍的大部及尾鳍下叶为黄色 ｜ 121277 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121277.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121277.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121277.html

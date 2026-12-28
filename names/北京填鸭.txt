@@ -1,0 +1,5 @@
+北京填鸭
+北京填鸭 ｜ 092302 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092302.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092302.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092302.html

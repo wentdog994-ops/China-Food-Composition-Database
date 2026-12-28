@@ -1,0 +1,17 @@
+茶油
+茶油 ｜ 192002 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192002.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192002.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192002.html
+茶油（金浩） · 数桶混合 · 液态 ｜ 192170 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192170.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192170.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192170.html
+茶油（千岛源） · 数桶混合 · 液态 ｜ 192172 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192172.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192172.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192172.html
+茶油 ｜ SAMPLE-002971 ｜ 植物甾醇
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002971.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002971.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002971.html

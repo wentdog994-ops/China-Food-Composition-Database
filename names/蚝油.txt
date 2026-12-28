@@ -1,0 +1,17 @@
+蚝油
+蚝油 ｜ SAMPLE-007303 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007303.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007303.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007303.html
+蚝油（李锦记） ｜ SAMPLE-007304 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007304.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007304.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007304.html
+蚝油（海天） ｜ SAMPLE-007305 ｜ 碘
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007305.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007305.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007305.html
+蚝油 · 黑龙江 ｜ SAMPLE-008396 ｜ 嘌呤
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008396.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008396.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008396.html
