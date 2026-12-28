@@ -216,7 +216,85 @@ for term in sorted(set(byname)|set(extra)):
   short[term]=link(path)
  if related:namehtml.append('<li>'+esc(term)+' · 同组候选 '+' '.join(anchor('view/'+k+'.html',D[k]['name']+' '+k) for k in related)+'</li>')
 check(indexed==set(D),'unreachable')
-write('names.html',html('名称索引',head+'<ul>'+''.join(listitem(k,True) for k in ordered)+'</ul><h2>同组名称</h2><ul>'+''.join(namehtml)+'</ul>'))
+# 搜索只筛选已写入 HTML 的静态记录。无脚本客户端直接读取完整列表。
+search_ui=r"""
+<style>
+#finder{position:sticky;top:0;z-index:2;background:#f6f8f5;padding:.65rem 0 .4rem;border-bottom:1px solid #cfddd5}
+#finder[hidden],#foods li[hidden],#related[hidden],#nohit[hidden]{display:none}
+.searchbox{display:flex;align-items:center;gap:.65rem;padding:.42rem .55rem .42rem 1rem;border:1px solid #92b7a9;border-radius:12px;background:#fff;color:#196450;box-shadow:0 2px 6px #153b2a07}
+.searchbox:focus-within{outline:3px solid #c5e5d8;border-color:#006953}
+.searchbox svg{width:1.3rem;flex:none}
+#food-query{min-width:0;flex:1;border:none;outline:none;background:transparent;color:#152f2a;padding:.42rem 0;font:inherit}
+#finder button{cursor:pointer;border:0;font:inherit;font-size:.91rem;color:#00634d;background:#e4f0e9;border-radius:8px;padding:.45rem .9rem}
+#finder button:hover{background:#cce4d9}
+#finder button:disabled{cursor:default;color:#65776e;background:#eef2ef}
+#count{font-size:.92rem;color:#36574a;padding:.44rem .1rem 0}
+#foods{margin-top:.5rem}#foods li{scroll-margin-top:8rem}#foods li:hover{background:#f0f7f2}
+#nohit{padding:1.25rem;background:white;border-radius:.7rem}
+@media(max-width:540px){#finder{font-size:1rem}.searchbox{gap:.45rem;padding-left:.7rem}#finder button{padding:.4rem .62rem}#food-query::placeholder{font-size:.91rem}#count{font-size:.85rem}}
+</style>
+<form id="finder" role="search" hidden>
+<div class="searchbox">
+<svg aria-hidden="true" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="10" cy="10" r="7"/><path d="M15 15L21 21"/></svg>
+<input type="search" id="food-query" name="q" aria-label="搜索食材名称、别名、编码或样品特征" aria-controls="foods" enterkeyhint="search" autocomplete="off" spellcheck="false" maxlength="120" placeholder="搜索名称、别名、编码或特征">
+<button id="clear-query" type="button">清空</button>
+</div>
+<div id="count" role="status" aria-live="polite"></div>
+</form>
+<noscript>可用浏览器的页内查找搜索名称、别名或食物编码。</noscript>
+<p id="nohit" hidden>没有匹配的食材。请尝试简称、别名或去掉部分条件。</p>
+"""
+search_js=r"""
+<script>
+(()=>{
+const el=id=>document.getElementById(id);
+const form=el('finder'),input=el('food-query'),clear=el('clear-query'),list=el('foods');
+const norm=s=>s.normalize('NFKC').toLowerCase().replace(/[\s,、·()\[\]【】/]+/gu,'');
+const records=Array.from(list.children,li=>{
+ const label=li.firstElementChild.textContent;
+ const primary=norm(label.split(/[（(［\[·｜]/)[0]);
+ const names=label.split('｜')[0].split(' · ').map(norm);
+ let text=norm(label+'|'+li.querySelector('small').textContent);
+ if(text.includes('无皮'))text+='|去皮';
+ if(text.includes('无骨'))text+='|去骨';
+ return {li,primary,names,text,code:norm(label.split('｜')[1]||'')};
+});
+const fmt=n=>n.toLocaleString('zh-CN');
+let frame=0,previous=null;
+function run(){
+ const value=input.value.trim();
+ if(previous===value)return;
+ const words=value.split(/[\s,，、]+/u).map(norm).filter(Boolean);
+ const term=norm(value);
+ const groups=[[],[],[],[]];
+ for(const row of records){
+  const hit=words.every(w=>row.text.includes(w));
+  if(row.li.hidden===hit)row.li.hidden=!hit;
+  if(hit)groups[!words.length?3:row.code===term||row.names.includes(term)?0:row.primary===term?1:row.primary.startsWith(words[0])?2:3].push(row.li);
+ }
+ const shown=groups.flat();
+ if(words.length&&shown.length>0&&shown.length<500)list.prepend(...shown);
+ if(previous&&!words.length)list.replaceChildren(...records.map(x=>x.li));
+ el('related').hidden=words.length>0;
+ el('nohit').hidden=shown.length!==0;
+ el('count').textContent=words.length?'找到 '+fmt(shown.length)+' 条记录，共 '+fmt(records.length)+' 条':'共 '+fmt(records.length)+' 条记录 · 可用空格组合搜索，如“鸡腿 去皮”';
+ clear.disabled=!input.value;
+ if(previous!==null&&form.getBoundingClientRect().top<=1)form.scrollIntoView({block:'start'});
+ previous=value;
+}
+function refresh(){cancelAnimationFrame(frame);frame=requestAnimationFrame(run)}
+input.addEventListener('input',refresh);
+input.addEventListener('compositionend',refresh);
+form.addEventListener('submit',e=>{e.preventDefault();run();input.blur()});
+clear.addEventListener('click',()=>{input.value='';run();input.focus({preventScroll:true})});
+input.addEventListener('keydown',e=>{if(e.key==='Escape'&&!e.isComposing){e.preventDefault();clear.click()}});
+input.value=(new URLSearchParams(location.search).get('q')||'').slice(0,120);
+form.hidden=false;run();
+})();
+</script>
+"""
+write('names.html',html('名称索引',search_ui+'<ul id="foods">'+''.join(listitem(k,True) for k in ordered)+'</ul><section id="related"><h2>同组名称</h2><ul>'+''.join(namehtml)+'</ul></section>'+search_js))
+
 cats=[]; catlinks=[];md=['# 食材分类','']
 for cat,entries in sorted(groups.items()):
  cid='c'+hashlib.sha256(cat.encode()).hexdigest()[:10];ids=sorted(entries,key=rank)
