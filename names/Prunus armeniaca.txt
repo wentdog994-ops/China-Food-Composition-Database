@@ -3,7 +3,7 @@ Prunus armeniaca
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062204.html
-杏（罐头） · 罐头 ｜ 062205 ｜ 常规营养
+杏（罐头） ｜ 062205 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062205.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062205.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062205.html
@@ -11,7 +11,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062205.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002535.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002535.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002535.html
-杏（生） · 生 ｜ SAMPLE-003207 ｜ 叶黄素与玉米黄素
+杏（生） ｜ SAMPLE-003207 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003207.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003207.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003207.html

@@ -1,0 +1,5 @@
+去刺带鱼
+带鱼（切段、生、冷冻、去刺） · 浙江 ｜ 121241 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121241.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121241.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121241.html

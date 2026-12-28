@@ -1,5 +1,5 @@
 苹果（干燥，硫化，生的）
-苹果（干燥，硫化，生的） · 干制、生 ｜ SAMPLE-003203 ｜ 叶黄素与玉米黄素
+苹果（干燥，硫化，生的） ｜ SAMPLE-003203 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003203.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003203.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003203.html

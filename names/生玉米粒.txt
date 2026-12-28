@@ -1,0 +1,5 @@
+生玉米粒
+玉米粒（黄、干、生） ｜ 013108 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/013108.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/013108.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/013108.html

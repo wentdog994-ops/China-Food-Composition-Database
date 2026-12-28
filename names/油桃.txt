@@ -1,9 +1,9 @@
 油桃
-油桃 · 生 ｜ SAMPLE-002834 ｜ 胆碱分项
+油桃 ｜ SAMPLE-002834 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002834.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002834.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002834.html
-油桃（生） · 生 ｜ SAMPLE-003239 ｜ 叶黄素与玉米黄素
+油桃（生） ｜ SAMPLE-003239 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003239.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003239.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003239.html

@@ -1,5 +1,5 @@
 玉米（黄，鲜，广州）
-玉米（黄，鲜，广州） · 鲜 ｜ SAMPLE-003320 ｜ 植物化学物
+玉米（黄，鲜，广州） ｜ SAMPLE-003320 ｜ 植物化学物
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003320.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003320.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003320.html

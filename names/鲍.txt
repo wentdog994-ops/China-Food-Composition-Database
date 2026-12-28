@@ -5,19 +5,19 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124101.html
-鲍鱼（干） · 干制 ｜ 124102 ｜ 常规营养
+鲍鱼（干） ｜ 124102 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124102.html
-鲍鱼（皱纹鲍） · 去壳，样品混合匀样 · 鲜 ｜ 124118 ｜ 常规营养
+鲍鱼（皱纹鲍、鲜、去壳） ｜ 124118 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124118.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124118.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124118.html
-鲍鱼 · 深圳 · 清洗、去壳 · 壳质地坚硬，壳形右旋，表面呈深绿褐色。壳内侧绿、白等色交相辉映 ｜ 124120 ｜ 脂肪酸
+鲍鱼（去壳） · 深圳 ｜ 124120 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124120.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124120.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124120.html
-鲍鱼（鲜） · 鲜 ｜ SAMPLE-007263 ｜ 碘
+鲍鱼（鲜） ｜ SAMPLE-007263 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007263.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007263.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007263.html

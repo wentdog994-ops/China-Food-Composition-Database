@@ -1,5 +1,5 @@
 黄豆芽（生）
-黄豆芽（生） · 生 ｜ SAMPLE-003749 ｜ 大豆异黄酮
+黄豆芽（生） ｜ SAMPLE-003749 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003749.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003749.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003749.html

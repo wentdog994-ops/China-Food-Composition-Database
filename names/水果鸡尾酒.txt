@@ -1,9 +1,9 @@
 水果鸡尾酒
-水果鸡尾酒（桃、菠萝、梨、葡萄和樱桃，罐装，果汁包装） · 罐装 ｜ SAMPLE-003221 ｜ 叶黄素与玉米黄素
+水果鸡尾酒（桃、菠萝、梨、葡萄和樱桃，罐装，果汁包装） ｜ SAMPLE-003221 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003221.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003221.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003221.html
-水果鸡尾酒（桃、菠萝、梨、葡萄和樱桃，浓浆罐装） · 罐装 ｜ SAMPLE-003222 ｜ 叶黄素与玉米黄素
+水果鸡尾酒（桃、菠萝、梨、葡萄和樱桃，浓浆罐装） ｜ SAMPLE-003222 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003222.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003222.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003222.html

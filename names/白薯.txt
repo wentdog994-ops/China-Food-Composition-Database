@@ -5,7 +5,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021201.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021201.html
-甘薯（红心）[山芋、红薯] · 山芋 · 红薯 · 十余个各取1/4，去皮，混合打匀 · 见附图 ｜ 021205 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+甘薯（红心、去皮）[山芋、红薯] · 山芋 · 红薯 ｜ 021205 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021205.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021205.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021205.html
@@ -21,7 +21,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002415.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002415.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002415.html
-红薯（不加盐，带皮烤熟） · 烤 ｜ SAMPLE-002823 ｜ 胆碱分项
+红薯（不加盐，带皮烤熟） ｜ SAMPLE-002823 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002823.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002823.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002823.html
@@ -57,7 +57,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003846.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003846.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003846.html
-甘薯（红，煮） · 煮 ｜ SAMPLE-003847 ｜ 血糖生成指数
+甘薯（红，煮） ｜ SAMPLE-003847 ｜ 血糖生成指数
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003847.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003847.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003847.html

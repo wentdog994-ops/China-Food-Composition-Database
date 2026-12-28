@@ -1,0 +1,5 @@
+猪肾（关中黑猪、生、鲜）
+猪肾（关中黑猪、生、鲜） · 陕西 ｜ 081224 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081224.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081224.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081224.html

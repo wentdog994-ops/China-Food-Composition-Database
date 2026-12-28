@@ -1,7 +1,8 @@
 查询编号　043123
 食物编码　043123
 食材ID　FOOD-001884
-名称　辣椒（青、尖）
+名称　辣椒（青、尖、生、鲜、去蒂、去子）
+原名　辣椒（青、尖）
 分类　蔬菜类及制品 / 茄果、瓜菜类
 英文名　Chilli or hot pepper, green, pointed tip, raw
 拉丁学名　Capsicum frutescens

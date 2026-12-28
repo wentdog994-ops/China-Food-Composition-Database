@@ -1,5 +1,5 @@
 红花菜豆（生）
-红花菜豆（生） · 生 ｜ SAMPLE-003674 ｜ 大豆异黄酮
+红花菜豆（生） ｜ SAMPLE-003674 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003674.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003674.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003674.html

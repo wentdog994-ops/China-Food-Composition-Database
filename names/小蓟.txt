@@ -1,5 +1,5 @@
 小蓟
-刺儿菜（鲜）[小蓟，蓟蓟菜] · 小蓟 · 蓟蓟菜 · 鲜 ｜ 048011 ｜ 常规营养
+刺儿菜（鲜）[小蓟，蓟蓟菜] · 小蓟 · 蓟蓟菜 ｜ 048011 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048011.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048011.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048011.html

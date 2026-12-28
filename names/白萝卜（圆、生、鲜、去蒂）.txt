@@ -1,0 +1,5 @@
+白萝卜（圆、生、鲜、去蒂）
+白萝卜（圆、生、鲜、去蒂） ｜ 041112 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/041112.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/041112.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/041112.html

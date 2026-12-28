@@ -1,25 +1,25 @@
 菜籽油（丰益研发中心，低芥酸）
-菜籽油（低芥酸） · 昌吉（原料） · 数桶混合 · 液态 ｜ 192130 ｜ 脂肪酸
+菜籽油（低芥酸） · 昌吉（原料） ｜ 192130 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192130.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192130.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192130.html
-菜籽油（低芥酸） · 重庆（原料） · 数桶混合 · 液态 ｜ 192131 ｜ 脂肪酸
+菜籽油（低芥酸） · 重庆（原料） ｜ 192131 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192131.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192131.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192131.html
-菜籽油（低芥酸） · 广州（原料） · 数桶混合 · 液态 ｜ 192132 ｜ 脂肪酸
+菜籽油（低芥酸） · 广州（原料） ｜ 192132 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192132.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192132.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192132.html
-菜籽油（低芥酸） · 上海（原料） · 数桶混合 · 液态 ｜ 192133 ｜ 脂肪酸
+菜籽油（低芥酸） · 上海（原料） ｜ 192133 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192133.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192133.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192133.html
-菜籽油（低芥酸） · 深圳（原料） · 数桶混合 · 液态 ｜ 192134 ｜ 脂肪酸
+菜籽油（低芥酸） · 深圳（原料） ｜ 192134 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192134.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192134.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192134.html
-菜籽油（低芥酸） · 天津（原料） · 数桶混合 · 液态 ｜ 192135 ｜ 脂肪酸
+菜籽油（低芥酸） · 天津（原料） ｜ 192135 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192135.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192135.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192135.html

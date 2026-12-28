@@ -1,0 +1,5 @@
+血皮菜（生、鲜）
+紫背天葵（生、鲜）[红风菜、血皮菜] · 红风菜 · 血皮菜 · 北京 ｜ 045330 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045330.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045330.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045330.html

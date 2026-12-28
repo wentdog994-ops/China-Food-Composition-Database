@@ -1,0 +1,5 @@
+草鱼（鲜、鲜活、去鳞）
+草鱼（鲜、鲜活、去鳞）[白鲩、草包鱼] · 白鲩 · 草包鱼 · 天津 ｜ 121131 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121131.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121131.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121131.html

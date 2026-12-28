@@ -1,5 +1,5 @@
 香瓜茄
-香瓜茄 · 去蒂、去皮，数个混合打匀 · 生、鲜。见附图 ｜ 043118 ｜ 常规营养、胆碱、生物素、泛酸
+香瓜茄（生、鲜、去蒂、去皮） ｜ 043118 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043118.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043118.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043118.html

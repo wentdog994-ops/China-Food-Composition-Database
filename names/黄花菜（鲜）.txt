@@ -1,5 +1,5 @@
 黄花菜（鲜）
-黄花菜（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008046 ｜ 嘌呤
+黄花菜（鲜） · 黑龙江 ｜ SAMPLE-008046 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008046.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008046.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008046.html

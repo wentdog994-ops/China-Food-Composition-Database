@@ -1,0 +1,5 @@
+鸭肫（鲜肉、冷藏）
+鸭肫（鲜肉、冷藏） · 上海 ｜ 092217 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092217.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092217.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092217.html

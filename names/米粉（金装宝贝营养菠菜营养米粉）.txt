@@ -1,5 +1,5 @@
 米粉（金装宝贝营养菠菜营养米粉）
-米粉（金装宝贝营养菠菜营养米粉） · 黑龙江 · 超市购买 ｜ 134021 ｜ 常规营养
+米粉（金装宝贝营养菠菜营养米粉） · 黑龙江 ｜ 134021 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134021.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134021.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134021.html

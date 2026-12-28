@@ -1,29 +1,29 @@
 蚕豆
-蚕豆（干） · 干制 ｜ 035101 ｜ 常规营养、氨基酸
+蚕豆（干） ｜ 035101 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035101.html
-蚕豆（带皮） · 带皮 ｜ 035102 ｜ 常规营养、氨基酸、脂肪酸
+蚕豆（带皮） ｜ 035102 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035102.html
-蚕豆（去皮） · 去皮 ｜ 035103 ｜ 常规营养、氨基酸、脂肪酸
+蚕豆（去皮） ｜ 035103 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035103.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035103.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035103.html
-蚕豆（烤） · 烤 ｜ 035201 ｜ 常规营养
+蚕豆（烤） ｜ 035201 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035201.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035201.html
-蚕豆（炸）[开花豆] · 开花豆 · 炸 ｜ 035202 ｜ 常规营养
+蚕豆（炸）[开花豆] · 开花豆 ｜ 035202 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035202.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035202.html
-蚕豆（煮） · 煮 ｜ 035203 ｜ 常规营养
+蚕豆（煮） ｜ 035203 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035203.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035203.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035203.html
-蚕豆（鲜） · 鲜 ｜ 042102 ｜ 常规营养
+蚕豆（鲜） ｜ 042102 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042102.html
@@ -43,15 +43,15 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003372.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003372.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003372.html
-蚕豆（鲜，重庆） · 鲜 ｜ SAMPLE-003439 ｜ 植物化学物
+蚕豆（鲜，重庆） ｜ SAMPLE-003439 ｜ 植物化学物
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003439.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003439.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003439.html
-蚕豆（油炸） · 炸 ｜ SAMPLE-003678 ｜ 大豆异黄酮
+蚕豆（油炸） ｜ SAMPLE-003678 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003678.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003678.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003678.html
-蚕豆（生） · 生 ｜ SAMPLE-003679 ｜ 大豆异黄酮
+蚕豆（生） ｜ SAMPLE-003679 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003679.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003679.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003679.html

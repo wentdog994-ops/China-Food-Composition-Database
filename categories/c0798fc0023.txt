@@ -44,7 +44,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003742.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003742.html
 
-花生（生） · 生 ｜ SAMPLE-003743 ｜ 大豆异黄酮
+花生（生） ｜ SAMPLE-003743 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003743.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003743.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003743.html
@@ -54,27 +54,27 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003744.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003744.html
 
-绿豆芽（生） · 生 ｜ SAMPLE-003745 ｜ 大豆异黄酮
+绿豆芽（生） ｜ SAMPLE-003745 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003745.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003745.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003745.html
 
-豌豆（绿，冷冻） · 冷冻 ｜ SAMPLE-003746 ｜ 大豆异黄酮
+豌豆（绿，冷冻） ｜ SAMPLE-003746 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003746.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003746.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003746.html
 
-青大豆（生，包括毛豆） · 生 ｜ SAMPLE-003747 ｜ 大豆异黄酮
+青大豆（生，包括毛豆） ｜ SAMPLE-003747 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003747.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003747.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003747.html
 
-黄豆芽（蒸） · 蒸 ｜ SAMPLE-003748 ｜ 大豆异黄酮
+黄豆芽（蒸） ｜ SAMPLE-003748 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003748.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003748.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003748.html
 
-黄豆芽（生） · 生 ｜ SAMPLE-003749 ｜ 大豆异黄酮
+黄豆芽（生） ｜ SAMPLE-003749 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003749.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003749.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003749.html

@@ -1,5 +1,5 @@
 米粉（亨氏鱼肉蔬菜营养米粉，6至36个月适用）
-米粉（亨氏鱼肉蔬菜营养米粉6至36个月适用） · 广州 · 超市购买 ｜ 134013 ｜ 常规营养
+米粉（亨氏鱼肉蔬菜营养米粉6至36个月适用） · 广州 ｜ 134013 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134013.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134013.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134013.html

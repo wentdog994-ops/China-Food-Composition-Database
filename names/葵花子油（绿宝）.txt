@@ -1,5 +1,5 @@
 葵花子油（绿宝）
-葵花子油（绿宝） · 数桶混合 · 液态 ｜ 192155 ｜ 脂肪酸
+葵花子油（绿宝） ｜ 192155 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192155.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192155.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192155.html

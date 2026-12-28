@@ -11,15 +11,15 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092212.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092213.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092213.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092213.html
-鸭肫 · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 092215 ｜ 脂肪酸
+鸭肫（生、鲜） · 湖北 ｜ 092215 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092215.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092215.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092215.html
-鸭肫（腾鸭） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 092216 ｜ 脂肪酸
+鸭肫（腾鸭、生、鲜） · 湖北 ｜ 092216 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092216.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092216.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092216.html
-鸭肫 · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 092217 ｜ 氨基酸
+鸭肫（鲜肉、冷藏） · 上海 ｜ 092217 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092217.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092217.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092217.html

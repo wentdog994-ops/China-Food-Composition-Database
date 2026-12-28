@@ -1,5 +1,5 @@
 藜
-藜（灰菜，生） · 生 ｜ SAMPLE-002796 ｜ 胆碱分项
+藜（灰菜，生） ｜ SAMPLE-002796 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002796.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002796.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002796.html

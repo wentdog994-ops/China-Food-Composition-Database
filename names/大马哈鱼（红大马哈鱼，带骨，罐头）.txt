@@ -1,5 +1,5 @@
 大马哈鱼（红大马哈鱼，带骨，罐头）
-大马哈鱼（红大马哈鱼，带骨，罐头） · 带骨、罐头 ｜ SAMPLE-007875 ｜ 胆碱分项
+大马哈鱼（红大马哈鱼，带骨，罐头） ｜ SAMPLE-007875 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007875.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007875.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007875.html

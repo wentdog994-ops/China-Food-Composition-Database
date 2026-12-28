@@ -1,5 +1,5 @@
 金鳇鱼
-金鳇鱼 · 浙江 · 鱼化冻后去鳞、鳍、头、刺和内脏，数条鱼肉打匀 · 生，冷冻 ｜ 121243 ｜ 常规营养、胆碱、生物素、泛酸
+金鳇鱼（生、冷冻、化冻、去鳞） · 浙江 ｜ 121243 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121243.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121243.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121243.html

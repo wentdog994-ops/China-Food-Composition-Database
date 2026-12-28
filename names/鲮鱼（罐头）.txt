@@ -1,5 +1,5 @@
 鲮鱼（罐头）
-鲮鱼（罐头） · 罐头 ｜ 121125 ｜ 常规营养、脂肪酸
+鲮鱼（罐头） ｜ 121125 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121125.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121125.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121125.html

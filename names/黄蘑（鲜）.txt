@@ -1,5 +1,5 @@
 黄蘑（鲜）
-黄蘑（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008082 ｜ 嘌呤
+黄蘑（鲜） · 黑龙江 ｜ SAMPLE-008082 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008082.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008082.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008082.html

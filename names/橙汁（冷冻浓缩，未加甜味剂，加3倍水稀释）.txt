@@ -1,5 +1,5 @@
 橙汁（冷冻浓缩，未加甜味剂，加3倍水稀释）
-橙汁（冷冻浓缩，未加甜味剂，加3倍水稀释） · 冷冻 ｜ SAMPLE-003246 ｜ 叶黄素与玉米黄素
+橙汁（冷冻浓缩，未加甜味剂，加3倍水稀释） ｜ SAMPLE-003246 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003246.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003246.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003246.html

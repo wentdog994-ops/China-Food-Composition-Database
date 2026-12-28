@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044402.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044402.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044402.html
-韭黄（生） · 生 ｜ SAMPLE-003070 ｜ 叶黄素与玉米黄素
+韭黄（生） ｜ SAMPLE-003070 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003070.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003070.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003070.html

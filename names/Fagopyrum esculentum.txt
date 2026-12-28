@@ -3,7 +3,7 @@ Fagopyrum esculentum
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019005.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019005.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019005.html
-荞麦（带皮） · 带皮 ｜ 019006 ｜ 常规营养、氨基酸
+荞麦（带皮） ｜ 019006 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019006.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019006.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019006.html

@@ -1,0 +1,21 @@
+板栗（生、去壳）
+栗子（生、去壳）[板栗] · 板栗 · 北京密云 ｜ 071027 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071027.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071027.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071027.html
+栗子（生、去壳）[板栗] · 板栗 · 河南 ｜ 071028 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071028.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071028.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071028.html
+栗子（生、去壳）[板栗] · 板栗 · 山东 ｜ 071029 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071029.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071029.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071029.html
+栗子（生、去壳）[板栗] · 板栗 · 河北迁西 ｜ 071030 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071030.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071030.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071030.html
+栗子（生、去壳）[板栗] · 板栗 · 邢台 ｜ 071031 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071031.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071031.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071031.html

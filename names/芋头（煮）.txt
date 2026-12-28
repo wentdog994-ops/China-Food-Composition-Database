@@ -1,5 +1,5 @@
 芋头（煮）
-芋头（煮） · 煮 ｜ 047204 ｜ 常规营养
+芋头（煮） ｜ 047204 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/047204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/047204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/047204.html

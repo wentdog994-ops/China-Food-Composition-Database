@@ -1,13 +1,13 @@
 燕麦麸
-燕麦麸（桂格，干） · 干制 ｜ SAMPLE-002729 ｜ 胆碱分项
+燕麦麸（桂格，干） ｜ SAMPLE-002729 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002729.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002729.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002729.html
-燕麦麸（生） · 生 ｜ SAMPLE-002736 ｜ 胆碱分项
+燕麦麸（生） ｜ SAMPLE-002736 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002736.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002736.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002736.html
-燕麦麸（生） · 生 ｜ SAMPLE-003150 ｜ 叶黄素与玉米黄素
+燕麦麸（生） ｜ SAMPLE-003150 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003150.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003150.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003150.html

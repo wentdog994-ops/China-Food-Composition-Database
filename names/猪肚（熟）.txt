@@ -1,5 +1,5 @@
 猪肚（熟）
-猪肚（熟） · 熟 · 黑龙江 ｜ SAMPLE-008147 ｜ 嘌呤
+猪肚（熟） · 黑龙江 ｜ SAMPLE-008147 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008147.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008147.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008147.html

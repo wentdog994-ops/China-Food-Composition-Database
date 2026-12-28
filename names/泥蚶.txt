@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124110.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124110.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124110.html
-泥蚶 · 深圳 · 清洗、去壳、去内脏 · 贝壳较厚，呈卵圆形。边缘呈波纹状。拨开壳有血液一样的分泌液 ｜ 124121 ｜ 脂肪酸
+泥蚶（去壳、去内脏） · 深圳 ｜ 124121 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124121.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124121.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124121.html

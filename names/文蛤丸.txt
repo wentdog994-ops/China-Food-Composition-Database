@@ -1,5 +1,5 @@
 文蛤丸
-文蛤丸 · 台北 · 主要原料：文蛤肉、虱目鱼肉等 ｜ 124601 ｜ 常规营养、脂肪酸
+文蛤丸 · 台北 ｜ 124601 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124601.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124601.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124601.html

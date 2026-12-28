@@ -1,5 +1,5 @@
 鸦葱
-婆罗门参（黑，鲜）[鸦葱] · 鸦葱 · 鲜 ｜ 048039 ｜ 常规营养
+婆罗门参（黑，鲜）[鸦葱] · 鸦葱 ｜ 048039 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048039.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048039.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048039.html

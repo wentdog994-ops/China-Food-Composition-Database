@@ -1,5 +1,5 @@
 鲜牛奶
-鲜牛奶（全脂，光明鲜牛奶） · 浙江 · 数盒混合均匀 · 生牛乳 ｜ 101187 ｜ 常规营养、氨基酸、脂肪酸
+鲜牛奶（全脂，光明鲜牛奶） · 浙江 ｜ 101187 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101187.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101187.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101187.html
@@ -7,27 +7,27 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101187.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101187x.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101187x.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101187x.html
-鲜牛奶（全脂，辉山鲜博士鲜牛奶） · 辽宁 · 数盒混合均匀 · 生牛乳 ｜ 101188 ｜ 常规营养、氨基酸、脂肪酸
+鲜牛奶（全脂，辉山鲜博士鲜牛奶） · 辽宁 ｜ 101188 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101188.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101188.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101188.html
-鲜牛奶（全脂，完达山鲜牛乳） · 黑龙江 · 数盒混合均匀 · 生牛乳 ｜ 101189 ｜ 常规营养、氨基酸、脂肪酸
+鲜牛奶（全脂，完达山鲜牛乳） · 黑龙江 ｜ 101189 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101189.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101189.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101189.html
-鲜牛奶（全脂，西域春牌全脂巴氏杀菌乳） · 新疆 · 数盒混合均匀 ｜ 101190 ｜ 常规营养
+鲜牛奶（全脂，西域春牌全脂巴氏杀菌乳） · 新疆 ｜ 101190 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101190.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101190.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101190.html
-鲜牛奶（全脂，现代牧场鲜牛奶） · 安徽 · 数盒混合均匀 · 生牛乳 ｜ 101191 ｜ 常规营养、氨基酸、脂肪酸
+鲜牛奶（全脂，现代牧场鲜牛奶） · 安徽 ｜ 101191 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101191.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101191.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101191.html
-鲜牛奶（全脂，新希望千岛湖牧场鲜牛奶） · 浙江 · 数盒混合均匀 · 生牛乳 ｜ 101192 ｜ 常规营养、氨基酸、脂肪酸
+鲜牛奶（全脂，新希望千岛湖牧场鲜牛奶） · 浙江 ｜ 101192 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101192.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101192.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101192.html
-鲜牛奶（全脂，一鸣鲜牛奶） · 浙江 · 数盒混合均匀 · 生牛乳 ｜ 101193 ｜ 常规营养、氨基酸、脂肪酸
+鲜牛奶（全脂，一鸣鲜牛奶） · 浙江 ｜ 101193 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101193.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101193.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101193.html

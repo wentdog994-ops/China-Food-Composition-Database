@@ -1,5 +1,5 @@
 猪肉（排骨，白毛猪）
-猪肉（排骨，白毛猪） · 陕西 · 去骨，数份等量混合打匀 · 生、鲜 ｜ 081147 ｜ 脂肪酸
+猪肉（排骨，白毛猪、生、鲜、去骨） · 陕西 ｜ 081147 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081147.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081147.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081147.html

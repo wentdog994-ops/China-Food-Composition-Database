@@ -1,0 +1,5 @@
+多宝鱼（去骨、去内脏）
+大菱鲆鱼（鲜、去骨、去内脏）[多宝鱼] · 多宝鱼 · 深圳 ｜ 121272 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121272.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121272.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121272.html

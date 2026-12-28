@@ -1,0 +1,9 @@
+去壳葵花子
+葵花子（熟，奶油香、去壳） · 甘肃 ｜ 072023 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/072023.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072023.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072023.html
+葵花子（熟，原味、去壳） · 甘肃 ｜ 072024 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/072024.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072024.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072024.html

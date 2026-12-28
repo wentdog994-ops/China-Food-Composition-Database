@@ -1,0 +1,13 @@
+鸡胸脯肉（生、鲜）
+鸡胸脯肉（华都、生、鲜） · 北京 ｜ 091120 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091120.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091120.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091120.html
+鸡胸脯肉（肉鸡、生、鲜） · 湖北 ｜ 091121 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091121.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091121.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091121.html
+鸡胸脯肉（土鸡、生、鲜） · 湖北 ｜ 091122 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091122.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091122.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091122.html

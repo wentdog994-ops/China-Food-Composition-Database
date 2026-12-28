@@ -1,5 +1,5 @@
 鹅心（熟）
-鹅心（熟） · 熟 · 黑龙江 ｜ SAMPLE-008200 ｜ 嘌呤
+鹅心（熟） · 黑龙江 ｜ SAMPLE-008200 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008200.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008200.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008200.html

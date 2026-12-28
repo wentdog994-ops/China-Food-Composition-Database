@@ -1,5 +1,5 @@
 花生油（金龙鱼）
-花生油（金龙鱼） · 数桶混合 · 液态 ｜ 192088 ｜ 脂肪酸
+花生油（金龙鱼） ｜ 192088 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192088.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192088.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192088.html

@@ -1,0 +1,5 @@
+冷藏鸡胸脯肉
+鸡胸脯肉（鲜肉、冷藏） · 上海 ｜ 091123 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091123.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091123.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091123.html

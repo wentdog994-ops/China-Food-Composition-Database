@@ -1,9 +1,9 @@
 鲜驼奶
-鲜驼奶 · 新疆 · 混合均匀 ｜ 101501 ｜ 常规营养
+鲜驼奶 · 新疆 ｜ 101501 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101501.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101501.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101501.html
-鲜驼奶（冻） · 冻 · 新疆 · 混合均匀 ｜ 101502 ｜ 常规营养
+鲜驼奶（冻） · 新疆 ｜ 101502 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101502.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101502.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101502.html

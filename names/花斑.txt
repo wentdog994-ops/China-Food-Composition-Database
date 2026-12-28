@@ -1,23 +1,23 @@
 花斑
 
 同组候选，需核实样品
-石斑鱼（老虎斑） · 去刺，带皮，样品混合匀样 · 体长椭圆形稍侧扁，口大，具辅上颌骨，牙细尖。呈褐色，具条纹和斑点 ｜ 121254 ｜ 常规营养、氨基酸
+石斑鱼（老虎斑、去刺、带皮） ｜ 121254 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121254.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121254.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121254.html
-石斑鱼（红石斑鱼） · 三沙 · 去刺，带皮，样品混合匀样 · 鲜，红色花纹，冷冻运输 ｜ 121255 ｜ 常规营养、氨基酸、脂肪酸
+石斑鱼（红石斑鱼、鲜、去刺、带皮） · 三沙 ｜ 121255 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121255.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121255.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121255.html
-石斑鱼（黑石斑鱼） · 三沙 · 去刺，带皮，样品混合匀样 · 鲜，黑色花纹，冷冻运输 ｜ 121256 ｜ 常规营养、氨基酸、脂肪酸
+石斑鱼（黑石斑鱼、鲜、去刺、带皮） · 三沙 ｜ 121256 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121256.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121256.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121256.html
-石斑鱼（花石斑鱼） · 三沙 · 去刺，带皮，样品混合匀样 · 鲜，棕色花纹，冷冻运输 ｜ 121257 ｜ 常规营养、氨基酸、脂肪酸
+石斑鱼（花石斑鱼、鲜、去刺、带皮） · 三沙 ｜ 121257 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121257.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121257.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121257.html
-石斑鱼 · 深圳 · 清洗、去骨、去内脏 · 体长椭圆形稍侧扁，口大，具辅上颌骨，牙细尖。呈褐色，具条纹和斑点 ｜ 121271 ｜ 脂肪酸
+石斑鱼（去骨、去内脏） · 深圳 ｜ 121271 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121271.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121271.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121271.html

@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092304.html
-酱鸭（加梅菜，罐头） · 罐头 ｜ 092305 ｜ 常规营养、脂肪酸
+酱鸭（加梅菜，罐头） ｜ 092305 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092305.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092305.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092305.html

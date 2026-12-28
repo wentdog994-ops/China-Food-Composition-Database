@@ -1,5 +1,5 @@
 芸豆（干，红）
-芸豆（干，红） · 干制 ｜ 034104 ｜ 常规营养、氨基酸
+芸豆（干，红） ｜ 034104 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034104.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034104.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034104.html

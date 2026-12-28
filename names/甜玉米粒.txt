@@ -1,5 +1,5 @@
 甜玉米粒
-甜玉米粒（黄色，冷冻，去玉米穗轴，不加盐水煮后沥干） · 冷冻、煮 ｜ SAMPLE-002790 ｜ 胆碱分项
+甜玉米粒（黄色，冷冻，去玉米穗轴，不加盐水煮后沥干） ｜ SAMPLE-002790 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002790.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002790.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002790.html

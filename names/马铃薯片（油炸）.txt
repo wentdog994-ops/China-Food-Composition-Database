@@ -1,5 +1,5 @@
 马铃薯片（油炸）
-马铃薯片（油炸） · 炸 ｜ SAMPLE-003844 ｜ 血糖生成指数
+马铃薯片（油炸） ｜ SAMPLE-003844 ｜ 血糖生成指数
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003844.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003844.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003844.html

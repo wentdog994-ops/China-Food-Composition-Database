@@ -1,5 +1,5 @@
 调制乳（全脂，新希望特浓牛奶）
-调制乳（全脂，新希望特浓牛奶） · 浙江 · 数盒混合均匀 · 主要原料：水、全脂乳粉、稀奶油、食品添加剂（单双甘油脂肪酸酯、磷脂、羧甲基纤维素钠、枸橼酸钠、卡拉胶、海藻酸钠、黄原胶）、白砂糖、食用香精 ｜ 101178 ｜ 常规营养、氨基酸、脂肪酸
+调制乳（全脂，新希望特浓牛奶） · 浙江 ｜ 101178 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101178.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101178.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101178.html

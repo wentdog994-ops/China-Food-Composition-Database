@@ -1,5 +1,5 @@
 冬寒菜
-冬寒菜（鲜）[冬苋菜，冬葵] · 冬苋菜 · 冬葵 · 鲜 ｜ 045303 ｜ 常规营养
+冬寒菜（鲜）[冬苋菜，冬葵] · 冬苋菜 · 冬葵 ｜ 045303 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045303.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045303.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045303.html

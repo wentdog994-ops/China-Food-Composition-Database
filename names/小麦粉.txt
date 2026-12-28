@@ -11,15 +11,15 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011202.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011203.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011203.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011203.html
-小麦粉（标准粉） · 数份等量混合均匀 · 散装 ｜ 011206 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+小麦粉（标准粉） ｜ 011206 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011206.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011206.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011206.html
-小麦粉（富强粉、特一粉） · 数份等量混合均匀 · 散装 ｜ 011207 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+小麦粉（富强粉、特一粉） ｜ 011207 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011207.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011207.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011207.html
-小麦粉（特制） · 天津 · 数袋等量混合均匀 · 袋装。商品名：特制家庭面粉。铁人牌 ｜ 011208 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+小麦粉（特制） · 天津 ｜ 011208 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011208.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011208.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011208.html

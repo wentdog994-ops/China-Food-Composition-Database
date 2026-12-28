@@ -1,7 +1,8 @@
 查询编号　043125
 食物编码　043125
 食材ID　FOOD-000520
-名称　彩椒
+名称　彩椒（生、鲜、去蒂、去子）
+原名　彩椒
 分类　蔬菜类及制品 / 茄果、瓜菜类
 英文名　Pepper or capsicum, sweet, red, yellow or purple etc., raw
 

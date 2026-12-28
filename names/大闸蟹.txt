@@ -1,9 +1,9 @@
 大闸蟹
-大闸蟹（母） · 去壳，样品混合匀样 · 黑色、湖泊 ｜ 123009 ｜ 常规营养
+大闸蟹（母、去壳） ｜ 123009 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123009.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123009.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123009.html
-大闸蟹（熟） · 熟 · 黑龙江 ｜ SAMPLE-008309 ｜ 嘌呤
+大闸蟹（熟） · 黑龙江 ｜ SAMPLE-008309 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008309.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008309.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008309.html

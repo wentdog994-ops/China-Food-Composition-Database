@@ -1,5 +1,5 @@
 茶树菇（鲜）
-茶树菇（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008085 ｜ 嘌呤
+茶树菇（鲜） · 黑龙江 ｜ SAMPLE-008085 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008085.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008085.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008085.html

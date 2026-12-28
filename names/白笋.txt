@@ -1,5 +1,5 @@
 白笋
-白笋（干） · 干制 ｜ 045402 ｜ 常规营养
+白笋（干） ｜ 045402 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045402.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045402.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045402.html

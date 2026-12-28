@@ -1,7 +1,7 @@
 乌麦
 
 同组候选，需核实样品
-燕麦 · 青海 · 深圳样品，本实验室完成 ｜ 019012 ｜ 常规营养、氨基酸
+燕麦 · 青海 ｜ 019012 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019012.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019012.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019012.html

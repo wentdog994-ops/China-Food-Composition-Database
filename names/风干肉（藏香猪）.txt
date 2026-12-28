@@ -1,5 +1,5 @@
 风干肉（藏香猪）
-风干肉（藏香猪） · 西藏 · 样品混合匀样 · 制，藏香猪肉，加盐风干，肥瘦 ｜ 081331 ｜ 常规营养、氨基酸、脂肪酸
+风干肉（藏香猪、加盐风干、肥瘦） · 西藏 ｜ 081331 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081331.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081331.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081331.html

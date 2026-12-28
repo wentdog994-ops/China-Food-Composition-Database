@@ -1,9 +1,9 @@
 菜籽油（金龙鱼，纯香）
-菜籽油（金龙鱼，纯香） · 数桶混合 · 液态 ｜ 192107 ｜ 脂肪酸
+菜籽油（金龙鱼，纯香） ｜ 192107 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192107.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192107.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192107.html
-菜籽油（金龙鱼，纯香） · 数桶混合 · 液态 ｜ 192110 ｜ 脂肪酸
+菜籽油（金龙鱼，纯香） ｜ 192110 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192110.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192110.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192110.html

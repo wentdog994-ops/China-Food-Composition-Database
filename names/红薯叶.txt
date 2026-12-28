@@ -1,5 +1,5 @@
 红薯叶
-红薯叶 · 广东 · 多个采样点样品混合匀浆 · 鲜，嫩茎叶。见附图 ｜ 045420 ｜ 常规营养
+红薯叶（鲜） · 广东 ｜ 045420 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045420.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045420.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045420.html

@@ -1,5 +1,5 @@
 卷心菜（不加盐煮熟，沥干水分）
-卷心菜（不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003058 ｜ 叶黄素与玉米黄素
+卷心菜（不加盐煮熟，沥干水分） ｜ SAMPLE-003058 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003058.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003058.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003058.html

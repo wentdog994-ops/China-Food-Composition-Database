@@ -1,0 +1,5 @@
+鸡块（带浆粉、生、冷冻）
+鸡块（带浆粉、生、冷冻） · 河北 ｜ 091115 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091115.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091115.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091115.html

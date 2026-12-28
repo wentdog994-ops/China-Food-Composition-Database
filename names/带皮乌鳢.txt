@@ -1,0 +1,5 @@
+带皮乌鳢
+乌鳢（野生、鲜、去刺、带皮）[黑鱼、乌鱼、生鱼] · 黑鱼 · 乌鱼 · 生鱼 ｜ 121135 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121135.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121135.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121135.html

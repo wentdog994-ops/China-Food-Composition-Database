@@ -1,5 +1,5 @@
 低脂奶酪
-低脂奶酪 · 上海 · 数袋等量混合打匀 · 主要原料：奶酪、牛奶、食盐等。光明牌 ｜ 104014 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+低脂奶酪 · 上海 ｜ 104014 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104014.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104014.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104014.html

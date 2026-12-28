@@ -1,0 +1,5 @@
+猪肉（里脊、生、鲜）
+猪肉（里脊、生、鲜） · 北京 ｜ 081143 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081143.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081143.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081143.html

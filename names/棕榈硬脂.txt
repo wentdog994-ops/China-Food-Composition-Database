@@ -1,17 +1,17 @@
 棕榈硬脂
-棕榈硬脂 · 数桶混合 ｜ 192255 ｜ 脂肪酸
+棕榈硬脂 ｜ 192255 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192255.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192255.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192255.html
-棕榈硬脂 · 数桶混合 ｜ 192256 ｜ 脂肪酸
+棕榈硬脂 ｜ 192256 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192256.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192256.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192256.html
-棕榈硬脂 · 数桶混合 ｜ 192257 ｜ 脂肪酸
+棕榈硬脂 ｜ 192257 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192257.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192257.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192257.html
-棕榈硬脂 · 数桶混合 ｜ 192258 ｜ 脂肪酸
+棕榈硬脂 ｜ 192258 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192258.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192258.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192258.html

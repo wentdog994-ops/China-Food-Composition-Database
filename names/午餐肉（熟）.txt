@@ -1,0 +1,5 @@
+午餐肉（熟）
+午餐肉（上海梅林牌、熟） ｜ 081429 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081429.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081429.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081429.html

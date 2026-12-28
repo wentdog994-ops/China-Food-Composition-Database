@@ -1,5 +1,5 @@
 鲜萃姜油（厨大哥）
-鲜萃姜油（厨大哥） · 数桶混合 · 液态 ｜ 192235 ｜ 脂肪酸
+鲜萃姜油（厨大哥） ｜ 192235 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192235.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192235.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192235.html

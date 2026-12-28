@@ -1,15 +1,15 @@
 墨鱼（鲜）
 
 同组候选，需核实样品
-墨鱼（鲜，曼氏无针乌贼） · 鲜 ｜ 129006 ｜ 常规营养、氨基酸、脂肪酸
+墨鱼（鲜，曼氏无针乌贼） ｜ 129006 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129006.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129006.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129006.html
-墨鱼（干，曼氏无针乌贼） · 干制 ｜ 129007 ｜ 常规营养、氨基酸
+墨鱼（干，曼氏无针乌贼） ｜ 129007 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129007.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129007.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129007.html
-墨鱼（干） · 干制 · 三沙 · 样品混合匀样 · 干，去内脏，整只，质坚硬 ｜ 129022 ｜ 常规营养、氨基酸、脂肪酸
+墨鱼（干、去内脏、整只） · 三沙 ｜ 129022 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129022.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129022.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129022.html

@@ -1,5 +1,5 @@
 玉米油（星河）
-玉米油（星河） · 数桶混合 · 液态 ｜ 192072 ｜ 脂肪酸
+玉米油（星河） ｜ 192072 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192072.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192072.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192072.html

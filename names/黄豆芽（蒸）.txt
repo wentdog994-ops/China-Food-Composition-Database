@@ -1,5 +1,5 @@
 黄豆芽（蒸）
-黄豆芽（蒸） · 蒸 ｜ SAMPLE-003748 ｜ 大豆异黄酮
+黄豆芽（蒸） ｜ SAMPLE-003748 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003748.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003748.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003748.html

@@ -1,5 +1,5 @@
 乌龟（肉）
-乌龟（肉） · 样品混合匀样 · 深褐色 ｜ 129016 ｜ 常规营养、氨基酸
+乌龟（肉） ｜ 129016 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129016.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129016.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129016.html

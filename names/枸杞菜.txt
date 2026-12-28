@@ -1,5 +1,5 @@
 枸杞菜
-枸杞菜（鲜）[枸杞，地骨] · 枸杞 · 地骨 · 鲜 ｜ 048079 ｜ 常规营养
+枸杞菜（鲜）[枸杞，地骨] · 枸杞 · 地骨 ｜ 048079 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048079.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048079.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048079.html

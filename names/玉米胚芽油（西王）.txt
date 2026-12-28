@@ -1,5 +1,5 @@
 玉米胚芽油（西王）
-玉米胚芽油（西王） · 数桶混合 · 液态 ｜ 192063 ｜ 脂肪酸
+玉米胚芽油（西王） ｜ 192063 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192063.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192063.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192063.html

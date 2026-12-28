@@ -1,5 +1,5 @@
 混合蔬菜泥（亨氏混合蔬菜泥1阶段）
-混合蔬菜泥（亨氏混合蔬菜泥1阶段） · 青岛 · 超市购买 ｜ 135003 ｜ 常规营养
+混合蔬菜泥（亨氏混合蔬菜泥1阶段） · 青岛 ｜ 135003 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/135003.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/135003.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/135003.html

@@ -1,0 +1,5 @@
+黄蘑（干、野生）
+黄蘑（干、野生） · 吉林 ｜ 051034 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051034.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051034.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051034.html

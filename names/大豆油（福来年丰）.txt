@@ -1,5 +1,5 @@
 大豆油（福来年丰）
-大豆油（福来年丰） · 数桶混合 · 液态 ｜ 192047 ｜ 脂肪酸
+大豆油（福来年丰） ｜ 192047 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192047.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192047.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192047.html

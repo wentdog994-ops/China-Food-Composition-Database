@@ -1,5 +1,5 @@
 大马哈鱼（鲑鱼，阿拉斯加天然）
-大马哈鱼（鲑鱼，阿拉斯加天然） · 生 ｜ SAMPLE-007885 ｜ 胆碱分项
+大马哈鱼（鲑鱼，阿拉斯加天然） ｜ SAMPLE-007885 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007885.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007885.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007885.html

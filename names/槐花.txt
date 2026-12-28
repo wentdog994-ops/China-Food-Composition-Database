@@ -1,5 +1,5 @@
 槐花
-槐花（鲜）[洋槐花，豆槐花] · 洋槐花 · 豆槐花 · 鲜 ｜ 048025 ｜ 常规营养
+槐花（鲜）[洋槐花，豆槐花] · 洋槐花 · 豆槐花 ｜ 048025 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048025.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048025.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048025.html

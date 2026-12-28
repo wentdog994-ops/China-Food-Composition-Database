@@ -1,5 +1,5 @@
 亚麻籽油
-亚麻籽油（欣奇典，有机） · 数桶混合 · 液态 ｜ 192173 ｜ 脂肪酸
+亚麻籽油（欣奇典，有机） ｜ 192173 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192173.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192173.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192173.html

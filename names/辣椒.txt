@@ -1,5 +1,5 @@
 辣椒
-辣椒（红，尖，干） · 干制 ｜ 043108 ｜ 常规营养
+辣椒（红，尖，干） ｜ 043108 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043108.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043108.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043108.html
@@ -7,15 +7,15 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043108.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043109.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043109.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043109.html
-辣椒（小红尖辣椒） · 去蒂，数斤混合打匀 · 生、鲜 ｜ 043121 ｜ 常规营养
+辣椒（小红尖辣椒、生、鲜、去蒂） ｜ 043121 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043121.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043121.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043121.html
-辣椒（小红尖辣椒、干） · 干制 · 去蒂，数斤混合打匀 · 生、鲜 ｜ 043122 ｜ 常规营养、胆碱、生物素、泛酸
+辣椒（小红尖辣椒、干、生、去蒂） ｜ 043122 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043122.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043122.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043122.html
-辣椒（青、尖） · 去蒂、去子，数十个混合打匀 · 生、鲜。见附图 ｜ 043123 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+辣椒（青、尖、生、鲜、去蒂、去子） ｜ 043123 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043123.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043123.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043123.html
@@ -27,7 +27,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002136.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002136.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002136.html
-辣椒（干，红） · 干制 ｜ SAMPLE-002137 ｜ 碘
+辣椒（干，红） ｜ SAMPLE-002137 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002137.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002137.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002137.html
@@ -47,7 +47,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007017.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007017.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007017.html
-辣椒（干，红） · 干制 ｜ SAMPLE-007018 ｜ 碘
+辣椒（干，红） ｜ SAMPLE-007018 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007018.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007018.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007018.html

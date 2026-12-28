@@ -1,17 +1,17 @@
 黄蘑
-黄蘑（干） · 干制 ｜ 051006 ｜ 常规营养
+黄蘑（干） ｜ 051006 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051006.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051006.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051006.html
-黄蘑（水发） · 水发 ｜ 051007 ｜ 常规营养
+黄蘑（水发） ｜ 051007 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051007.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051007.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051007.html
-黄蘑（干） · 干制 · 吉林 · 数包等量混合磨碎 · 野生。丹华牌 ｜ 051034 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+黄蘑（干、野生） · 吉林 ｜ 051034 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051034.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051034.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051034.html
-元蘑（干）[亚侧耳、冬蘑、黄蘑] · 亚侧耳 · 冬蘑 · 黄蘑 · 干制 · 吉林 · 数包等量混合磨碎 · 野生。丹华牌。见附图 ｜ 051053 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+元蘑（干、野生）[亚侧耳、冬蘑、黄蘑] · 亚侧耳 · 冬蘑 · 黄蘑 · 吉林 ｜ 051053 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051053.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051053.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051053.html
@@ -23,7 +23,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007523.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007523.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007523.html
-黄蘑（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008082 ｜ 嘌呤
+黄蘑（鲜） · 黑龙江 ｜ SAMPLE-008082 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008082.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008082.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008082.html

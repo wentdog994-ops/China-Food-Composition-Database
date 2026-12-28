@@ -1,5 +1,5 @@
 河粉
-河粉 · 广东 · 数包等量混合均匀打碎 · 主要原料：大米、水等。粗粉条状。商品名：张师傅沙河粉。振兴牌 ｜ 012411 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+河粉 · 广东 ｜ 012411 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012411.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012411.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012411.html

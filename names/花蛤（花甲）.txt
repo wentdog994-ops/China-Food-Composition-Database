@@ -1,5 +1,5 @@
 花蛤（花甲）
-花蛤（花甲） · 深圳 · 清洗、去壳、去内脏 · 壳卵圆形，壳面黄褐色或浅紫色，密布不太规则的紫色博文状花纹 ｜ 124207 ｜ 脂肪酸
+花蛤（花甲、去壳、去内脏） · 深圳 ｜ 124207 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124207.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124207.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124207.html

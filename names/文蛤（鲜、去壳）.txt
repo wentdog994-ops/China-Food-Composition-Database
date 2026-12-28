@@ -1,0 +1,5 @@
+文蛤（鲜、去壳）
+文蛤（鲜、去壳） ｜ 124313 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124313.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124313.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124313.html

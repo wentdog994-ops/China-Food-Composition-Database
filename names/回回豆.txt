@@ -1,13 +1,13 @@
 回回豆
-豌豆（带荚，鲜）[回回豆] · 回回豆 · 鲜 ｜ 042111 ｜ 常规营养、氨基酸
+豌豆（带荚，鲜）[回回豆] · 回回豆 ｜ 042111 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042111.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042111.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042111.html
-豌豆（鲜）［回回豆］ · 回回豆 · 鲜 ｜ SAMPLE-002464 ｜ 叶酸
+豌豆（鲜）［回回豆］ · 回回豆 ｜ SAMPLE-002464 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002464.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002464.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002464.html
-豌豆（鲜）［回回豆］ · 回回豆 · 鲜 ｜ SAMPLE-007467 ｜ 叶酸
+豌豆（鲜）［回回豆］ · 回回豆 ｜ SAMPLE-007467 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007467.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007467.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007467.html

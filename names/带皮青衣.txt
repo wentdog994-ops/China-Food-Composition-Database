@@ -1,0 +1,9 @@
+带皮青衣
+青衣（红色、鲜、去刺、带皮） · 三沙 ｜ 121259 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121259.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121259.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121259.html
+青衣（孔雀绿色、鲜、去刺、带皮） · 三沙 ｜ 121260 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121260.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121260.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121260.html

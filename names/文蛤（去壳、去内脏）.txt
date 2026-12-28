@@ -1,0 +1,5 @@
+文蛤（去壳、去内脏）
+文蛤（去壳、去内脏） · 深圳 ｜ 124208 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124208.html

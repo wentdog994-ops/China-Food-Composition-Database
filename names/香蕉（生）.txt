@@ -1,9 +1,9 @@
 香蕉（生）
-香蕉（生） · 生 ｜ SAMPLE-003211 ｜ 叶黄素与玉米黄素
+香蕉（生） ｜ SAMPLE-003211 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003211.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003211.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003211.html
-香蕉（生） · 生 ｜ SAMPLE-003923 ｜ 血糖生成指数
+香蕉（生） ｜ SAMPLE-003923 ｜ 血糖生成指数
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003923.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003923.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003923.html

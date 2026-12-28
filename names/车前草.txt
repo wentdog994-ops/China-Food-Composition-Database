@@ -1,9 +1,9 @@
 车前草
-车前草（生） · 生 ｜ SAMPLE-003259 ｜ 叶黄素与玉米黄素
+车前草（生） ｜ SAMPLE-003259 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003259.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003259.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003259.html
-车前草（熟） · 熟 ｜ SAMPLE-003260 ｜ 叶黄素与玉米黄素
+车前草（熟） ｜ SAMPLE-003260 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003260.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003260.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003260.html

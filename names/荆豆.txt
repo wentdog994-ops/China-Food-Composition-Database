@@ -1,5 +1,5 @@
 荆豆
-荆豆（干） · 干制 ｜ 039901 ｜ 常规营养
+荆豆（干） ｜ 039901 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039901.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039901.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039901.html

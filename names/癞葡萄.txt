@@ -1,7 +1,7 @@
 癞葡萄
 
 同组候选，需核实样品
-苦瓜（鲜）[凉瓜，癞瓜] · 凉瓜 · 癞瓜 · 鲜 ｜ 043212 ｜ 常规营养、氨基酸
+苦瓜（鲜）[凉瓜，癞瓜] · 凉瓜 · 癞瓜 ｜ 043212 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043212.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043212.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043212.html

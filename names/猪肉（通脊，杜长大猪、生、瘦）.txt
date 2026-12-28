@@ -1,0 +1,5 @@
+猪肉（通脊，杜长大猪、生、瘦）
+猪肉（通脊，杜长大猪、生、瘦） · 河北 ｜ 081127 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081127.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081127.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081127.html

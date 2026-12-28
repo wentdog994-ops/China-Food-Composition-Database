@@ -1,41 +1,41 @@
 紫菜（干）
-紫菜（干） · 干制 ｜ 052008 ｜ 常规营养、氨基酸
+紫菜（干） ｜ 052008 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052008.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052008.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052008.html
-紫菜（干） · 干制 ｜ SAMPLE-002236 ｜ 碘
+紫菜（干） ｜ SAMPLE-002236 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002236.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002236.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002236.html
-紫菜（干） · 干制 ｜ SAMPLE-002237 ｜ 碘
+紫菜（干） ｜ SAMPLE-002237 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002237.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002237.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002237.html
-紫菜（干） · 干制 ｜ SAMPLE-002238 ｜ 碘
+紫菜（干） ｜ SAMPLE-002238 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002238.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002238.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002238.html
-紫菜（干） · 干制 ｜ SAMPLE-002239 ｜ 碘
+紫菜（干） ｜ SAMPLE-002239 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002239.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002239.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002239.html
-紫菜（干） · 干制 ｜ SAMPLE-007117 ｜ 碘
+紫菜（干） ｜ SAMPLE-007117 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007117.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007117.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007117.html
-紫菜（干） · 干制 ｜ SAMPLE-007118 ｜ 碘
+紫菜（干） ｜ SAMPLE-007118 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007118.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007118.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007118.html
-紫菜（干） · 干制 ｜ SAMPLE-007119 ｜ 碘
+紫菜（干） ｜ SAMPLE-007119 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007119.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007119.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007119.html
-紫菜（干） · 干制 ｜ SAMPLE-007120 ｜ 碘
+紫菜（干） ｜ SAMPLE-007120 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007120.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007120.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007120.html
-紫菜（干） · 干制 · 黑龙江 ｜ SAMPLE-008091 ｜ 嘌呤
+紫菜（干） · 黑龙江 ｜ SAMPLE-008091 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008091.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008091.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008091.html

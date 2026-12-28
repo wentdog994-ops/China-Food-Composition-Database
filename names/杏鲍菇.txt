@@ -1,5 +1,5 @@
 杏鲍菇
-杏鲍菇 · 河南 · 数份数斤混合打匀 · 见附图 ｜ 051051 ｜ 常规营养、氨基酸
+杏鲍菇 · 河南 ｜ 051051 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051051.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051051.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051051.html

@@ -1,0 +1,29 @@
+生羊肉
+羊肉（上脑、生、肥瘦肉） ｜ 083113 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083113.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083113.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083113.html
+羊肉（腰窝、生、肥瘦肉） ｜ 083114 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083114.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083114.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083114.html
+羊肉（前腿、生、瘦） ｜ 083115 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083115.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083115.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083115.html
+羊肉（后腿、生、瘦） ｜ 083116 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083116.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083116.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083116.html
+羊肉（后腿、生、鲜） · 北京 ｜ 083118 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083118.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083118.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083118.html
+羊肉（前腿、生、鲜） · 北京 ｜ 083119 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083119.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083119.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083119.html
+羊肉（羊肉片、生、鲜） · 北京 ｜ 083120 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083120.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083120.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083120.html

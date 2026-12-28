@@ -1,4 +1,5 @@
 {
+  "enriched_names": 471,
   "database_sha256": "09b76f8e236709569770fc5990c7f899927fc3ae162c058e41d2afb69380e2a8",
   "food_ids": 2416,
   "codes": 2280,
@@ -9,7 +10,7 @@
   "cells": 138817,
   "verified": 138817,
   "numeric": 98669,
-  "name_paths": 6913,
+  "name_paths": 8018,
   "missing_links": 0,
   "duplicate_samples": 0,
   "unreachable": 0

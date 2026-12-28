@@ -1,5 +1,5 @@
 缢蛏（鲜）
-缢蛏（鲜） · 鲜 · 去壳，样品混合匀样 · 贝壳脆而薄呈长扁方形，自壳顶到腹缘，有一道斜行的凹沟 ｜ 124311 ｜ 常规营养、氨基酸
+缢蛏（鲜、去壳） ｜ 124311 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124311.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124311.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124311.html

@@ -1,0 +1,17 @@
+猪肉（鲜肉、冷藏）
+猪肉（肋排、鲜肉、冷藏） · 上海 ｜ 081162 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081162.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081162.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081162.html
+猪肉（后臀尖、鲜肉、冷藏） · 上海 ｜ 081163 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081163.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081163.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081163.html
+猪肉（里脊、鲜肉、冷藏） · 上海 ｜ 081164 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081164.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081164.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081164.html
+猪肉（肋排、鲜肉、冷藏） · 上海 ｜ 081165 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081165.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081165.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081165.html

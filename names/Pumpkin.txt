@@ -3,7 +3,7 @@ Pumpkin
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043204.html
-南瓜（鲜）[倭瓜，番瓜] · 倭瓜 · 番瓜 · 鲜 ｜ 043213 ｜ 常规营养、氨基酸
+南瓜（鲜）[倭瓜，番瓜] · 倭瓜 · 番瓜 ｜ 043213 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043213.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043213.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043213.html

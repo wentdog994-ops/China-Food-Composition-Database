@@ -11,7 +11,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063902.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063903.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063903.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063903.html
-桑葚（干） · 干制 ｜ 063904 ｜ 常规营养、氨基酸、脂肪酸
+桑葚（干） ｜ 063904 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/063904.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/063904.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063904.html

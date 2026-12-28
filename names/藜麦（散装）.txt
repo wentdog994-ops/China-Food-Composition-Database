@@ -1,9 +1,9 @@
 藜麦（散装）
-藜麦（散装） · 山西 · 生，散装，绿有农业 ｜ 019013 ｜ 常规营养、氨基酸
+藜麦（散装、生） · 山西 ｜ 019013 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019013.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019013.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019013.html
-藜麦（散装） · 河北 · 生，散装，奥嘉 ｜ 019014 ｜ 常规营养
+藜麦（散装、生） · 河北 ｜ 019014 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019014.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019014.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019014.html

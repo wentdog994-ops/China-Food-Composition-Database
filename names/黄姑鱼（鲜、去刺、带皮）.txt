@@ -1,0 +1,5 @@
+黄姑鱼（鲜、去刺、带皮）
+黄姑鱼（鲜、去刺、带皮） ｜ 121252 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121252.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121252.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121252.html

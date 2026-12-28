@@ -1,0 +1,5 @@
+甜豆（生、鲜、去蒂、去筋）
+甜脆荷兰豆（生、鲜、去蒂、去筋）[甜豆] · 甜豆 ｜ 042122 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042122.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042122.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042122.html

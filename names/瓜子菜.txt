@@ -1,5 +1,5 @@
 瓜子菜
-马齿苋（鲜）[长寿菜，瓜子菜] · 长寿菜 · 瓜子菜 · 鲜 ｜ 048031 ｜ 常规营养
+马齿苋（鲜）[长寿菜，瓜子菜] · 长寿菜 · 瓜子菜 ｜ 048031 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048031.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048031.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048031.html

@@ -1,0 +1,5 @@
+去皮西梅
+西梅（去皮、去核） ｜ 062208 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062208.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062208.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062208.html

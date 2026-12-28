@@ -1,5 +1,5 @@
 鸡肉（清炖）
-鸡肉（清炖） · 炖 ｜ SAMPLE-007595 ｜ 叶酸
+鸡肉（清炖） ｜ SAMPLE-007595 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007595.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007595.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007595.html

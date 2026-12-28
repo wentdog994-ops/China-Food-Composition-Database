@@ -1,5 +1,5 @@
 鱼肚
-鱼肚（干） · 干制 · 巴基斯坦 · 200g样品加水1000ml，煮沸后小火煨25分钟。总称重760g。打碎机打碎。样品占26.32% ｜ 219043 ｜ 常规营养、氨基酸、脂肪酸
+鱼肚（干） · 巴基斯坦 ｜ 219043 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219043.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219043.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219043.html

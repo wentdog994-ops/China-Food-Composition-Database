@@ -1,5 +1,5 @@
 酸奶（低脂，艾美牌，草莓、芒果、蓝莓、覆盆子、菠萝味低脂风味发酵乳）
-酸奶（低脂，艾美牌，草莓、芒果、蓝莓、覆盆子、菠萝味低脂风味发酵乳） · 瑞士 · 数盒混合均匀 · 主要原料：牛奶、白砂糖、浓缩果浆、乳清蛋白、酪蛋白、羟丙基二淀粉磷酸酯、发酵菌种（嗜热链球菌、保加利亚乳杆菌） ｜ 103015 ｜ 常规营养、氨基酸、脂肪酸
+酸奶（低脂，艾美牌，草莓、芒果、蓝莓、覆盆子、菠萝味低脂风味发酵乳） · 瑞士 ｜ 103015 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103015.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103015.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103015.html

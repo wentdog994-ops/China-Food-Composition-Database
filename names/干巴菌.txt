@@ -1,5 +1,5 @@
 干巴菌
-干巴菌 · 云南 · 见附图 ｜ 051032 ｜ 常规营养、氨基酸
+干巴菌 · 云南 ｜ 051032 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051032.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051032.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051032.html

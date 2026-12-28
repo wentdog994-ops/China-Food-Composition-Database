@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031101.html
-黄豆 · 数斤混匀磨碎 ｜ 031104 ｜ 常规营养、氨基酸
+黄豆 ｜ 031104 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031104.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031104.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031104.html
@@ -47,11 +47,11 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003349.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003349.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003349.html
-黄豆（浸泡） · 浸泡 ｜ SAMPLE-003851 ｜ 血糖生成指数
+黄豆（浸泡） ｜ SAMPLE-003851 ｜ 血糖生成指数
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003851.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003851.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003851.html
-黄豆（罐头） · 罐头 ｜ SAMPLE-003852 ｜ 血糖生成指数
+黄豆（罐头） ｜ SAMPLE-003852 ｜ 血糖生成指数
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003852.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003852.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003852.html

@@ -1,5 +1,5 @@
 鱼翅
-鱼翅（干） · 干制 ｜ 129018 ｜ 常规营养、氨基酸、脂肪酸
+鱼翅（干） ｜ 129018 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129018.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129018.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129018.html
@@ -7,7 +7,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129018.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007640.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007640.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007640.html
-鱼翅（干） · 干制 · 黑龙江 ｜ SAMPLE-008236 ｜ 嘌呤
+鱼翅（干） · 黑龙江 ｜ SAMPLE-008236 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008236.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008236.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008236.html

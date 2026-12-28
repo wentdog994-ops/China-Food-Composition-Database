@@ -1,5 +1,5 @@
 绿豌豆（罐装，沥干水分，未备好的）
-绿豌豆（罐装，沥干水分，未备好的） · 罐装、沥干水分 ｜ SAMPLE-003096 ｜ 叶黄素与玉米黄素
+绿豌豆（罐装，沥干水分，未备好的） ｜ SAMPLE-003096 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003096.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003096.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003096.html

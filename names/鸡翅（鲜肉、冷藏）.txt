@@ -1,0 +1,5 @@
+鸡翅（鲜肉、冷藏）
+鸡翅（鲜肉、冷藏） · 上海 ｜ 091124 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091124.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091124.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091124.html

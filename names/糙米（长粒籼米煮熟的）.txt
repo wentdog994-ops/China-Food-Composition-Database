@@ -1,5 +1,5 @@
 糙米（长粒籼米煮熟的）
-糙米（长粒籼米煮熟的） · 煮 ｜ SAMPLE-002739 ｜ 胆碱分项
+糙米（长粒籼米煮熟的） ｜ SAMPLE-002739 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002739.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002739.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002739.html

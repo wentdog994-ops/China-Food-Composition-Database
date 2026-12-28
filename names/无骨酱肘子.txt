@@ -1,0 +1,5 @@
+无骨酱肘子
+酱肘子（熟、瘦、无骨） · 北京 ｜ 081329 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081329.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081329.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081329.html

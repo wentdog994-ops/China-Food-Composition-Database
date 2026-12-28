@@ -1,5 +1,5 @@
 象牙凤螺
-象牙凤螺 · 深圳 · 清洗、去壳、去内脏 · 壳表光滑，生长纹细密，外壳坚硬，具有长方形的紫褐或红褐色斑块 ｜ 124317 ｜ 脂肪酸
+象牙凤螺（去壳、去内脏） · 深圳 ｜ 124317 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124317.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124317.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124317.html

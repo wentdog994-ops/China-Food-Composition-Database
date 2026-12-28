@@ -1,0 +1,5 @@
+生双髻鲨
+双髻鲨（生、带皮、去鳞、去骨、去内脏） · 台北 ｜ 121245 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121245.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121245.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121245.html

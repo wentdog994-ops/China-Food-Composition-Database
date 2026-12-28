@@ -1,5 +1,5 @@
 猪肉（小里脊，土猪）
-猪肉（小里脊，土猪） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 081158 ｜ 脂肪酸
+猪肉（小里脊，土猪、生、鲜） · 北京 ｜ 081158 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081158.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081158.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081158.html

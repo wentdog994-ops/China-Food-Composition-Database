@@ -1,5 +1,5 @@
 Sanqi Tender leaves
-三七尖 · 湖北 · 三个采样点样品混合匀浆 · 鲜、绿色肉叶。见附图 ｜ 045422 ｜ 常规营养
+三七尖（鲜） · 湖北 ｜ 045422 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045422.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045422.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045422.html

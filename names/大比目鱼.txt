@@ -1,9 +1,9 @@
 大比目鱼
-大比目鱼（带皮烹调，阿拉斯加天然） · 熟 ｜ SAMPLE-007880 ｜ 胆碱分项
+大比目鱼（带皮烹调，阿拉斯加天然） ｜ SAMPLE-007880 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007880.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007880.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007880.html
-大比目鱼（阿拉斯加天然） · 生 ｜ SAMPLE-007881 ｜ 胆碱分项
+大比目鱼（阿拉斯加天然） ｜ SAMPLE-007881 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007881.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007881.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007881.html

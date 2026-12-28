@@ -1,0 +1,5 @@
+冬瓜（生、鲜、去皮、去瓤）
+冬瓜（生、鲜、去皮、去瓤） ｜ 043221 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043221.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043221.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043221.html

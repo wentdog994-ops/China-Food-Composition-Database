@@ -1,5 +1,5 @@
 白鲑（干制，阿拉斯加天然）
-白鲑（干制，阿拉斯加天然） · 干制 ｜ SAMPLE-007896 ｜ 胆碱分项
+白鲑（干制，阿拉斯加天然） ｜ SAMPLE-007896 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007896.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007896.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007896.html

@@ -1,17 +1,17 @@
 白葡萄柚汁
-白葡萄柚汁（罐装，不加甜味剂） · 罐装 ｜ SAMPLE-003225 ｜ 叶黄素与玉米黄素
+白葡萄柚汁（罐装，不加甜味剂） ｜ SAMPLE-003225 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003225.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003225.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003225.html
-白葡萄柚汁（罐装，加甜味剂） · 罐装 ｜ SAMPLE-003226 ｜ 叶黄素与玉米黄素
+白葡萄柚汁（罐装，加甜味剂） ｜ SAMPLE-003226 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003226.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003226.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003226.html
-白葡萄柚汁（冷冻浓缩，未加甜味剂，加3倍水稀释而成） · 冷冻 ｜ SAMPLE-003228 ｜ 叶黄素与玉米黄素
+白葡萄柚汁（冷冻浓缩，未加甜味剂，加3倍水稀释而成） ｜ SAMPLE-003228 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003228.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003228.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003228.html
-白葡萄柚汁（生） · 生 ｜ SAMPLE-003229 ｜ 叶黄素与玉米黄素
+白葡萄柚汁（生） ｜ SAMPLE-003229 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003229.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003229.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003229.html

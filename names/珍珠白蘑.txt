@@ -1,5 +1,5 @@
 珍珠白蘑
-珍珠白蘑（干） · 干制 ｜ 051025 ｜ 常规营养
+珍珠白蘑（干） ｜ 051025 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051025.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051025.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051025.html

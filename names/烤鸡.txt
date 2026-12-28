@@ -1,5 +1,5 @@
 烤鸡
-烤鸡 · 北京 · 去骨，数袋等量混合打匀 · 熟。主要原料：鸡、食盐、陈年老汤等。老唐牌 ｜ 091309 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+烤鸡（熟、去骨） · 北京 ｜ 091309 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091309.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091309.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091309.html

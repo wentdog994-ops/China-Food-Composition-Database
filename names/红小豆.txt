@@ -1,5 +1,5 @@
 红小豆
-赤小豆（干）[小豆，红小豆] · 小豆 · 红小豆 · 干制 ｜ 033101 ｜ 常规营养、氨基酸、脂肪酸
+赤小豆（干）[小豆，红小豆] · 小豆 · 红小豆 ｜ 033101 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/033101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/033101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/033101.html

@@ -1,5 +1,5 @@
 鸡蛋（肉鸡）
-鸡蛋（肉鸡） · 湖北 · 去壳，十余个混合打匀 · 生、鲜 ｜ 111114 ｜ 脂肪酸
+鸡蛋（肉鸡、生、鲜、去壳） · 湖北 ｜ 111114 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111114.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111114.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111114.html

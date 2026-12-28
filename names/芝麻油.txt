@@ -7,67 +7,67 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192017.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192213x.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192213x.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192213x.html
-芝麻油（鲁花）[香油] · 香油 · 数桶混合 · 液态 ｜ 192214 ｜ 脂肪酸
+芝麻油（鲁花）[香油] · 香油 ｜ 192214 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192214.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192214.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192214.html
-芝麻油（福临门）[香油] · 香油 · 数桶混合 · 液态 ｜ 192215 ｜ 脂肪酸
+芝麻油（福临门）[香油] · 香油 ｜ 192215 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192215.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192215.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192215.html
-芝麻油（福临门，一级）[香油] · 香油 · 数桶混合 · 液态 ｜ 192216 ｜ 脂肪酸
+芝麻油（福临门，一级）[香油] · 香油 ｜ 192216 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192216.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192216.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192216.html
-芝麻油（金龙鱼）[香油] · 香油 · 数桶混合 · 液态 ｜ 192217 ｜ 脂肪酸
+芝麻油（金龙鱼）[香油] · 香油 ｜ 192217 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192217.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192217.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192217.html
-芝麻油（古币）[香油] · 香油 · 数桶混合 · 液态 ｜ 192218 ｜ 脂肪酸
+芝麻油（古币）[香油] · 香油 ｜ 192218 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192218.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192218.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192218.html
-芝麻油（太太乐）[香油] · 香油 · 数桶混合 · 液态 ｜ 192219 ｜ 脂肪酸
+芝麻油（太太乐）[香油] · 香油 ｜ 192219 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192219.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192219.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192219.html
-芝麻油（友加）[香油] · 香油 · 数桶混合 · 液态 ｜ 192220 ｜ 脂肪酸
+芝麻油（友加）[香油] · 香油 ｜ 192220 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192220.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192220.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192220.html
-芝麻油（溢滴香）[香油] · 香油 · 数桶混合 · 液态 ｜ 192221 ｜ 脂肪酸
+芝麻油（溢滴香）[香油] · 香油 ｜ 192221 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192221.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192221.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192221.html
-芝麻油（散装）[香油] · 香油 · 数桶混合 · 液态 ｜ 192222 ｜ 脂肪酸
+芝麻油（散装）[香油] · 香油 ｜ 192222 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192222.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192222.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192222.html
-芝麻油（一滴香）[香油] · 香油 · 数桶混合 · 液态 ｜ 192224 ｜ 脂肪酸
+芝麻油（一滴香）[香油] · 香油 ｜ 192224 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192224.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192224.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192224.html
-芝麻油（迪一）[香油] · 香油 · 数桶混合 · 液态 ｜ 192225 ｜ 脂肪酸
+芝麻油（迪一）[香油] · 香油 ｜ 192225 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192225.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192225.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192225.html
-芝麻油 · 成都（原料） · 数桶混合 · 液态 ｜ 192226 ｜ 脂肪酸
+芝麻油 · 成都（原料） ｜ 192226 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192226.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192226.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192226.html
-芝麻油 · 重庆（原料） · 数桶混合 · 液态 ｜ 192227 ｜ 脂肪酸
+芝麻油 · 重庆（原料） ｜ 192227 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192227.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192227.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192227.html
-芝麻油 · 广州（原料） · 数桶混合 · 液态 ｜ 192228 ｜ 脂肪酸
+芝麻油 · 广州（原料） ｜ 192228 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192228.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192228.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192228.html
-芝麻油 · 天津（原料） · 数桶混合 · 液态 ｜ 192229 ｜ 脂肪酸
+芝麻油 · 天津（原料） ｜ 192229 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192229.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192229.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192229.html
-芝麻油 · 武汉（原料） · 数桶混合 · 液态 ｜ 192230 ｜ 脂肪酸
+芝麻油 · 武汉（原料） ｜ 192230 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192230.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192230.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192230.html

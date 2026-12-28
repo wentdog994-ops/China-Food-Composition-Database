@@ -1,5 +1,5 @@
 米粉（金装胡萝卜营养米粉）
-米粉（金装胡萝卜营养米粉） · 齐齐哈尔 · 超市购买 ｜ 134027 ｜ 常规营养
+米粉（金装胡萝卜营养米粉） · 齐齐哈尔 ｜ 134027 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134027.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134027.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134027.html

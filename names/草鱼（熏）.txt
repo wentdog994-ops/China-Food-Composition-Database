@@ -1,5 +1,5 @@
 草鱼（熏）
-草鱼（熏） · 江苏 · 数袋混合打匀 · 熟，袋装。主要原料：草鱼、植物油、食盐、味精、黄酒等。商品名：太湖熏鱼。三梅牌 ｜ 121401 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+草鱼（熏、熟） · 江苏 ｜ 121401 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121401.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121401.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121401.html

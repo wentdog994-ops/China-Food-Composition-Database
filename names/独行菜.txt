@@ -1,9 +1,9 @@
 独行菜
-独行菜（鲜） · 鲜 ｜ 048021 ｜ 常规营养
+独行菜（鲜） ｜ 048021 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048021.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048021.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048021.html
-独行菜（宽，鲜） · 鲜 ｜ 048022 ｜ 常规营养
+独行菜（宽，鲜） ｜ 048022 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048022.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048022.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048022.html

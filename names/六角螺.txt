@@ -1,5 +1,5 @@
 六角螺
-六角螺（鲜） · 鲜 · 三沙 · 隔水蒸15分钟，螺肉混合匀样 · 鲜，螺壳六角，灰褐色纹路 ｜ 124315 ｜ 常规营养、氨基酸、脂肪酸
+六角螺（鲜、隔水蒸15分钟） · 三沙 ｜ 124315 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124315.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124315.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124315.html

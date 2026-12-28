@@ -1,5 +1,5 @@
 鳄梨（加利福尼亚）
-鳄梨（加利福尼亚） · 生 ｜ SAMPLE-002829 ｜ 胆碱分项
+鳄梨（加利福尼亚） ｜ SAMPLE-002829 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002829.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002829.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002829.html

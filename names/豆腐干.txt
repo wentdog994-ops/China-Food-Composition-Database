@@ -35,7 +35,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031517.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031518.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031518.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031518.html
-豆腐干 · 浙江 · 数包混合均匀磨碎 · 主要原料：黄豆等。老爸牌 ｜ 031529 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+豆腐干 · 浙江 ｜ 031529 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031529.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031529.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031529.html

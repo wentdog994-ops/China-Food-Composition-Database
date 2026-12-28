@@ -1,5 +1,5 @@
 Sagittaria sagittifolia
-慈姑（鲜）[乌芋，白地果] · 乌芋 · 白地果 · 鲜 ｜ 046001 ｜ 常规营养、氨基酸
+慈姑（鲜）[乌芋，白地果] · 乌芋 · 白地果 ｜ 046001 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/046001.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/046001.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/046001.html

@@ -1,7 +1,8 @@
 查询编号　041403
 食物编码　041403
 食材ID　FOOD-001298
-名称　紫菜头
+名称　紫菜头（生、鲜、去蒂）
+原名　紫菜头
 分类　蔬菜类及制品 / 根菜类
 英文名　Garden beet, purple skin and flesh, raw
 

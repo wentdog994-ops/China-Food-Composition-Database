@@ -1,6 +1,5 @@
 孕产妇配方奶粉（惠氏）
-孕产妇配方奶粉（惠氏） · 上海 · 主要原料：脱脂牛奶、麦芽糖糊精、浓缩乳清蛋白、白砂糖、植物油、维生素和矿物质等
-商品名：爱儿乐妈妈 ｜ 102502 ｜ 常规营养、胆碱、生物素、泛酸
+孕产妇配方奶粉（惠氏） · 上海 ｜ 102502 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102502.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102502.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102502.html

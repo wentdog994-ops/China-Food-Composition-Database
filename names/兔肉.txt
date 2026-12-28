@@ -7,7 +7,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/089004.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/089005.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/089005.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/089005.html
-兔肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008179 ｜ 嘌呤
+兔肉（熟） · 黑龙江 ｜ SAMPLE-008179 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008179.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008179.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008179.html

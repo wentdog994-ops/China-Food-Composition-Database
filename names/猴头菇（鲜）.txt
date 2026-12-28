@@ -1,5 +1,5 @@
 猴头菇（鲜）
-猴头菇（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008081 ｜ 嘌呤
+猴头菇（鲜） · 黑龙江 ｜ SAMPLE-008081 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008081.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008081.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008081.html

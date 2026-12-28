@@ -5,11 +5,11 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081304.html
-腊肉（生，fat 49g） · 生 ｜ 081305 ｜ 常规营养
+腊肉（生，fat 49g） ｜ 081305 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081305.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081305.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081305.html
-腊肉（生，fat 68g） · 广东 · 数袋等量混合均匀打碎 · 生。主要原料：猪肉、白砂糖、精盐等。腌制 · 生 ｜ 081320 ｜ 常规营养
+腊肉（生，fat 68g） · 广东 ｜ 081320 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081320.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081320.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081320.html

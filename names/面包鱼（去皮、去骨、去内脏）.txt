@@ -1,0 +1,5 @@
+面包鱼（去皮、去骨、去内脏）
+绿鳍马面鲀（去皮、去骨、去内脏）[面包鱼、橡皮鱼] · 面包鱼 · 橡皮鱼 · 深圳 ｜ 121275 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121275.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121275.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121275.html

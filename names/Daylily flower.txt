@@ -1,5 +1,5 @@
 Daylily flower
-金针菜（鲜）[黄花菜] · 黄花菜 · 鲜 ｜ 045412 ｜ 常规营养
+金针菜（鲜）[黄花菜] · 黄花菜 ｜ 045412 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045412.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045412.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045412.html

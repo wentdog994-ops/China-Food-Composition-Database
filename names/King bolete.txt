@@ -1,5 +1,5 @@
 King bolete
-牛肝菌（白）[美味牛肝菌] · 美味牛肝菌 · 云南 · 见附图 ｜ 051042 ｜ 常规营养、脂肪酸
+牛肝菌（白）[美味牛肝菌] · 美味牛肝菌 · 云南 ｜ 051042 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051042.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051042.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051042.html

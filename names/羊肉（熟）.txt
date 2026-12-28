@@ -1,5 +1,5 @@
 羊肉（熟）
-羊肉（熟） · 熟 ｜ 083302 ｜ 常规营养、氨基酸、脂肪酸
+羊肉（熟） ｜ 083302 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083302.html

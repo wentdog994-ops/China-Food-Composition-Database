@@ -1,5 +1,5 @@
 葵花子油（爱厨）
-葵花子油（爱厨） · 数桶混合 · 液态 ｜ 192147 ｜ 脂肪酸
+葵花子油（爱厨） ｜ 192147 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192147.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192147.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192147.html

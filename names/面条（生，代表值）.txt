@@ -1,5 +1,5 @@
 面条（生，代表值）
-面条（生，代表值） · 生 ｜ 011305x ｜ 常规营养、氨基酸、脂肪酸
+面条（生，代表值） ｜ 011305x ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011305x.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011305x.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011305x.html

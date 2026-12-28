@@ -1,13 +1,13 @@
 皮皮虾
-口虾蛄[皮皮虾] · 皮皮虾 · 去壳，样品混合匀样 · 白色、半透明 ｜ 122119 ｜ 常规营养、氨基酸
+口虾蛄（去壳）[皮皮虾] · 皮皮虾 ｜ 122119 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122119.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122119.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122119.html
-皮皮虾（生） · 生 · 黑龙江 ｜ SAMPLE-008294 ｜ 嘌呤
+皮皮虾（生） · 黑龙江 ｜ SAMPLE-008294 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008294.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008294.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008294.html
-皮皮虾（熟） · 熟 · 黑龙江 ｜ SAMPLE-008297 ｜ 嘌呤
+皮皮虾（熟） · 黑龙江 ｜ SAMPLE-008297 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008297.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008297.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008297.html

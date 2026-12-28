@@ -1,5 +1,5 @@
 调制乳（全脂，学生奶）
-调制乳（全脂，学生奶） · 黑龙江 · 数瓶混合均匀 · 主要原料：鲜牛奶、水、白砂糖等。商品名：中国学生奶 ｜ 101170 ｜ 常规营养、脂肪酸
+调制乳（全脂，学生奶） · 黑龙江 ｜ 101170 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101170.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101170.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101170.html

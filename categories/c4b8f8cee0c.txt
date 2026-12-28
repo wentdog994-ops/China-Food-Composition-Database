@@ -99,67 +99,67 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081120.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081120.html
 
-猪肉（前臀尖，杜长大猪） · 河北 · 数份等量混合打匀 · 生，肥瘦肉，去皮 ｜ 081121 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肉（前臀尖，杜长大猪、生、肥瘦肉、去皮） · 河北 ｜ 081121 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081121.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081121.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081121.html
 
-猪肉（前臀尖，良杂猪） · 河北 · 数份等量混合打匀 · 生，肥瘦肉，去皮 ｜ 081122 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肉（前臀尖，良杂猪、生、肥瘦肉、去皮） · 河北 ｜ 081122 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081122.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081122.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081122.html
 
-猪肉（后臀尖，杜长大猪） · 河北 · 数份等量混合打匀 · 生，肥瘦肉，去皮 ｜ 081123 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肉（后臀尖，杜长大猪、生、肥瘦肉、去皮） · 河北 ｜ 081123 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081123.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081123.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081123.html
 
-猪肉（后臀尖，良杂猪） · 河北 · 数份等量混合打匀 · 生，肥瘦肉，去皮 ｜ 081124 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肉（后臀尖，良杂猪、生、肥瘦肉、去皮） · 河北 ｜ 081124 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081124.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081124.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081124.html
 
-猪肉（硬肋，杜长大猪） · 河北 · 数份等量混合打匀 · 生，肥瘦肉，去皮 ｜ 081125 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肉（硬肋，杜长大猪、生、肥瘦肉、去皮） · 河北 ｜ 081125 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081125.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081125.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081125.html
 
-猪肉（硬肋，良杂猪） · 河北 · 数份等量混合打匀 · 生，肥瘦肉，去皮 ｜ 081126 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肉（硬肋，良杂猪、生、肥瘦肉、去皮） · 河北 ｜ 081126 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081126.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081126.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081126.html
 
-猪肉（通脊，杜长大猪） · 河北 · 数份等量混合打匀 · 生，瘦 ｜ 081127 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肉（通脊，杜长大猪、生、瘦） · 河北 ｜ 081127 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081127.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081127.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081127.html
 
-猪肉（通脊，良杂猪） · 河北 · 数份等量混合打匀 · 生，瘦 ｜ 081128 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肉（通脊，良杂猪、生、瘦） · 河北 ｜ 081128 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081128.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081128.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081128.html
 
-猪肉（里脊） · 河北 · 数份等量混合打匀 · 生，瘦 ｜ 081129 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肉（里脊、生、瘦） · 河北 ｜ 081129 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081129.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081129.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081129.html
 
-猪皮 · 河北 · 数份等量混合打匀 · 生 ｜ 081130 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+猪皮（生） · 河北 ｜ 081130 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081130.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081130.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081130.html
 
-猪小排（杜长大猪） · 河北 · 去骨，数份等量混合打匀 · 生，瘦，带骨 ｜ 081131 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪小排（杜长大猪、生、瘦、去骨） · 河北 ｜ 081131 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081131.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081131.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081131.html
 
-猪小排（良杂猪） · 河北 · 去骨，数份等量混合打匀 · 生，瘦，带骨 ｜ 081132 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪小排（良杂猪、生、瘦、去骨） · 河北 ｜ 081132 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081132.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081132.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081132.html
 
-猪腿肉（藏香猪） · 西藏 · 去骨，样品混合匀样 · 鲜，整块带骨带皮肉，肥瘦，红白相间，冷冻运输 ｜ 081133 ｜ 常规营养、氨基酸、脂肪酸
+猪腿肉（藏香猪、鲜、带皮、肥瘦、去骨） · 西藏 ｜ 081133 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081133.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081133.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081133.html
@@ -204,27 +204,27 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081212.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081212.html
 
-猪肚 · 河北 · 数份等量混合打匀 · 生 ｜ 081213 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肚（生） · 河北 ｜ 081213 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081213.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081213.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081213.html
 
-猪肝 · 河北 · 数份等量混合打匀 · 生 ｜ 081214 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肝（生） · 河北 ｜ 081214 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081214.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081214.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081214.html
 
-猪舌[口条] · 口条 · 河北 · 数份等量混合打匀 · 生 ｜ 081215 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪舌（生）[口条] · 口条 · 河北 ｜ 081215 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081215.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081215.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081215.html
 
-猪肾（fat 2g）[猪腰子] · 猪腰子 · 河北 · 数份等量混合打匀 · 生 ｜ 081216 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肾（fat 2g、生）[猪腰子] · 猪腰子 · 河北 ｜ 081216 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081216.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081216.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081216.html
 
-宫爆肉丁（罐头） · 罐头 ｜ 081302 ｜ 常规营养、脂肪酸
+宫爆肉丁（罐头） ｜ 081302 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081302.html
@@ -239,7 +239,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081304.html
 
-腊肉（生，fat 49g） · 生 ｜ 081305 ｜ 常规营养
+腊肉（生，fat 49g） ｜ 081305 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081305.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081305.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081305.html
@@ -259,27 +259,27 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081308.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081308.html
 
-猪肉罐头（珍珠里脊丝，罐头） · 罐头 ｜ 081309 ｜ 常规营养、脂肪酸
+猪肉罐头（珍珠里脊丝，罐头） ｜ 081309 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081309.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081309.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081309.html
 
-猪肝（卤煮） · 卤 ｜ 081310 ｜ 常规营养、氨基酸、脂肪酸
+猪肝（卤煮） ｜ 081310 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081310.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081310.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081310.html
 
-猪肉（清蒸） · 蒸 ｜ 081311 ｜ 常规营养
+猪肉（清蒸） ｜ 081311 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081311.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081311.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081311.html
 
-猪蹄（熟） · 熟 ｜ 081312 ｜ 常规营养、氨基酸、脂肪酸
+猪蹄（熟） ｜ 081312 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081312.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081312.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081312.html
 
-猪肘棒（熟） · 熟 ｜ 081313 ｜ 常规营养、脂肪酸
+猪肘棒（熟） ｜ 081313 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081313.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081313.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081313.html
@@ -299,67 +299,67 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081317.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081317.html
 
-火腿心全精肉（雪舫蒋牌） · 浙江 · 数包等量混合打匀 · 生，腌制。雪舫蒋牌 ｜ 081318 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+火腿心全精肉（雪舫蒋牌、生、腌制） · 浙江 ｜ 081318 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081318.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081318.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081318.html
 
-火腿心肉（生，金云牌） · 浙江 · 去皮、去骨，数包等量混合打匀 · 生，带皮带骨，腌制。商品名：火腿心。金云牌 · 生 ｜ 081319 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+火腿心肉（生，金云牌、腌制、去皮、去骨） · 浙江 ｜ 081319 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081319.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081319.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081319.html
 
-腊肉（生，fat 68g） · 广东 · 数袋等量混合均匀打碎 · 生。主要原料：猪肉、白砂糖、精盐等。腌制 · 生 ｜ 081320 ｜ 常规营养
+腊肉（生，fat 68g） · 广东 ｜ 081320 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081320.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081320.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081320.html
 
-叉烧肉 · 江苏 · 数袋等量混合均匀打碎 · 熟。主要原料：猪腿肉、糖、盐等。商品名：太湖叉烧肉。三梅牌 ｜ 081321 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+叉烧肉（熟） · 江苏 ｜ 081321 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081321.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081321.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081321.html
 
-酱排骨 · 江苏 · 去骨，数袋等量混合均匀打碎 · 熟。主要原料：猪胸肉、肋排、盐、糖等。商品名：无锡酱排骨。三梅牌 ｜ 081322 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+酱排骨（熟、去骨） · 江苏 ｜ 081322 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081322.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081322.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081322.html
 
-猪肉罐头（香糟块肉） · 江苏 · 数袋等量混合均匀打碎 · 熟。主要原料：猪五花肉、盐、糖等。三梅牌 ｜ 081323 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+猪肉罐头（香糟块肉、熟） · 江苏 ｜ 081323 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081323.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081323.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081323.html
 
-猪里脊（熏烤小里脊） · 河南 · 数袋等量混合均匀打碎 · 熟。主要原料：里脊肉、精盐、白糖等。双汇牌 ｜ 081324 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪里脊（熏烤小里脊、熟） · 河南 ｜ 081324 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081324.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081324.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081324.html
 
-猪肉脯 · 江苏 · 数袋混合均匀、加水打碎 · 熟。主要原料：猪后腿肉、白砂糖、精盐等。伊香牌 ｜ 081325 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肉脯（熟） · 江苏 ｜ 081325 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081325.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081325.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081325.html
 
-肉酥 · 天津 · 数袋混合均匀磨碎 · 熟。主要原料：猪肉、白砂糖、组织蛋白粉、食盐等。佳家福牌 ｜ 081326 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+肉酥（熟） · 天津 ｜ 081326 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081326.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081326.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081326.html
 
-扒猪脸 · 北京 · 数斤混合打匀 · 熟，肥瘦肉，带皮 ｜ 081328 ｜ 常规营养、脂肪酸
+扒猪脸（熟、肥瘦肉、带皮） · 北京 ｜ 081328 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081328.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081328.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081328.html
 
-酱肘子 · 北京 · 数斤混合打匀 · 熟，瘦，无骨。天福号牌 ｜ 081329 ｜ 常规营养、氨基酸
+酱肘子（熟、瘦、无骨） · 北京 ｜ 081329 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081329.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081329.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081329.html
 
-火腿肉（藏香猪） · 西藏 · 去骨，样品混合匀样 · 制，藏香猪后腿，金华火腿工艺，肥瘦，整腿切割成小方块，取不同部位 ｜ 081330 ｜ 常规营养、氨基酸、脂肪酸
+火腿肉（藏香猪、藏香猪后腿、肥瘦、去骨） · 西藏 ｜ 081330 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081330.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081330.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081330.html
 
-风干肉（藏香猪） · 西藏 · 样品混合匀样 · 制，藏香猪肉，加盐风干，肥瘦 ｜ 081331 ｜ 常规营养、氨基酸、脂肪酸
+风干肉（藏香猪、加盐风干、肥瘦） · 西藏 ｜ 081331 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081331.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081331.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081331.html
@@ -429,7 +429,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081413.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081413.html
 
-香肠（罐头） · 罐头 ｜ 081414 ｜ 常规营养、氨基酸
+香肠（罐头） ｜ 081414 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081414.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081414.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081414.html
@@ -474,37 +474,37 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081422.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081422.html
 
-脆皮肠 · 河南 · 数包混合打匀 · 熟。主要原料：牛肉、肥膘、分离蛋白、食盐、白糖等。双汇牌 ｜ 081423 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+脆皮肠（熟） · 河南 ｜ 081423 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081423.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081423.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081423.html
 
-热狗肠 · 河南 · 数根混合打匀 · 熟。主要原料：猪瘦肉、肥膘、分离蛋白、淀粉、食盐、白糖等。双汇牌 ｜ 081424 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+热狗肠（熟） · 河南 ｜ 081424 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081424.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081424.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081424.html
 
-火腿肠（双汇牌） · 河南 · 数包混合打匀 · 熟。主要原料：猪瘦肉、肥膘、淀粉、分离蛋白、食盐、白砂糖等。双汇牌 ｜ 081425 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+火腿肠（双汇牌、熟） · 河南 ｜ 081425 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081425.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081425.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081425.html
 
-火腿（fat 3g） · 上海 · 数罐混合打匀 · 熟。主要原料：猪肉、食盐等。梅林牌 ｜ 081426 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+火腿（fat 3g、熟） · 上海 ｜ 081426 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081426.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081426.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081426.html
 
-火腿（宣威牌） · 云南 · 熟，罐装。商品名：宣威火腿 ｜ 081427 ｜ 常规营养、氨基酸
+火腿（宣威牌、熟、罐装） · 云南 ｜ 081427 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081427.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081427.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081427.html
 
-三明治火腿 · 河南 · 数罐混合打匀 · 熟。双汇牌 ｜ 081428 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+三明治火腿（熟） · 河南 ｜ 081428 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081428.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081428.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081428.html
 
-午餐肉（上海梅林牌） · 上海 · 数罐混合均匀打碎 · 熟。主要原料：猪肉、食盐、淀粉等。梅林牌 ｜ 081429 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+午餐肉（上海梅林牌、熟） ｜ 081429 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081429.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081429.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081429.html
@@ -549,77 +549,77 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082108x.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082108x.html
 
-牛蹄筋（生） · 生 ｜ 082109 ｜ 常规营养、氨基酸、脂肪酸
+牛蹄筋（生） ｜ 082109 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082109.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082109.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082109.html
 
-牛蹄筋（泡发） · 泡发 ｜ 082110 ｜ 常规营养、氨基酸、脂肪酸
+牛蹄筋（泡发） ｜ 082110 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082110.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082110.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082110.html
 
-牛肉（背部肉）[上脑] · 上脑 · 河北 · 数份等量混合打匀 · 生，肥瘦肉 ｜ 082111 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉（背部肉、生、肥瘦肉）[上脑] · 上脑 · 河北 ｜ 082111 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082111.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082111.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082111.html
 
-牛肉（里脊肉）[牛柳] · 牛柳 · 河北 · 数份等量混合打匀 · 生，瘦 ｜ 082112 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉（里脊肉、生、瘦）[牛柳] · 牛柳 · 河北 ｜ 082112 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082112.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082112.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082112.html
 
-牛肉（臀部肉）[紫盖、白板] · 紫盖 · 白板 · 河北 · 数份等量混合打匀 · 生，瘦 ｜ 082113 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉（臀部肉、生、瘦）[紫盖、白板] · 紫盖 · 白板 · 河北 ｜ 082113 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082113.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082113.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082113.html
 
-牛肉（肩部肉）[肩肉] · 肩肉 · 河北 · 数份等量混合打匀 · 生，肥瘦肉 ｜ 082114 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉（肩部肉、生、肥瘦肉）[肩肉] · 肩肉 · 河北 ｜ 082114 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082114.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082114.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082114.html
 
-牛肉（胸部肉）[牛胸] · 牛胸 · 河北 · 数份等量混合打匀 · 生，肥瘦肉 ｜ 082115 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉（胸部肉、生、肥瘦肉）[牛胸] · 牛胸 · 河北 ｜ 082115 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082115.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082115.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082115.html
 
-牛肉（腹部肉）[牛腩] · 牛腩 · 河北 · 数份等量混合打匀 · 生，肥瘦肉 ｜ 082116 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉（腹部肉、生、肥瘦肉）[牛腩] · 牛腩 · 河北 ｜ 082116 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082116.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082116.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082116.html
 
-牛肉（膝圆肉）[和尚头] · 和尚头 · 河北 · 数份等量混合打匀 · 生，瘦 ｜ 082117 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉（膝圆肉、生、瘦）[和尚头] · 和尚头 · 河北 ｜ 082117 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082117.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082117.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082117.html
 
-牛肉（股内肉）[针扒、米龙、黄瓜条] · 针扒 · 米龙 · 黄瓜条 · 河北 · 数份等量混合打匀 · 生，瘦 ｜ 082118 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉（股内肉、生、瘦）[针扒、米龙、黄瓜条] · 针扒 · 米龙 · 黄瓜条 · 河北 ｜ 082118 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082118.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082118.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082118.html
 
-牛肉（小腿肉）[牛展、牛腱子] · 牛展 · 牛腱子 · 河北 · 数份等量混合打匀 · 生，瘦 ｜ 082119 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉（小腿肉、生、瘦）[牛展、牛腱子] · 牛展 · 牛腱子 · 河北 ｜ 082119 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082119.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082119.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082119.html
 
-牦牛肉 · 西藏 · 样品混合匀样 · 鲜，后腿肉，纯瘦肉，暗红色，真空冷冻运输 ｜ 082120 ｜ 常规营养、氨基酸、脂肪酸
+牦牛肉（鲜、后腿肉、纯瘦肉） · 西藏 ｜ 082120 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082120.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082120.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082120.html
 
-牦牛牛腱肉（冻，鲜） · 冻、鲜 · 西藏 · 样品混合匀样 · 鲜，牛腱肉，纯瘦肉，暗红色，真空冷冻运输 ｜ 082121 ｜ 常规营养、氨基酸、脂肪酸
+牦牛牛腱肉（冻，鲜、纯瘦肉） · 西藏 ｜ 082121 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082121.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082121.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082121.html
 
-牦牛牛霖肉（冻，鲜） · 冻、鲜 · 西藏 · 样品混合匀样 · 鲜，牛霖肉，纯瘦肉，暗红色，真空冷冻运输 ｜ 082122 ｜ 常规营养、氨基酸、脂肪酸
+牦牛牛霖肉（冻，鲜、纯瘦肉） · 西藏 ｜ 082122 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082122.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082122.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082122.html
 
-牛鞭（泡发） · 泡发 ｜ 082201 ｜ 常规营养
+牛鞭（泡发） ｜ 082201 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082201.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082201.html
@@ -664,7 +664,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082209.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082209.html
 
-牛百叶（黑） · 河北 · 数份等量混合打匀 · 生 ｜ 082210 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛百叶（黑、生） · 河北 ｜ 082210 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082210.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082210.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082210.html
@@ -674,7 +674,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082301.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082301.html
 
-煨牛肉（罐头） · 罐头 ｜ 082302 ｜ 常规营养、氨基酸、脂肪酸
+煨牛肉（罐头） ｜ 082302 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082302.html
@@ -694,32 +694,32 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082305.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082305.html
 
-牛蹄筋（熟） · 熟 ｜ 082306 ｜ 常规营养
+牛蹄筋（熟） ｜ 082306 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082306.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082306.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082306.html
 
-牛肉（酱，五香） · 北京 · 数袋混合均匀磨碎 · 熟。主要原料：牛肉、姜粉等。正阳门牌 ｜ 082307 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉（酱，五香、熟） · 北京 ｜ 082307 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082307.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082307.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082307.html
 
-牛肉（清香） · 北京 · 数袋混合均匀磨碎 · 熟。主要原料：牛肉、混合粉等。正阳门牌 ｜ 082308 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉（清香、熟） · 北京 ｜ 082308 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082308.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082308.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082308.html
 
-牛腱子（香叶） · 北京 · 数袋混合均匀磨碎 · 熟。主要原料：牛腱子、精盐、味精等。正阳门牌 ｜ 082309 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛腱子（香叶、熟） · 北京 ｜ 082309 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082309.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082309.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082309.html
 
-牛肉干（长富牌） · 重庆 · 加水浸软、数袋混合打匀 · 熟。主要原料：黄牛肉、精盐、砂糖、植物油等。长富牌 ｜ 082310 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉干（长富牌、熟） · 重庆 ｜ 082310 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082310.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082310.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082310.html
 
-牛肉干（沙爹牌） · 云南 · 熟 ｜ 082311 ｜ 常规营养
+牛肉干（沙爹牌、熟） · 云南 ｜ 082311 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082311.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082311.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082311.html
@@ -729,12 +729,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083101x.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083101x.html
 
-羊肉（冻） · 冻 ｜ 083102 ｜ 常规营养、脂肪酸
+羊肉（冻） ｜ 083102 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083102.html
 
-羊肉（后腿，带骨） · 带骨 ｜ 083103 ｜ 常规营养、氨基酸、脂肪酸
+羊肉（后腿，带骨） ｜ 083103 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083103.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083103.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083103.html
@@ -769,42 +769,42 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083109.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083109.html
 
-山羊肉（生） · 生 ｜ 083110 ｜ 常规营养、脂肪酸
+山羊肉（生） ｜ 083110 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083110.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083110.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083110.html
 
-羊蹄筋（生） · 生 ｜ 083111 ｜ 常规营养
+羊蹄筋（生） ｜ 083111 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083111.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083111.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083111.html
 
-羊蹄筋（泡发） · 泡发 ｜ 083112 ｜ 常规营养、氨基酸、脂肪酸
+羊蹄筋（泡发） ｜ 083112 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083112.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083112.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083112.html
 
-羊肉（上脑） · 数份等量混合打匀 · 生，肥瘦肉 ｜ 083113 ｜ 常规营养、氨基酸
+羊肉（上脑、生、肥瘦肉） ｜ 083113 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083113.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083113.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083113.html
 
-羊肉（腰窝） · 数份等量混合打匀 · 生，肥瘦肉 ｜ 083114 ｜ 常规营养、氨基酸
+羊肉（腰窝、生、肥瘦肉） ｜ 083114 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083114.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083114.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083114.html
 
-羊肉（前腿） · 数份等量混合打匀 · 生，瘦 ｜ 083115 ｜ 常规营养、氨基酸、脂肪酸
+羊肉（前腿、生、瘦） ｜ 083115 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083115.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083115.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083115.html
 
-羊肉（后腿） · 数份等量混合打匀 · 生，瘦 ｜ 083116 ｜ 常规营养、氨基酸、脂肪酸
+羊肉（后腿、生、瘦） ｜ 083116 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083116.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083116.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083116.html
 
-羊肉片 · 数袋混合均匀打碎 · 生 ｜ 083117 ｜ 常规营养
+羊肉片（生） ｜ 083117 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083117.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083117.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083117.html
@@ -859,7 +859,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083301.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083301.html
 
-羊肉（熟） · 熟 ｜ 083302 ｜ 常规营养、氨基酸、脂肪酸
+羊肉（熟） ｜ 083302 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083302.html
@@ -869,12 +869,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083303.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083303.html
 
-羊肉串（烤） · 烤 ｜ 083304 ｜ 常规营养、氨基酸、脂肪酸
+羊肉串（烤） ｜ 083304 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083304.html
 
-羊肉串（炸） · 炸 ｜ 083305 ｜ 常规营养、氨基酸、脂肪酸
+羊肉串（炸） ｜ 083305 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083305.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083305.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083305.html
@@ -894,12 +894,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083308.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083308.html
 
-烧羊肉（五香） · 北京 · 数袋混合均匀打碎 · 熟。主要原料：羊肉、花生油、食盐等。正阳门牌 ｜ 083309 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+烧羊肉（五香、熟） · 北京 ｜ 083309 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083309.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083309.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083309.html
 
-羊肉串（生） · 生 · 青海 · 数袋混合均匀打碎 · 生。主要原料：羊后腿肉、白糖、精盐等。宝羊牌 ｜ 083310 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+羊肉串（生） · 青海 ｜ 083310 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083310.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083310.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083310.html
@@ -919,17 +919,17 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/084301.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/084301.html
 
-驴肉（卤） · 卤 ｜ 084302 ｜ 常规营养、氨基酸、脂肪酸
+驴肉（卤） ｜ 084302 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/084302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/084302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/084302.html
 
-驴肉（煮） · 煮 ｜ 084303 ｜ 常规营养、氨基酸、脂肪酸
+驴肉（煮） ｜ 084303 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/084303.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/084303.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/084303.html
 
-驴肉（五香） · 陕西 · 数袋混合均匀打碎 · 熟。主要原料：驴肉、精盐、白糖、味精等。宴友思牌 ｜ 084304 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+驴肉（五香、熟） · 陕西 ｜ 084304 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/084304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/084304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/084304.html
@@ -944,7 +944,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/085201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/085201.html
 
-马肉（卤） · 卤 ｜ 085301 ｜ 常规营养、氨基酸
+马肉（卤） ｜ 085301 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/085301.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/085301.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/085301.html
@@ -974,237 +974,237 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/089005.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/089005.html
 
-鹿肉（养殖梅花鹿） · 吉林 · 数袋混合均匀打碎 · 生，冷冻 ｜ 089006 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+鹿肉（养殖梅花鹿、生、冷冻） · 吉林 ｜ 089006 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/089006.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/089006.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/089006.html
 
-猪肉（后腿，土猪） · 北京 · 去骨，数份等量混合打匀 · 生、鲜 ｜ 081134 ｜ 脂肪酸
+猪肉（后腿，土猪、生、鲜、去骨） · 北京 ｜ 081134 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081134.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081134.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081134.html
 
-猪肉（后臀尖） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 081135 ｜ 脂肪酸
+猪肉（后臀尖、生、鲜） · 北京 ｜ 081135 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081135.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081135.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081135.html
 
-猪肉（后臀尖） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081136 ｜ 脂肪酸
+猪肉（后臀尖、生、鲜） · 湖北 ｜ 081136 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081136.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081136.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081136.html
 
-猪肉（后臀尖，关中黑猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081137 ｜ 脂肪酸
+猪肉（后臀尖，关中黑猪、生、鲜） · 陕西 ｜ 081137 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081137.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081137.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081137.html
 
-猪肉（后臀尖，白毛猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081138 ｜ 脂肪酸
+猪肉（后臀尖，白毛猪、生、鲜） · 陕西 ｜ 081138 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081138.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081138.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081138.html
 
-猪肉（后臀尖，山猪） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081139 ｜ 脂肪酸
+猪肉（后臀尖，山猪、生、鲜） · 湖北 ｜ 081139 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081139.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081139.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081139.html
 
-猪肉（后臀尖，生态野养黑山猪） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081140 ｜ 脂肪酸
+猪肉（后臀尖，生态野养黑山猪、生、鲜） · 湖北 ｜ 081140 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081140.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081140.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081140.html
 
-猪肉（里脊，关中黑猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081141 ｜ 脂肪酸
+猪肉（里脊，关中黑猪、生、鲜） · 陕西 ｜ 081141 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081141.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081141.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081141.html
 
-猪肉（里脊，白毛猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081142 ｜ 脂肪酸
+猪肉（里脊，白毛猪、生、鲜） · 陕西 ｜ 081142 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081142.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081142.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081142.html
 
-猪肉（里脊） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 081143 ｜ 脂肪酸
+猪肉（里脊、生、鲜） · 北京 ｜ 081143 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081143.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081143.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081143.html
 
-猪肉（里脊，山猪） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081144 ｜ 脂肪酸
+猪肉（里脊，山猪、生、鲜） · 湖北 ｜ 081144 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081144.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081144.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081144.html
 
-猪肉（里脊，生态野养黑山猪） · 湖北 · 去骨，数份等量混合打匀 · 生、鲜 ｜ 081145 ｜ 脂肪酸
+猪肉（里脊，生态野养黑山猪、生、鲜、去骨） · 湖北 ｜ 081145 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081145.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081145.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081145.html
 
-猪肉（排骨，关中黑猪） · 陕西 · 去骨，数份等量混合打匀 · 生、鲜 ｜ 081146 ｜ 脂肪酸
+猪肉（排骨，关中黑猪、生、鲜、去骨） · 陕西 ｜ 081146 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081146.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081146.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081146.html
 
-猪肉（排骨，白毛猪） · 陕西 · 去骨，数份等量混合打匀 · 生、鲜 ｜ 081147 ｜ 脂肪酸
+猪肉（排骨，白毛猪、生、鲜、去骨） · 陕西 ｜ 081147 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081147.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081147.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081147.html
 
-猪肉（前腿，土猪） · 北京 · 去骨，数份等量混合打匀 · 生、鲜 ｜ 081148 ｜ 脂肪酸
+猪肉（前腿，土猪、生、鲜、去骨） · 北京 ｜ 081148 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081148.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081148.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081148.html
 
-猪肉（前臀尖，鹏程） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 081149 ｜ 脂肪酸
+猪肉（前臀尖，鹏程、生、鲜） · 北京 ｜ 081149 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081149.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081149.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081149.html
 
-猪肉（通脊，鹏程） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 081150 ｜ 脂肪酸
+猪肉（通脊，鹏程、生、鲜） · 北京 ｜ 081150 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081150.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081150.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081150.html
 
-猪肉（五花肉，关中黑猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081151 ｜ 脂肪酸
+猪肉（五花肉，关中黑猪、生、鲜） · 陕西 ｜ 081151 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081151.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081151.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081151.html
 
-猪肉（五花肉，白毛猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081152 ｜ 脂肪酸
+猪肉（五花肉，白毛猪、生、鲜） · 陕西 ｜ 081152 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081152.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081152.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081152.html
 
-猪肉（五花肉，带皮） · 带皮 · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081153 ｜ 脂肪酸
+猪肉（五花肉，带皮、生、鲜） · 湖北 ｜ 081153 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081153.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081153.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081153.html
 
-猪肉（五花肉，带皮，生态野养黑山猪） · 带皮 · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081154 ｜ 脂肪酸
+猪肉（五花肉，带皮，生态野养黑山猪、生、鲜） · 湖北 ｜ 081154 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081154.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081154.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081154.html
 
-猪肉（五花肉，鹏程） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 081155 ｜ 脂肪酸
+猪肉（五花肉，鹏程、生、鲜） · 北京 ｜ 081155 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081155.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081155.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081155.html
 
-猪肉（五花肉，山猪） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081156 ｜ 脂肪酸
+猪肉（五花肉，山猪、生、鲜） · 湖北 ｜ 081156 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081156.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081156.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081156.html
 
-猪肉（五花肉，土猪） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 081157 ｜ 脂肪酸
+猪肉（五花肉，土猪、生、鲜） · 北京 ｜ 081157 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081157.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081157.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081157.html
 
-猪肉（小里脊，土猪） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 081158 ｜ 脂肪酸
+猪肉（小里脊，土猪、生、鲜） · 北京 ｜ 081158 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081158.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081158.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081158.html
 
-猪肉（猪腿，关中黑猪） · 陕西 · 去骨，数份等量混合打匀 · 生、鲜 ｜ 081159 ｜ 脂肪酸
+猪肉（猪腿，关中黑猪、生、鲜、去骨） · 陕西 ｜ 081159 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081159.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081159.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081159.html
 
-猪耳（关中黑猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081160 ｜ 脂肪酸
+猪耳（关中黑猪、生、鲜） · 陕西 ｜ 081160 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081160.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081160.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081160.html
 
-猪耳（白毛猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081161 ｜ 脂肪酸
+猪耳（白毛猪、生、鲜） · 陕西 ｜ 081161 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081161.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081161.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081161.html
 
-猪肉（肋排） · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 081162 ｜ 氨基酸
+猪肉（肋排、鲜肉、冷藏） · 上海 ｜ 081162 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081162.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081162.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081162.html
 
-猪肉（后臀尖） · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 081163 ｜ 氨基酸
+猪肉（后臀尖、鲜肉、冷藏） · 上海 ｜ 081163 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081163.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081163.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081163.html
 
-猪肉（里脊） · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 081164 ｜ 氨基酸
+猪肉（里脊、鲜肉、冷藏） · 上海 ｜ 081164 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081164.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081164.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081164.html
 
-猪肉（肋排） · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 081165 ｜ 氨基酸
+猪肉（肋排、鲜肉、冷藏） · 上海 ｜ 081165 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081165.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081165.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081165.html
 
-猪蹄膀 · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 081166 ｜ 氨基酸
+猪蹄膀（鲜肉、冷藏） · 上海 ｜ 081166 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081166.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081166.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081166.html
 
-猪蹄 · 上海 · 剪碎 · 鲜肉、冷藏 ｜ 081167 ｜ 氨基酸
+猪蹄（鲜肉、冷藏） · 上海 ｜ 081167 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081167.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081167.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081167.html
 
-猪肝 · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 081217 ｜ 脂肪酸
+猪肝（生、鲜） · 北京 ｜ 081217 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081217.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081217.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081217.html
 
-猪肝 · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081218 ｜ 脂肪酸
+猪肝（生、鲜） · 湖北 ｜ 081218 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081218.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081218.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081218.html
 
-猪肝（关中黑猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081219 ｜ 脂肪酸
+猪肝（关中黑猪、生、鲜） · 陕西 ｜ 081219 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081219.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081219.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081219.html
 
-猪肝（白毛猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081220 ｜ 脂肪酸
+猪肝（白毛猪、生、鲜） · 陕西 ｜ 081220 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081220.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081220.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081220.html
 
-猪肝（山猪） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081221 ｜ 脂肪酸
+猪肝（山猪、生、鲜） · 湖北 ｜ 081221 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081221.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081221.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081221.html
 
-猪肝（生态野养黑山猪） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081222 ｜ 脂肪酸
+猪肝（生态野养黑山猪、生、鲜） · 湖北 ｜ 081222 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081222.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081222.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081222.html
 
-猪肾 · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081223 ｜ 脂肪酸
+猪肾（生、鲜） · 湖北 ｜ 081223 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081223.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081223.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081223.html
 
-猪肾（关中黑猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081224 ｜ 脂肪酸
+猪肾（关中黑猪、生、鲜） · 陕西 ｜ 081224 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081224.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081224.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081224.html
 
-猪肾（白毛猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081225 ｜ 脂肪酸
+猪肾（白毛猪、生、鲜） · 陕西 ｜ 081225 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081225.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081225.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081225.html
 
-猪肾（生态野养黑山猪） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081226 ｜ 脂肪酸
+猪肾（生态野养黑山猪、生、鲜） · 湖北 ｜ 081226 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081226.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081226.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081226.html
 
-猪肝 · 上海 · 匀浆 · 鲜、冷藏 ｜ 081227 ｜ 氨基酸
+猪肝（鲜、冷藏） · 上海 ｜ 081227 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081227.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081227.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081227.html
 
-猪肾 · 上海 · 匀浆 · 鲜、冷藏 ｜ 081228 ｜ 氨基酸
+猪肾（鲜、冷藏） · 上海 ｜ 081228 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081228.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081228.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081228.html
@@ -1214,92 +1214,92 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081327.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081327.html
 
-牛肉（东来顺） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 082123 ｜ 脂肪酸
+牛肉（东来顺、生、鲜） · 北京 ｜ 082123 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082123.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082123.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082123.html
 
-牛肉（肥牛片） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 082124 ｜ 脂肪酸
+牛肉（肥牛片、生、鲜） · 北京 ｜ 082124 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082124.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082124.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082124.html
 
-牛肉（里脊） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 082125 ｜ 脂肪酸
+牛肉（里脊、生、鲜） · 北京 ｜ 082125 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082125.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082125.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082125.html
 
-牛肉（里脊） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 082126 ｜ 脂肪酸
+牛肉（里脊、生、鲜） · 湖北 ｜ 082126 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082126.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082126.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082126.html
 
-牛肉（里脊，东来顺） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 082127 ｜ 脂肪酸
+牛肉（里脊，东来顺、生、鲜） · 北京 ｜ 082127 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082127.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082127.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082127.html
 
-牛肉（牛腱） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 082128 ｜ 脂肪酸
+牛肉（牛腱、生、鲜） · 北京 ｜ 082128 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082128.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082128.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082128.html
 
-牛肉（牛腱） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 082129 ｜ 脂肪酸
+牛肉（牛腱、生、鲜） · 湖北 ｜ 082129 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082129.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082129.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082129.html
 
-牛肉（牛里脊） · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 082130 ｜ 氨基酸
+牛肉（牛里脊、鲜肉、冷藏） · 上海 ｜ 082130 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082130.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082130.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082130.html
 
-牛肉（牛腱） · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 082131 ｜ 氨基酸
+牛肉（牛腱、鲜肉、冷藏） · 上海 ｜ 082131 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082131.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082131.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082131.html
 
-牛肉（牛腩） · 上海 · 打碎机粉碎 · 鲜肉、冷藏 ｜ 082132 ｜ 氨基酸
+牛肉（牛腩、鲜肉、冷藏） · 上海 ｜ 082132 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082132.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082132.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082132.html
 
-牛蹄筋 · 上海 · 剪碎 · 鲜肉、冷藏 ｜ 082133 ｜ 氨基酸
+牛蹄筋（鲜肉、冷藏） · 上海 ｜ 082133 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082133.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082133.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082133.html
 
-牛舌 · 上海 · 打碎机粉碎 · 鲜肉、冷藏 ｜ 082211 ｜ 氨基酸
+牛舌（鲜肉、冷藏） · 上海 ｜ 082211 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082211.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082211.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082211.html
 
-羊肉（后腿） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 083118 ｜ 脂肪酸
+羊肉（后腿、生、鲜） · 北京 ｜ 083118 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083118.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083118.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083118.html
 
-羊肉（前腿） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 083119 ｜ 脂肪酸
+羊肉（前腿、生、鲜） · 北京 ｜ 083119 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083119.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083119.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083119.html
 
-羊肉（羊肉片） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 083120 ｜ 脂肪酸
+羊肉（羊肉片、生、鲜） · 北京 ｜ 083120 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083120.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083120.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083120.html
 
-羊肉 · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 083121 ｜ 氨基酸
+羊肉（鲜肉、冷藏） · 上海 ｜ 083121 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083121.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083121.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083121.html
 
-羊肉（羊腿肉） · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 083122 ｜ 氨基酸
+羊肉（羊腿肉、鲜肉、冷藏） · 上海 ｜ 083122 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083122.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083122.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083122.html
 
-羊肝 · 上海 · 匀浆 · 鲜、冷藏 ｜ 083210 ｜ 氨基酸
+羊肝（鲜、冷藏） · 上海 ｜ 083210 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/083210.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/083210.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/083210.html
@@ -1354,7 +1354,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002268.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002268.html
 
-午餐肉（罐头） · 罐头 ｜ SAMPLE-002269 ｜ 碘
+午餐肉（罐头） ｜ SAMPLE-002269 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002269.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002269.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002269.html
@@ -1364,7 +1364,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002270.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002270.html
 
-猪肝（卤） · 卤 ｜ SAMPLE-002271 ｜ 碘
+猪肝（卤） ｜ SAMPLE-002271 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002271.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002271.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002271.html
@@ -1384,7 +1384,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002274.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002274.html
 
-火腿（罐头） · 罐头 ｜ SAMPLE-002275 ｜ 碘
+火腿（罐头） ｜ SAMPLE-002275 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002275.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002275.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002275.html
@@ -1404,7 +1404,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002278.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002278.html
 
-羊肝（卤） · 卤 ｜ SAMPLE-002279 ｜ 碘
+羊肝（卤） ｜ SAMPLE-002279 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002279.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002279.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002279.html
@@ -1449,7 +1449,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007160.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007160.html
 
-猪肝（卤） · 卤 ｜ SAMPLE-007161 ｜ 碘
+猪肝（卤） ｜ SAMPLE-007161 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007161.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007161.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007161.html
@@ -1479,7 +1479,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007166.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007166.html
 
-火腿（罐头） · 罐头 ｜ SAMPLE-007167 ｜ 碘
+火腿（罐头） ｜ SAMPLE-007167 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007167.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007167.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007167.html
@@ -1519,7 +1519,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007174.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007174.html
 
-午餐肉（罐头） · 罐头 ｜ SAMPLE-007175 ｜ 碘
+午餐肉（罐头） ｜ SAMPLE-007175 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007175.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007175.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007175.html
@@ -1554,7 +1554,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007181.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007181.html
 
-羊肝（卤） · 卤 ｜ SAMPLE-007182 ｜ 碘
+羊肝（卤） ｜ SAMPLE-007182 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007182.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007182.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007182.html
@@ -1679,7 +1679,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007585.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007585.html
 
-牛肉（炖） · 炖 ｜ SAMPLE-007586 ｜ 叶酸
+牛肉（炖） ｜ SAMPLE-007586 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007586.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007586.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007586.html
@@ -1719,82 +1719,82 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007593.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007593.html
 
-猪肉（预制、肥瘦，熟） · 熟 ｜ SAMPLE-007825 ｜ 胆碱分项
+猪肉（预制、肥瘦，熟） ｜ SAMPLE-007825 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007825.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007825.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007825.html
 
-猪肉（预制，肥瘦） · 生 ｜ SAMPLE-007826 ｜ 胆碱分项
+猪肉（预制，肥瘦） ｜ SAMPLE-007826 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007826.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007826.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007826.html
 
-猪肉（肥瘦） · 生 ｜ SAMPLE-007827 ｜ 胆碱分项
+猪肉（肥瘦） ｜ SAMPLE-007827 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007827.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007827.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007827.html
 
-猪肉（肥瘦，熟） · 熟 ｜ SAMPLE-007828 ｜ 胆碱分项
+猪肉（肥瘦，熟） ｜ SAMPLE-007828 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007828.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007828.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007828.html
 
-猪肉（里脊） · 生 ｜ SAMPLE-007829 ｜ 胆碱分项
+猪肉（里脊） ｜ SAMPLE-007829 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007829.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007829.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007829.html
 
-猪肉（里脊，烤） · 烤 ｜ SAMPLE-007830 ｜ 胆碱分项
+猪肉（里脊，烤） ｜ SAMPLE-007830 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007830.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007830.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007830.html
 
-猪肉（上肩，瘦） · 生 ｜ SAMPLE-007831 ｜ 胆碱分项
+猪肉（上肩，瘦） ｜ SAMPLE-007831 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007831.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007831.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007831.html
 
-猪肉（上肩，瘦，炖） · 炖 ｜ SAMPLE-007832 ｜ 胆碱分项
+猪肉（上肩，瘦，炖） ｜ SAMPLE-007832 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007832.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007832.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007832.html
 
-猪肉（上腰，去骨） · 去骨、生 ｜ SAMPLE-007833 ｜ 胆碱分项
+猪肉（上腰，去骨） ｜ SAMPLE-007833 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007833.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007833.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007833.html
 
-猪肉（上腰，去骨，烤） · 去骨、烤 ｜ SAMPLE-007834 ｜ 胆碱分项
+猪肉（上腰，去骨，烤） ｜ SAMPLE-007834 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007834.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007834.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007834.html
 
-猪肉馅 · 生 ｜ SAMPLE-007835 ｜ 胆碱分项
+猪肉馅 ｜ SAMPLE-007835 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007835.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007835.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007835.html
 
-猪肉馅（熟） · 熟 ｜ SAMPLE-007836 ｜ 胆碱分项
+猪肉馅（熟） ｜ SAMPLE-007836 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007836.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007836.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007836.html
 
-猪蹄（腌） · 腌 ｜ SAMPLE-007837 ｜ 胆碱分项
+猪蹄（腌） ｜ SAMPLE-007837 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007837.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007837.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007837.html
 
-牛排（颈脊肉，烤） · 烤 ｜ SAMPLE-007838 ｜ 胆碱分项
+牛排（颈脊肉，烤） ｜ SAMPLE-007838 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007838.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007838.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007838.html
 
-牛排（颈脊肉） · 生 ｜ SAMPLE-007839 ｜ 胆碱分项
+牛排（颈脊肉） ｜ SAMPLE-007839 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007839.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007839.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007839.html
 
-牛肉馅（喂草） · 生 ｜ SAMPLE-007840 ｜ 胆碱分项
+牛肉馅（喂草） ｜ SAMPLE-007840 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007840.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007840.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007840.html
@@ -1804,12 +1804,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007841.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007841.html
 
-羊肉（烤） · 烤 ｜ SAMPLE-007842 ｜ 胆碱分项
+羊肉（烤） ｜ SAMPLE-007842 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007842.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007842.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007842.html
 
-猪肥肠（熟） · 熟 · 黑龙江 ｜ SAMPLE-008144 ｜ 嘌呤
+猪肥肠（熟） · 黑龙江 ｜ SAMPLE-008144 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008144.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008144.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008144.html
@@ -1824,7 +1824,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008146.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008146.html
 
-猪肚（熟） · 熟 · 黑龙江 ｜ SAMPLE-008147 ｜ 嘌呤
+猪肚（熟） · 黑龙江 ｜ SAMPLE-008147 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008147.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008147.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008147.html
@@ -1844,7 +1844,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008150.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008150.html
 
-猪舌（熟） · 熟 · 黑龙江 ｜ SAMPLE-008151 ｜ 嘌呤
+猪舌（熟） · 黑龙江 ｜ SAMPLE-008151 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008151.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008151.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008151.html
@@ -1854,7 +1854,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008152.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008152.html
 
-野猪肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008153 ｜ 嘌呤
+野猪肉（熟） · 黑龙江 ｜ SAMPLE-008153 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008153.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008153.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008153.html
@@ -1864,7 +1864,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008154.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008154.html
 
-猪手（熟） · 熟 · 黑龙江 ｜ SAMPLE-008155 ｜ 嘌呤
+猪手（熟） · 黑龙江 ｜ SAMPLE-008155 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008155.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008155.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008155.html
@@ -1874,12 +1874,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008156.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008156.html
 
-叉烧肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008157 ｜ 嘌呤
+叉烧肉（熟） · 黑龙江 ｜ SAMPLE-008157 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008157.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008157.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008157.html
 
-猪耳朵（熟） · 熟 · 黑龙江 ｜ SAMPLE-008158 ｜ 嘌呤
+猪耳朵（熟） · 黑龙江 ｜ SAMPLE-008158 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008158.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008158.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008158.html
@@ -1959,42 +1959,42 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008173.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008173.html
 
-羊肝（生） · 生 · 黑龙江 ｜ SAMPLE-008174 ｜ 嘌呤
+羊肝（生） · 黑龙江 ｜ SAMPLE-008174 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008174.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008174.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008174.html
 
-羊肝（熟） · 熟 · 黑龙江 ｜ SAMPLE-008175 ｜ 嘌呤
+羊肝（熟） · 黑龙江 ｜ SAMPLE-008175 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008175.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008175.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008175.html
 
-羊肉串（熟） · 熟 · 黑龙江 ｜ SAMPLE-008176 ｜ 嘌呤
+羊肉串（熟） · 黑龙江 ｜ SAMPLE-008176 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008176.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008176.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008176.html
 
-羊肉（生） · 生 · 黑龙江 ｜ SAMPLE-008177 ｜ 嘌呤
+羊肉（生） · 黑龙江 ｜ SAMPLE-008177 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008177.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008177.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008177.html
 
-驴肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008178 ｜ 嘌呤
+驴肉（熟） · 黑龙江 ｜ SAMPLE-008178 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008178.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008178.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008178.html
 
-兔肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008179 ｜ 嘌呤
+兔肉（熟） · 黑龙江 ｜ SAMPLE-008179 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008179.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008179.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008179.html
 
-狗肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008180 ｜ 嘌呤
+狗肉（熟） · 黑龙江 ｜ SAMPLE-008180 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008180.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008180.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008180.html
 
-梅花鹿肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008181 ｜ 嘌呤
+梅花鹿肉（熟） · 黑龙江 ｜ SAMPLE-008181 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008181.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008181.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008181.html
@@ -2009,7 +2009,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008183.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008183.html
 
-鸡肚（熟） · 熟 · 黑龙江 ｜ SAMPLE-008184 ｜ 嘌呤
+鸡肚（熟） · 黑龙江 ｜ SAMPLE-008184 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008184.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008184.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008184.html
@@ -2024,7 +2024,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008186.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008186.html
 
-烧鸡（熟） · 熟 · 黑龙江 ｜ SAMPLE-008187 ｜ 嘌呤
+烧鸡（熟） · 黑龙江 ｜ SAMPLE-008187 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008187.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008187.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008187.html
@@ -2034,7 +2034,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008188.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008188.html
 
-乌鸡肉（生） · 生 · 黑龙江 ｜ SAMPLE-008189 ｜ 嘌呤
+乌鸡肉（生） · 黑龙江 ｜ SAMPLE-008189 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008189.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008189.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008189.html
@@ -2044,42 +2044,42 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008190.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008190.html
 
-乌鸡肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008191 ｜ 嘌呤
+乌鸡肉（熟） · 黑龙江 ｜ SAMPLE-008191 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008191.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008191.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008191.html
 
-鸭肝（熟）（北京） · 熟 · 北京 ｜ SAMPLE-008192 ｜ 嘌呤
+鸭肝（熟）（北京） ｜ SAMPLE-008192 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008192.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008192.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008192.html
 
-鸭肠（熟） · 熟 · 黑龙江 ｜ SAMPLE-008193 ｜ 嘌呤
+鸭肠（熟） · 黑龙江 ｜ SAMPLE-008193 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008193.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008193.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008193.html
 
-鸭胗（熟） · 熟 · 黑龙江 ｜ SAMPLE-008194 ｜ 嘌呤
+鸭胗（熟） · 黑龙江 ｜ SAMPLE-008194 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008194.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008194.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008194.html
 
-鸭脑（熟） · 熟 · 黑龙江 ｜ SAMPLE-008195 ｜ 嘌呤
+鸭脑（熟） · 黑龙江 ｜ SAMPLE-008195 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008195.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008195.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008195.html
 
-烧鸭（熟） · 熟 · 黑龙江 ｜ SAMPLE-008196 ｜ 嘌呤
+烧鸭（熟） · 黑龙江 ｜ SAMPLE-008196 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008196.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008196.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008196.html
 
-烧鸭（熟，北京） · 熟 · 北京 ｜ SAMPLE-008197 ｜ 嘌呤
+烧鸭（熟，北京） ｜ SAMPLE-008197 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008197.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008197.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008197.html
 
-鹅肝（熟） · 熟 · 黑龙江 ｜ SAMPLE-008198 ｜ 嘌呤
+鹅肝（熟） · 黑龙江 ｜ SAMPLE-008198 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008198.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008198.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008198.html
@@ -2089,22 +2089,22 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008199.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008199.html
 
-鹅心（熟） · 熟 · 黑龙江 ｜ SAMPLE-008200 ｜ 嘌呤
+鹅心（熟） · 黑龙江 ｜ SAMPLE-008200 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008200.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008200.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008200.html
 
-鹅胗（熟） · 熟 · 黑龙江 ｜ SAMPLE-008201 ｜ 嘌呤
+鹅胗（熟） · 黑龙江 ｜ SAMPLE-008201 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008201.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008201.html
 
-鹅胗（生） · 生 · 黑龙江 ｜ SAMPLE-008202 ｜ 嘌呤
+鹅胗（生） · 黑龙江 ｜ SAMPLE-008202 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008202.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008202.html
 
-鹅脑（熟） · 熟 · 黑龙江 ｜ SAMPLE-008203 ｜ 嘌呤
+鹅脑（熟） · 黑龙江 ｜ SAMPLE-008203 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008203.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008203.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008203.html

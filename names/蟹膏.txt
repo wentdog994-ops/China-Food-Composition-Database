@@ -1,5 +1,5 @@
 蟹膏
-蟹膏（大闸蟹，蒸） · 蒸 · 样品混合匀样 · 黄色膏体 ｜ 123302 ｜ 常规营养、氨基酸
+蟹膏（大闸蟹，蒸） ｜ 123302 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123302.html

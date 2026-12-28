@@ -1,5 +1,5 @@
 沙葱
-野葱（鲜）[沙葱，麦葱] · 沙葱 · 麦葱 · 鲜 ｜ 048059 ｜ 常规营养
+野葱（鲜）[沙葱，麦葱] · 沙葱 · 麦葱 ｜ 048059 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048059.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048059.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048059.html

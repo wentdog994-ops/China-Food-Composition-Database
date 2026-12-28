@@ -1,5 +1,5 @@
 纯牛奶（低脂，新西兰天然恒田园低脂牛奶）
-纯牛奶（低脂，新西兰恒天然田园低脂牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101158 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（低脂，新西兰恒天然田园低脂牛奶） ｜ 101158 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101158.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101158.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101158.html

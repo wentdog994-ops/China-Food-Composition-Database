@@ -1,5 +1,5 @@
 Winter bamboo shoot
-冬笋（鲜） · 鲜 ｜ 045405 ｜ 常规营养
+冬笋（鲜） ｜ 045405 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045405.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045405.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045405.html

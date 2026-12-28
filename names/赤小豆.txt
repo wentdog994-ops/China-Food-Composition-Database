@@ -1,5 +1,5 @@
 赤小豆
-赤小豆（干）[小豆，红小豆] · 小豆 · 红小豆 · 干制 ｜ 033101 ｜ 常规营养、氨基酸、脂肪酸
+赤小豆（干）[小豆，红小豆] · 小豆 · 红小豆 ｜ 033101 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/033101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/033101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/033101.html
@@ -31,7 +31,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003383.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003383.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003383.html
-赤小豆（生） · 生 ｜ SAMPLE-003672 ｜ 大豆异黄酮
+赤小豆（生） ｜ SAMPLE-003672 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003672.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003672.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003672.html

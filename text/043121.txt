@@ -1,7 +1,8 @@
 查询编号　043121
 食物编码　043121
 食材ID　FOOD-001884
-名称　辣椒（小红尖辣椒）
+名称　辣椒（小红尖辣椒、生、鲜、去蒂）
+原名　辣椒（小红尖辣椒）
 分类　蔬菜类及制品 / 茄果、瓜菜类
 英文名　Chilli or hot pepper, red, small, raw
 拉丁学名　Capsicum frutescens

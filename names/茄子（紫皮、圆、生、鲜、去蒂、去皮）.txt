@@ -1,0 +1,5 @@
+茄子（紫皮、圆、生、鲜、去蒂、去皮）
+茄子（紫皮、圆、生、鲜、去蒂、去皮） ｜ 043117 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043117.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043117.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043117.html

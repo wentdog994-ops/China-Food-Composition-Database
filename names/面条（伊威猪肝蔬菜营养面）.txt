@@ -1,5 +1,5 @@
 面条（伊威猪肝蔬菜营养面）
-面条（伊威猪肝蔬菜营养面） · 上海 · 超市购买 ｜ 134706 ｜ 常规营养
+面条（伊威猪肝蔬菜营养面） · 上海 ｜ 134706 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134706.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134706.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134706.html

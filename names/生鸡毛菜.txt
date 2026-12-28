@@ -1,0 +1,5 @@
+生鸡毛菜
+鸡毛菜（生、鲜） ｜ 045122 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045122.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045122.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045122.html

@@ -1,5 +1,5 @@
 灰灰菜（干，藜）
-灰灰菜（干，藜） · 干制 · 陕西 · 三个采样点样品混合匀浆 · 干。见附图 ｜ 048087 ｜ 常规营养
+灰灰菜（干，藜） · 陕西 ｜ 048087 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048087.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048087.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048087.html

@@ -1,0 +1,5 @@
+牛肉（清香、熟）
+牛肉（清香、熟） · 北京 ｜ 082308 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082308.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082308.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082308.html

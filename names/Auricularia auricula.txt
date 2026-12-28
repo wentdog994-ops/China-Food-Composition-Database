@@ -1,17 +1,17 @@
 Auricularia auricula
-木耳（干）[黑木耳，云耳] · 黑木耳 · 云耳 · 干制 ｜ 051013 ｜ 常规营养、氨基酸、脂肪酸
+木耳（干）[黑木耳，云耳] · 黑木耳 · 云耳 ｜ 051013 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051013.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051013.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051013.html
-木耳（水发）[黑木耳，云耳] · 黑木耳 · 云耳 · 水发 ｜ 051014 ｜ 常规营养、氨基酸、脂肪酸
+木耳（水发）[黑木耳，云耳] · 黑木耳 · 云耳 ｜ 051014 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051014.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051014.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051014.html
-木耳（黑，鲜，代表值）［云耳］ · 云耳 · 鲜 ｜ SAMPLE-002226 ｜ 碘
+木耳（黑，鲜，代表值）［云耳］ · 云耳 ｜ SAMPLE-002226 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002226.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002226.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002226.html
-木耳（黑，干） · 干制 ｜ SAMPLE-002227 ｜ 碘
+木耳（黑，干） ｜ SAMPLE-002227 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002227.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002227.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002227.html
@@ -19,11 +19,11 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002522.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002522.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002522.html
-木耳（代表值，黑，鲜）［云耳］ · 云耳 · 鲜 ｜ SAMPLE-007107 ｜ 碘
+木耳（代表值，黑，鲜）［云耳］ · 云耳 ｜ SAMPLE-007107 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007107.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007107.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007107.html
-木耳（黑，干） · 干制 ｜ SAMPLE-007108 ｜ 碘
+木耳（黑，干） ｜ SAMPLE-007108 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007108.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007108.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007108.html
@@ -31,7 +31,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007525.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007525.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007525.html
-木耳（干） · 干制 · 黑龙江 ｜ SAMPLE-008072 ｜ 嘌呤
+木耳（干） · 黑龙江 ｜ SAMPLE-008072 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008072.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008072.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008072.html

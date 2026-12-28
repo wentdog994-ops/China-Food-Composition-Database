@@ -1,0 +1,9 @@
+猪肉（后臀尖、生、鲜）
+猪肉（后臀尖、生、鲜） · 北京 ｜ 081135 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081135.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081135.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081135.html
+猪肉（后臀尖、生、鲜） · 湖北 ｜ 081136 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081136.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081136.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081136.html

@@ -1,5 +1,5 @@
 莜麦面
-莜麦面 · 山西 · 数包等量混合均匀磨碎 · 太后香牌 ｜ 019011 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+莜麦面 · 山西 ｜ 019011 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019011.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019011.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019011.html

@@ -1,0 +1,5 @@
+去壳花蟹
+花蟹（熟、隔水蒸、去壳、去内脏） · 深圳 ｜ 123014 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123014.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123014.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123014.html

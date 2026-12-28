@@ -1,5 +1,5 @@
 大豆（生，韩国）
-大豆（生，韩国） · 生 ｜ SAMPLE-003661 ｜ 大豆异黄酮
+大豆（生，韩国） ｜ SAMPLE-003661 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003661.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003661.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003661.html

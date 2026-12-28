@@ -1,0 +1,25 @@
+猪肉（生、肥瘦肉、去皮）
+猪肉（前臀尖，杜长大猪、生、肥瘦肉、去皮） · 河北 ｜ 081121 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081121.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081121.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081121.html
+猪肉（前臀尖，良杂猪、生、肥瘦肉、去皮） · 河北 ｜ 081122 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081122.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081122.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081122.html
+猪肉（后臀尖，杜长大猪、生、肥瘦肉、去皮） · 河北 ｜ 081123 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081123.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081123.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081123.html
+猪肉（后臀尖，良杂猪、生、肥瘦肉、去皮） · 河北 ｜ 081124 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081124.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081124.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081124.html
+猪肉（硬肋，杜长大猪、生、肥瘦肉、去皮） · 河北 ｜ 081125 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081125.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081125.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081125.html
+猪肉（硬肋，良杂猪、生、肥瘦肉、去皮） · 河北 ｜ 081126 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081126.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081126.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081126.html

@@ -1,5 +1,9 @@
 驴肉（熟）
-驴肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008178 ｜ 嘌呤
+驴肉（五香、熟） · 陕西 ｜ 084304 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/084304.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/084304.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/084304.html
+驴肉（熟） · 黑龙江 ｜ SAMPLE-008178 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008178.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008178.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008178.html

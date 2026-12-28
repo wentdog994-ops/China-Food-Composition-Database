@@ -1,0 +1,49 @@
+纯牛奶（超高温灭菌）
+纯牛奶（全脂，光明牌、超高温灭菌） · 上海 ｜ 101105 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101105.html
+纯牛奶（全脂，乐百氏牌、超高温灭菌） · 广东 ｜ 101106 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101106.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101106.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101106.html
+纯牛奶（全脂，帕玛拉特牌、超高温灭菌） · 天津 ｜ 101107 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101107.html
+纯牛奶（全脂，三元牌、超高温灭菌） · 北京 ｜ 101108 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101108.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101108.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101108.html
+纯牛奶（全脂，完达山牌、超高温灭菌） · 黑龙江 ｜ 101109 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101109.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101109.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101109.html
+纯牛奶（全脂，龙丹牌、超高温灭菌） · 黑龙江 ｜ 101110 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101110.html
+纯牛奶（全脂，蒙牛牌、超高温灭菌） · 内蒙古 ｜ 101111 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101111.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101111.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101111.html
+纯牛奶（全脂，新南洋牌、超高温灭菌） · 北京 ｜ 101112 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101112.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101112.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101112.html
+纯牛奶（全脂，帕玛拉特、超高温灭菌） · 天津 ｜ 101113 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101113.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101113.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101113.html
+纯牛奶（全脂，伊利牌、超高温灭菌） · 内蒙古 ｜ 101114 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101114.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101114.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101114.html
+纯牛奶（低脂，帕玛拉特、超高温灭菌） · 天津 ｜ 101152 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101152.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101152.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101152.html
+纯牛奶（脱脂，帕玛拉特、超高温灭菌） · 天津 ｜ 101161 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101161.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101161.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101161.html

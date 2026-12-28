@@ -1,5 +1,5 @@
 刺五加尖
-刺五加尖 · 云南 · 三个采样点样品混合匀浆 · 条状带刺茎叶。见附图 ｜ 048085 ｜ 常规营养
+刺五加尖 · 云南 ｜ 048085 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048085.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048085.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048085.html

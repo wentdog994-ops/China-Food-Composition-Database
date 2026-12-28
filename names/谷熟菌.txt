@@ -1,5 +1,5 @@
 谷熟菌
-红奶浆菌[多汁乳菇、谷熟菌] · 多汁乳菇 · 谷熟菌 · 云南 · 见附图 ｜ 051033 ｜ 常规营养、氨基酸
+红奶浆菌[多汁乳菇、谷熟菌] · 多汁乳菇 · 谷熟菌 · 云南 ｜ 051033 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051033.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051033.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051033.html

@@ -1,13 +1,13 @@
 茶籽油（丰益研发中心）
-茶籽油 · 防城港（原料） · 数桶混合 · 液态 ｜ 192167 ｜ 脂肪酸
+茶籽油 · 防城港（原料） ｜ 192167 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192167.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192167.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192167.html
-茶籽油 · 上海（原料） · 数桶混合 · 液态 ｜ 192168 ｜ 脂肪酸
+茶籽油 · 上海（原料） ｜ 192168 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192168.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192168.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192168.html
-茶籽油 · 岳阳（原料） · 数桶混合 · 液态 ｜ 192169 ｜ 脂肪酸
+茶籽油 · 岳阳（原料） ｜ 192169 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192169.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192169.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192169.html

@@ -1,0 +1,5 @@
+莲藕（生、鲜、去节）
+藕（生、鲜、去节）[莲藕] · 莲藕 ｜ 046010 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/046010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/046010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/046010.html

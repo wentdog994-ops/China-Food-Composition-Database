@@ -1,0 +1,5 @@
+去壳口虾蛄
+口虾蛄（去壳）[皮皮虾] · 皮皮虾 ｜ 122119 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122119.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122119.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122119.html

@@ -1,5 +1,5 @@
 山羊奶
-山羊奶（鲜，牧民家） · 鲜 ｜ 101211 ｜ 氨基酸
+山羊奶（鲜，牧民家） ｜ 101211 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101211.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101211.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101211.html

@@ -1,5 +1,5 @@
 荞菜
-荞菜（鲜）[野荞] · 野荞 · 鲜 ｜ 048074 ｜ 常规营养
+荞菜（鲜）[野荞] · 野荞 ｜ 048074 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048074.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048074.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048074.html

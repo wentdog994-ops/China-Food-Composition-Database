@@ -1,0 +1,5 @@
+冷冻黄鱼
+黄鱼（小黄花鱼、生、冷冻、去鳞） · 浙江 ｜ 121242 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121242.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121242.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121242.html

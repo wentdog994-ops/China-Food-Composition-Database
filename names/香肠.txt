@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081413.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081413.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081413.html
-香肠（罐头） · 罐头 ｜ 081414 ｜ 常规营养、氨基酸
+香肠（罐头） ｜ 081414 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081414.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081414.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081414.html

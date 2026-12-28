@@ -1,5 +1,5 @@
 Friedchicken mushroom
-北风菌[荷叶离褶伞、一窝羊] · 荷叶离褶伞 · 一窝羊 · 云南 · 见附图 ｜ 051029 ｜ 常规营养
+北风菌[荷叶离褶伞、一窝羊] · 荷叶离褶伞 · 一窝羊 · 云南 ｜ 051029 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051029.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051029.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051029.html

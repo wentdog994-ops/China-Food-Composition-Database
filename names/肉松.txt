@@ -1,5 +1,5 @@
 肉松
-肉松（伊威婴幼儿纯肉松） · 福州 · 超市购买 ｜ 135604 ｜ 常规营养
+肉松（伊威婴幼儿纯肉松） · 福州 ｜ 135604 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/135604.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/135604.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/135604.html

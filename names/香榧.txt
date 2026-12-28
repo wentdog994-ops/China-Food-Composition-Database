@@ -1,9 +1,9 @@
 香榧
-香榧（熟） · 熟 · 浙江 · 去壳，数包混合磨碎 · 带壳，加盐。幸良贡宝牌 ｜ 071040 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+香榧（熟、加盐、去壳） · 浙江 ｜ 071040 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071040.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071040.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071040.html
-香榧（熟，干，绍兴诸暨枫桥） · 熟、干制 · 浙江 ｜ SAMPLE-008132 ｜ 嘌呤
+香榧（熟，干，绍兴诸暨枫桥） · 浙江 ｜ SAMPLE-008132 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008132.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008132.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008132.html

@@ -1,5 +1,5 @@
 葡萄汁（亨氏葡萄汁1阶段）
-葡萄汁（亨氏葡萄汁1阶段） · 青岛 · 超市购买 ｜ 135803 ｜ 常规营养
+葡萄汁（亨氏葡萄汁1阶段） · 青岛 ｜ 135803 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/135803.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/135803.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/135803.html

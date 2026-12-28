@@ -1,5 +1,5 @@
 Macrobrachium rosenbergii
-罗氏沼虾 · 去壳，样品混合匀样 · 鲜 ｜ 122120 ｜ 常规营养、氨基酸
+罗氏沼虾（鲜、去壳） ｜ 122120 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122120.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122120.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122120.html

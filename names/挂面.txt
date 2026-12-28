@@ -11,7 +11,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011302.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011304.html
-挂面（富强粉） · 数包等量混合均匀磨碎 · 主要原料：小麦面粉、食盐等。生 ｜ 011313 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+挂面（富强粉） ｜ 011313 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011313.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011313.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011313.html

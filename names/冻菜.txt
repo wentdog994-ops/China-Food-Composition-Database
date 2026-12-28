@@ -1,5 +1,5 @@
 冻菜
-海冻菜（干）[石花菜，冻菜] · 石花菜 · 冻菜 · 干制 ｜ 052005 ｜ 常规营养
+海冻菜（干）[石花菜，冻菜] · 石花菜 · 冻菜 ｜ 052005 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052005.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052005.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052005.html

@@ -1,0 +1,5 @@
+梭子蟹（母，蒸、去壳）
+梭子蟹（母，蒸、去壳） ｜ 123307 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123307.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123307.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123307.html

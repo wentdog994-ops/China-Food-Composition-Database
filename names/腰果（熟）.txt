@@ -1,9 +1,9 @@
 腰果（熟）
-腰果（熟） · 熟 · 数包混合磨碎 · 加盐 ｜ 071036 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+腰果（熟、加盐） ｜ 071036 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071036.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071036.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071036.html
-腰果（熟） · 熟 · 黑龙江 ｜ SAMPLE-008128 ｜ 嘌呤
+腰果（熟） · 黑龙江 ｜ SAMPLE-008128 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008128.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008128.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008128.html

@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031507.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031507.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031507.html
-腐竹 · 广西 · 数包混合均匀磨碎 · 主要原料：黄豆等。象山牌 ｜ 031528 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+腐竹 · 广西 ｜ 031528 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031528.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031528.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031528.html
@@ -11,11 +11,11 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031528.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002433.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002433.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002433.html
-腐竹（熟） · 熟 ｜ SAMPLE-003708 ｜ 大豆异黄酮
+腐竹（熟） ｜ SAMPLE-003708 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003708.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003708.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003708.html
-腐竹（生） · 生 ｜ SAMPLE-003709 ｜ 大豆异黄酮
+腐竹（生） ｜ SAMPLE-003709 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003709.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003709.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003709.html

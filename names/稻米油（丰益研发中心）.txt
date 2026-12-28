@@ -1,13 +1,13 @@
 稻米油（丰益研发中心）
-稻米油 · 上海（原料） · 数桶混合 · 液态 ｜ 192181 ｜ 脂肪酸
+稻米油 · 上海（原料） ｜ 192181 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192181.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192181.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192181.html
-稻米油 · 秦皇岛（原料） · 数桶混合 · 液态 ｜ 192182 ｜ 脂肪酸
+稻米油 · 秦皇岛（原料） ｜ 192182 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192182.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192182.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192182.html
-稻米油 · 兖州（原料） · 数桶混合 · 液态 ｜ 192183 ｜ 脂肪酸
+稻米油 · 兖州（原料） ｜ 192183 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192183.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192183.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192183.html

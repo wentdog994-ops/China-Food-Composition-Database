@@ -1,5 +1,5 @@
 玉米（紫，熟）
-玉米（紫，熟） · 熟 ｜ SAMPLE-003322 ｜ 植物化学物
+玉米（紫，熟） ｜ SAMPLE-003322 ｜ 植物化学物
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003322.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003322.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003322.html

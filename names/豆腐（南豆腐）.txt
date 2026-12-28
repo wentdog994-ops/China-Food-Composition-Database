@@ -1,5 +1,5 @@
 豆腐（南豆腐）
-豆腐（南豆腐） · 北京 · 数份数斤混合打匀 · 主要原料：黄豆、水等。黄豆浸泡后磨浆，石膏点制　见附图 ｜ 031307 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+豆腐（南豆腐） · 北京 ｜ 031307 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031307.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031307.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031307.html

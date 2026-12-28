@@ -5,11 +5,11 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123004.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123004.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123004.html
-梭子蟹（公，蒸） · 蒸 · 去壳，样品混合匀样 · 白色、半透明 ｜ 123306 ｜ 常规营养、氨基酸
+梭子蟹（公，蒸、去壳） ｜ 123306 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123306.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123306.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123306.html
-梭子蟹（母，蒸） · 蒸 · 去壳，样品混合匀样 · 白色、半透明 ｜ 123307 ｜ 常规营养、氨基酸
+梭子蟹（母，蒸、去壳） ｜ 123307 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123307.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123307.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123307.html

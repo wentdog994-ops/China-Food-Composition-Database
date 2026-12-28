@@ -1,5 +1,5 @@
 豆奶粉（多力牌）
-豆奶粉（多力牌） · 江苏 · 数包混合均匀 · 主要原料：大豆、白砂糖、全脂乳粉、全鸡蛋粉等。强化钙。商品名：新一代钙强化豆奶粉 ｜ 031207 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+豆奶粉（多力牌） · 江苏 ｜ 031207 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031207.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031207.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031207.html

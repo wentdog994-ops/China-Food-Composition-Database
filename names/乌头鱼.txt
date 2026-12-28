@@ -1,5 +1,5 @@
 乌头鱼
-乌头鱼 · 深圳 · 清洗、去骨、去内脏 · 鱼体延长，前部圆筒型，后部侧扁。体高大鱼头长 ｜ 121278 ｜ 脂肪酸
+乌头鱼（去骨、去内脏） · 深圳 ｜ 121278 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121278.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121278.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121278.html

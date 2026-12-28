@@ -1,5 +1,5 @@
 饼干（格兰宝小二七种蔬菜饼干）
-饼干（格兰宝小二七种蔬菜饼干） · 东莞 · 超市购买 ｜ 134803 ｜ 常规营养
+饼干（格兰宝小二七种蔬菜饼干） · 东莞 ｜ 134803 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134803.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134803.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134803.html

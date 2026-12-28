@@ -1,5 +1,5 @@
 番石榴花蜜
-番石榴花蜜（罐装） · 罐装 ｜ SAMPLE-002862 ｜ 胆碱分项
+番石榴花蜜（罐装） ｜ SAMPLE-002862 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002862.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002862.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002862.html

@@ -1,5 +1,5 @@
 纯牛奶（全脂，帕玛拉特牌）
-纯牛奶（全脂，帕玛拉特牌） · 天津 · 数包混合均匀 · 利乐包装，超高温灭菌。商品名：纯牛奶（100%） ｜ 101107 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（全脂，帕玛拉特牌、超高温灭菌） · 天津 ｜ 101107 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101107.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101107.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101107.html

@@ -1,5 +1,5 @@
 橄榄油（亿芭利，特级，初榨）
-橄榄油（亿芭利，特级，初榨） · 数桶混合 · 液态 ｜ 192203 ｜ 脂肪酸
+橄榄油（亿芭利，特级，初榨） ｜ 192203 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192203.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192203.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192203.html

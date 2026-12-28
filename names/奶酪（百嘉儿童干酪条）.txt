@@ -1,5 +1,5 @@
 奶酪（百嘉儿童干酪条）
-奶酪（百嘉儿童干酪条） · 澳大利亚 · 数袋混合打碎机搅匀 · 主要原料：巴氏杀菌牛奶、食用盐、凝乳酶、发酵菌（嗜热链球菌） ｜ 104017 ｜ 常规营养、氨基酸、脂肪酸
+奶酪（百嘉儿童干酪条） · 澳大利亚 ｜ 104017 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104017.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104017.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104017.html

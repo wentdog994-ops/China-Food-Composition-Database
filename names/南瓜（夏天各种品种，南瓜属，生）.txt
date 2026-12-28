@@ -1,5 +1,5 @@
 南瓜（夏天各种品种，南瓜属，生）
-南瓜（夏天各种品种，南瓜属，生） · 生 ｜ SAMPLE-003122 ｜ 叶黄素与玉米黄素
+南瓜（夏天各种品种，南瓜属，生） ｜ SAMPLE-003122 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003122.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003122.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003122.html

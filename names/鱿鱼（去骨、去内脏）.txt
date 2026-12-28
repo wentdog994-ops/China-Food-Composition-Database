@@ -1,0 +1,5 @@
+鱿鱼（去骨、去内脏）
+鱿鱼（去骨、去内脏） · 深圳 ｜ 129023 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129023.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129023.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129023.html

@@ -1,5 +1,5 @@
 籼米粥
-籼米粥 · 混合打匀 · 籼米170g、水1000ml，煮36分钟 ｜ 012409 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+籼米粥 ｜ 012409 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012409.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012409.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012409.html

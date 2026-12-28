@@ -7,7 +7,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121129.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008269.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008269.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008269.html
-桂鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008276 ｜ 嘌呤
+桂鱼（熟） · 黑龙江 ｜ SAMPLE-008276 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008276.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008276.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008276.html

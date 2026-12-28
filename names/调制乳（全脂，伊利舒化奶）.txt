@@ -1,5 +1,5 @@
 调制乳（全脂，伊利舒化奶）
-调制乳（全脂，伊利舒化奶） · 河北 · 数盒混合均匀 · 主要原料：生牛乳、食品添加剂（单硬脂酸甘油酯、蔗糖脂肪酸酯、乳糖酶） ｜ 101179 ｜ 常规营养、氨基酸、脂肪酸
+调制乳（全脂，伊利舒化奶） · 河北 ｜ 101179 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101179.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101179.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101179.html

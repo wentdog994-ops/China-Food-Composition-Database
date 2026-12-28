@@ -1,9 +1,9 @@
 牛肉（里脊）
-牛肉（里脊） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 082125 ｜ 脂肪酸
+牛肉（里脊、生、鲜） · 北京 ｜ 082125 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082125.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082125.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082125.html
-牛肉（里脊） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 082126 ｜ 脂肪酸
+牛肉（里脊、生、鲜） · 湖北 ｜ 082126 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082126.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082126.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082126.html

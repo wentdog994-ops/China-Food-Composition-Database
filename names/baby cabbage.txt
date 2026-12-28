@@ -1,5 +1,5 @@
 baby cabbage
-油菜心 · 数份取数斤混合打匀 · 生、鲜。见附图 ｜ 045126 ｜ 常规营养、胆碱、生物素、泛酸
+油菜心（生、鲜） ｜ 045126 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045126.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045126.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045126.html

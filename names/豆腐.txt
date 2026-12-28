@@ -7,11 +7,11 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031301x.ht
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031304.html
-豆腐（北豆腐） · 北京 · 数份数斤混合打匀 · 主要原料：黄豆、水等。黄豆浸泡后磨浆，卤水点制　见附图 ｜ 031306 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+豆腐（北豆腐） · 北京 ｜ 031306 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031306.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031306.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031306.html
-豆腐（南豆腐） · 北京 · 数份数斤混合打匀 · 主要原料：黄豆、水等。黄豆浸泡后磨浆，石膏点制　见附图 ｜ 031307 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+豆腐（南豆腐） · 北京 ｜ 031307 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031307.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031307.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031307.html
@@ -43,19 +43,19 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003387.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003387.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003387.html
-豆腐（新鲜，广州） · 鲜 ｜ SAMPLE-003388 ｜ 植物化学物
+豆腐（新鲜，广州） ｜ SAMPLE-003388 ｜ 植物化学物
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003388.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003388.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003388.html
-豆腐（蒸） · 蒸 ｜ SAMPLE-003711 ｜ 大豆异黄酮
+豆腐（蒸） ｜ SAMPLE-003711 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003711.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003711.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003711.html
-豆腐（煮） · 煮 ｜ SAMPLE-003712 ｜ 大豆异黄酮
+豆腐（煮） ｜ SAMPLE-003712 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003712.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003712.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003712.html
-豆腐（冻干） · 干制、冷冻 ｜ SAMPLE-003713 ｜ 大豆异黄酮
+豆腐（冻干） ｜ SAMPLE-003713 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003713.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003713.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003713.html
@@ -63,11 +63,11 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003714.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003714.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003714.html
-豆腐（炖） · 炖 ｜ SAMPLE-003715 ｜ 大豆异黄酮
+豆腐（炖） ｜ SAMPLE-003715 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003715.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003715.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003715.html
-豆腐（熟） · 熟 ｜ SAMPLE-003716 ｜ 大豆异黄酮
+豆腐（熟） ｜ SAMPLE-003716 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003716.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003716.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003716.html
@@ -75,7 +75,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003717.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003717.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003717.html
-豆腐（炸） · 炸 ｜ SAMPLE-003718 ｜ 大豆异黄酮
+豆腐（炸） ｜ SAMPLE-003718 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003718.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003718.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003718.html
@@ -83,7 +83,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003720.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003720.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003720.html
-豆腐（生，经硫酸钙处理） · 生 ｜ SAMPLE-003721 ｜ 大豆异黄酮
+豆腐（生，经硫酸钙处理） ｜ SAMPLE-003721 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003721.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003721.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003721.html
@@ -99,11 +99,11 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003724.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003724.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003724.html
-豆腐（炖） · 炖 ｜ SAMPLE-003854 ｜ 血糖生成指数
+豆腐（炖） ｜ SAMPLE-003854 ｜ 血糖生成指数
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003854.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003854.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003854.html
-豆腐（冻） · 冻 ｜ SAMPLE-003855 ｜ 血糖生成指数
+豆腐（冻） ｜ SAMPLE-003855 ｜ 血糖生成指数
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003855.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003855.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003855.html

@@ -1,0 +1,5 @@
+大白菜（青口、生、鲜、去粗根）
+大白菜（青口、生、鲜、去粗根） ｜ 045118 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045118.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045118.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045118.html

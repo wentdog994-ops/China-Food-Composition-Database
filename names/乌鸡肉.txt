@@ -1,9 +1,9 @@
 乌鸡肉
-乌鸡肉（生） · 生 · 黑龙江 ｜ SAMPLE-008189 ｜ 嘌呤
+乌鸡肉（生） · 黑龙江 ｜ SAMPLE-008189 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008189.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008189.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008189.html
-乌鸡肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008191 ｜ 嘌呤
+乌鸡肉（熟） · 黑龙江 ｜ SAMPLE-008191 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008191.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008191.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008191.html

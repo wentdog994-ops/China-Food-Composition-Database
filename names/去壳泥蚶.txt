@@ -1,0 +1,5 @@
+去壳泥蚶
+泥蚶（去壳、去内脏） · 深圳 ｜ 124121 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124121.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124121.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124121.html

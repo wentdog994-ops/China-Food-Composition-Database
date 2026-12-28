@@ -1,5 +1,5 @@
 比目鱼（熟）
-比目鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008259 ｜ 嘌呤
+比目鱼（熟） · 黑龙江 ｜ SAMPLE-008259 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008259.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008259.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008259.html

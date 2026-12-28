@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081209.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081209.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081209.html
-猪肾（fat 2g）[猪腰子] · 猪腰子 · 河北 · 数份等量混合打匀 · 生 ｜ 081216 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肾（fat 2g、生）[猪腰子] · 猪腰子 · 河北 ｜ 081216 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081216.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081216.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081216.html

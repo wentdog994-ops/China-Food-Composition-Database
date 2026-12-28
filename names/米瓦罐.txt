@@ -1,5 +1,5 @@
 米瓦罐
-麦瓶草（鲜）[米瓦罐] · 米瓦罐 · 鲜 ｜ 048033 ｜ 常规营养
+麦瓶草（鲜）[米瓦罐] · 米瓦罐 ｜ 048033 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048033.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048033.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048033.html

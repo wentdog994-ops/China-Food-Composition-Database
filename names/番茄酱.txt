@@ -1,5 +1,5 @@
 番茄酱
-番茄酱（罐装，不加盐） · 罐装 ｜ SAMPLE-002824 ｜ 胆碱分项
+番茄酱（罐装，不加盐） ｜ SAMPLE-002824 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002824.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002824.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002824.html

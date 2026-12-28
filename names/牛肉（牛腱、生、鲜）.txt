@@ -1,0 +1,9 @@
+牛肉（牛腱、生、鲜）
+牛肉（牛腱、生、鲜） · 北京 ｜ 082128 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082128.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082128.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082128.html
+牛肉（牛腱、生、鲜） · 湖北 ｜ 082129 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082129.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082129.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082129.html

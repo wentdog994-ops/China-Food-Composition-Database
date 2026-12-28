@@ -1,9 +1,9 @@
 胡萝卜（生）
-胡萝卜（生） · 生 ｜ SAMPLE-002786 ｜ 胆碱分项
+胡萝卜（生） ｜ SAMPLE-002786 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002786.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002786.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002786.html
-胡萝卜（生） · 生 ｜ SAMPLE-003063 ｜ 叶黄素与玉米黄素
+胡萝卜（生） ｜ SAMPLE-003063 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003063.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003063.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003063.html

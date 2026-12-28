@@ -1,5 +1,5 @@
 Yam
-山药（鲜）[薯蓣，大薯] · 薯蓣 · 大薯 · 鲜 ｜ 047104 ｜ 常规营养、氨基酸
+山药（鲜）[薯蓣，大薯] · 薯蓣 · 大薯 ｜ 047104 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/047104.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/047104.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/047104.html

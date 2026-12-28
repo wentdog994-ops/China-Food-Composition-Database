@@ -1,13 +1,13 @@
 牛肉（牛腱）
-牛肉（牛腱） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 082128 ｜ 脂肪酸
+牛肉（牛腱、生、鲜） · 北京 ｜ 082128 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082128.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082128.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082128.html
-牛肉（牛腱） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 082129 ｜ 脂肪酸
+牛肉（牛腱、生、鲜） · 湖北 ｜ 082129 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082129.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082129.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082129.html
-牛肉（牛腱） · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 082131 ｜ 氨基酸
+牛肉（牛腱、鲜肉、冷藏） · 上海 ｜ 082131 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082131.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082131.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082131.html

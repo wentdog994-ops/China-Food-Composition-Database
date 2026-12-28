@@ -1,0 +1,9 @@
+去骨鸡翅
+鸡翅（生、冷冻、去骨） ｜ 091114 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091114.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091114.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091114.html
+鸡翅（生、鲜、去骨） · 北京 ｜ 091117 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091117.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091117.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091117.html

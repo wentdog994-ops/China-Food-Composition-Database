@@ -1,5 +1,5 @@
 桃罐头（浓糖汁，无水）
-桃罐头（浓糖汁，无水） · 罐装 ｜ SAMPLE-002869 ｜ 胆碱分项
+桃罐头（浓糖汁，无水） ｜ SAMPLE-002869 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002869.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002869.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002869.html

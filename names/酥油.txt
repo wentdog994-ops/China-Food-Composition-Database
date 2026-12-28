@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/105007.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/105007.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/105007.html
-酥油 · 西藏 · 样品混合匀样 · 黄色，膏状固体 ｜ 105009 ｜ 常规营养、氨基酸、脂肪酸
+酥油 · 西藏 ｜ 105009 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/105009.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/105009.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/105009.html

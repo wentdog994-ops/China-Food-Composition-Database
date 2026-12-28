@@ -1,11 +1,11 @@
 鱼腥草叶
 
 同组候选，需核实样品
-鱼腥草（叶）[蕺菜、臭菜] · 蕺菜 · 臭菜 · 北京 · 数斤混合打匀 · 生、鲜。见附图 ｜ 048083 ｜ 常规营养、胆碱、生物素、泛酸
+鱼腥草（叶、生、鲜）[蕺菜、臭菜] · 蕺菜 · 臭菜 · 北京 ｜ 048083 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048083.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048083.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048083.html
-鱼腥草（根） · 北京 · 去根须、数斤混合打匀 · 生、鲜。见附图 ｜ 048084 ｜ 常规营养、胆碱、生物素、泛酸
+鱼腥草（根、生、鲜、去根须） · 北京 ｜ 048084 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048084.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048084.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048084.html

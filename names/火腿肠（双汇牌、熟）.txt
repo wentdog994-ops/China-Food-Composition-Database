@@ -1,0 +1,5 @@
+火腿肠（双汇牌、熟）
+火腿肠（双汇牌、熟） · 河南 ｜ 081425 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081425.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081425.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081425.html

@@ -1,5 +1,5 @@
 和尚头
-牛肉（膝圆肉）[和尚头] · 和尚头 · 河北 · 数份等量混合打匀 · 生，瘦 ｜ 082117 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+牛肉（膝圆肉、生、瘦）[和尚头] · 和尚头 · 河北 ｜ 082117 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082117.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082117.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082117.html

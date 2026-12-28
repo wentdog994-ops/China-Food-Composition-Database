@@ -1,5 +1,5 @@
 精米（籼米，煮熟的）
-精米（籼米，煮熟的） · 煮 ｜ SAMPLE-002740 ｜ 胆碱分项
+精米（籼米，煮熟的） ｜ SAMPLE-002740 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002740.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002740.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002740.html

@@ -1,5 +1,5 @@
 胭脂麻
-败酱（鲜）[胭脂麻] · 胭脂麻 · 鲜 ｜ 048008 ｜ 常规营养
+败酱（鲜）[胭脂麻] · 胭脂麻 ｜ 048008 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048008.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048008.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048008.html

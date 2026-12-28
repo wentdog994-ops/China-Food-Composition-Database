@@ -1,5 +1,5 @@
 布朗
-布朗 · 去皮、去核，数斤混合打匀 · 见附图 ｜ 062207 ｜ 常规营养、胆碱、生物素、泛酸
+布朗（去皮、去核） ｜ 062207 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/062207.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/062207.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/062207.html

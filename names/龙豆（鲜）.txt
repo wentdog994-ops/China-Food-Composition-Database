@@ -1,5 +1,5 @@
 龙豆（鲜）
-龙豆（鲜） · 鲜 ｜ 042107 ｜ 常规营养
+龙豆（鲜） ｜ 042107 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042107.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042107.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042107.html

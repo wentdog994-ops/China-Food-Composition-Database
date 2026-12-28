@@ -1,5 +1,5 @@
 豆腐柴
-豆腐柴（鲜） · 鲜 ｜ 048020 ｜ 常规营养
+豆腐柴（鲜） ｜ 048020 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048020.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048020.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048020.html

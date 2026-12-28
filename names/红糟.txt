@@ -1,5 +1,5 @@
 红糟
-红鳍笛鲷[红鱼] · 红鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121251 ｜ 常规营养、氨基酸
+红鳍笛鲷（鲜、去刺、带皮）[红鱼] · 红鱼 ｜ 121251 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121251.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121251.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121251.html

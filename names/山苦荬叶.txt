@@ -1,5 +1,5 @@
 山苦荬叶
-山苦荬叶（鲜）[启明菜叶] · 启明菜叶 · 鲜 ｜ 048046 ｜ 常规营养
+山苦荬叶（鲜）[启明菜叶] · 启明菜叶 ｜ 048046 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048046.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048046.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048046.html

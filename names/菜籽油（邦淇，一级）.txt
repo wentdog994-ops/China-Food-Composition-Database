@@ -1,5 +1,5 @@
 菜籽油（邦淇，一级）
-菜籽油（邦淇，一级） · 数桶混合 · 液态 ｜ 192128 ｜ 脂肪酸
+菜籽油（邦淇，一级） ｜ 192128 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192128.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192128.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192128.html

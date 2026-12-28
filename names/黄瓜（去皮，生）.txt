@@ -1,5 +1,5 @@
 黄瓜（去皮，生）
-黄瓜（去皮，生） · 去皮、生 ｜ SAMPLE-002791 ｜ 胆碱分项
+黄瓜（去皮，生） ｜ SAMPLE-002791 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002791.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002791.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002791.html

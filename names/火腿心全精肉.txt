@@ -1,5 +1,5 @@
 火腿心全精肉
-火腿心全精肉（雪舫蒋牌） · 浙江 · 数包等量混合打匀 · 生，腌制。雪舫蒋牌 ｜ 081318 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+火腿心全精肉（雪舫蒋牌、生、腌制） · 浙江 ｜ 081318 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081318.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081318.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081318.html

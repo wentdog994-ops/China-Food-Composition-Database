@@ -1,0 +1,5 @@
+美芹（生、鲜、去根、去叶）
+西芹（生、鲜、去根、去叶）[西洋芹菜，美芹] · 西洋芹菜 · 美芹 ｜ 045332 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045332.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045332.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045332.html

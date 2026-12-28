@@ -1,13 +1,13 @@
 Abelmoschus esculentus
-秋葵[黄秋葵、羊角豆] · 黄秋葵 · 羊角豆 · 北京 · 去蒂，数十个混合打匀 · 生、鲜。见附图 ｜ 043126 ｜ 常规营养、胆碱、生物素、泛酸
+秋葵（生、鲜、去蒂）[黄秋葵、羊角豆] · 黄秋葵 · 羊角豆 · 北京 ｜ 043126 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043126.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043126.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043126.html
-秋葵（不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003087 ｜ 叶黄素与玉米黄素
+秋葵（不加盐煮熟，沥干水分） ｜ SAMPLE-003087 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003087.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003087.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003087.html
-秋葵（冷冻，不加盐煮熟，沥干水分） · 冷冻、煮、沥干水分 ｜ SAMPLE-003088 ｜ 叶黄素与玉米黄素
+秋葵（冷冻，不加盐煮熟，沥干水分） ｜ SAMPLE-003088 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003088.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003088.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003088.html

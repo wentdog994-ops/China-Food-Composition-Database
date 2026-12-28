@@ -1,5 +1,5 @@
 胡瓜
-黄瓜（鲜）[胡瓜] · 胡瓜 · 鲜 ｜ 043208 ｜ 常规营养、氨基酸
+黄瓜（鲜）[胡瓜] · 胡瓜 ｜ 043208 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043208.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043208.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043208.html

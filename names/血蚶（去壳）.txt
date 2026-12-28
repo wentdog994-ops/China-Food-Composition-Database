@@ -1,0 +1,5 @@
+血蚶（去壳）
+血蚶（鲜、去壳） ｜ 124314 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124314.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124314.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124314.html

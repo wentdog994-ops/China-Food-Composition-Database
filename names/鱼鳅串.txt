@@ -1,5 +1,5 @@
 鱼鳅串
-马兰头（鲜）[马兰，鸡儿肠，路边菊] · 马兰 · 鸡儿肠 · 路边菊 · 鲜 ｜ 048032 ｜ 常规营养、氨基酸
+马兰头（鲜）[马兰，鸡儿肠，路边菊] · 马兰 · 鸡儿肠 · 路边菊 ｜ 048032 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048032.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048032.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048032.html

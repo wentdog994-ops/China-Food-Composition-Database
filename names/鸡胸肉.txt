@@ -1,9 +1,9 @@
 鸡胸肉
-鸡胸脯肉 · 鸡胸肉 · 鸡胸 · 数袋等量混合均匀打碎 · 生，冷冻，无皮无骨 ｜ 091112 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+鸡胸脯肉（生、冷冻、无皮无骨） · 鸡胸肉 · 鸡胸 ｜ 091112 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091112.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091112.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091112.html
-鸡胸肉（去皮，烤） · 去皮、烤 ｜ SAMPLE-007846 ｜ 胆碱分项
+鸡胸肉（去皮，烤） ｜ SAMPLE-007846 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007846.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007846.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007846.html

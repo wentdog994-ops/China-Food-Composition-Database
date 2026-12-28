@@ -1,0 +1,5 @@
+去骨黄鱼
+黄鱼（小黄花鱼、去骨、去内脏） · 深圳 ｜ 121274 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121274.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121274.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121274.html

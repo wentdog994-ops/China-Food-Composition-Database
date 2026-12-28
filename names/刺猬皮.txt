@@ -1,5 +1,5 @@
 刺猬皮
-刺猬皮 · 打碎机打碎 · 杀死工烫死刺猬，取其皮囊，晒干 ｜ 219040 ｜ 常规营养、氨基酸、脂肪酸
+刺猬皮（晒干） ｜ 219040 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219040.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219040.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219040.html

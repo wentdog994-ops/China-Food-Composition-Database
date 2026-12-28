@@ -1,5 +1,5 @@
 鸡蛋（整个，生，新鲜）
-鸡蛋（整个，生，新鲜） · 生、鲜 ｜ SAMPLE-003302 ｜ 叶黄素与玉米黄素
+鸡蛋（整个，生，新鲜） ｜ SAMPLE-003302 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003302.html

@@ -1,5 +1,5 @@
 花生（炒）
-花生（炒） · 炒 ｜ 072003 ｜ 常规营养、氨基酸、脂肪酸
+花生（炒） ｜ 072003 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/072003.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072003.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072003.html

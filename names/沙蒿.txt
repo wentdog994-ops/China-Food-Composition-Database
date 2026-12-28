@@ -1,5 +1,5 @@
 沙蒿
-白沙蒿（鲜）[沙蒿] · 沙蒿 · 鲜 ｜ 048004 ｜ 常规营养
+白沙蒿（鲜）[沙蒿] · 沙蒿 ｜ 048004 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048004.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048004.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048004.html

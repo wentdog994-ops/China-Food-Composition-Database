@@ -1,5 +1,5 @@
 牛肉（肥牛片）
-牛肉（肥牛片） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 082124 ｜ 脂肪酸
+牛肉（肥牛片、生、鲜） · 北京 ｜ 082124 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082124.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082124.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082124.html

@@ -1,5 +1,5 @@
 葡萄子油
-葡萄子油（欣奇典，有机） · 数桶混合 · 液态 ｜ 192212 ｜ 脂肪酸
+葡萄子油（欣奇典，有机） ｜ 192212 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192212.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192212.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192212.html

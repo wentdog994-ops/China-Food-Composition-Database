@@ -1,13 +1,13 @@
 梨罐头
-梨罐头（浓汁） · 罐装 ｜ SAMPLE-002871 ｜ 胆碱分项
+梨罐头（浓汁） ｜ SAMPLE-002871 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002871.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002871.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002871.html
-梨罐头（果汁包装） · 罐装 ｜ SAMPLE-003257 ｜ 叶黄素与玉米黄素
+梨罐头（果汁包装） ｜ SAMPLE-003257 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003257.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003257.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003257.html
-梨罐头（浓稠糖浆装） · 罐装 ｜ SAMPLE-003258 ｜ 叶黄素与玉米黄素
+梨罐头（浓稠糖浆装） ｜ SAMPLE-003258 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003258.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003258.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003258.html

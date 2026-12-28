@@ -1,0 +1,13 @@
+熟马铃薯
+马铃薯（烤、熟、去皮） ｜ 021105 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021105.html
+马铃薯（蒸、熟、去皮） ｜ 021106 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021106.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021106.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021106.html
+马铃薯（煮、熟、去皮） ｜ 021107 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/021107.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/021107.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/021107.html

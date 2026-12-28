@@ -1,5 +1,5 @@
 翘嘴红鲌
-翘嘴红鲌（鲜） · 鲜 · 去刺，带皮，样品混合匀样 · 银白色，体型较大，体细长，侧扁，呈柳叶形 ｜ 121144 ｜ 常规营养、氨基酸
+翘嘴红鲌（鲜、去刺、带皮） ｜ 121144 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121144.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121144.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121144.html

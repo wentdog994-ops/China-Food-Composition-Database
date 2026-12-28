@@ -1,5 +1,5 @@
 Wild brake
-蕨菜（鲜）[龙头菜，如意菜] · 龙头菜 · 如意菜 · 鲜 ｜ 048076 ｜ 常规营养
+蕨菜（鲜）[龙头菜，如意菜] · 龙头菜 · 如意菜 ｜ 048076 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048076.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048076.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048076.html

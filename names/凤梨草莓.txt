@@ -9,15 +9,15 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/063910.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002540.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002540.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002540.html
-草莓 · 生 ｜ SAMPLE-002839 ｜ 胆碱分项
+草莓 ｜ SAMPLE-002839 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002839.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002839.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002839.html
-草莓（生） · 生 ｜ SAMPLE-003270 ｜ 叶黄素与玉米黄素
+草莓（生） ｜ SAMPLE-003270 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003270.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003270.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003270.html
-草莓（冷冻，加甜味剂的，切片） · 冷冻 ｜ SAMPLE-003271 ｜ 叶黄素与玉米黄素
+草莓（冷冻，加甜味剂的，切片） ｜ SAMPLE-003271 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003271.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003271.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003271.html

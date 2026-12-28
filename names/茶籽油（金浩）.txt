@@ -1,5 +1,5 @@
 茶籽油（金浩）
-茶籽油（金浩） · 数桶混合 · 液态 ｜ 192166 ｜ 脂肪酸
+茶籽油（金浩） ｜ 192166 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192166.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192166.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192166.html

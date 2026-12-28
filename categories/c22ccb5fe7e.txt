@@ -119,7 +119,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003275.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003275.html
 
-牛至（干） · 干制 ｜ SAMPLE-003276 ｜ 叶黄素与玉米黄素
+牛至（干） ｜ SAMPLE-003276 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003276.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003276.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003276.html
@@ -129,7 +129,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003277.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003277.html
 
-欧芹（干） · 干制 ｜ SAMPLE-003278 ｜ 叶黄素与玉米黄素
+欧芹（干） ｜ SAMPLE-003278 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003278.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003278.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003278.html
@@ -464,7 +464,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008411.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008411.html
 
-酵母（安琪，干） · 干制 · 黑龙江 ｜ SAMPLE-008412 ｜ 嘌呤
+酵母（安琪，干） · 黑龙江 ｜ SAMPLE-008412 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008412.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008412.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008412.html

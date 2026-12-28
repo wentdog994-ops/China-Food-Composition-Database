@@ -1,5 +1,5 @@
 白薯叶
-白薯叶（鲜）[甘薯叶] · 甘薯叶 · 鲜 ｜ 048006 ｜ 常规营养
+白薯叶（鲜）[甘薯叶] · 甘薯叶 ｜ 048006 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048006.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048006.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048006.html

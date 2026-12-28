@@ -4,7 +4,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122110.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122110.html
 同组候选，需核实样品
-青虾 · 去壳，样品混合匀样 · 鲜 ｜ 122122 ｜ 常规营养、氨基酸
+青虾（鲜、去壳） ｜ 122122 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122122.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122122.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122122.html

@@ -1,5 +1,5 @@
 豌豆（绿，生）
-豌豆（绿，生） · 生 ｜ SAMPLE-003691 ｜ 大豆异黄酮
+豌豆（绿，生） ｜ SAMPLE-003691 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003691.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003691.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003691.html

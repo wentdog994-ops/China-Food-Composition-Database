@@ -1,0 +1,5 @@
+鹅蛋（去壳、新鲜）
+鹅蛋（去壳、新鲜） · 上海 ｜ 113105 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/113105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/113105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/113105.html

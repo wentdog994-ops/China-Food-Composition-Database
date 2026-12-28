@@ -124,22 +124,22 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003181.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003181.html
 
-玉米糁（白，不加盐加水烹调） · 熟 ｜ SAMPLE-003182 ｜ 叶黄素与玉米黄素
+玉米糁（白，不加盐加水烹调） ｜ SAMPLE-003182 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003182.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003182.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003182.html
 
-麦乳（谷物类，加水不加盐烹调） · 熟 ｜ SAMPLE-003183 ｜ 叶黄素与玉米黄素
+麦乳（谷物类，加水不加盐烹调） ｜ SAMPLE-003183 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003183.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003183.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003183.html
 
-燕麦片（常规速食，非强化的，不加盐加水煮熟或微波烹调熟） · 煮 ｜ SAMPLE-003184 ｜ 叶黄素与玉米黄素
+燕麦片（常规速食，非强化的，不加盐加水煮熟或微波烹调熟） ｜ SAMPLE-003184 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003184.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003184.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003184.html
 
-玉米渣（黄色，常规速食，强化的，不加盐用水煮熟） · 煮 ｜ SAMPLE-003185 ｜ 叶黄素与玉米黄素
+玉米渣（黄色，常规速食，强化的，不加盐用水煮熟） ｜ SAMPLE-003185 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003185.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003185.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003185.html

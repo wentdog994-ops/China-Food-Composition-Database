@@ -1,0 +1,5 @@
+黄秋葵（生、鲜、去蒂）
+秋葵（生、鲜、去蒂）[黄秋葵、羊角豆] · 黄秋葵 · 羊角豆 · 北京 ｜ 043126 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043126.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043126.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043126.html

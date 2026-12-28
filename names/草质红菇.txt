@@ -1,5 +1,5 @@
 草质红菇
-大红菇（干）[草质红菇] · 草质红菇 · 干制 ｜ 051002 ｜ 常规营养
+大红菇（干）[草质红菇] · 草质红菇 ｜ 051002 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051002.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051002.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051002.html

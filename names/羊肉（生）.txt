@@ -1,5 +1,5 @@
 羊肉（生）
-羊肉（生） · 生 · 黑龙江 ｜ SAMPLE-008177 ｜ 嘌呤
+羊肉（生） · 黑龙江 ｜ SAMPLE-008177 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008177.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008177.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008177.html

@@ -1,5 +1,5 @@
 葵花子仁（干）
-葵花子仁（干） · 干制 ｜ SAMPLE-002894 ｜ 胆碱分项
+葵花子仁（干） ｜ SAMPLE-002894 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002894.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002894.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002894.html

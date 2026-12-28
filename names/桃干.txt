@@ -1,5 +1,5 @@
 桃干
-桃干（硫化，未烹饪的） · 干制 ｜ SAMPLE-003254 ｜ 叶黄素与玉米黄素
+桃干（硫化，未烹饪的） ｜ SAMPLE-003254 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003254.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003254.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003254.html

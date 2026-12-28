@@ -1,5 +1,5 @@
 板栗（鲜，广东）
-板栗（鲜，广东） · 鲜 ｜ SAMPLE-003638 ｜ 植物化学物
+板栗（鲜，广东） ｜ SAMPLE-003638 ｜ 植物化学物
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003638.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003638.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003638.html

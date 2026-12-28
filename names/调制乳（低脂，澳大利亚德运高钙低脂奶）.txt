@@ -1,5 +1,5 @@
 调制乳（低脂，澳大利亚德运高钙低脂奶）
-调制乳（低脂，澳大利亚德运高钙低脂奶） · 数盒混合均匀 · 主要原料：低脂牛乳、乳固体（脱脂奶粉、乳矿物盐）、乳化剂（471）、增稠剂（401，407，412） ｜ 101182 ｜ 常规营养、氨基酸、脂肪酸
+调制乳（低脂，澳大利亚德运高钙低脂奶） ｜ 101182 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101182.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101182.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101182.html

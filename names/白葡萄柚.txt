@@ -1,5 +1,5 @@
 白葡萄柚
-白葡萄柚（生） · 生 ｜ SAMPLE-003224 ｜ 叶黄素与玉米黄素
+白葡萄柚（生） ｜ SAMPLE-003224 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003224.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003224.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003224.html

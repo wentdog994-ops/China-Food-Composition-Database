@@ -1,5 +1,5 @@
 花椰菜（生，叶菜和小花）
-花椰菜（生，叶菜和小花） · 生 ｜ SAMPLE-002776 ｜ 胆碱分项
+花椰菜（生，叶菜和小花） ｜ SAMPLE-002776 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002776.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002776.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002776.html

@@ -1,5 +1,5 @@
 葵花子（生）
-葵花子（生） · 生 ｜ 072006 ｜ 常规营养
+葵花子（生） ｜ 072006 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/072006.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072006.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072006.html

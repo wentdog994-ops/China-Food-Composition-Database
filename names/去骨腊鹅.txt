@@ -1,0 +1,5 @@
+去骨腊鹅
+腊鹅（生、腌制、去骨、胸脯肉、皮肉混合） · 江西 ｜ 093302 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/093302.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/093302.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/093302.html

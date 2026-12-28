@@ -1,5 +1,5 @@
 香橙汁
-香橙汁（亨氏香橙汁1阶段） · 青岛 · 超市购买 ｜ 135804 ｜ 常规营养
+香橙汁（亨氏香橙汁1阶段） · 青岛 ｜ 135804 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/135804.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/135804.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/135804.html

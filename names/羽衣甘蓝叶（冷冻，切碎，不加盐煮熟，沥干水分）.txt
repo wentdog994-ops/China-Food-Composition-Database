@@ -1,5 +1,5 @@
 羽衣甘蓝叶（冷冻，切碎，不加盐煮熟，沥干水分）
-羽衣甘蓝叶（冷冻，切碎，不加盐煮熟，沥干水分） · 冷冻、煮、沥干水分 ｜ SAMPLE-003072 ｜ 叶黄素与玉米黄素
+羽衣甘蓝叶（冷冻，切碎，不加盐煮熟，沥干水分） ｜ SAMPLE-003072 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003072.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003072.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003072.html

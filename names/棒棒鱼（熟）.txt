@@ -1,5 +1,5 @@
 棒棒鱼（熟）
-棒棒鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008254 ｜ 嘌呤
+棒棒鱼（熟） · 黑龙江 ｜ SAMPLE-008254 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008254.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008254.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008254.html

@@ -1,7 +1,8 @@
 查询编号　012215
 食物编码　012215
 食材ID　FOOD-002082
-名称　香米
+名称　香米（生）
+原名　香米
 分类　谷类及制品 / 稻米
 英文名　Rice, long grain, fragrant, refined, raw
 

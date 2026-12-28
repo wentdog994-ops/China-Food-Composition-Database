@@ -1,5 +1,5 @@
 糜子（带皮）
-糜子（带皮） · 带皮 ｜ 019002 ｜ 常规营养、氨基酸
+糜子（带皮） ｜ 019002 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/019002.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/019002.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/019002.html

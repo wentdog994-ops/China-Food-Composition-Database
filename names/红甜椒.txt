@@ -1,9 +1,9 @@
 红甜椒
-红甜椒（生） · 生 ｜ SAMPLE-003136 ｜ 叶黄素与玉米黄素
+红甜椒（生） ｜ SAMPLE-003136 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003136.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003136.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003136.html
-红甜椒（不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003137 ｜ 叶黄素与玉米黄素
+红甜椒（不加盐煮熟，沥干水分） ｜ SAMPLE-003137 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003137.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003137.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003137.html

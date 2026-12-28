@@ -1,7 +1,8 @@
 查询编号　072024
 食物编码　072024
 食材ID　FOOD-001677
-名称　葵花子（熟，原味）
+名称　葵花子（熟，原味、去壳）
+原名　葵花子（熟，原味）
 分类　坚果、种子类 / 种子
 英文名　Sunflower seed, in shell, salted and roasted
 

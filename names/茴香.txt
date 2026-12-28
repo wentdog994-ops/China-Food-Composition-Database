@@ -1,5 +1,5 @@
 茴香
-茴香（鲜）[小茴香] · 小茴香 · 鲜 ｜ 045322 ｜ 常规营养、氨基酸
+茴香（鲜）[小茴香] · 小茴香 ｜ 045322 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045322.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045322.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045322.html

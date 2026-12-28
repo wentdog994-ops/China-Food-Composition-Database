@@ -1,9 +1,9 @@
 猪肝（卤）
-猪肝（卤） · 卤 ｜ SAMPLE-002271 ｜ 碘
+猪肝（卤） ｜ SAMPLE-002271 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002271.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002271.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002271.html
-猪肝（卤） · 卤 ｜ SAMPLE-007161 ｜ 碘
+猪肝（卤） ｜ SAMPLE-007161 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007161.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007161.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007161.html

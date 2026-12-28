@@ -1,5 +1,5 @@
 野豌豆
-大巢菜（鲜）[野苕子，野豌豆] · 野苕子 · 野豌豆 · 鲜 ｜ 048016 ｜ 常规营养
+大巢菜（鲜）[野苕子，野豌豆] · 野苕子 · 野豌豆 ｜ 048016 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048016.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048016.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048016.html

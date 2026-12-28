@@ -1,0 +1,5 @@
+冷藏鸭腿
+鸭腿（鲜肉、冷藏） · 上海 ｜ 092113 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092113.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092113.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092113.html

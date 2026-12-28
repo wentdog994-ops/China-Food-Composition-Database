@@ -1,5 +1,5 @@
 葵花子油（融氏金色葵园）
-葵花子油（融氏金色葵园） · 数桶混合 · 液态 ｜ 192148 ｜ 脂肪酸
+葵花子油（融氏金色葵园） ｜ 192148 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192148.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192148.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192148.html

@@ -1,5 +1,5 @@
 幼儿配方奶粉（雅培金装喜康宝幼儿配方奶粉）
-幼儿配方奶粉（雅培金装喜康宝幼儿配方奶粉） · 丹麦 · 超市购买 ｜ 132729 ｜ 常规营养
+幼儿配方奶粉（雅培金装喜康宝幼儿配方奶粉） · 丹麦 ｜ 132729 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/132729.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/132729.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/132729.html

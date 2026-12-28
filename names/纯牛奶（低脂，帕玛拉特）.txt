@@ -1,5 +1,5 @@
 纯牛奶（低脂，帕玛拉特）
-纯牛奶（低脂，帕玛拉特） · 天津 · 数盒混合均匀 · 利乐包装，超高温灭菌 ｜ 101152 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（低脂，帕玛拉特、超高温灭菌） · 天津 ｜ 101152 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101152.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101152.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101152.html

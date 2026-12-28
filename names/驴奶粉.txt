@@ -1,13 +1,13 @@
 驴奶粉
-驴奶粉（花麒牌，西域龙驴奶粉） · 新疆 · 数罐混合均匀 ｜ 102211 ｜ 常规营养
+驴奶粉（花麒牌，西域龙驴奶粉） · 新疆 ｜ 102211 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102211.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102211.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102211.html
-驴奶粉（金驴龙奶） · 新疆 · 数罐混合均匀 ｜ 102212 ｜ 常规营养
+驴奶粉（金驴龙奶） · 新疆 ｜ 102212 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102212.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102212.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102212.html
-驴奶粉（源西域牌，冻干特质） · 新疆 · 数罐混合均匀 ｜ 102213 ｜ 常规营养
+驴奶粉（源西域牌，冻干特质） · 新疆 ｜ 102213 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102213.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102213.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102213.html

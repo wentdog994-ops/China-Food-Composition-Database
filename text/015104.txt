@@ -1,7 +1,8 @@
 查询编号　015104
 食物编码　015104
 食材ID　FOOD-000432
-名称　小米（黄）
+名称　小米（黄、生）
+原名　小米（黄）
 分类　谷类及制品 / 小米
 英文名　Foxtail millet, hulled, yellow, raw
 拉丁学名　Setaria italica

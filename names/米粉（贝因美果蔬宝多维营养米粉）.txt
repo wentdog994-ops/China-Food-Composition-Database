@@ -1,5 +1,5 @@
 米粉（贝因美果蔬宝多维营养米粉）
-米粉（贝因美果蔬宝多维营养米粉） · 杭州 · 超市购买 ｜ 134001 ｜ 常规营养
+米粉（贝因美果蔬宝多维营养米粉） · 杭州 ｜ 134001 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134001.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134001.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134001.html

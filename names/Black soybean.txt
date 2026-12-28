@@ -1,5 +1,5 @@
 Black soybean
-黑豆（干）[黑大豆] · 黑大豆 · 干制 ｜ 031102 ｜ 常规营养、氨基酸、脂肪酸
+黑豆（干）[黑大豆] · 黑大豆 ｜ 031102 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031102.html

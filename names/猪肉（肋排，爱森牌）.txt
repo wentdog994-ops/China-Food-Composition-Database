@@ -1,5 +1,5 @@
 猪肉（肋排，爱森牌）
-猪肉（肋排） · 上海 · 匀浆 · 鲜肉、冷藏 ｜ 081162 ｜ 氨基酸
+猪肉（肋排、鲜肉、冷藏） · 上海 ｜ 081162 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081162.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081162.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081162.html

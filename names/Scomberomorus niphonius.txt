@@ -7,11 +7,11 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121223.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121224.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121224.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121224.html
-鲅鱼[马鲛鱼] · 马鲛鱼 · 去刺，带皮，样品混合匀样 · 体形狭长，头及体背部蓝黑色，腹部龙白色，背鳍与臀鳍之后有角刺 ｜ 121253 ｜ 常规营养
+鲅鱼（去刺、带皮）[马鲛鱼] · 马鲛鱼 ｜ 121253 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121253.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121253.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121253.html
-鲅鱼（烤） · 烤 · 黑龙江 ｜ SAMPLE-008218 ｜ 嘌呤
+鲅鱼（烤） · 黑龙江 ｜ SAMPLE-008218 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008218.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008218.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008218.html

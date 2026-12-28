@@ -1,0 +1,81 @@
+猪肉（生、鲜）
+猪肉（后臀尖、生、鲜） · 北京 ｜ 081135 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081135.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081135.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081135.html
+猪肉（后臀尖、生、鲜） · 湖北 ｜ 081136 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081136.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081136.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081136.html
+猪肉（后臀尖，关中黑猪、生、鲜） · 陕西 ｜ 081137 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081137.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081137.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081137.html
+猪肉（后臀尖，白毛猪、生、鲜） · 陕西 ｜ 081138 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081138.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081138.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081138.html
+猪肉（后臀尖，山猪、生、鲜） · 湖北 ｜ 081139 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081139.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081139.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081139.html
+猪肉（后臀尖，生态野养黑山猪、生、鲜） · 湖北 ｜ 081140 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081140.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081140.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081140.html
+猪肉（里脊，关中黑猪、生、鲜） · 陕西 ｜ 081141 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081141.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081141.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081141.html
+猪肉（里脊，白毛猪、生、鲜） · 陕西 ｜ 081142 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081142.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081142.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081142.html
+猪肉（里脊、生、鲜） · 北京 ｜ 081143 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081143.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081143.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081143.html
+猪肉（里脊，山猪、生、鲜） · 湖北 ｜ 081144 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081144.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081144.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081144.html
+猪肉（前臀尖，鹏程、生、鲜） · 北京 ｜ 081149 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081149.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081149.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081149.html
+猪肉（通脊，鹏程、生、鲜） · 北京 ｜ 081150 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081150.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081150.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081150.html
+猪肉（五花肉，关中黑猪、生、鲜） · 陕西 ｜ 081151 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081151.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081151.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081151.html
+猪肉（五花肉，白毛猪、生、鲜） · 陕西 ｜ 081152 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081152.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081152.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081152.html
+猪肉（五花肉，带皮、生、鲜） · 湖北 ｜ 081153 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081153.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081153.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081153.html
+猪肉（五花肉，带皮，生态野养黑山猪、生、鲜） · 湖北 ｜ 081154 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081154.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081154.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081154.html
+猪肉（五花肉，鹏程、生、鲜） · 北京 ｜ 081155 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081155.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081155.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081155.html
+猪肉（五花肉，山猪、生、鲜） · 湖北 ｜ 081156 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081156.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081156.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081156.html
+猪肉（五花肉，土猪、生、鲜） · 北京 ｜ 081157 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081157.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081157.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081157.html
+猪肉（小里脊，土猪、生、鲜） · 北京 ｜ 081158 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081158.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081158.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081158.html

@@ -1,0 +1,5 @@
+虾仁（冷冻）
+虾仁（红、冷冻） · 浙江 ｜ 122204 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122204.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122204.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122204.html

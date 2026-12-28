@@ -1,5 +1,5 @@
 小麦粉（标准粉）
-小麦粉（标准粉） · 数份等量混合均匀 · 散装 ｜ 011206 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+小麦粉（标准粉） ｜ 011206 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011206.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011206.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011206.html

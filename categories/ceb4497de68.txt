@@ -114,7 +114,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121124.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121124.html
 
-鲮鱼（罐头） · 罐头 ｜ 121125 ｜ 常规营养、脂肪酸
+鲮鱼（罐头） ｜ 121125 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121125.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121125.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121125.html
@@ -144,112 +144,112 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121130.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121130.html
 
-草鱼[白鲩、草包鱼] · 白鲩 · 草包鱼 · 天津 · 鲜活鱼去鳞、鳍、头、刺和内脏，数条鱼肉打匀 · 鲜 ｜ 121131 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+草鱼（鲜、鲜活、去鳞）[白鲩、草包鱼] · 白鲩 · 草包鱼 · 天津 ｜ 121131 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121131.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121131.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121131.html
 
-鲢鱼[白鲢、胖子、连子鱼] · 白鲢 · 胖子 · 连子鱼 · 天津 · 鲜活鱼去鳞、鳍、头、刺和内脏，数条鱼肉打匀 · 鲜 ｜ 121132 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+鲢鱼（鲜、鲜活、去鳞）[白鲢、胖子、连子鱼] · 白鲢 · 胖子 · 连子鱼 · 天津 ｜ 121132 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121132.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121132.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121132.html
 
-鲫鱼[喜头鱼、海附鱼] · 喜头鱼 · 海附鱼 · 天津 · 鲜活鱼去鳞、鳍、头、刺和内脏，数条鱼肉打匀 · 鲜 ｜ 121133 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+鲫鱼（鲜、鲜活、去鳞）[喜头鱼、海附鱼] · 喜头鱼 · 海附鱼 · 天津 ｜ 121133 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121133.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121133.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121133.html
 
-丁桂鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121134 ｜ 常规营养、氨基酸
+丁桂鱼（鲜、去刺、带皮） ｜ 121134 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121134.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121134.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121134.html
 
-乌鳢（野生）[黑鱼、乌鱼、生鱼] · 黑鱼 · 乌鱼 · 生鱼 · 去刺，带皮，样品混合匀样 · 鲜，野生 ｜ 121135 ｜ 常规营养、氨基酸
+乌鳢（野生、鲜、去刺、带皮）[黑鱼、乌鱼、生鱼] · 黑鱼 · 乌鱼 · 生鱼 ｜ 121135 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121135.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121135.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121135.html
 
-花骨鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121136 ｜ 常规营养、氨基酸
+花骨鱼（鲜、去刺、带皮） ｜ 121136 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121136.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121136.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121136.html
 
-黄颡鱼[戈牙鱼、黄鳍鱼] · 戈牙鱼 · 黄鳍鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121137 ｜ 常规营养、氨基酸
+黄颡鱼（鲜、去刺、带皮）[戈牙鱼、黄鳍鱼] · 戈牙鱼 · 黄鳍鱼 ｜ 121137 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121137.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121137.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121137.html
 
-回头鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121138 ｜ 常规营养
+回头鱼（鲜、去刺、带皮） ｜ 121138 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121138.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121138.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121138.html
 
-𫚔鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121139 ｜ 常规营养、氨基酸
+𫚔鱼（鲜、去刺、带皮） ｜ 121139 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121139.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121139.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121139.html
 
-斑鳠[剑骨鱼] · 剑骨鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121140 ｜ 常规营养、氨基酸
+斑鳠（鲜、去刺、带皮）[剑骨鱼] · 剑骨鱼 ｜ 121140 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121140.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121140.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121140.html
 
-抗浪鱼 · 去刺，带皮，样品混合匀样 · 鲜，银色 ｜ 121141 ｜ 常规营养、氨基酸
+抗浪鱼（鲜、去刺、带皮） ｜ 121141 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121141.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121141.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121141.html
 
-蓝鳃太阳鱼 · 去刺，带皮，样品混合匀样 · 冷藏 ｜ 121142 ｜ 常规营养、氨基酸
+蓝鳃太阳鱼（冷藏、去刺、带皮） ｜ 121142 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121142.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121142.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121142.html
 
-钳鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121143 ｜ 常规营养、氨基酸
+钳鱼（鲜、去刺、带皮） ｜ 121143 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121143.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121143.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121143.html
 
-翘嘴红鲌（鲜） · 鲜 · 去刺，带皮，样品混合匀样 · 银白色，体型较大，体细长，侧扁，呈柳叶形 ｜ 121144 ｜ 常规营养、氨基酸
+翘嘴红鲌（鲜、去刺、带皮） ｜ 121144 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121144.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121144.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121144.html
 
-鲥鱼 · 去刺，带皮，样品混合匀样 · 冷藏 ｜ 121145 ｜ 常规营养、氨基酸
+鲥鱼（冷藏、去刺、带皮） ｜ 121145 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121145.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121145.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121145.html
 
-鳊鱼[鲂鱼、武昌鱼] · 鲂鱼 · 武昌鱼 · 去刺，带皮，样品混合匀样 · 水池养 ｜ 121146 ｜ 常规营养、氨基酸
+鳊鱼（水池养、去刺、带皮）[鲂鱼、武昌鱼] · 鲂鱼 · 武昌鱼 ｜ 121146 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121146.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121146.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121146.html
 
-鲟鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121147 ｜ 常规营养、氨基酸
+鲟鱼（鲜、去刺、带皮） ｜ 121147 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121147.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121147.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121147.html
 
-雅鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121148 ｜ 常规营养、氨基酸
+雅鱼（鲜、去刺、带皮） ｜ 121148 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121148.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121148.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121148.html
 
-胭脂鱼（养殖） · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121149 ｜ 常规营养、氨基酸
+胭脂鱼（养殖、鲜、去刺、带皮） ｜ 121149 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121149.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121149.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121149.html
 
-棒棒鱼（雅江冷水鱼） · 西藏 · 去刺，带皮，样品混合匀样 · 鲜活，灰色，去鳃、去鳍、去大骨，真空冷冻运输 ｜ 121150 ｜ 常规营养、氨基酸、脂肪酸
+棒棒鱼（雅江冷水鱼、鲜活、去鳃、去鳍、去大骨、去刺、带皮） · 西藏 ｜ 121150 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121150.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121150.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121150.html
 
-尖嘴鱼（雅江冷水鱼） · 西藏 · 去刺，带皮，样品混合匀样 · 鲜活，灰色，去鳃、去鳍、去大骨，真空冷冻运输 ｜ 121151 ｜ 常规营养、氨基酸、脂肪酸
+尖嘴鱼（雅江冷水鱼、鲜活、去鳃、去鳍、去大骨、去刺、带皮） · 西藏 ｜ 121151 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121151.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121151.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121151.html
 
-胡子鱼（雅江冷水鱼） · 西藏 · 去刺，带皮，样品混合匀样 · 鲜活，灰色，去鳃、去鳍、去大骨，真空冷冻运输 ｜ 121152 ｜ 常规营养、氨基酸、脂肪酸
+胡子鱼（雅江冷水鱼、鲜活、去鳃、去鳍、去大骨、去刺、带皮） · 西藏 ｜ 121152 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121152.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121152.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121152.html
@@ -274,7 +274,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121204.html
 
-丁香鱼（干） · 干制 ｜ 121205 ｜ 常规营养、氨基酸、脂肪酸
+丁香鱼（干） ｜ 121205 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121205.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121205.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121205.html
@@ -449,122 +449,122 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121240.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121240.html
 
-带鱼（切段） · 浙江 · 去刺，数公斤鱼段混合打匀 · 生，冷冻 ｜ 121241 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+带鱼（切段、生、冷冻、去刺） · 浙江 ｜ 121241 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121241.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121241.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121241.html
 
-黄鱼（小黄花鱼） · 浙江 · 去鳞、头、刺和内脏，数公斤混合打匀 · 生，冷冻 ｜ 121242 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+黄鱼（小黄花鱼、生、冷冻、去鳞） · 浙江 ｜ 121242 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121242.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121242.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121242.html
 
-金鳇鱼 · 浙江 · 鱼化冻后去鳞、鳍、头、刺和内脏，数条鱼肉打匀 · 生，冷冻 ｜ 121243 ｜ 常规营养、胆碱、生物素、泛酸
+金鳇鱼（生、冷冻、化冻、去鳞） · 浙江 ｜ 121243 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121243.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121243.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121243.html
 
-鲭鱼 · 台北 · 生，含鱼皮，去鳞、骨和内脏 ｜ 121244 ｜ 常规营养、氨基酸、脂肪酸
+鲭鱼（生、带皮、去鳞、去骨、去内脏） · 台北 ｜ 121244 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121244.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121244.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121244.html
 
-双髻鲨 · 台北 · 生，含鱼皮，去鳞、骨和内脏 ｜ 121245 ｜ 常规营养、氨基酸、脂肪酸
+双髻鲨（生、带皮、去鳞、去骨、去内脏） · 台北 ｜ 121245 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121245.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121245.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121245.html
 
-紫青低纹𮬜（冰鲜） · 冰鲜 · 去刺，带皮，样品混合匀样 · 通体蓝色，蓝绿条纹垂直分布全身 ｜ 121246 ｜ 常规营养、氨基酸
+紫青低纹𮬜（冰鲜、去刺、带皮） ｜ 121246 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121246.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121246.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121246.html
 
-𩽾𩾌鱼 · 去刺，带皮，样品混合匀样 · 黑色，深海 ｜ 121247 ｜ 常规营养
+𩽾𩾌鱼（深海、去刺、带皮） ｜ 121247 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121247.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121247.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121247.html
 
-鲳鱼（鲜，刺鲳） · 鲜 · 去刺，带皮，样品混合匀样 · 黑色，深海 ｜ 121248 ｜ 常规营养、氨基酸
+鲳鱼（鲜，刺鲳、深海、去刺、带皮） ｜ 121248 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121248.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121248.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121248.html
 
-大菱鲆鱼（鲜）[多宝鱼] · 多宝鱼 · 鲜 · 去刺，带皮，样品混合匀样 · 体呈菱形，侧扁而高，两眼均位于头的左侧，裸露无鳞 ｜ 121249 ｜ 常规营养、氨基酸
+大菱鲆鱼（鲜、去刺、带皮）[多宝鱼] · 多宝鱼 ｜ 121249 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121249.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121249.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121249.html
 
-海鲈鱼（鲜） · 鲜 · 去刺，带皮，样品混合匀样 · 白鲈背部呈青灰色，腹部较白，体侧有不规则黑色斑点 ｜ 121250 ｜ 常规营养、氨基酸
+海鲈鱼（鲜、去刺、带皮） ｜ 121250 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121250.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121250.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121250.html
 
-红鳍笛鲷[红鱼] · 红鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121251 ｜ 常规营养、氨基酸
+红鳍笛鲷（鲜、去刺、带皮）[红鱼] · 红鱼 ｜ 121251 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121251.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121251.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121251.html
 
-黄姑鱼（鲜） · 鲜 · 去刺，带皮，样品混合匀样 ｜ 121252 ｜ 常规营养、氨基酸
+黄姑鱼（鲜、去刺、带皮） ｜ 121252 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121252.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121252.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121252.html
 
-鲅鱼[马鲛鱼] · 马鲛鱼 · 去刺，带皮，样品混合匀样 · 体形狭长，头及体背部蓝黑色，腹部龙白色，背鳍与臀鳍之后有角刺 ｜ 121253 ｜ 常规营养
+鲅鱼（去刺、带皮）[马鲛鱼] · 马鲛鱼 ｜ 121253 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121253.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121253.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121253.html
 
-石斑鱼（老虎斑） · 去刺，带皮，样品混合匀样 · 体长椭圆形稍侧扁，口大，具辅上颌骨，牙细尖。呈褐色，具条纹和斑点 ｜ 121254 ｜ 常规营养、氨基酸
+石斑鱼（老虎斑、去刺、带皮） ｜ 121254 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121254.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121254.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121254.html
 
-石斑鱼（红石斑鱼） · 三沙 · 去刺，带皮，样品混合匀样 · 鲜，红色花纹，冷冻运输 ｜ 121255 ｜ 常规营养、氨基酸、脂肪酸
+石斑鱼（红石斑鱼、鲜、去刺、带皮） · 三沙 ｜ 121255 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121255.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121255.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121255.html
 
-石斑鱼（黑石斑鱼） · 三沙 · 去刺，带皮，样品混合匀样 · 鲜，黑色花纹，冷冻运输 ｜ 121256 ｜ 常规营养、氨基酸、脂肪酸
+石斑鱼（黑石斑鱼、鲜、去刺、带皮） · 三沙 ｜ 121256 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121256.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121256.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121256.html
 
-石斑鱼（花石斑鱼） · 三沙 · 去刺，带皮，样品混合匀样 · 鲜，棕色花纹，冷冻运输 ｜ 121257 ｜ 常规营养、氨基酸、脂肪酸
+石斑鱼（花石斑鱼、鲜、去刺、带皮） · 三沙 ｜ 121257 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121257.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121257.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121257.html
 
-苏眉鱼 · 三沙 · 去刺，带皮，样品混合匀样 · 鲜，冷冻。列入《世界自然保护联盟》濒危物种，本书数据仅用于科学研究 ｜ 121258 ｜ 常规营养、氨基酸、脂肪酸
+苏眉鱼（鲜、冷冻、去刺、带皮） · 三沙 ｜ 121258 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121258.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121258.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121258.html
 
-青衣（红色） · 三沙 · 去刺，带皮，样品混合匀样 · 鲜，红色纹路，冷冻运输 ｜ 121259 ｜ 常规营养、氨基酸、脂肪酸
+青衣（红色、鲜、去刺、带皮） · 三沙 ｜ 121259 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121259.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121259.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121259.html
 
-青衣（孔雀绿色） · 三沙 · 去刺，带皮，样品混合匀样 · 鲜，孔雀绿色纹路，冷冻运输 ｜ 121260 ｜ 常规营养、氨基酸、脂肪酸
+青衣（孔雀绿色、鲜、去刺、带皮） · 三沙 ｜ 121260 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121260.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121260.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121260.html
 
-笠鱼 · 三沙 · 去刺，带皮，样品混合匀样 · 鲜，银白色，冷冻运输 ｜ 121261 ｜ 常规营养、氨基酸、脂肪酸
+笠鱼（鲜、去刺、带皮） · 三沙 ｜ 121261 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121261.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121261.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121261.html
 
-金枪鱼肉 · 三沙 · 去刺，去皮，同一条鱼不同部位混合匀样 · 冷冻，整条长约1.6米，黑色纹路，冷冻运输 ｜ 121262 ｜ 常规营养、氨基酸、脂肪酸
+金枪鱼肉（冷冻、去刺、去皮） · 三沙 ｜ 121262 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121262.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121262.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121262.html
 
-鲅鱼肉[马鲛鱼肉] · 马鲛鱼肉 · 三沙 · 去刺，去皮，同一条鱼不同部位混合匀样 · 冷冻，整条长约1.5米，黑色纹路，冷冻运输 ｜ 121263 ｜ 常规营养、氨基酸、脂肪酸
+鲅鱼肉（冷冻、去刺、去皮）[马鲛鱼肉] · 马鲛鱼肉 · 三沙 ｜ 121263 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121263.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121263.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121263.html
 
-刺泡鱼[刺鲍鱼] · 刺鲍鱼 · 三沙 · 隔水蒸15分钟，去表皮刺，去刺，带皮，样品混合匀样 · 鲜活，外皮有类刺猬状倒三角刺，触摸气鼓如球，冷冻运输 ｜ 121264 ｜ 常规营养、氨基酸、脂肪酸
+刺泡鱼（鲜活、隔水蒸15分钟、去表皮刺、去刺、带皮）[刺鲍鱼] · 刺鲍鱼 · 三沙 ｜ 121264 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121264.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121264.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121264.html
@@ -579,37 +579,37 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121302.html
 
-鱼排 · 数份数袋混均磨碎 · 生，冷冻。主要原料：白身鱼、面包粉、食盐等 ｜ 121304 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+鱼排（生、冷冻） ｜ 121304 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121304.html
 
-鱼丸 · 数份数袋混均磨碎 · 生，冷冻。主要原料：鱼肉、淀粉、食盐等 ｜ 121305 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+鱼丸（生、冷冻） ｜ 121305 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121305.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121305.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121305.html
 
-鱼子酱 · 山东 · 数瓶混合打匀 · 主要原料：海鲭鱼子、番茄酱、植物油、碘盐等。姑香牌 ｜ 121306 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+鱼子酱 · 山东 ｜ 121306 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121306.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121306.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121306.html
 
-草鱼（熏） · 江苏 · 数袋混合打匀 · 熟，袋装。主要原料：草鱼、植物油、食盐、味精、黄酒等。商品名：太湖熏鱼。三梅牌 ｜ 121401 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+草鱼（熏、熟） · 江苏 ｜ 121401 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121401.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121401.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121401.html
 
-丁香鱼（香辣味） · 福建 · 数罐混合打匀 · 熟，罐装。主要原料：丁香鱼、植物油、糖、食盐等。喜客来牌 ｜ 121402 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+丁香鱼（香辣味、熟、罐装） · 福建 ｜ 121402 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121402.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121402.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121402.html
 
-凤尾鱼（熟） · 熟 · 广东 · 数罐混合打匀 · 熟，罐装。主要原料：凤尾鱼、植物油、食盐、糖等。甘竹牌 ｜ 121403 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+凤尾鱼（熟、罐装） · 广东 ｜ 121403 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121403.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121403.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121403.html
 
-箭鱼（炸） · 炸 · 广东 · 数罐混合打匀 · 熟，罐装。主要原料：箭鱼、植物油、白砂糖、食盐等。珍味源牌 ｜ 121404 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+箭鱼（炸、熟、罐装） · 广东 ｜ 121404 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121404.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121404.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121404.html
@@ -624,37 +624,37 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121406.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121406.html
 
-鲮鱼（豆豉，熟） · 熟 · 广东 · 数罐混合打匀 · 熟，罐装。主要原料：鲮鱼、植物油、豆豉、食盐、糖等。商品名：豆豉鲮鱼。甘竹牌 ｜ 121407 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+鲮鱼（豆豉，熟、罐装） · 广东 ｜ 121407 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121407.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121407.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121407.html
 
-鳗鱼（红烧） · 广东 · 数罐混合打匀 · 熟，罐装。主要原料：海鳗、植物油、白砂糖、食盐等。鹰金钱牌 ｜ 121408 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+鳗鱼（红烧、熟、罐装） · 广东 ｜ 121408 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121408.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121408.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121408.html
 
-鲭鱼（烤，150℃，20分） · 烤 · 台北 · 熟，不含鱼骨和内脏 ｜ 121410 ｜ 常规营养、氨基酸、脂肪酸
+鲭鱼（烤，150℃，20分、熟、不含鱼骨和内脏） · 台北 ｜ 121410 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121410.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121410.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121410.html
 
-鲭鱼（炸） · 炸 · 台北 · 熟，不含鱼骨和内脏，在180℃沙拉油中炸3分钟 ｜ 121414 ｜ 常规营养、氨基酸、脂肪酸
+鲭鱼（炸、熟、不含鱼骨和内脏） · 台北 ｜ 121414 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121414.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121414.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121414.html
 
-鲭鱼（蒸） · 蒸 · 台北 · 熟，不含鱼骨和内脏，以100℃蒸10分钟 ｜ 121415 ｜ 常规营养、氨基酸、脂肪酸
+鲭鱼（蒸、熟、不含鱼骨和内脏） · 台北 ｜ 121415 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121415.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121415.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121415.html
 
-鲭鱼（煮） · 煮 · 台北 · 熟，不含鱼骨和内脏，以100℃煮10分钟 ｜ 121416 ｜ 常规营养、氨基酸、脂肪酸
+鲭鱼（煮、熟、不含鱼骨和内脏） · 台北 ｜ 121416 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121416.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121416.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121416.html
 
-沙丁鱼（茄汁，熟） · 熟 · 辽宁 · 熟，罐装。主要原料：沙丁鱼、水、植物油、番茄酱、食数罐混合打匀盐等。商品名：茄汁沙丁鱼。红塔牌 ｜ 121417 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+沙丁鱼（茄汁，熟、罐装） · 辽宁 ｜ 121417 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121417.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121417.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121417.html
@@ -669,17 +669,17 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121419.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121419.html
 
-午餐鱼（香辣味） · 福建 · 熟，罐装。主要原料：蓝圆鲹、色拉油、糖、食盐等。数罐混合打匀。喜客来牌 ｜ 121420 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+午餐鱼（香辣味、熟、罐装） · 福建 ｜ 121420 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121420.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121420.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121420.html
 
-鳕鱼（烤） · 烤 · 鱼片加上黄油后烤制 ｜ 121421 ｜ 常规营养、胆碱、生物素、泛酸
+鳕鱼（烤） ｜ 121421 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121421.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121421.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121421.html
 
-鳕鱼（炸） · 炸 · 裹面包屑冷冻，混合油煎炸 ｜ 121422 ｜ 常规营养、胆碱、生物素、泛酸
+鳕鱼（炸、裹面包屑冷冻） ｜ 121422 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121422.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121422.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121422.html
@@ -759,37 +759,37 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122116.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122116.html
 
-北极虾 · 去壳，样品混合匀样 · 鲜 ｜ 122117 ｜ 常规营养
+北极虾（鲜、去壳） ｜ 122117 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122117.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122117.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122117.html
 
-九节虾（鲜） · 鲜 · 去壳，样品混合匀样 · 偏青、脚偏长，身上九道斑纹。 ｜ 122118 ｜ 常规营养、氨基酸
+九节虾（鲜、去壳） ｜ 122118 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122118.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122118.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122118.html
 
-口虾蛄[皮皮虾] · 皮皮虾 · 去壳，样品混合匀样 · 白色、半透明 ｜ 122119 ｜ 常规营养、氨基酸
+口虾蛄（去壳）[皮皮虾] · 皮皮虾 ｜ 122119 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122119.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122119.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122119.html
 
-罗氏沼虾 · 去壳，样品混合匀样 · 鲜 ｜ 122120 ｜ 常规营养、氨基酸
+罗氏沼虾（鲜、去壳） ｜ 122120 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122120.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122120.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122120.html
 
-南美白对虾 · 去壳，样品混合匀样 · 黑色、深海 ｜ 122121 ｜ 常规营养
+南美白对虾（深海、去壳） ｜ 122121 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122121.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122121.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122121.html
 
-青虾 · 去壳，样品混合匀样 · 鲜 ｜ 122122 ｜ 常规营养、氨基酸
+青虾（鲜、去壳） ｜ 122122 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122122.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122122.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122122.html
 
-琼海虾 · 去壳，样品混合匀样 · 鲜 ｜ 122123 ｜ 常规营养、氨基酸
+琼海虾（鲜、去壳） ｜ 122123 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122123.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122123.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122123.html
@@ -804,12 +804,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122202.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122202.html
 
-虾酱 · 山东 · 主要原料：海虾酱、植物蛋白、植物油、数瓶混合打匀食糖、食盐等。姑香牌 ｜ 122203 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+虾酱 · 山东 ｜ 122203 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122203.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122203.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122203.html
 
-虾仁（红） · 浙江 · 冷冻。宏基牌 ｜ 122204 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+虾仁（红、冷冻） · 浙江 ｜ 122204 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122204.html
@@ -819,12 +819,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122205.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122205.html
 
-虾仁 · 去壳，样品混合匀样 · 冷冻 ｜ 122206 ｜ 常规营养
+虾仁（冷冻、去壳） ｜ 122206 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122206.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122206.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122206.html
 
-虾仁肉丸 · 台北 · 熟。主要原料：猪肉、虾仁等 ｜ 122301 ｜ 常规营养、氨基酸
+虾仁肉丸（熟） · 台北 ｜ 122301 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122301.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122301.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122301.html
@@ -854,67 +854,67 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123005.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123005.html
 
-海蟹（小） · 浙江 · 去硬壳，数包混合打匀 · 冷冻，无背盖 ｜ 123006 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+海蟹（小、冷冻、去硬壳） · 浙江 ｜ 123006 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123006.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123006.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123006.html
 
-锯缘青蟹（公，鲜） · 鲜 · 去壳，样品混合匀样 · 头胸甲略呈椭圆形，表面光滑，中央稍隆起，分区不明显。甲面及附肢呈青缘色。背面胃区与心区之间有明显的“H”形凹痕，肚脐圆形 ｜ 123007 ｜ 常规营养、氨基酸
+锯缘青蟹（公，鲜、去壳） ｜ 123007 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123007.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123007.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123007.html
 
-锯缘青蟹（母，鲜） · 鲜 · 去壳，样品混合匀样 · 头胸甲略呈椭圆形，表面光滑，中央稍隆起，分区不明显。甲面及附肢呈青缘色。背面胃区与心区之间有明显的“H”形凹痕，肚脐三角形 ｜ 123008 ｜ 常规营养、氨基酸
+锯缘青蟹（母，鲜、去壳） ｜ 123008 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123008.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123008.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123008.html
 
-大闸蟹（母） · 去壳，样品混合匀样 · 黑色、湖泊 ｜ 123009 ｜ 常规营养
+大闸蟹（母、去壳） ｜ 123009 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123009.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123009.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123009.html
 
-海蟹（公） · 去壳，样品混合匀样 · 黑色、深海 ｜ 123010 ｜ 常规营养
+海蟹（公、深海、去壳） ｜ 123010 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123010.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123010.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123010.html
 
-海蟹（母） · 去壳，样品混合匀样 · 黑色、深海 ｜ 123011 ｜ 常规营养
+海蟹（母、深海、去壳） ｜ 123011 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123011.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123011.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123011.html
 
-蟹足棒 · 浙江 · 生，冷冻。主要原料：鱼糜、淀粉、蟹棒、食盐、糖，数份混合打匀等 ｜ 123301 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+蟹足棒（生、冷冻） · 浙江 ｜ 123301 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123301.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123301.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123301.html
 
-蟹膏（大闸蟹，蒸） · 蒸 · 样品混合匀样 · 黄色膏体 ｜ 123302 ｜ 常规营养、氨基酸
+蟹膏（大闸蟹，蒸） ｜ 123302 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123302.html
 
-蟹肉（大闸蟹，公，蒸） · 蒸 · 样品混合匀样 · 白色 ｜ 123303 ｜ 常规营养、氨基酸
+蟹肉（大闸蟹，公，蒸） ｜ 123303 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123303.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123303.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123303.html
 
-蟹黄（大闸蟹，蒸） · 蒸 · 样品混合匀样 · 黄色 ｜ 123304 ｜ 常规营养、氨基酸
+蟹黄（大闸蟹，蒸） ｜ 123304 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123304.html
 
-蟹肉（大闸蟹，母，蒸） · 蒸 · 样品混合匀样 · 白色 ｜ 123305 ｜ 常规营养、氨基酸
+蟹肉（大闸蟹，母，蒸） ｜ 123305 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123305.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123305.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123305.html
 
-梭子蟹（公，蒸） · 蒸 · 去壳，样品混合匀样 · 白色、半透明 ｜ 123306 ｜ 常规营养、氨基酸
+梭子蟹（公，蒸、去壳） ｜ 123306 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123306.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123306.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123306.html
 
-梭子蟹（母，蒸） · 蒸 · 去壳，样品混合匀样 · 白色、半透明 ｜ 123307 ｜ 常规营养、氨基酸
+梭子蟹（母，蒸、去壳） ｜ 123307 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123307.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123307.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123307.html
@@ -924,7 +924,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124101.html
 
-鲍鱼（干） · 干制 ｜ 124102 ｜ 常规营养
+鲍鱼（干） ｜ 124102 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124102.html
@@ -969,12 +969,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124110.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124110.html
 
-扇贝（鲜） · 鲜 ｜ 124111 ｜ 常规营养、氨基酸
+扇贝（鲜） ｜ 124111 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124111.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124111.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124111.html
 
-扇贝（干）[干贝] · 干贝 · 干制 ｜ 124112 ｜ 常规营养、氨基酸、脂肪酸
+扇贝（干）[干贝] · 干贝 ｜ 124112 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124112.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124112.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124112.html
@@ -989,12 +989,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124114.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124114.html
 
-贻贝（鲜）[淡菜、壳菜] · 淡菜 · 壳菜 · 鲜 ｜ 124115 ｜ 常规营养、氨基酸、脂肪酸
+贻贝（鲜）[淡菜、壳菜] · 淡菜 · 壳菜 ｜ 124115 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124115.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124115.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124115.html
 
-贻贝（干）[淡菜、壳菜] · 淡菜 · 壳菜 · 干制 ｜ 124116 ｜ 常规营养、氨基酸
+贻贝（干）[淡菜、壳菜] · 淡菜 · 壳菜 ｜ 124116 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124116.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124116.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124116.html
@@ -1004,7 +1004,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124117.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124117.html
 
-鲍鱼（皱纹鲍） · 去壳，样品混合匀样 · 鲜 ｜ 124118 ｜ 常规营养
+鲍鱼（皱纹鲍、鲜、去壳） ｜ 124118 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124118.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124118.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124118.html
@@ -1074,52 +1074,52 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124307.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124307.html
 
-海蚌（鲜） · 鲜 · 去壳，样品混合匀样 · 壳体略呈三角形，腹缘圆形。壳厚，壳表光洁，生长轮脉明显，壳顶呈淡紫色，其余部分呈米黄色或灰绿色 ｜ 124308 ｜ 常规营养、氨基酸
+海蚌（鲜、去壳） ｜ 124308 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124308.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124308.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124308.html
 
-海蚌（漳港海蚌，鲜） · 鲜 · 去壳，样品混合匀样 · 壳体略呈三角形，壳长通常有7～9厘米，壳顶在中央稍偏前方，腹缘圆形。壳厚，壳表光洁，生长轮脉明显，壳顶呈淡紫色，其余部分呈米黄色或灰白色 ｜ 124309 ｜ 常规营养、氨基酸
+海蚌（漳港海蚌，鲜、去壳） ｜ 124309 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124309.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124309.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124309.html
 
-蛏子（焯） · 焯 · 去壳，样品混合匀样 · 黑色、深海 ｜ 124310 ｜ 常规营养、氨基酸
+蛏子（焯、深海、去壳） ｜ 124310 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124310.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124310.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124310.html
 
-缢蛏（鲜） · 鲜 · 去壳，样品混合匀样 · 贝壳脆而薄呈长扁方形，自壳顶到腹缘，有一道斜行的凹沟 ｜ 124311 ｜ 常规营养、氨基酸
+缢蛏（鲜、去壳） ｜ 124311 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124311.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124311.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124311.html
 
-牛角江珧蛤（鲜）[长带子] · 长带子 · 鲜 · 去壳，样品混合匀样 · 贝壳大，呈三角形、楔形。壳质较薄，贝壳略凸。肉圆形，扁状 ｜ 124312 ｜ 常规营养、氨基酸
+牛角江珧蛤（鲜、去壳）[长带子] · 长带子 ｜ 124312 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124312.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124312.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124312.html
 
-文蛤（鲜） · 鲜 · 去壳，样品混合匀样 · 壳卵圆形，淡褐色，边缘紫色 ｜ 124313 ｜ 常规营养、氨基酸
+文蛤（鲜、去壳） ｜ 124313 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124313.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124313.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124313.html
 
-血蚶（鲜） · 鲜 · 去壳，样品混合匀样 · 心脏形，两壳质厚而隆起，左右同形，表面有垄沟，肉柱紫赤色，多血 ｜ 124314 ｜ 常规营养、氨基酸
+血蚶（鲜、去壳） ｜ 124314 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124314.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124314.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124314.html
 
-六角螺（鲜） · 鲜 · 三沙 · 隔水蒸15分钟，螺肉混合匀样 · 鲜，螺壳六角，灰褐色纹路 ｜ 124315 ｜ 常规营养、氨基酸、脂肪酸
+六角螺（鲜、隔水蒸15分钟） · 三沙 ｜ 124315 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124315.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124315.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124315.html
 
-海螺肉（干） · 干制 · 三沙 · 样品混合匀样 · 干，深褐色，质坚硬 ｜ 124316 ｜ 常规营养、氨基酸、脂肪酸
+海螺肉（干） · 三沙 ｜ 124316 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124316.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124316.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124316.html
 
-文蛤丸 · 台北 · 主要原料：文蛤肉、虱目鱼肉等 ｜ 124601 ｜ 常规营养、脂肪酸
+文蛤丸 · 台北 ｜ 124601 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124601.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124601.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124601.html
@@ -1129,7 +1129,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129001.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129001.html
 
-海参（干） · 干制 ｜ 129002 ｜ 常规营养
+海参（干） ｜ 129002 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129002.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129002.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129002.html
@@ -1149,22 +1149,22 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129005.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129005.html
 
-墨鱼（鲜，曼氏无针乌贼） · 鲜 ｜ 129006 ｜ 常规营养、氨基酸、脂肪酸
+墨鱼（鲜，曼氏无针乌贼） ｜ 129006 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129006.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129006.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129006.html
 
-墨鱼（干，曼氏无针乌贼） · 干制 ｜ 129007 ｜ 常规营养、氨基酸
+墨鱼（干，曼氏无针乌贼） ｜ 129007 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129007.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129007.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129007.html
 
-鱿鱼（鲜，中国枪乌贼）[枪乌贼] · 枪乌贼 · 鲜 ｜ 129008 ｜ 常规营养
+鱿鱼（鲜，中国枪乌贼）[枪乌贼] · 枪乌贼 ｜ 129008 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129008.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129008.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129008.html
 
-鱿鱼（干，中国枪乌贼） · 干制 ｜ 129009 ｜ 常规营养、脂肪酸
+鱿鱼（干，中国枪乌贼） ｜ 129009 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129009.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129009.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129009.html
@@ -1194,222 +1194,222 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129014.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129014.html
 
-乌龟（龟板） · 样品混合匀样 · 深褐色 ｜ 129015 ｜ 常规营养、氨基酸
+乌龟（龟板） ｜ 129015 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129015.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129015.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129015.html
 
-乌龟（肉） · 样品混合匀样 · 深褐色 ｜ 129016 ｜ 常规营养、氨基酸
+乌龟（肉） ｜ 129016 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129016.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129016.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129016.html
 
-金鲨鱼翅（干） · 干制 · 广东 · 数盒混均磨碎 · 干品。国家保护动物，不提倡食用，本书数据仅用于科学研究 ｜ 129017 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+金鲨鱼翅（干、干品） · 广东 ｜ 129017 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129017.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129017.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129017.html
 
-鱼翅（干） · 干制 ｜ 129018 ｜ 常规营养、氨基酸、脂肪酸
+鱼翅（干） ｜ 129018 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129018.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129018.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129018.html
 
-棘参（鲜） · 鲜 ｜ 129019 ｜ 常规营养
+棘参（鲜） ｜ 129019 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129019.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129019.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129019.html
 
-海参（干） · 干制 ｜ 129020 ｜ 常规营养
+海参（干） ｜ 129020 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129020.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129020.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129020.html
 
-梅花参（泡发） · 泡发 · 三沙 · 泡发，样品混合匀样 · 干，短粗圆柱形，去内脏，表皮具梅花状凸起 ｜ 129021 ｜ 常规营养、氨基酸、脂肪酸
+梅花参（泡发、去内脏） · 三沙 ｜ 129021 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129021.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129021.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129021.html
 
-墨鱼（干） · 干制 · 三沙 · 样品混合匀样 · 干，去内脏，整只，质坚硬 ｜ 129022 ｜ 常规营养、氨基酸、脂肪酸
+墨鱼（干、去内脏、整只） · 三沙 ｜ 129022 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129022.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129022.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129022.html
 
-墨鱼圈 · 浙江 · 数包混合打匀 · 生，冷冻。主要原料：墨鱼肉等 ｜ 129301 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+墨鱼圈（生、冷冻） · 浙江 ｜ 129301 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129301.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129301.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129301.html
 
-墨鱼丸 · 数份数包混合打匀 · 生，冷冻。主要原料：鱼肉、墨鱼肉、淀粉等 ｜ 129302 ｜ 常规营养、氨基酸、脂肪酸
+墨鱼丸（生、冷冻） ｜ 129302 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129302.html
 
-六齿金线鱼 · 深圳 · 清洗、去骨、去内脏 · 背部红色，有黄色纹路，腹部白色 ｜ 121265 ｜ 脂肪酸
+六齿金线鱼（去骨、去内脏） · 深圳 ｜ 121265 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121265.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121265.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121265.html
 
-鲳鱼（银鲳鱼）[平鱼] · 平鱼 · 深圳 · 清洗、去骨、去内脏 · 体形侧偏，呈卵圆形，头小，吻圆，体披细小的园鳞，颜色银白 ｜ 121266 ｜ 脂肪酸
+鲳鱼（银鲳鱼、去骨、去内脏）[平鱼] · 平鱼 · 深圳 ｜ 121266 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121266.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121266.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121266.html
 
-褐篮子鱼 · 深圳 · 清洗、去骨、去内脏 · 体侧扁，椭圆形。两侧有硬刺，中间为软条。体褐色，散布许多白点 ｜ 121267 ｜ 脂肪酸
+褐篮子鱼（去骨、去内脏） · 深圳 ｜ 121267 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121267.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121267.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121267.html
 
-沙钻鱼[多鳞𬶮、沙梭鱼、麦穗鱼] · 多鳞𬶮 · 沙梭鱼 · 麦穗鱼 · 深圳 · 清洗、去骨、去内脏 · 体呈细长圆柱形，略侧扁，头呈锥形，口小，眼大。鳞片细小极易脱落。鱼体背部黄棕色 ｜ 121268 ｜ 脂肪酸
+沙钻鱼（去骨、去内脏）[多鳞𬶮、沙梭鱼、麦穗鱼] · 多鳞𬶮 · 沙梭鱼 · 麦穗鱼 · 深圳 ｜ 121268 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121268.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121268.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121268.html
 
-笠鱼 · 深圳 · 清洗、去骨、去内脏 · 体侧扁，呈椭圆形。体被弱栉鳞，背部鲜红色，腹部较淡 ｜ 121269 ｜ 脂肪酸
+笠鱼（去骨、去内脏） · 深圳 ｜ 121269 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121269.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121269.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121269.html
 
-马鲛鱼 · 深圳 · 清洗、去骨、去内脏 · 体形狭长，头及体背部蓝黑色。上侧面有数列黑色斑纹，腹部白色 ｜ 121270 ｜ 脂肪酸
+马鲛鱼（去骨、去内脏） · 深圳 ｜ 121270 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121270.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121270.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121270.html
 
-石斑鱼 · 深圳 · 清洗、去骨、去内脏 · 体长椭圆形稍侧扁，口大，具辅上颌骨，牙细尖。呈褐色，具条纹和斑点 ｜ 121271 ｜ 脂肪酸
+石斑鱼（去骨、去内脏） · 深圳 ｜ 121271 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121271.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121271.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121271.html
 
-大菱鲆鱼（鲜）[多宝鱼] · 多宝鱼 · 鲜 · 深圳 · 清洗、去骨、去内脏 · 体甚侧扁，呈长椭圆形。两眼均位于头的一侧，身体的朝下一侧为白色 ｜ 121272 ｜ 脂肪酸
+大菱鲆鱼（鲜、去骨、去内脏）[多宝鱼] · 多宝鱼 · 深圳 ｜ 121272 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121272.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121272.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121272.html
 
-鲳鱼（金鲳） · 深圳 · 清洗、去骨、去内脏 · 大的成鱼大部分金橘色的，尤其腹 ｜ 121273 ｜ 脂肪酸
+鲳鱼（金鲳、去骨、去内脏） · 深圳 ｜ 121273 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121273.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121273.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121273.html
 
-黄鱼（小黄花鱼） · 深圳 · 清洗、去骨、去内脏 · 体背侧灰褐色，两侧及腹侧为黄色 ｜ 121274 ｜ 脂肪酸
+黄鱼（小黄花鱼、去骨、去内脏） · 深圳 ｜ 121274 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121274.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121274.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121274.html
 
-绿鳍马面鲀[面包鱼、橡皮鱼] · 面包鱼 · 橡皮鱼 · 深圳 · 清洗、去皮、去骨、去内脏 · 体长椭圆形，侧扁，吻尖突。口小，体深灰色 ｜ 121275 ｜ 脂肪酸
+绿鳍马面鲀（去皮、去骨、去内脏）[面包鱼、橡皮鱼] · 面包鱼 · 橡皮鱼 · 深圳 ｜ 121275 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121275.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121275.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121275.html
 
-海鲈鱼 · 深圳 · 清洗、去骨、去内脏 · 白鲈背部呈青灰色，腹部较白，体侧有不规则黑色斑点 ｜ 121276 ｜ 脂肪酸
+海鲈鱼（去骨、去内脏） · 深圳 ｜ 121276 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121276.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121276.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121276.html
 
-黄鳍棘鲷 · 深圳 · 清洗、去骨、去内脏 · 体长椭圆形，侧扁，背面狭窄，腹面钝圆。体高，头部尖。腹鳍、臀鳍的大部及尾鳍下叶为黄色 ｜ 121277 ｜ 脂肪酸
+黄鳍棘鲷（去骨、去内脏） · 深圳 ｜ 121277 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121277.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121277.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121277.html
 
-乌头鱼 · 深圳 · 清洗、去骨、去内脏 · 鱼体延长，前部圆筒型，后部侧扁。体高大鱼头长 ｜ 121278 ｜ 脂肪酸
+乌头鱼（去骨、去内脏） · 深圳 ｜ 121278 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121278.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121278.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121278.html
 
-金钱鱼 · 深圳 · 清洗、去骨、去内脏 · 体略呈椭圆形，侧扁而高。体表呈褐色，腹缘银白色，鱼体上有许多深色圆斑 ｜ 121279 ｜ 脂肪酸
+金钱鱼（去骨、去内脏） · 深圳 ｜ 121279 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121279.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121279.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121279.html
 
-鲳鱼（花鲳） · 深圳 · 清洗、去骨、去内脏 · 体甚高而侧扁，口中大。背部有黑色斑点 ｜ 121280 ｜ 脂肪酸
+鲳鱼（花鲳、去骨、去内脏） · 深圳 ｜ 121280 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121280.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121280.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121280.html
 
-带鱼 · 深圳 · 清洗、去骨、去内脏 · 体型侧扁如带，呈银灰色，背鳍及胸鳍浅灰色。头尖口大，至尾部逐渐变细 ｜ 121281 ｜ 脂肪酸
+带鱼（去骨、去内脏） · 深圳 ｜ 121281 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121281.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121281.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121281.html
 
-鲑鱼（鱼肉）[大马哈鱼、三文鱼] · 大马哈鱼 · 三文鱼 · 深圳 · 清洗、去骨、去内脏 · 橙色条纹。鲑鱼肉质紧密鲜美，肉色为粉红色并具有弹性 ｜ 121282 ｜ 脂肪酸
+鲑鱼（鱼肉、去骨、去内脏）[大马哈鱼、三文鱼] · 大马哈鱼 · 三文鱼 · 深圳 ｜ 121282 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121282.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121282.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121282.html
 
-刀额新对虾 · 深圳 · 清洗、去壳、去内脏 · 淡棕色，壳薄体肥。 ｜ 122124 ｜ 脂肪酸
+刀额新对虾（去壳、去内脏） · 深圳 ｜ 122124 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122124.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122124.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122124.html
 
-明虾 · 深圳 · 清洗、去壳、去内脏 · 身体挺且有弯曲度，虾节间外壳相互分离。肉质肥厚。 ｜ 122125 ｜ 脂肪酸
+明虾（去壳、去内脏） · 深圳 ｜ 122125 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122125.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122125.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122125.html
 
-红星梭子蟹（熟） · 熟 · 深圳 · 清洗、隔水蒸、去壳、去内脏 · 体横长菱形，为典型的梭子蟹形状。头胸甲表面前部具微细颗粒及白色云纹。背壳宽15厘米。壳的下方有3眼斑点，壳体灰绿色 ｜ 123012 ｜ 脂肪酸
+红星梭子蟹（熟、隔水蒸、去壳、去内脏） · 深圳 ｜ 123012 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123012.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123012.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123012.html
 
-锯缘青蟹（熟） · 熟 · 深圳 · 清洗、隔水蒸、去壳、去内脏 · 外壳青绿色，头胸甲略呈椭圆形，表面光滑。前侧缘有中等大小的齿 ｜ 123013 ｜ 脂肪酸
+锯缘青蟹（熟、隔水蒸、去壳、去内脏） · 深圳 ｜ 123013 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123013.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123013.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123013.html
 
-花蟹（熟） · 熟 · 深圳 · 清洗、隔水蒸、去壳、去内脏 · 梭形，呈蓝绿色并布有浅蓝或白色花纹 ｜ 123014 ｜ 脂肪酸
+花蟹（熟、隔水蒸、去壳、去内脏） · 深圳 ｜ 123014 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123014.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123014.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123014.html
 
-牡蛎（肉） · 深圳 · 清洗、去壳、去内脏 · 深灰色 ｜ 124119 ｜ 脂肪酸
+牡蛎（肉、去壳、去内脏） · 深圳 ｜ 124119 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124119.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124119.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124119.html
 
-鲍鱼 · 深圳 · 清洗、去壳 · 壳质地坚硬，壳形右旋，表面呈深绿褐色。壳内侧绿、白等色交相辉映 ｜ 124120 ｜ 脂肪酸
+鲍鱼（去壳） · 深圳 ｜ 124120 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124120.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124120.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124120.html
 
-泥蚶 · 深圳 · 清洗、去壳、去内脏 · 贝壳较厚，呈卵圆形。边缘呈波纹状。拨开壳有血液一样的分泌液 ｜ 124121 ｜ 脂肪酸
+泥蚶（去壳、去内脏） · 深圳 ｜ 124121 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124121.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124121.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124121.html
 
-扇贝（鲜） · 鲜 · 深圳 · 清洗、去壳、去内脏 · 黄色外壳，像扇面，肉呈黄色 ｜ 124122 ｜ 脂肪酸
+扇贝（鲜、去壳、去内脏） · 深圳 ｜ 124122 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124122.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124122.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124122.html
 
-海蚌[西施舌] · 西施舌 · 深圳 · 清洗、去壳、去内脏 · 壳体略呈三角形，壳顶在中央稍偏前方，腹缘圆形。壳厚，壳表光洁，生长轮脉明显，壳顶呈淡紫色，其余部分呈米黄色或灰白色 ｜ 124123 ｜ 脂肪酸
+海蚌（去壳、去内脏）[西施舌] · 西施舌 · 深圳 ｜ 124123 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124123.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124123.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124123.html
 
-花蛤（花甲） · 深圳 · 清洗、去壳、去内脏 · 壳卵圆形，壳面黄褐色或浅紫色，密布不太规则的紫色博文状花纹 ｜ 124207 ｜ 脂肪酸
+花蛤（花甲、去壳、去内脏） · 深圳 ｜ 124207 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124207.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124207.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124207.html
 
-文蛤 · 深圳 · 清洗、去壳、去内脏 · 壳卵圆形，淡褐色，边缘紫色 ｜ 124208 ｜ 脂肪酸
+文蛤（去壳、去内脏） · 深圳 ｜ 124208 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124208.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124208.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124208.html
 
-牛角江珧蛤 · 深圳 · 清洗、去壳、去内脏 · 贝壳大，呈三角形、楔形。壳质较薄，贝壳略凸。肉圆形，扁状 ｜ 124209 ｜ 脂肪酸
+牛角江珧蛤（去壳、去内脏） · 深圳 ｜ 124209 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124209.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124209.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124209.html
 
-白蛤 · 深圳 · 清洗、去壳、去内脏 · 两壳极膨胀，壳顶突出，位于背缘中央略靠前方，尖端向前弯，贝壳顶部黑色 ｜ 124210 ｜ 脂肪酸
+白蛤（去壳、去内脏） · 深圳 ｜ 124210 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124210.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124210.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124210.html
 
-象牙凤螺 · 深圳 · 清洗、去壳、去内脏 · 壳表光滑，生长纹细密，外壳坚硬，具有长方形的紫褐或红褐色斑块 ｜ 124317 ｜ 脂肪酸
+象牙凤螺（去壳、去内脏） · 深圳 ｜ 124317 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124317.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124317.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124317.html
 
-鱿鱼 · 深圳 · 清洗、去骨、去内脏 · 体圆锥形，体色苍白，有淡褐色斑，头大，前方生有触足 ｜ 129023 ｜ 脂肪酸
+鱿鱼（去骨、去内脏） · 深圳 ｜ 129023 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129023.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129023.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129023.html
@@ -1489,17 +1489,17 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002292.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002292.html
 
-豆豉鱼（罐头） · 罐头 ｜ SAMPLE-002293 ｜ 碘
+豆豉鱼（罐头） ｜ SAMPLE-002293 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002293.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002293.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002293.html
 
-豆豉鲮鱼（罐头） · 罐头 ｜ SAMPLE-002294 ｜ 碘
+豆豉鲮鱼（罐头） ｜ SAMPLE-002294 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002294.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002294.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002294.html
 
-茄汁沙丁鱼（罐头） · 罐头 ｜ SAMPLE-002295 ｜ 碘
+茄汁沙丁鱼（罐头） ｜ SAMPLE-002295 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002295.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002295.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002295.html
@@ -1729,17 +1729,17 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007244.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007244.html
 
-豆豉鱼（罐头） · 罐头 ｜ SAMPLE-007245 ｜ 碘
+豆豉鱼（罐头） ｜ SAMPLE-007245 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007245.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007245.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007245.html
 
-豆豉鲮鱼（罐头） · 罐头 ｜ SAMPLE-007246 ｜ 碘
+豆豉鲮鱼（罐头） ｜ SAMPLE-007246 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007246.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007246.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007246.html
 
-茄汁沙丁鱼（罐头） · 罐头 ｜ SAMPLE-007247 ｜ 碘
+茄汁沙丁鱼（罐头） ｜ SAMPLE-007247 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007247.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007247.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007247.html
@@ -1759,12 +1759,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007250.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007250.html
 
-海米（代表值，干） · 干制 ｜ SAMPLE-007251 ｜ 碘
+海米（代表值，干） ｜ SAMPLE-007251 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007251.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007251.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007251.html
 
-虾米（小对虾，干） · 干制 ｜ SAMPLE-007252 ｜ 碘
+虾米（小对虾，干） ｜ SAMPLE-007252 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007252.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007252.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007252.html
@@ -1819,7 +1819,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007262.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007262.html
 
-鲍鱼（鲜） · 鲜 ｜ SAMPLE-007263 ｜ 碘
+鲍鱼（鲜） ｜ SAMPLE-007263 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007263.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007263.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007263.html
@@ -1859,7 +1859,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007270.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007270.html
 
-扇贝（焯） · 焯 ｜ SAMPLE-007271 ｜ 碘
+扇贝（焯） ｜ SAMPLE-007271 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007271.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007271.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007271.html
@@ -1989,7 +1989,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007631.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007631.html
 
-海蟹（去壳，冷冻） · 去壳、冷冻 ｜ SAMPLE-007632 ｜ 叶酸
+海蟹（去壳，冷冻） ｜ SAMPLE-007632 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007632.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007632.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007632.html
@@ -2044,107 +2044,107 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007642.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007642.html
 
-鱼（鱼块或鱼排，预熟、冷冻） · 冷冻 ｜ SAMPLE-007866 ｜ 胆碱分项
+鱼（鱼块或鱼排，预熟、冷冻） ｜ SAMPLE-007866 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007866.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007866.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007866.html
 
-虾（罐头） · 罐头 ｜ SAMPLE-007867 ｜ 胆碱分项
+虾（罐头） ｜ SAMPLE-007867 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007867.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007867.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007867.html
 
-蟹（罐头） · 罐头 ｜ SAMPLE-007868 ｜ 胆碱分项
+蟹（罐头） ｜ SAMPLE-007868 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007868.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007868.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007868.html
 
-鳕鱼（大西洋，干燥加热） · 熟 ｜ SAMPLE-007869 ｜ 胆碱分项
+鳕鱼（大西洋，干燥加热） ｜ SAMPLE-007869 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007869.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007869.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007869.html
 
-鲈鱼（深海，桔色，干燥加热） · 熟 ｜ SAMPLE-007870 ｜ 胆碱分项
+鲈鱼（深海，桔色，干燥加热） ｜ SAMPLE-007870 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007870.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007870.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007870.html
 
-鲈鱼（深海，桔色） · 生 ｜ SAMPLE-007871 ｜ 胆碱分项
+鲈鱼（深海，桔色） ｜ SAMPLE-007871 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007871.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007871.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007871.html
 
-鲑鱼（大西洋，养殖，干燥加热） · 熟 ｜ SAMPLE-007872 ｜ 胆碱分项
+鲑鱼（大西洋，养殖，干燥加热） ｜ SAMPLE-007872 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007872.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007872.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007872.html
 
-鲑鱼（大西洋，养殖） · 生 ｜ SAMPLE-007873 ｜ 胆碱分项
+鲑鱼（大西洋，养殖） ｜ SAMPLE-007873 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007873.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007873.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007873.html
 
-鲑鱼（粉红色，带骨，罐头） · 带骨、罐头 ｜ SAMPLE-007874 ｜ 胆碱分项
+鲑鱼（粉红色，带骨，罐头） ｜ SAMPLE-007874 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007874.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007874.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007874.html
 
-大马哈鱼（红大马哈鱼，带骨，罐头） · 带骨、罐头 ｜ SAMPLE-007875 ｜ 胆碱分项
+大马哈鱼（红大马哈鱼，带骨，罐头） ｜ SAMPLE-007875 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007875.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007875.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007875.html
 
-大马哈鱼（红大马哈鱼，干燥加热） · 熟 ｜ SAMPLE-007876 ｜ 胆碱分项
+大马哈鱼（红大马哈鱼，干燥加热） ｜ SAMPLE-007876 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007876.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007876.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007876.html
 
-罗非鱼（干燥加热） · 熟 ｜ SAMPLE-007877 ｜ 胆碱分项
+罗非鱼（干燥加热） ｜ SAMPLE-007877 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007877.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007877.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007877.html
 
-罗非鱼 · 生 ｜ SAMPLE-007878 ｜ 胆碱分项
+罗非鱼 ｜ SAMPLE-007878 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007878.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007878.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007878.html
 
-金枪鱼（罐头） · 罐头 ｜ SAMPLE-007879 ｜ 胆碱分项
+金枪鱼（罐头） ｜ SAMPLE-007879 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007879.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007879.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007879.html
 
-大比目鱼（带皮烹调，阿拉斯加天然） · 熟 ｜ SAMPLE-007880 ｜ 胆碱分项
+大比目鱼（带皮烹调，阿拉斯加天然） ｜ SAMPLE-007880 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007880.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007880.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007880.html
 
-大比目鱼（阿拉斯加天然） · 生 ｜ SAMPLE-007881 ｜ 胆碱分项
+大比目鱼（阿拉斯加天然） ｜ SAMPLE-007881 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007881.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007881.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007881.html
 
-大马哈鱼（干制，阿拉斯加天然） · 干制 ｜ SAMPLE-007882 ｜ 胆碱分项
+大马哈鱼（干制，阿拉斯加天然） ｜ SAMPLE-007882 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007882.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007882.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007882.html
 
-大马哈鱼（阿拉斯加天然） · 生 ｜ SAMPLE-007883 ｜ 胆碱分项
+大马哈鱼（阿拉斯加天然） ｜ SAMPLE-007883 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007883.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007883.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007883.html
 
-大马哈鱼（银大马哈鱼，阿拉斯加天然） · 生 ｜ SAMPLE-007884 ｜ 胆碱分项
+大马哈鱼（银大马哈鱼，阿拉斯加天然） ｜ SAMPLE-007884 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007884.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007884.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007884.html
 
-大马哈鱼（鲑鱼，阿拉斯加天然） · 生 ｜ SAMPLE-007885 ｜ 胆碱分项
+大马哈鱼（鲑鱼，阿拉斯加天然） ｜ SAMPLE-007885 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007885.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007885.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007885.html
 
-大马哈鱼（鲑鱼，熏制，阿拉斯加天然） · 生 ｜ SAMPLE-007886 ｜ 胆碱分项
+大马哈鱼（鲑鱼，熏制，阿拉斯加天然） ｜ SAMPLE-007886 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007886.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007886.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007886.html
@@ -2154,12 +2154,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007887.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007887.html
 
-大马哈鱼（红，烟熏，罐头，阿拉斯加天然） · 罐头 ｜ SAMPLE-007888 ｜ 胆碱分项
+大马哈鱼（红，烟熏，罐头，阿拉斯加天然） ｜ SAMPLE-007888 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007888.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007888.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007888.html
 
-大马哈鱼（红，罐头，烟熏，阿拉斯加天然） · 罐头 ｜ SAMPLE-007889 ｜ 胆碱分项
+大马哈鱼（红，罐头，烟熏，阿拉斯加天然） ｜ SAMPLE-007889 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007889.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007889.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007889.html
@@ -2169,32 +2169,32 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007890.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007890.html
 
-大马哈鱼（红，罐头，去骨，阿拉斯加天然） · 罐头、去骨 ｜ SAMPLE-007891 ｜ 胆碱分项
+大马哈鱼（红，罐头，去骨，阿拉斯加天然） ｜ SAMPLE-007891 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007891.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007891.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007891.html
 
-大马哈鱼（红，阿拉斯加天然） · 生 ｜ SAMPLE-007892 ｜ 胆碱分项
+大马哈鱼（红，阿拉斯加天然） ｜ SAMPLE-007892 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007892.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007892.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007892.html
 
-银白鱼（干制，阿拉斯加天然） · 干制 ｜ SAMPLE-007893 ｜ 胆碱分项
+银白鱼（干制，阿拉斯加天然） ｜ SAMPLE-007893 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007893.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007893.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007893.html
 
-虹鳟鱼（煮，罐头，阿拉斯加天然） · 煮、罐头 ｜ SAMPLE-007894 ｜ 胆碱分项
+虹鳟鱼（煮，罐头，阿拉斯加天然） ｜ SAMPLE-007894 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007894.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007894.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007894.html
 
-虹鳟鱼（干制，Shoshone Bannock） · 干制 ｜ SAMPLE-007895 ｜ 胆碱分项
+虹鳟鱼（干制，Shoshone Bannock） ｜ SAMPLE-007895 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007895.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007895.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007895.html
 
-白鲑（干制，阿拉斯加天然） · 干制 ｜ SAMPLE-007896 ｜ 胆碱分项
+白鲑（干制，阿拉斯加天然） ｜ SAMPLE-007896 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007896.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007896.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007896.html
@@ -2204,12 +2204,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007897.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007897.html
 
-鲅鱼（烤） · 烤 · 黑龙江 ｜ SAMPLE-008218 ｜ 嘌呤
+鲅鱼（烤） · 黑龙江 ｜ SAMPLE-008218 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008218.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008218.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008218.html
 
-面条鱼（干） · 干制 · 黑龙江 ｜ SAMPLE-008219 ｜ 嘌呤
+面条鱼（干） · 黑龙江 ｜ SAMPLE-008219 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008219.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008219.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008219.html
@@ -2229,7 +2229,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008222.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008222.html
 
-鳕鱼（烤） · 烤 · 黑龙江 ｜ SAMPLE-008223 ｜ 嘌呤
+鳕鱼（烤） · 黑龙江 ｜ SAMPLE-008223 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008223.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008223.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008223.html
@@ -2244,7 +2244,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008225.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008225.html
 
-黑鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008226 ｜ 嘌呤
+黑鱼（熟） · 黑龙江 ｜ SAMPLE-008226 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008226.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008226.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008226.html
@@ -2254,7 +2254,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008227.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008227.html
 
-鲟鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008228 ｜ 嘌呤
+鲟鱼（熟） · 黑龙江 ｜ SAMPLE-008228 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008228.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008228.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008228.html
@@ -2264,12 +2264,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008229.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008229.html
 
-鲫鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008230 ｜ 嘌呤
+鲫鱼（熟） · 黑龙江 ｜ SAMPLE-008230 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008230.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008230.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008230.html
 
-鱼片（烤） · 烤 · 黑龙江 ｜ SAMPLE-008231 ｜ 嘌呤
+鱼片（烤） · 黑龙江 ｜ SAMPLE-008231 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008231.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008231.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008231.html
@@ -2294,7 +2294,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008235.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008235.html
 
-鱼翅（干） · 干制 · 黑龙江 ｜ SAMPLE-008236 ｜ 嘌呤
+鱼翅（干） · 黑龙江 ｜ SAMPLE-008236 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008236.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008236.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008236.html
@@ -2319,7 +2319,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008240.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008240.html
 
-海鲈鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008241 ｜ 嘌呤
+海鲈鱼（熟） · 黑龙江 ｜ SAMPLE-008241 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008241.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008241.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008241.html
@@ -2329,12 +2329,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008242.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008242.html
 
-河鲈鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008243 ｜ 嘌呤
+河鲈鱼（熟） · 黑龙江 ｜ SAMPLE-008243 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008243.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008243.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008243.html
 
-草鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008244 ｜ 嘌呤
+草鱼（熟） · 黑龙江 ｜ SAMPLE-008244 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008244.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008244.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008244.html
@@ -2344,7 +2344,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008245.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008245.html
 
-白鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008246 ｜ 嘌呤
+白鱼（熟） · 黑龙江 ｜ SAMPLE-008246 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008246.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008246.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008246.html
@@ -2384,7 +2384,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008253.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008253.html
 
-棒棒鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008254 ｜ 嘌呤
+棒棒鱼（熟） · 黑龙江 ｜ SAMPLE-008254 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008254.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008254.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008254.html
@@ -2409,7 +2409,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008258.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008258.html
 
-比目鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008259 ｜ 嘌呤
+比目鱼（熟） · 黑龙江 ｜ SAMPLE-008259 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008259.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008259.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008259.html
@@ -2494,7 +2494,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008275.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008275.html
 
-桂鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008276 ｜ 嘌呤
+桂鱼（熟） · 黑龙江 ｜ SAMPLE-008276 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008276.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008276.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008276.html
@@ -2509,7 +2509,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008278.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008278.html
 
-鲽鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008279 ｜ 嘌呤
+鲽鱼（熟） · 黑龙江 ｜ SAMPLE-008279 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008279.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008279.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008279.html
@@ -2519,7 +2519,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008280.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008280.html
 
-河豚（熟） · 熟 · 黑龙江 ｜ SAMPLE-008281 ｜ 嘌呤
+河豚（熟） · 黑龙江 ｜ SAMPLE-008281 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008281.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008281.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008281.html
@@ -2579,17 +2579,17 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008292.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008292.html
 
-江虾（熟） · 熟 · 黑龙江 ｜ SAMPLE-008293 ｜ 嘌呤
+江虾（熟） · 黑龙江 ｜ SAMPLE-008293 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008293.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008293.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008293.html
 
-皮皮虾（生） · 生 · 黑龙江 ｜ SAMPLE-008294 ｜ 嘌呤
+皮皮虾（生） · 黑龙江 ｜ SAMPLE-008294 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008294.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008294.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008294.html
 
-江虾（生） · 生 · 黑龙江 ｜ SAMPLE-008295 ｜ 嘌呤
+江虾（生） · 黑龙江 ｜ SAMPLE-008295 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008295.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008295.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008295.html
@@ -2599,12 +2599,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008296.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008296.html
 
-皮皮虾（熟） · 熟 · 黑龙江 ｜ SAMPLE-008297 ｜ 嘌呤
+皮皮虾（熟） · 黑龙江 ｜ SAMPLE-008297 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008297.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008297.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008297.html
 
-基围虾（生） · 生 · 黑龙江 ｜ SAMPLE-008298 ｜ 嘌呤
+基围虾（生） · 黑龙江 ｜ SAMPLE-008298 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008298.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008298.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008298.html
@@ -2614,7 +2614,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008299.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008299.html
 
-基围虾（熟） · 熟 · 黑龙江 ｜ SAMPLE-008300 ｜ 嘌呤
+基围虾（熟） · 黑龙江 ｜ SAMPLE-008300 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008300.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008300.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008300.html
@@ -2629,37 +2629,37 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008302.html
 
-河蟹黄（熟） · 熟 · 黑龙江 ｜ SAMPLE-008303 ｜ 嘌呤
+河蟹黄（熟） · 黑龙江 ｜ SAMPLE-008303 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008303.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008303.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008303.html
 
-河蟹黄（生） · 生 · 黑龙江 ｜ SAMPLE-008304 ｜ 嘌呤
+河蟹黄（生） · 黑龙江 ｜ SAMPLE-008304 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008304.html
 
-河蟹肉（生） · 生 · 黑龙江 ｜ SAMPLE-008305 ｜ 嘌呤
+河蟹肉（生） · 黑龙江 ｜ SAMPLE-008305 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008305.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008305.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008305.html
 
-河蟹（生） · 生 · 黑龙江 ｜ SAMPLE-008306 ｜ 嘌呤
+河蟹（生） · 黑龙江 ｜ SAMPLE-008306 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008306.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008306.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008306.html
 
-河蟹肉（熟） · 熟 · 黑龙江 ｜ SAMPLE-008307 ｜ 嘌呤
+河蟹肉（熟） · 黑龙江 ｜ SAMPLE-008307 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008307.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008307.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008307.html
 
-冬蟹（熟） · 熟 · 黑龙江 ｜ SAMPLE-008308 ｜ 嘌呤
+冬蟹（熟） · 黑龙江 ｜ SAMPLE-008308 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008308.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008308.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008308.html
 
-大闸蟹（熟） · 熟 · 黑龙江 ｜ SAMPLE-008309 ｜ 嘌呤
+大闸蟹（熟） · 黑龙江 ｜ SAMPLE-008309 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008309.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008309.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008309.html
@@ -2669,7 +2669,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008310.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008310.html
 
-毛蚶（熟） · 熟 · 黑龙江 ｜ SAMPLE-008311 ｜ 嘌呤
+毛蚶（熟） · 黑龙江 ｜ SAMPLE-008311 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008311.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008311.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008311.html
@@ -2699,7 +2699,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008316.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008316.html
 
-蚬子（熟） · 熟 · 黑龙江 ｜ SAMPLE-008317 ｜ 嘌呤
+蚬子（熟） · 黑龙江 ｜ SAMPLE-008317 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008317.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008317.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008317.html
@@ -2714,12 +2714,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008319.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008319.html
 
-蛏子（熟） · 熟 · 黑龙江 ｜ SAMPLE-008320 ｜ 嘌呤
+蛏子（熟） · 黑龙江 ｜ SAMPLE-008320 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008320.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008320.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008320.html
 
-牡蛎（熟） · 熟 · 黑龙江 ｜ SAMPLE-008321 ｜ 嘌呤
+牡蛎（熟） · 黑龙江 ｜ SAMPLE-008321 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008321.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008321.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008321.html
@@ -2744,7 +2744,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008325.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008325.html
 
-鲜鲍鱼（熟） · 熟 · 黑龙江 ｜ SAMPLE-008326 ｜ 嘌呤
+鲜鲍鱼（熟） · 黑龙江 ｜ SAMPLE-008326 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008326.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008326.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008326.html

@@ -1,5 +1,5 @@
 Garlic bulb
-大蒜（白皮，鲜）[蒜头] · 蒜头 · 鲜 ｜ 044101 ｜ 常规营养、氨基酸
+大蒜（白皮，鲜）[蒜头] · 蒜头 ｜ 044101 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044101.html

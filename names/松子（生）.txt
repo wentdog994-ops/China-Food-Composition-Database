@@ -1,5 +1,5 @@
 松子（生）
-松子（生） · 生 ｜ 071011 ｜ 常规营养、氨基酸
+松子（生） ｜ 071011 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071011.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071011.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071011.html

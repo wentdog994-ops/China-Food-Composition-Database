@@ -1,0 +1,5 @@
+去刺回头鱼
+回头鱼（鲜、去刺、带皮） ｜ 121138 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121138.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121138.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121138.html

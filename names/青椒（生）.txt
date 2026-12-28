@@ -1,9 +1,9 @@
 青椒（生）
-青椒（生） · 生 ｜ SAMPLE-002806 ｜ 胆碱分项
+青椒（生） ｜ SAMPLE-002806 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002806.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002806.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002806.html
-青椒（生） · 生 ｜ SAMPLE-003098 ｜ 叶黄素与玉米黄素
+青椒（生） ｜ SAMPLE-003098 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003098.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003098.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003098.html

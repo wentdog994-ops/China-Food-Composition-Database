@@ -1,0 +1,9 @@
+熟火腿
+火腿（fat 3g、熟） · 上海 ｜ 081426 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081426.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081426.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081426.html
+火腿（宣威牌、熟、罐装） · 云南 ｜ 081427 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081427.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081427.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081427.html

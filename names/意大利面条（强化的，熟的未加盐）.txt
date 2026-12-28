@@ -1,5 +1,5 @@
 意大利面条（强化的，熟的未加盐）
-意大利面条（强化的，熟的未加盐） · 熟 ｜ SAMPLE-002741 ｜ 胆碱分项
+意大利面条（强化的，熟的未加盐） ｜ SAMPLE-002741 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002741.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002741.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002741.html

@@ -1,13 +1,13 @@
 面条（富强粉，煮）
-面条（富强粉，煮） · 煮 · 混合打匀 · 生切面314g，开水煮15分钟，沥去水后重559g ｜ 011317 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+面条（富强粉，煮） ｜ 011317 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/011317.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/011317.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/011317.html
-面条（富强粉，煮） · 煮 ｜ SAMPLE-002356 ｜ 叶酸
+面条（富强粉，煮） ｜ SAMPLE-002356 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002356.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002356.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002356.html
-面条（富强粉，煮） · 煮 ｜ SAMPLE-007359 ｜ 叶酸
+面条（富强粉，煮） ｜ SAMPLE-007359 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007359.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007359.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007359.html

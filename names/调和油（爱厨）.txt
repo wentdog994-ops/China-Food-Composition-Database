@@ -1,5 +1,5 @@
 调和油（爱厨）
-调和油（爱厨） · 数桶混合 · 液态 ｜ 192192 ｜ 脂肪酸
+调和油（爱厨） ｜ 192192 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192192.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192192.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192192.html

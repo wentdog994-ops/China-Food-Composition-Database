@@ -1,5 +1,5 @@
 毛蛋
-毛蛋 · 山东 · 去壳，十余个混合打匀 · 生 ｜ 111205 ｜ 常规营养
+毛蛋（生、去壳） · 山东 ｜ 111205 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111205.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111205.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111205.html

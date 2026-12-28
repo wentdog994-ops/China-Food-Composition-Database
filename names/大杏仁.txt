@@ -1,5 +1,5 @@
 大杏仁
-大杏仁（熟） · 熟 · 黑龙江 ｜ SAMPLE-008129 ｜ 嘌呤
+大杏仁（熟） · 黑龙江 ｜ SAMPLE-008129 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008129.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008129.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008129.html

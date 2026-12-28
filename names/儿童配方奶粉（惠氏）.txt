@@ -1,5 +1,5 @@
 儿童配方奶粉（惠氏）
-儿童配方奶粉（惠氏） · 上海 · 主要原料：脱脂牛奶、麦芽糖糊精、白砂糖、植物油、浓缩乳清蛋白、矿物质、维生素等。商品名：惠氏S-26金装学儿乐奶粉。适于3～7岁儿童 ｜ 102304 ｜ 常规营养、胆碱、生物素、泛酸
+儿童配方奶粉（惠氏） · 上海 ｜ 102304 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102304.html

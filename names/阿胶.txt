@@ -1,5 +1,5 @@
 阿胶
-阿胶 · 打碎机打碎 · 将驴皮浸泡去毛，切块洗净，分次水煎过滤，合并滤液，浓缩至膏状，冷凝，切块，晾干 ｜ 219031 ｜ 常规营养、氨基酸、脂肪酸
+阿胶（晾干） ｜ 219031 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219031.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219031.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219031.html

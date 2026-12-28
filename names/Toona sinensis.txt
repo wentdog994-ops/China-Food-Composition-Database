@@ -1,5 +1,5 @@
 Toona sinensis
-香椿（鲜）[香椿芽] · 香椿芽 · 鲜 ｜ 048055 ｜ 常规营养、氨基酸
+香椿（鲜）[香椿芽] · 香椿芽 ｜ 048055 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048055.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048055.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048055.html

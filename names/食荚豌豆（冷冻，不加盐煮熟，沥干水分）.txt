@@ -1,5 +1,5 @@
 食荚豌豆（冷冻，不加盐煮熟，沥干水分）
-食荚豌豆（冷冻，不加盐煮熟，沥干水分） · 冷冻、煮、沥干水分 ｜ SAMPLE-003095 ｜ 叶黄素与玉米黄素
+食荚豌豆（冷冻，不加盐煮熟，沥干水分） ｜ SAMPLE-003095 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003095.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003095.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003095.html

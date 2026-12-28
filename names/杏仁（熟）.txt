@@ -1,13 +1,13 @@
 杏仁（熟）
-杏仁（熟） · 熟 ｜ SAMPLE-002552 ｜ 叶酸
+杏仁（熟） ｜ SAMPLE-002552 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002552.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002552.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002552.html
-杏仁（熟） · 熟 ｜ SAMPLE-007555 ｜ 叶酸
+杏仁（熟） ｜ SAMPLE-007555 ｜ 叶酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007555.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007555.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007555.html
-杏仁（熟） · 熟 · 黑龙江 ｜ SAMPLE-008135 ｜ 嘌呤
+杏仁（熟） · 黑龙江 ｜ SAMPLE-008135 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008135.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008135.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008135.html

@@ -1,0 +1,5 @@
+去皮丝瓜
+丝瓜（生、鲜、去蒂、去皮） ｜ 043228 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043228.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043228.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043228.html

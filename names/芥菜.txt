@@ -1,17 +1,17 @@
 芥菜
-芥菜（鲜）[雪里红，雪菜] · 雪里红 · 雪菜 · 鲜 ｜ 045205 ｜ 常规营养、氨基酸
+芥菜（鲜）[雪里红，雪菜] · 雪里红 · 雪菜 ｜ 045205 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045205.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045205.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045205.html
-芥菜（大叶，鲜）[盖菜] · 盖菜 · 鲜 ｜ 045206 ｜ 常规营养、氨基酸
+芥菜（大叶，鲜）[盖菜] · 盖菜 ｜ 045206 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045206.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045206.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045206.html
-芥菜（茎用，鲜）[青头菜] · 青头菜 · 鲜 ｜ 045207 ｜ 常规营养
+芥菜（茎用，鲜）[青头菜] · 青头菜 ｜ 045207 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045207.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045207.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045207.html
-芥菜（小叶，鲜）[小芥菜] · 小芥菜 · 鲜 ｜ 045208 ｜ 常规营养
+芥菜（小叶，鲜）[小芥菜] · 小芥菜 ｜ 045208 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045208.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045208.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045208.html
@@ -23,7 +23,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002500.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002500.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002500.html
-芥菜（不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003086 ｜ 叶黄素与玉米黄素
+芥菜（不加盐煮熟，沥干水分） ｜ SAMPLE-003086 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003086.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003086.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003086.html

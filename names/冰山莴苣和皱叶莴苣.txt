@@ -1,5 +1,5 @@
 冰山莴苣和皱叶莴苣
-冰山莴苣和皱叶莴苣（生） · 生 ｜ SAMPLE-003084 ｜ 叶黄素与玉米黄素
+冰山莴苣和皱叶莴苣（生） ｜ SAMPLE-003084 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003084.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003084.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003084.html

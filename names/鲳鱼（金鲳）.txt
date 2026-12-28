@@ -1,5 +1,5 @@
 鲳鱼（金鲳）
-鲳鱼（金鲳） · 深圳 · 清洗、去骨、去内脏 · 大的成鱼大部分金橘色的，尤其腹 ｜ 121273 ｜ 脂肪酸
+鲳鱼（金鲳、去骨、去内脏） · 深圳 ｜ 121273 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121273.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121273.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121273.html

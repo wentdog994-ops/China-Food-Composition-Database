@@ -1,5 +1,5 @@
 牦牛牛腱肉
-牦牛牛腱肉（冻，鲜） · 冻、鲜 · 西藏 · 样品混合匀样 · 鲜，牛腱肉，纯瘦肉，暗红色，真空冷冻运输 ｜ 082121 ｜ 常规营养、氨基酸、脂肪酸
+牦牛牛腱肉（冻，鲜、纯瘦肉） · 西藏 ｜ 082121 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082121.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082121.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082121.html

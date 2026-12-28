@@ -1,5 +1,5 @@
 烧鸡（熟）
-烧鸡（熟） · 熟 · 黑龙江 ｜ SAMPLE-008187 ｜ 嘌呤
+烧鸡（熟） · 黑龙江 ｜ SAMPLE-008187 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008187.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008187.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008187.html

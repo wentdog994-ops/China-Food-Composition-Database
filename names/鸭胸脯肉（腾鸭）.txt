@@ -1,5 +1,5 @@
 鸭胸脯肉（腾鸭）
-鸭胸脯肉（腾鸭） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 092111 ｜ 脂肪酸
+鸭胸脯肉（腾鸭、生、鲜） · 湖北 ｜ 092111 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092111.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092111.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092111.html

@@ -11,167 +11,167 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101102.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101104.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101104.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101104.html
-纯牛奶（全脂，光明牌） · 上海 · 数包混合均匀 · 利乐包装，超高温灭菌。商品名：纯牛奶（100%） ｜ 101105 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（全脂，光明牌、超高温灭菌） · 上海 ｜ 101105 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101105.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101105.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101105.html
-纯牛奶（全脂，乐百氏牌） · 广东 · 数瓶混合均匀 · 塑料瓶装，超高温灭菌。商品名：纯牛奶（100%） ｜ 101106 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（全脂，乐百氏牌、超高温灭菌） · 广东 ｜ 101106 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101106.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101106.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101106.html
-纯牛奶（全脂，帕玛拉特牌） · 天津 · 数包混合均匀 · 利乐包装，超高温灭菌。商品名：纯牛奶（100%） ｜ 101107 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（全脂，帕玛拉特牌、超高温灭菌） · 天津 ｜ 101107 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101107.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101107.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101107.html
-纯牛奶（全脂，三元牌） · 北京 · 数包混合均匀 · 利乐包装，超高温灭菌。商品名：纯牛奶 ｜ 101108 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（全脂，三元牌、超高温灭菌） · 北京 ｜ 101108 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101108.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101108.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101108.html
-纯牛奶（全脂，完达山牌） · 黑龙江 · 数盒混合均匀 · 利乐包装，超高温灭菌。商品名：纯牛奶（100%） ｜ 101109 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（全脂，完达山牌、超高温灭菌） · 黑龙江 ｜ 101109 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101109.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101109.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101109.html
-纯牛奶（全脂，龙丹牌） · 黑龙江 · 数包混合均匀 · 利乐包装，超高温灭菌。商品名：纯鲜牛奶（100%） ｜ 101110 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（全脂，龙丹牌、超高温灭菌） · 黑龙江 ｜ 101110 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101110.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101110.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101110.html
-纯牛奶（全脂，蒙牛牌） · 内蒙古 · 数包混合均匀 · 利乐包装，超高温灭菌。商品名：纯鲜牛奶 ｜ 101111 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（全脂，蒙牛牌、超高温灭菌） · 内蒙古 ｜ 101111 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101111.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101111.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101111.html
-纯牛奶（全脂，新南洋牌） · 北京 · 数包混合均匀 · 利乐包装，超高温灭菌。商品名：纯鲜牛奶 ｜ 101112 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（全脂，新南洋牌、超高温灭菌） · 北京 ｜ 101112 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101112.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101112.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101112.html
-纯牛奶（全脂，帕玛拉特） · 天津 · 数包混合均匀 · 利乐包装，超高温灭菌。商品名：保鲜牛奶 ｜ 101113 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（全脂，帕玛拉特、超高温灭菌） · 天津 ｜ 101113 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101113.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101113.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101113.html
-纯牛奶（全脂，伊利牌） · 内蒙古 · 数包混合均匀 · 利乐包装，超高温灭菌。商品名：保鲜纯牛奶 ｜ 101114 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（全脂，伊利牌、超高温灭菌） · 内蒙古 ｜ 101114 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101114.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101114.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101114.html
-纯牛奶（全脂，爱尔兰金凯利全脂牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101122 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，爱尔兰金凯利全脂牛奶） ｜ 101122 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101122.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101122.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101122.html
-纯牛奶（全脂，澳大利亚澳田纯牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101123 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，澳大利亚澳田纯牛奶） ｜ 101123 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101123.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101123.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101123.html
-纯牛奶（全脂，比利时纯牧牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101124 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，比利时纯牧牛奶） ｜ 101124 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101124.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101124.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101124.html
-纯牛奶（全脂，波兰美波全脂纯牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101125 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，波兰美波全脂纯牛奶） ｜ 101125 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101125.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101125.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101125.html
-纯牛奶（全脂，丹麦爱氏晨曦有机全脂牛奶） · 数盒混合均匀 · 有机生牛乳 ｜ 101126 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，丹麦爱氏晨曦有机全脂牛奶） ｜ 101126 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101126.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101126.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101126.html
-纯牛奶（全脂，德国爱氏晨曦纯牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101127 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，德国爱氏晨曦纯牛奶） ｜ 101127 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101127.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101127.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101127.html
-纯牛奶（全脂，德国甘蒂牧场纯牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101128 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，德国甘蒂牧场纯牛奶） ｜ 101128 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101128.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101128.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101128.html
-纯牛奶（全脂，法国得乐思全脂牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101129 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，法国得乐思全脂牛奶） ｜ 101129 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101129.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101129.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101129.html
-纯牛奶（全脂，光明纯牛奶） · 黑龙江 · 数盒混合均匀 · 生牛乳 ｜ 101130 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，光明纯牛奶） · 黑龙江 ｜ 101130 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101130.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101130.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101130.html
-纯牛奶（全脂，光明优+高品质纯牛奶） · 浙江 · 数盒混合均匀 · 生牛乳 ｜ 101131 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，光明优+高品质纯牛奶） · 浙江 ｜ 101131 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101131.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101131.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101131.html
-纯牛奶（全脂，广泽澳醇纯牛奶） · 吉林 · 数盒混合均匀 · 生牛乳 ｜ 101132 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，广泽澳醇纯牛奶） · 吉林 ｜ 101132 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101132.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101132.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101132.html
-纯牛奶（全脂，花园牌） · 新疆 · 数盒混合均匀 ｜ 101133 ｜ 常规营养
+纯牛奶（全脂，花园牌） · 新疆 ｜ 101133 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101133.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101133.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101133.html
-纯牛奶（全脂，辉山纯牛奶） · 辽宁 · 数盒混合均匀 · 生牛乳 ｜ 101134 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，辉山纯牛奶） · 辽宁 ｜ 101134 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101134.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101134.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101134.html
-纯牛奶（全脂，龙丹松花江牧场纯牛奶） · 黑龙江 · 数盒混合均匀 · 生牛乳 ｜ 101135 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，龙丹松花江牧场纯牛奶） · 黑龙江 ｜ 101135 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101135.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101135.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101135.html
-纯牛奶（全脂，麦趣尔牌） · 新疆 · 数盒混合均匀 ｜ 101136 ｜ 常规营养
+纯牛奶（全脂，麦趣尔牌） · 新疆 ｜ 101136 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101136.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101136.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101136.html
-纯牛奶（全脂，蒙牛纯牛奶） · 安徽 · 数盒混合均匀 · 生牛乳 ｜ 101137 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，蒙牛纯牛奶） · 安徽 ｜ 101137 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101137.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101137.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101137.html
-纯牛奶（全脂，蒙牛特仑苏有机纯牛奶） · 内蒙古 · 数盒混合均匀 · 有机生牛乳 ｜ 101138 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，蒙牛特仑苏有机纯牛奶） · 内蒙古 ｜ 101138 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101138.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101138.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101138.html
-纯牛奶（全脂，明治醇壹高温杀菌乳） · 江苏 · 数盒混合均匀 · 生牛乳 ｜ 101139 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，明治醇壹高温杀菌乳） · 江苏 ｜ 101139 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101139.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101139.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101139.html
-纯牛奶（全脂，瑞士艾美全脂牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101140 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，瑞士艾美全脂牛奶） ｜ 101140 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101140.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101140.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101140.html
-纯牛奶（全脂，圣牧有机纯牛奶） · 内蒙古 · 数盒混合均匀 · 有机生牛乳 ｜ 101141 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，圣牧有机纯牛奶） · 内蒙古 ｜ 101141 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101141.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101141.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101141.html
-纯牛奶（全脂，天润牌浓缩纯奶） · 新疆 · 数盒混合均匀 ｜ 101142 ｜ 常规营养
+纯牛奶（全脂，天润牌浓缩纯奶） · 新疆 ｜ 101142 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101142.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101142.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101142.html
-纯牛奶（全脂，完达山纯牛奶） · 黑龙江 · 数盒混合均匀 · 生牛乳 ｜ 101143 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，完达山纯牛奶） · 黑龙江 ｜ 101143 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101143.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101143.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101143.html
-纯牛奶（全脂，西域春牌） · 新疆 · 数盒混合均匀 ｜ 101144 ｜ 常规营养
+纯牛奶（全脂，西域春牌） · 新疆 ｜ 101144 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101144.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101144.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101144.html
-纯牛奶（全脂，夏进纯牛奶） · 宁夏 · 数盒混合均匀 · 生牛乳 ｜ 101145 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，夏进纯牛奶） · 宁夏 ｜ 101145 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101145.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101145.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101145.html
-纯牛奶（全脂，现代牧业纯牛奶） · 安徽 · 数盒混合均匀 · 生牛乳 ｜ 101146 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，现代牧业纯牛奶） · 安徽 ｜ 101146 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101146.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101146.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101146.html
-纯牛奶（全脂，新希望复原乳） · 浙江 · 数盒混合均匀 · 水，新西兰全脂乳粉 ｜ 101147 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，新希望复原乳） · 浙江 ｜ 101147 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101147.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101147.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101147.html
-纯牛奶（全脂，新希望千岛湖牧场纯牛奶） · 浙江 · 数盒混合均匀 · 生牛乳 ｜ 101148 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，新希望千岛湖牧场纯牛奶） · 浙江 ｜ 101148 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101148.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101148.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101148.html
-纯牛奶（全脂，伊利纯牛奶） · 辽宁 · 数盒混合均匀 · 生牛乳 ｜ 101149 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，伊利纯牛奶） · 辽宁 ｜ 101149 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101149.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101149.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101149.html
-纯牛奶（全脂，伊利金典有机纯牛奶） · 内蒙古 · 数盒混合均匀 · 有机生牛乳 ｜ 101150 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，伊利金典有机纯牛奶） · 内蒙古 ｜ 101150 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101150.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101150.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101150.html
-纯牛奶（全脂，意大利培兰全脂纯牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101151 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，意大利培兰全脂纯牛奶） ｜ 101151 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101151.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101151.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101151.html
-纯牛奶（低脂，帕玛拉特） · 天津 · 数盒混合均匀 · 利乐包装，超高温灭菌 ｜ 101152 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（低脂，帕玛拉特、超高温灭菌） · 天津 ｜ 101152 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101152.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101152.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101152.html
@@ -179,39 +179,39 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101152.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101152x.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101152x.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101152x.html
-纯牛奶（低脂，澳大利亚德运部分脱脂纯牛奶） · 数盒混合均匀 · 部分脱脂牛乳 ｜ 101153 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（低脂，澳大利亚德运部分脱脂纯牛奶） ｜ 101153 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101153.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101153.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101153.html
-纯牛奶（低脂，德国艾德牧牌部分脱脂纯牛奶） · 数盒混合均匀 · 部分脱脂牛乳 ｜ 101154 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（低脂，德国艾德牧牌部分脱脂纯牛奶） ｜ 101154 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101154.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101154.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101154.html
-纯牛奶（低脂，蒙牛特仑苏低脂牛奶） · 宁夏 · 数盒混合均匀 · 主要原料：生牛乳、食品添加剂（蔗糖脂肪酸酯、单硬脂酸甘油酯、三聚磷酸钠、卡拉胶）、食用香精 ｜ 101155 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（低脂，蒙牛特仑苏低脂牛奶） · 宁夏 ｜ 101155 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101155.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101155.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101155.html
-纯牛奶（低脂，明治醇壹低脂肪高温杀菌乳） · 江苏 · 数盒混合均匀 · 生牛乳 ｜ 101156 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（低脂，明治醇壹低脂肪高温杀菌乳） · 江苏 ｜ 101156 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101156.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101156.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101156.html
-纯牛奶（低脂，新西兰安佳低脂牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101157 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（低脂，新西兰安佳低脂牛奶） ｜ 101157 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101157.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101157.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101157.html
-纯牛奶（低脂，新西兰恒天然田园低脂牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101158 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（低脂，新西兰恒天然田园低脂牛奶） ｜ 101158 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101158.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101158.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101158.html
-纯牛奶（低脂，伊利金典低脂奶） · 山东 · 数盒混合均匀 · 主要原料：生牛乳、食品添加剂（单硬脂酸甘油酯、六偏磷酸钠） ｜ 101159 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（低脂，伊利金典低脂奶） · 山东 ｜ 101159 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101159.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101159.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101159.html
-纯牛奶（低脂，意大利皮尔蒙特低脂牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101160 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（低脂，意大利皮尔蒙特低脂牛奶） ｜ 101160 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101160.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101160.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101160.html
-纯牛奶（脱脂，帕玛拉特） · 天津 · 数盒混合均匀 · 利乐包装，超高温灭菌 ｜ 101161 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+纯牛奶（脱脂，帕玛拉特、超高温灭菌） · 天津 ｜ 101161 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101161.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101161.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101161.html
@@ -219,19 +219,19 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101161.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101161x.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101161x.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101161x.html
-纯牛奶（脱脂，澳大利亚澳田脱脂牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101162 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（脱脂，澳大利亚澳田脱脂牛奶） ｜ 101162 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101162.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101162.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101162.html
-纯牛奶（脱脂，丹麦爱氏晨曦脱脂纯牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101163 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（脱脂，丹麦爱氏晨曦脱脂纯牛奶） ｜ 101163 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101163.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101163.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101163.html
-纯牛奶（脱脂，德国甘蒂牧场脱脂牛奶） · 数盒混合均匀 · 生牛乳 ｜ 101164 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（脱脂，德国甘蒂牧场脱脂牛奶） ｜ 101164 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101164.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101164.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101164.html
-纯牛奶（脱脂，新西兰安佳轻欣脱脂牛奶） · 数盒混合均匀 · 生牛乳、维生素 D ｜ 101165 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（脱脂，新西兰安佳轻欣脱脂牛奶） ｜ 101165 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101165.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101165.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101165.html

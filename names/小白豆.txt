@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003385.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003385.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003385.html
-小白豆（生） · 生 ｜ SAMPLE-003675 ｜ 大豆异黄酮
+小白豆（生） ｜ SAMPLE-003675 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003675.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003675.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003675.html

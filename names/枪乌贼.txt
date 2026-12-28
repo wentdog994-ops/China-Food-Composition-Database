@@ -1,5 +1,5 @@
 枪乌贼
-鱿鱼（鲜，中国枪乌贼）[枪乌贼] · 枪乌贼 · 鲜 ｜ 129008 ｜ 常规营养
+鱿鱼（鲜，中国枪乌贼）[枪乌贼] · 枪乌贼 ｜ 129008 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129008.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129008.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129008.html

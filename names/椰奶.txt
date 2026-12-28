@@ -1,5 +1,5 @@
 椰奶
-椰奶（罐装，椰肉打碎与水制成） · 罐装 ｜ SAMPLE-002881 ｜ 胆碱分项
+椰奶（罐装，椰肉打碎与水制成） ｜ SAMPLE-002881 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002881.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002881.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002881.html

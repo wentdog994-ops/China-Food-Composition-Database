@@ -1,0 +1,5 @@
+猪肉（后臀尖，关中黑猪、生、鲜）
+猪肉（后臀尖，关中黑猪、生、鲜） · 陕西 ｜ 081137 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081137.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081137.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081137.html

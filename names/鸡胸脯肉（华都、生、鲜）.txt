@@ -1,0 +1,5 @@
+鸡胸脯肉（华都、生、鲜）
+鸡胸脯肉（华都、生、鲜） · 北京 ｜ 091120 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091120.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091120.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091120.html

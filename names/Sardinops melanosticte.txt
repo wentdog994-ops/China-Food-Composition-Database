@@ -3,7 +3,7 @@ Sardinops melanosticte
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121217.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121217.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121217.html
-沙丁鱼（茄汁，熟） · 熟 · 辽宁 · 熟，罐装。主要原料：沙丁鱼、水、植物油、番茄酱、食数罐混合打匀盐等。商品名：茄汁沙丁鱼。红塔牌 ｜ 121417 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+沙丁鱼（茄汁，熟、罐装） · 辽宁 ｜ 121417 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121417.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121417.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121417.html

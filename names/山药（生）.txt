@@ -1,5 +1,5 @@
 山药（生）
-山药（生） · 生 · 黑龙江 ｜ SAMPLE-008058 ｜ 嘌呤
+山药（生） · 黑龙江 ｜ SAMPLE-008058 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008058.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008058.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008058.html

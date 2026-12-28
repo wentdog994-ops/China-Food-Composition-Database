@@ -1,5 +1,5 @@
 调制乳（全脂，龙丹益醇核桃牛奶）
-调制乳（全脂，龙丹益醇核桃牛奶） · 黑龙江 · 数盒混合均匀 · 主要原料：生牛乳、水、白砂糖、核桃粉（核桃仁、麦芽糊精）、食品添加剂（微晶纤维素、单双甘油脂肪酸酯、硬脂酰乳酸钠、卡拉胶、三氯蔗糖）、食用香精 ｜ 101171 ｜ 常规营养、氨基酸、脂肪酸
+调制乳（全脂，龙丹益醇核桃牛奶） · 黑龙江 ｜ 101171 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101171.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101171.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101171.html

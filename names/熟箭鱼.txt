@@ -1,0 +1,5 @@
+熟箭鱼
+箭鱼（炸、熟、罐装） · 广东 ｜ 121404 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121404.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121404.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121404.html

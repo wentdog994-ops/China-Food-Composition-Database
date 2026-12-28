@@ -1,9 +1,9 @@
 蛋黄
-蛋黄（生，新鲜） · 生、鲜 ｜ SAMPLE-003303 ｜ 叶黄素与玉米黄素
+蛋黄（生，新鲜） ｜ SAMPLE-003303 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003303.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003303.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003303.html
-蛋黄（生） · 生 ｜ SAMPLE-007922 ｜ 胆碱分项
+蛋黄（生） ｜ SAMPLE-007922 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007922.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007922.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007922.html

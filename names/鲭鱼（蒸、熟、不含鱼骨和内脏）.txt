@@ -1,0 +1,5 @@
+鲭鱼（蒸、熟、不含鱼骨和内脏）
+鲭鱼（蒸、熟、不含鱼骨和内脏） · 台北 ｜ 121415 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121415.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121415.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121415.html

@@ -1,7 +1,8 @@
 查询编号　041204
 食物编码　041204
 食材ID　FOOD-001448
-名称　胡萝卜
+名称　胡萝卜（生、鲜、去蒂）
+原名　胡萝卜
 分类　蔬菜类及制品 / 根菜类
 英文名　Carrot, yellow, raw
 拉丁学名　Daucus carota var.sativa

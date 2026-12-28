@@ -1,7 +1,8 @@
 查询编号　124119
 食物编码　124119
 食材ID　FOOD-000990
-名称　牡蛎（肉）
+名称　牡蛎（肉、去壳、去内脏）
+原名　牡蛎（肉）
 分类　鱼虾蟹贝类 / 贝
 拉丁学名　Crassostrea Madrasensis / Ostrea rivularis
 

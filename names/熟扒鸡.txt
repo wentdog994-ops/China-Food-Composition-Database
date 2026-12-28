@@ -1,0 +1,5 @@
+熟扒鸡
+扒鸡（五香脱骨、熟） · 山东 ｜ 091308 ｜ 常规营养、氨基酸、脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091308.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091308.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091308.html

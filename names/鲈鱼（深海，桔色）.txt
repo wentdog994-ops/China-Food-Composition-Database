@@ -1,5 +1,5 @@
 鲈鱼（深海，桔色）
-鲈鱼（深海，桔色） · 生 ｜ SAMPLE-007871 ｜ 胆碱分项
+鲈鱼（深海，桔色） ｜ SAMPLE-007871 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007871.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007871.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007871.html

@@ -1,5 +1,5 @@
 鸡背肉（去皮，烤）
-鸡背肉（去皮，烤） · 去皮、烤 ｜ SAMPLE-007845 ｜ 胆碱分项
+鸡背肉（去皮，烤） ｜ SAMPLE-007845 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007845.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007845.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007845.html

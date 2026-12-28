@@ -1,0 +1,5 @@
+鸡蛋（土鸡、生、鲜、去壳）
+鸡蛋（土鸡、生、鲜、去壳） · 湖北 ｜ 111115 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111115.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111115.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111115.html

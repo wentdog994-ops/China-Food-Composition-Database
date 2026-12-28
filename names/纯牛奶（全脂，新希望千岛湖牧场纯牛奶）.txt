@@ -1,5 +1,5 @@
 纯牛奶（全脂，新希望千岛湖牧场纯牛奶）
-纯牛奶（全脂，新希望千岛湖牧场纯牛奶） · 浙江 · 数盒混合均匀 · 生牛乳 ｜ 101148 ｜ 常规营养、氨基酸、脂肪酸
+纯牛奶（全脂，新希望千岛湖牧场纯牛奶） · 浙江 ｜ 101148 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101148.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101148.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101148.html

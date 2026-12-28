@@ -1,11 +1,11 @@
 中国枪乌贼
 
 同组候选，需核实样品
-鱿鱼（鲜，中国枪乌贼）[枪乌贼] · 枪乌贼 · 鲜 ｜ 129008 ｜ 常规营养
+鱿鱼（鲜，中国枪乌贼）[枪乌贼] · 枪乌贼 ｜ 129008 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129008.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129008.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129008.html
-鱿鱼（干，中国枪乌贼） · 干制 ｜ 129009 ｜ 常规营养、脂肪酸
+鱿鱼（干，中国枪乌贼） ｜ 129009 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129009.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129009.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129009.html
@@ -13,7 +13,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129009.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129010.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129010.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129010.html
-鱿鱼 · 深圳 · 清洗、去骨、去内脏 · 体圆锥形，体色苍白，有淡褐色斑，头大，前方生有触足 ｜ 129023 ｜ 脂肪酸
+鱿鱼（去骨、去内脏） · 深圳 ｜ 129023 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129023.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129023.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129023.html

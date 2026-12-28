@@ -1,0 +1,5 @@
+纯牛奶（全脂，龙丹牌、超高温灭菌）
+纯牛奶（全脂，龙丹牌、超高温灭菌） · 黑龙江 ｜ 101110 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101110.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101110.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101110.html

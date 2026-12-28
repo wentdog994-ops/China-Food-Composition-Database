@@ -1,5 +1,5 @@
 榛蘑（水发）
-榛蘑（水发） · 水发 ｜ 051027 ｜ 常规营养
+榛蘑（水发） ｜ 051027 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051027.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051027.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051027.html

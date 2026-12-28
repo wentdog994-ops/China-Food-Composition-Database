@@ -1,5 +1,5 @@
 核桃（熟）
-核桃（熟） · 熟 · 黑龙江 ｜ SAMPLE-008131 ｜ 嘌呤
+核桃（熟） · 黑龙江 ｜ SAMPLE-008131 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008131.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008131.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008131.html

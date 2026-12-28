@@ -1,5 +1,5 @@
 葵花子（熟，奶油香）
-葵花子（熟，奶油香） · 熟 · 甘肃 · 去壳，数包混合磨碎 · 主要原料：葵花子、盐等。加盐。正林牌 ｜ 072023 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+葵花子（熟，奶油香、去壳） · 甘肃 ｜ 072023 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/072023.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/072023.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/072023.html

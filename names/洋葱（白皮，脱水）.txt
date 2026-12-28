@@ -1,5 +1,5 @@
 洋葱（白皮，脱水）
-洋葱（白皮，脱水） · 干制 ｜ 044302 ｜ 常规营养、氨基酸
+洋葱（白皮，脱水） ｜ 044302 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044302.html

@@ -1,5 +1,5 @@
 蟹足棒
-蟹足棒 · 浙江 · 生，冷冻。主要原料：鱼糜、淀粉、蟹棒、食盐、糖，数份混合打匀等 ｜ 123301 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+蟹足棒（生、冷冻） · 浙江 ｜ 123301 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123301.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123301.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123301.html

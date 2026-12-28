@@ -1,5 +1,5 @@
 白沙蒿子
-白沙蒿子（干）[沙蒿子] · 沙蒿子 · 干制 ｜ 048005 ｜ 常规营养
+白沙蒿子（干）[沙蒿子] · 沙蒿子 ｜ 048005 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048005.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048005.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048005.html

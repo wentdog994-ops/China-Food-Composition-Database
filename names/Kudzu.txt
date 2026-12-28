@@ -1,5 +1,5 @@
 Kudzu
-葛（鲜）[葛署，粉葛] · 葛署 · 粉葛 · 鲜 ｜ 047103 ｜ 常规营养
+葛（鲜）[葛署，粉葛] · 葛署 · 粉葛 ｜ 047103 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/047103.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/047103.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/047103.html

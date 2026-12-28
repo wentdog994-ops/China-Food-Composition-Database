@@ -1,5 +1,5 @@
 香杏片口蘑
-香杏片口蘑（干） · 干制 ｜ 051022 ｜ 常规营养
+香杏片口蘑（干） ｜ 051022 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051022.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051022.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051022.html

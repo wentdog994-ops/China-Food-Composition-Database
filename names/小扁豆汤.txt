@@ -1,5 +1,5 @@
 小扁豆汤
-小扁豆汤（罐头） · 罐头 ｜ SAMPLE-003864 ｜ 血糖生成指数
+小扁豆汤（罐头） ｜ SAMPLE-003864 ｜ 血糖生成指数
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003864.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003864.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003864.html

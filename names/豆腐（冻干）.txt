@@ -1,5 +1,5 @@
 豆腐（冻干）
-豆腐（冻干） · 干制、冷冻 ｜ SAMPLE-003713 ｜ 大豆异黄酮
+豆腐（冻干） ｜ SAMPLE-003713 ｜ 大豆异黄酮
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003713.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003713.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003713.html

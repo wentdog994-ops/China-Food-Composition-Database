@@ -1,5 +1,5 @@
 花骨鱼
-花骨鱼 · 去刺，带皮，样品混合匀样 · 鲜 ｜ 121136 ｜ 常规营养、氨基酸
+花骨鱼（鲜、去刺、带皮） ｜ 121136 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121136.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121136.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121136.html

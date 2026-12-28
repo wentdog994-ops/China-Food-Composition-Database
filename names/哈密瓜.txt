@@ -3,11 +3,11 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/066103.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/066103.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066103.html
-哈密瓜 · 生 ｜ SAMPLE-002833 ｜ 胆碱分项
+哈密瓜 ｜ SAMPLE-002833 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002833.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002833.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002833.html
-哈密瓜（生） · 生 ｜ SAMPLE-003238 ｜ 叶黄素与玉米黄素
+哈密瓜（生） ｜ SAMPLE-003238 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003238.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003238.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003238.html

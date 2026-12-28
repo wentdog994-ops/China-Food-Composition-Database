@@ -1,0 +1,5 @@
+熟丁香鱼
+丁香鱼（香辣味、熟、罐装） · 福建 ｜ 121402 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121402.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121402.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121402.html

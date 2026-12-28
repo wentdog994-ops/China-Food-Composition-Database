@@ -1,5 +1,5 @@
 酸奶疙瘩（干，市售、加盐）
-酸奶疙瘩（干，市售、加盐） · 干制 · 新疆 · 数袋混合打碎机搅匀 ｜ 104022 ｜ 常规营养
+酸奶疙瘩（干，市售、加盐） · 新疆 ｜ 104022 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104022.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104022.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104022.html

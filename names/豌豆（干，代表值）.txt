@@ -1,5 +1,5 @@
 豌豆（干，代表值）
-豌豆（干，代表值） · 干制 ｜ SAMPLE-002104 ｜ 碘
+豌豆（干，代表值） ｜ SAMPLE-002104 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002104.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002104.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002104.html

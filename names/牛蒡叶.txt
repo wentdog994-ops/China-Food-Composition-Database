@@ -1,5 +1,5 @@
 牛蒡叶
-牛蒡叶（鲜） · 鲜 ｜ 048035 ｜ 常规营养
+牛蒡叶（鲜） ｜ 048035 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048035.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048035.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048035.html

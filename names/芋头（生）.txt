@@ -1,5 +1,5 @@
 芋头（生）
-芋头（生） · 生 · 广东 ｜ SAMPLE-008057 ｜ 嘌呤
+芋头（生） · 广东 ｜ SAMPLE-008057 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008057.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008057.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008057.html

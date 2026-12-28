@@ -1,9 +1,9 @@
 烧鸭
-烧鸭（熟） · 熟 · 黑龙江 ｜ SAMPLE-008196 ｜ 嘌呤
+烧鸭（熟） · 黑龙江 ｜ SAMPLE-008196 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008196.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008196.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008196.html
-烧鸭（熟，北京） · 熟 · 北京 ｜ SAMPLE-008197 ｜ 嘌呤
+烧鸭（熟，北京） ｜ SAMPLE-008197 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008197.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008197.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008197.html

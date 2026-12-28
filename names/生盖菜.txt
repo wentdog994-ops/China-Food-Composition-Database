@@ -1,0 +1,5 @@
+生盖菜
+盖菜（生、鲜、去根） ｜ 045214 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045214.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045214.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045214.html

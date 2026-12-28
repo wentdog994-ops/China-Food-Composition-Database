@@ -21,11 +21,11 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/066204.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002547.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002547.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002547.html
-西瓜 · 生 ｜ SAMPLE-002842 ｜ 胆碱分项
+西瓜 ｜ SAMPLE-002842 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002842.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002842.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002842.html
-西瓜 · 生 ｜ SAMPLE-003272 ｜ 叶黄素与玉米黄素
+西瓜 ｜ SAMPLE-003272 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003272.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003272.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003272.html

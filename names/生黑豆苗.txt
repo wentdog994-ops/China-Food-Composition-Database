@@ -1,0 +1,5 @@
+生黑豆苗
+黑豆苗（生、鲜、去根） ｜ 042207 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/042207.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/042207.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/042207.html

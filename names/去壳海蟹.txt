@@ -1,0 +1,9 @@
+去壳海蟹
+海蟹（公、深海、去壳） ｜ 123010 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123010.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123010.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123010.html
+海蟹（母、深海、去壳） ｜ 123011 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123011.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123011.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123011.html

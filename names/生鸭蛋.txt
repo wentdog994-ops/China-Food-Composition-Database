@@ -1,0 +1,5 @@
+生鸭蛋
+鸭蛋（生、鲜、去壳） · 湖北 ｜ 112105 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/112105.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/112105.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/112105.html

@@ -1,5 +1,5 @@
 鱼片
-鱼片（烤） · 烤 · 黑龙江 ｜ SAMPLE-008231 ｜ 嘌呤
+鱼片（烤） · 黑龙江 ｜ SAMPLE-008231 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008231.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008231.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008231.html

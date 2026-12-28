@@ -5,7 +5,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121117.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121117.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121117.html
-面条鱼（干） · 干制 · 黑龙江 ｜ SAMPLE-008219 ｜ 嘌呤
+面条鱼（干） · 黑龙江 ｜ SAMPLE-008219 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008219.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008219.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008219.html

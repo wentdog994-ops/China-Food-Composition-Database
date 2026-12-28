@@ -1,5 +1,5 @@
 调制乳（全脂，夏进炼乳牛奶）
-调制乳（全脂，夏进炼乳牛奶） · 宁夏 · 数盒混合均匀 · 主要原料：生牛乳、软化水、白砂糖、加糖炼乳、食品添加剂（单双甘油脂肪酸酯、海藻酸钠、三聚磷酸钠、卡拉胶、黄原胶、三氯蔗糖）、食用香精 ｜ 101176 ｜ 常规营养、氨基酸、脂肪酸
+调制乳（全脂，夏进炼乳牛奶） · 宁夏 ｜ 101176 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101176.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101176.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101176.html

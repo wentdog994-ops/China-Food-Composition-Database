@@ -1,0 +1,5 @@
+夏菠菜（生、鲜）
+番杏（生、鲜）[新西兰菠菜、夏菠菜] · 新西兰菠菜 · 夏菠菜 ｜ 045327 ｜ 常规营养、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/045327.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/045327.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/045327.html

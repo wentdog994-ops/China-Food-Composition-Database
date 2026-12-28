@@ -1,5 +1,5 @@
 宫爆肉丁
-宫爆肉丁（罐头） · 罐头 ｜ 081302 ｜ 常规营养、脂肪酸
+宫爆肉丁（罐头） ｜ 081302 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081302.html

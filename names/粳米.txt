@@ -19,15 +19,15 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012104.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012105.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012105.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012105.html
-粳米（极品精米） · 吉林 · 数袋等量混合均匀磨碎 · 生，袋装。大荒地牌 ｜ 012106 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+粳米（极品精米、生） · 吉林 ｜ 012106 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012106.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012106.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012106.html
-粳米（西域王米） · 新疆 · 数袋等量混合均匀磨碎 · 生，袋装 ｜ 012107 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+粳米（西域王米、生） · 新疆 ｜ 012107 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012107.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012107.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012107.html
-粳米（小站稻米） · 天津 · 数袋等量混合均匀磨碎 · 生，袋装。盛传牌 ｜ 012108 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+粳米（小站稻米、生） · 天津 ｜ 012108 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012108.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012108.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012108.html

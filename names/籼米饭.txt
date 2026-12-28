@@ -1,5 +1,5 @@
 籼米饭
-籼米饭（蒸） · 蒸 · 混合打匀 · 籼米300g、水800ml，电饭煲蒸30分钟，米饭重856g ｜ 012408 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+籼米饭（蒸） ｜ 012408 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/012408.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/012408.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/012408.html

@@ -1,5 +1,5 @@
 盐水鸭（熟）
-盐水鸭（熟） · 熟 ｜ 092306 ｜ 常规营养、氨基酸、脂肪酸
+盐水鸭（熟） ｜ 092306 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/092306.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/092306.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/092306.html

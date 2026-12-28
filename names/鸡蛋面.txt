@@ -1,9 +1,9 @@
 鸡蛋面
-鸡蛋面（烹调过的，强化的） · 熟 ｜ SAMPLE-002734 ｜ 胆碱分项
+鸡蛋面（烹调过的，强化的） ｜ SAMPLE-002734 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002734.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002734.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002734.html
-鸡蛋面（生的，强化的） · 生 ｜ SAMPLE-002735 ｜ 胆碱分项
+鸡蛋面（生的，强化的） ｜ SAMPLE-002735 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002735.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002735.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002735.html

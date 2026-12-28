@@ -1,0 +1,5 @@
+海蟹（小、冷冻、去硬壳）
+海蟹（小、冷冻、去硬壳） · 浙江 ｜ 123006 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/123006.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/123006.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/123006.html

@@ -1,11 +1,11 @@
 Colocasia esculenta
 
 同组候选，需核实样品
-芋头[芋艿、毛芋] · 芋艿 · 毛芋 · 去皮，数斤混合打匀 · 生、鲜。见附图 ｜ 047203 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+芋头（生、鲜、去皮）[芋艿、毛芋] · 芋艿 · 毛芋 ｜ 047203 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/047203.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/047203.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/047203.html
-芋头（煮） · 煮 ｜ 047204 ｜ 常规营养
+芋头（煮） ｜ 047204 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/047204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/047204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/047204.html
@@ -21,7 +21,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007515.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007515.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007515.html
-芋头（生） · 生 · 广东 ｜ SAMPLE-008057 ｜ 嘌呤
+芋头（生） · 广东 ｜ SAMPLE-008057 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008057.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008057.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008057.html

@@ -3,27 +3,27 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081209.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081209.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081209.html
-猪肾（fat 2g）[猪腰子] · 猪腰子 · 河北 · 数份等量混合打匀 · 生 ｜ 081216 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+猪肾（fat 2g、生）[猪腰子] · 猪腰子 · 河北 ｜ 081216 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081216.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081216.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081216.html
-猪肾 · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081223 ｜ 脂肪酸
+猪肾（生、鲜） · 湖北 ｜ 081223 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081223.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081223.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081223.html
-猪肾（关中黑猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081224 ｜ 脂肪酸
+猪肾（关中黑猪、生、鲜） · 陕西 ｜ 081224 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081224.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081224.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081224.html
-猪肾（白毛猪） · 陕西 · 数份等量混合打匀 · 生、鲜 ｜ 081225 ｜ 脂肪酸
+猪肾（白毛猪、生、鲜） · 陕西 ｜ 081225 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081225.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081225.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081225.html
-猪肾（生态野养黑山猪） · 湖北 · 数份等量混合打匀 · 生、鲜 ｜ 081226 ｜ 脂肪酸
+猪肾（生态野养黑山猪、生、鲜） · 湖北 ｜ 081226 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081226.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081226.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081226.html
-猪肾 · 上海 · 匀浆 · 鲜、冷藏 ｜ 081228 ｜ 氨基酸
+猪肾（鲜、冷藏） · 上海 ｜ 081228 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081228.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081228.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081228.html

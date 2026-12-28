@@ -1,5 +1,5 @@
 草莓（冷冻，加甜味剂的，切片）
-草莓（冷冻，加甜味剂的，切片） · 冷冻 ｜ SAMPLE-003271 ｜ 叶黄素与玉米黄素
+草莓（冷冻，加甜味剂的，切片） ｜ SAMPLE-003271 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003271.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003271.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003271.html

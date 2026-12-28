@@ -1,5 +1,5 @@
 玛卡（熟，干粉）
-玛卡（熟，干粉） · 熟 ｜ 219027 ｜ 胆碱、生物素、泛酸
+玛卡（熟，干粉） ｜ 219027 ｜ 胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219027.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219027.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219027.html

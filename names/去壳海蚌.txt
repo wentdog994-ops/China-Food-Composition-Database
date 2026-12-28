@@ -1,0 +1,13 @@
+去壳海蚌
+海蚌（鲜、去壳） ｜ 124308 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124308.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124308.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124308.html
+海蚌（漳港海蚌，鲜、去壳） ｜ 124309 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124309.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124309.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124309.html
+海蚌（去壳、去内脏）[西施舌] · 西施舌 · 深圳 ｜ 124123 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/124123.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/124123.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/124123.html

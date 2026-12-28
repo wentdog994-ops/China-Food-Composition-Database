@@ -5,7 +5,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121127.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121127.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121127.html
-鳗鱼（红烧） · 广东 · 数罐混合打匀 · 熟，罐装。主要原料：海鳗、植物油、白砂糖、食盐等。鹰金钱牌 ｜ 121408 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+鳗鱼（红烧、熟、罐装） · 广东 ｜ 121408 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121408.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121408.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121408.html

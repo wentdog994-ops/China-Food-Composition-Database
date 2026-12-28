@@ -1,5 +1,5 @@
 河蟹黄（生）
-河蟹黄（生） · 生 · 黑龙江 ｜ SAMPLE-008304 ｜ 嘌呤
+河蟹黄（生） · 黑龙江 ｜ SAMPLE-008304 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008304.html

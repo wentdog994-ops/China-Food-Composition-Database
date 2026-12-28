@@ -1,5 +1,5 @@
 榛蘑（鲜）
-榛蘑（鲜） · 鲜 · 黑龙江 ｜ SAMPLE-008089 ｜ 嘌呤
+榛蘑（鲜） · 黑龙江 ｜ SAMPLE-008089 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008089.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008089.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008089.html

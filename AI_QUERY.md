@@ -2,6 +2,8 @@
 
 [查询首页](https://wentdog994-ops.github.io/China-Food-Composition-Database/) · [按名称查找](https://wentdog994-ops.github.io/China-Food-Composition-Database/names.html) · [分类目录](https://wentdog994-ops.github.io/China-Food-Composition-Database/categories/index.html)
 
+显示名直接列出同码样品明确标注的生熟、保存、去皮去骨等属性。原名仍可检索。未列出的属性不可默认。购入时带壳、制样去壳的食品按取样状态显示。
+
 1. 已知名称时先尝试 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/names/鸡心.txt ，将“鸡心”换成所需名称，中文可用 UTF-8 URL 编码。结果列出候选及绝对链接。若找不到，请改用[小分类索引](https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/categories/index.json)或[完整名称索引](https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/index.json)，也可在[文本索引](https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/index.txt)中查代码、英文名或俗称。组级名称只是查找线索。
 2. 已知查询编号时可直接读 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/091203.txt 或 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/091203.json ，替换文件名中的编号。保留前导零和 x。Raw 不通时打开 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/091203.html 或 https://wentdog994-ops.github.io/China-Food-Composition-Database/text/091203.txt 。所有页面均可直接读取，无需脚本或 SQL。
 3. 同名、部位、产地、生熟或品牌不同要分别列出。无法确定时先问使用者。同码内各表按 sample_id 分块，不能把相同指标加在一起。没有统一编码的专项表以 SAMPLE- 编号单列，不单凭名称拼入。FOOD- 独立名称条目可能没有测量值。

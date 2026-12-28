@@ -1,5 +1,5 @@
 脐橙
-脐橙 · 生 ｜ SAMPLE-002835 ｜ 胆碱分项
+脐橙 ｜ SAMPLE-002835 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002835.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002835.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002835.html

@@ -1,5 +1,5 @@
 小野杏
-小野杏（熟） · 熟 · 黑龙江 ｜ SAMPLE-008134 ｜ 嘌呤
+小野杏（熟） · 黑龙江 ｜ SAMPLE-008134 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008134.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008134.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008134.html

@@ -1,5 +1,5 @@
 木豆
-木豆（干）[扭豆，豆蓉] · 扭豆 · 豆蓉 · 干制 ｜ 039902 ｜ 常规营养
+木豆（干）[扭豆，豆蓉] · 扭豆 · 豆蓉 ｜ 039902 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039902.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039902.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039902.html

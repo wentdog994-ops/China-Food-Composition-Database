@@ -1,15 +1,15 @@
 Allium sativum
 
 同组候选，需核实样品
-大蒜（白皮，鲜）[蒜头] · 蒜头 · 鲜 ｜ 044101 ｜ 常规营养、氨基酸
+大蒜（白皮，鲜）[蒜头] · 蒜头 ｜ 044101 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044101.html
-大蒜（脱水） · 干制 ｜ 044102 ｜ 常规营养
+大蒜（脱水） ｜ 044102 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044102.html
-大蒜（紫皮，鲜）[蒜头] · 蒜头 · 鲜 ｜ 044103 ｜ 常规营养、氨基酸
+大蒜（紫皮，鲜）[蒜头] · 蒜头 ｜ 044103 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/044103.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/044103.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/044103.html
@@ -21,7 +21,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002946.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002946.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002946.html
-大蒜（生） · 生 ｜ SAMPLE-003078 ｜ 叶黄素与玉米黄素
+大蒜（生） ｜ SAMPLE-003078 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003078.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003078.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003078.html

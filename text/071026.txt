@@ -1,7 +1,8 @@
 查询编号　071026
 食物编码　071026
 食材ID　FOOD-000469
-名称　山核桃（熟）[小核桃]
+名称　山核桃（熟、加盐、去壳）[小核桃]
+原名　山核桃（熟）[小核桃]
 分类　坚果、种子类 / 树坚果
 英文名　Wild walnut or hickory nut, in shell, salted and roasted
 别名　小核桃

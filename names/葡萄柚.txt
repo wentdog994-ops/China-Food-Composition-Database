@@ -1,9 +1,9 @@
 葡萄柚
-葡萄柚[西柚] · 西柚 · 中国台湾 · 去皮、去子 · 见附图 ｜ 064303 ｜ 常规营养
+葡萄柚（去皮、去子）[西柚] · 西柚 · 中国台湾 ｜ 064303 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/064303.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/064303.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/064303.html
-葡萄柚[西柚] · 西柚 · 以色列 · 去皮、去子，数斤混合打匀 ｜ 064304 ｜ 常规营养、胆碱、生物素、泛酸
+葡萄柚（去皮、去子）[西柚] · 西柚 · 以色列 ｜ 064304 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/064304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/064304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/064304.html

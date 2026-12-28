@@ -1,5 +1,5 @@
 夏枯草
-夏枯草（鲜）[铁色草] · 铁色草 · 鲜 ｜ 048054 ｜ 常规营养
+夏枯草（鲜）[铁色草] · 铁色草 ｜ 048054 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048054.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048054.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048054.html

@@ -1,5 +1,5 @@
 胡萝卜（不加盐煮熟，沥干水分）
-胡萝卜（不加盐煮熟，沥干水分） · 煮、沥干水分 ｜ SAMPLE-003064 ｜ 叶黄素与玉米黄素
+胡萝卜（不加盐煮熟，沥干水分） ｜ SAMPLE-003064 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003064.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003064.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003064.html

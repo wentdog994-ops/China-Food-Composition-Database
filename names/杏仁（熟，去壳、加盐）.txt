@@ -1,0 +1,5 @@
+杏仁（熟，去壳、加盐）
+杏仁（熟，去壳、加盐） · 广东 ｜ 071035 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071035.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071035.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071035.html

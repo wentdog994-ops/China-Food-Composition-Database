@@ -1,5 +1,5 @@
 银杏
-白果（干）[银杏] · 银杏 · 干制 ｜ 071001 ｜ 常规营养、氨基酸
+白果（干）[银杏] · 银杏 ｜ 071001 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071001.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071001.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071001.html

@@ -11,39 +11,39 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111102.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111104.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111104.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111104.html
-鸡蛋（红皮） · 去壳，十余个混合打匀 · 生 ｜ 111109 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+鸡蛋（红皮、生、去壳） ｜ 111109 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111109.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111109.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111109.html
-鸡蛋（藏鸡蛋） · 西藏 · 去壳，十余个混合打匀 · 生 ｜ 111110 ｜ 常规营养、氨基酸
+鸡蛋（藏鸡蛋、生、去壳） · 西藏 ｜ 111110 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111110.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111110.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111110.html
-鸡蛋（乌鸡蛋，绿皮） · 黑龙江 · 去壳，十余个混合打匀 · 生。帅尔牌 ｜ 111111 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+鸡蛋（乌鸡蛋，绿皮、生、去壳） · 黑龙江 ｜ 111111 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111111.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111111.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111111.html
-鸡蛋（煮） · 煮 ｜ 111204 ｜ 常规营养
+鸡蛋（煮） ｜ 111204 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111204.html
-鸡蛋 · 北京 · 去壳，十余个混合打匀 · 生、鲜 ｜ 111112 ｜ 脂肪酸
+鸡蛋（生、鲜、去壳） · 北京 ｜ 111112 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111112.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111112.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111112.html
-鸡蛋（柴鸡） · 北京 · 去壳，十余个混合打匀 · 生、鲜 ｜ 111113 ｜ 脂肪酸
+鸡蛋（柴鸡、生、鲜、去壳） · 北京 ｜ 111113 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111113.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111113.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111113.html
-鸡蛋（肉鸡） · 湖北 · 去壳，十余个混合打匀 · 生、鲜 ｜ 111114 ｜ 脂肪酸
+鸡蛋（肉鸡、生、鲜、去壳） · 湖北 ｜ 111114 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111114.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111114.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111114.html
-鸡蛋（土鸡） · 湖北 · 去壳，十余个混合打匀 · 生、鲜 ｜ 111115 ｜ 脂肪酸
+鸡蛋（土鸡、生、鲜、去壳） · 湖北 ｜ 111115 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111115.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111115.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111115.html
-鸡蛋（乌鸡） · 北京 · 去壳，十余个混合打匀 · 生、鲜 ｜ 111116 ｜ 脂肪酸
+鸡蛋（乌鸡、生、鲜、去壳） · 北京 ｜ 111116 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111116.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111116.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111116.html
@@ -55,19 +55,19 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111101.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111103.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111103.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111103.html
-鸡蛋（整个，生，新鲜） · 生、鲜 ｜ SAMPLE-003302 ｜ 叶黄素与玉米黄素
+鸡蛋（整个，生，新鲜） ｜ SAMPLE-003302 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003302.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003302.html
-鸡蛋（整个，煎） · 煎 ｜ SAMPLE-003304 ｜ 叶黄素与玉米黄素
+鸡蛋（整个，煎） ｜ SAMPLE-003304 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003304.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003304.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003304.html
-鸡蛋（整个，煮过熟了的） · 煮 ｜ SAMPLE-003305 ｜ 叶黄素与玉米黄素
+鸡蛋（整个，煮过熟了的） ｜ SAMPLE-003305 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003305.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003305.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003305.html
-鸡蛋（整个，炒） · 炒 ｜ SAMPLE-003306 ｜ 叶黄素与玉米黄素
+鸡蛋（整个，炒） ｜ SAMPLE-003306 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003306.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003306.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003306.html
@@ -79,19 +79,19 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007609.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007609.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007609.html
-鸡蛋（煎） · 煎 ｜ SAMPLE-007919 ｜ 胆碱分项
+鸡蛋（煎） ｜ SAMPLE-007919 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007919.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007919.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007919.html
-鸡蛋（煮） · 煮 ｜ SAMPLE-007920 ｜ 胆碱分项
+鸡蛋（煮） ｜ SAMPLE-007920 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007920.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007920.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007920.html
-鸡蛋（生） · 生 ｜ SAMPLE-007921 ｜ 胆碱分项
+鸡蛋（生） ｜ SAMPLE-007921 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007921.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007921.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007921.html
-鸡蛋（熟） · 熟 · 黑龙江 ｜ SAMPLE-008213 ｜ 嘌呤
+鸡蛋（熟） · 黑龙江 ｜ SAMPLE-008213 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008213.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008213.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008213.html

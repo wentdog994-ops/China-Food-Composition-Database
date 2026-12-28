@@ -1,7 +1,8 @@
 查询编号　045125
 食物编码　045125
 食材ID　FOOD-000816
-名称　油菜
+名称　油菜（生、鲜、去根）
+原名　油菜
 分类　蔬菜类及制品 / 嫩茎、叶、花菜类
 英文名　Chinese cabbage, baby choi
 拉丁学名　Brassica campestris

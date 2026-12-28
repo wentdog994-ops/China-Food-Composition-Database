@@ -1,5 +1,5 @@
 金鲨鱼翅（干）
-金鲨鱼翅（干） · 干制 · 广东 · 数盒混均磨碎 · 干品。国家保护动物，不提倡食用，本书数据仅用于科学研究 ｜ 129017 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
+金鲨鱼翅（干、干品） · 广东 ｜ 129017 ｜ 常规营养、氨基酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/129017.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/129017.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/129017.html

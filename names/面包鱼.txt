@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121215.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121215.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121215.html
-绿鳍马面鲀[面包鱼、橡皮鱼] · 面包鱼 · 橡皮鱼 · 深圳 · 清洗、去皮、去骨、去内脏 · 体长椭圆形，侧扁，吻尖突。口小，体深灰色 ｜ 121275 ｜ 脂肪酸
+绿鳍马面鲀（去皮、去骨、去内脏）[面包鱼、橡皮鱼] · 面包鱼 · 橡皮鱼 · 深圳 ｜ 121275 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121275.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121275.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121275.html

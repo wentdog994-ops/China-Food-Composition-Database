@@ -1,5 +1,5 @@
 腰果
-腰果（熟） · 熟 · 数包混合磨碎 · 加盐 ｜ 071036 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+腰果（熟、加盐） ｜ 071036 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/071036.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/071036.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071036.html
@@ -7,15 +7,15 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/071036.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002557.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002557.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002557.html
-腰果（油炸，加盐） · 炸 ｜ SAMPLE-002879 ｜ 胆碱分项
+腰果（油炸，加盐） ｜ SAMPLE-002879 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002879.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002879.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002879.html
-腰果（加盐干烤） · 烤 ｜ SAMPLE-003296 ｜ 叶黄素与玉米黄素
+腰果（加盐干烤） ｜ SAMPLE-003296 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003296.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003296.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003296.html
-腰果（加盐油炸） · 炸 ｜ SAMPLE-003297 ｜ 叶黄素与玉米黄素
+腰果（加盐油炸） ｜ SAMPLE-003297 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003297.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003297.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003297.html
@@ -31,7 +31,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-007560.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-007560.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-007560.html
-腰果（熟） · 熟 · 黑龙江 ｜ SAMPLE-008128 ｜ 嘌呤
+腰果（熟） · 黑龙江 ｜ SAMPLE-008128 ｜ 嘌呤
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-008128.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-008128.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-008128.html

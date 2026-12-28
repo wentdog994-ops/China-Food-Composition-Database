@@ -1,5 +1,5 @@
 面条（贝因美蛋黄营养面条）
-面条（贝因美蛋黄营养面条） · 上海松江 · 超市购买 ｜ 134701 ｜ 常规营养
+面条（贝因美蛋黄营养面条） · 上海松江 ｜ 134701 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134701.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134701.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134701.html

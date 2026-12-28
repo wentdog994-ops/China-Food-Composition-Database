@@ -1,5 +1,5 @@
 金钱鱼
-金钱鱼 · 深圳 · 清洗、去骨、去内脏 · 体略呈椭圆形，侧扁而高。体表呈褐色，腹缘银白色，鱼体上有许多深色圆斑 ｜ 121279 ｜ 脂肪酸
+金钱鱼（去骨、去内脏） · 深圳 ｜ 121279 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121279.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121279.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121279.html

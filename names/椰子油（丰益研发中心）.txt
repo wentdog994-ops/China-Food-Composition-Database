@@ -1,17 +1,17 @@
 椰子油（丰益研发中心）
-椰子油 · 广州（原料） · 数桶混合 · 液态 ｜ 192184 ｜ 脂肪酸
+椰子油 · 广州（原料） ｜ 192184 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192184.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192184.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192184.html
-椰子油 · 秦皇岛（原料） · 数桶混合 · 液态 ｜ 192185 ｜ 脂肪酸
+椰子油 · 秦皇岛（原料） ｜ 192185 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192185.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192185.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192185.html
-椰子油 · 深圳（原料） · 数桶混合 · 液态 ｜ 192186 ｜ 脂肪酸
+椰子油 · 深圳（原料） ｜ 192186 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192186.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192186.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192186.html
-椰子油 · 天津（原料） · 数桶混合 · 液态 ｜ 192187 ｜ 脂肪酸
+椰子油 · 天津（原料） ｜ 192187 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192187.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192187.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192187.html

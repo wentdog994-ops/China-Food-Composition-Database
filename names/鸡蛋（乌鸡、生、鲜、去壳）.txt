@@ -1,0 +1,5 @@
+鸡蛋（乌鸡、生、鲜、去壳）
+鸡蛋（乌鸡、生、鲜、去壳） · 北京 ｜ 111116 ｜ 脂肪酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/111116.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/111116.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/111116.html

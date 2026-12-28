@@ -1,5 +1,5 @@
 普中红蘑（干）
-普中红蘑（干） · 干制 ｜ 051016 ｜ 常规营养
+普中红蘑（干） ｜ 051016 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/051016.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/051016.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/051016.html

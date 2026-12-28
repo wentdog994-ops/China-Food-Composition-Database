@@ -27,39 +27,39 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103005.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103006.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103006.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103006.html
-酸奶（调味） · 上海 · 黄桃、草莓、菠萝、原味多种口味数盒等量混匀 · 主要原料：鲜牛奶、白砂糖、乳清蛋白、维生素 A、维生素 D 等。商品名：酸奶小超人。光明牌 ｜ 103007 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+酸奶（调味） · 上海 ｜ 103007 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103007.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103007.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103007.html
-酸奶（果粒） · 上海 · 黄桃、草莓两种口味数盒等量混匀 · 主要原料：鲜牛奶、乳粉、水果等。商品名：果粒酸奶。光明牌 ｜ 103008 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+酸奶（果粒） · 上海 ｜ 103008 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103008.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103008.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103008.html
-酸奶（全脂，多美鲜全脂果粒，草莓果粒/覆盆子果粒、桃果粒/西番莲汁/菠萝果粒） · 德国 · 数盒混合均匀 · 主要原料：全脂牛奶、白砂糖、果葡糖浆、水果果粒、食用香料、改性淀粉、胡萝卜浓缩汁、果胶、嗜热链球菌、保加利亚乳杆菌 ｜ 103009 ｜ 常规营养、氨基酸、脂肪酸
+酸奶（全脂，多美鲜全脂果粒，草莓果粒/覆盆子果粒、桃果粒/西番莲汁/菠萝果粒） · 德国 ｜ 103009 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103009.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103009.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103009.html
-酸奶（全脂，盖瑞牌，全脂风味发酵乳） · 新疆 · 数盒混合均匀 ｜ 103010 ｜ 常规营养
+酸奶（全脂，盖瑞牌，全脂风味发酵乳） · 新疆 ｜ 103010 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103010.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103010.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103010.html
-酸奶（全脂，花园牌） · 新疆 · 数盒混合均匀 ｜ 103011 ｜ 常规营养
+酸奶（全脂，花园牌） · 新疆 ｜ 103011 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103011.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103011.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103011.html
-酸奶（全脂，佳丽牌，益家全脂风味发酵乳） · 新疆 · 数盒混合均匀 ｜ 103012 ｜ 常规营养
+酸奶（全脂，佳丽牌，益家全脂风味发酵乳） · 新疆 ｜ 103012 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103012.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103012.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103012.html
-酸奶（全脂，天润牌浓缩酸奶，全脂风味发酵乳） · 新疆 · 数盒混合均匀 ｜ 103013 ｜ 常规营养
+酸奶（全脂，天润牌浓缩酸奶，全脂风味发酵乳） · 新疆 ｜ 103013 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103013.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103013.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103013.html
-酸奶（全脂，西域春牌新疆老酸奶，凝固型） · 新疆 · 数盒混合均匀 ｜ 103014 ｜ 常规营养
+酸奶（全脂，西域春牌新疆老酸奶，凝固型） ｜ 103014 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103014.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103014.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103014.html
-酸奶（低脂，艾美牌，草莓、芒果、蓝莓、覆盆子、菠萝味低脂风味发酵乳） · 瑞士 · 数盒混合均匀 · 主要原料：牛奶、白砂糖、浓缩果浆、乳清蛋白、酪蛋白、羟丙基二淀粉磷酸酯、发酵菌种（嗜热链球菌、保加利亚乳杆菌） ｜ 103015 ｜ 常规营养、氨基酸、脂肪酸
+酸奶（低脂，艾美牌，草莓、芒果、蓝莓、覆盆子、菠萝味低脂风味发酵乳） · 瑞士 ｜ 103015 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/103015.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/103015.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/103015.html

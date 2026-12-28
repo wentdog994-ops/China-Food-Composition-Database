@@ -1,5 +1,5 @@
 牛鞭（泡发）
-牛鞭（泡发） · 泡发 ｜ 082201 ｜ 常规营养
+牛鞭（泡发） ｜ 082201 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082201.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082201.html

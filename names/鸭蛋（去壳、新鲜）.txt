@@ -1,0 +1,5 @@
+鸭蛋（去壳、新鲜）
+鸭蛋（去壳、新鲜） · 上海 ｜ 112106 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/112106.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/112106.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/112106.html

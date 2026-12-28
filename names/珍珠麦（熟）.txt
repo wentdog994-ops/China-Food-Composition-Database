@@ -1,5 +1,5 @@
 珍珠麦（熟）
-珍珠麦（熟） · 熟 ｜ SAMPLE-003142 ｜ 叶黄素与玉米黄素
+珍珠麦（熟） ｜ SAMPLE-003142 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003142.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003142.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003142.html

@@ -1,7 +1,8 @@
 查询编号　071035
 食物编码　071035
 食材ID　FOOD-000618
-名称　杏仁（熟，去壳）
+名称　杏仁（熟，去壳、加盐）
+原名　杏仁（熟，去壳）
 分类　坚果、种子类 / 树坚果
 英文名　Almond, shell removed, salted and roasted, large
 

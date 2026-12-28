@@ -1,5 +1,5 @@
 蛤蟆油
-蛤蟆油 · 9～11月，以霜降期捕捉最好，处死后风干，70度热水浸润，剖开腹部取出输卵管，去尽卵子及内脏，阴干 ｜ 219038 ｜ 常规营养、氨基酸、脂肪酸
+蛤蟆油（阴干） ｜ 219038 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/219038.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/219038.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/219038.html

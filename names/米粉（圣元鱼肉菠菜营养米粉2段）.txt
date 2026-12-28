@@ -1,5 +1,5 @@
 米粉（圣元鱼肉菠菜营养米粉2段）
-米粉（圣元鱼肉菠菜营养米粉2段） · 青岛 · 超市购买 ｜ 134041 ｜ 常规营养
+米粉（圣元鱼肉菠菜营养米粉2段） · 青岛 ｜ 134041 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/134041.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/134041.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/134041.html

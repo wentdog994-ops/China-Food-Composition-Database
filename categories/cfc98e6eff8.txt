@@ -4,17 +4,17 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031101.html
 
-黑豆（干）[黑大豆] · 黑大豆 · 干制 ｜ 031102 ｜ 常规营养、氨基酸、脂肪酸
+黑豆（干）[黑大豆] · 黑大豆 ｜ 031102 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031102.html
 
-青豆（干）[青大豆] · 青大豆 · 干制 ｜ 031103 ｜ 常规营养、脂肪酸
+青豆（干）[青大豆] · 青大豆 ｜ 031103 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031103.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031103.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031103.html
 
-黄豆 · 数斤混匀磨碎 ｜ 031104 ｜ 常规营养、氨基酸
+黄豆 ｜ 031104 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031104.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031104.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031104.html
@@ -34,17 +34,17 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031203.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031203.html
 
-豆奶粉（维维牌） · 江苏 · 数包混合均匀 · 主要原料：大豆、牛奶、白砂糖、奶粉等。商品名：维维豆奶粉 ｜ 031206 ｜ 常规营养
+豆奶粉（维维牌） · 江苏 ｜ 031206 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031206.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031206.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031206.html
 
-豆奶粉（多力牌） · 江苏 · 数包混合均匀 · 主要原料：大豆、白砂糖、全脂乳粉、全鸡蛋粉等。强化钙。商品名：新一代钙强化豆奶粉 ｜ 031207 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+豆奶粉（多力牌） · 江苏 ｜ 031207 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031207.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031207.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031207.html
 
-豆奶粉（大磨牌） · 黑龙江 · 数包混合均匀 · 主要原料：大豆粉、鲜牛奶、脱盐乳精粉等。强化钙、铁，无糖。商品名：中老年钙+铁无糖豆奶粉 ｜ 031208 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+豆奶粉（大磨牌） · 黑龙江 ｜ 031208 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031208.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031208.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031208.html
@@ -64,12 +64,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031305.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031305.html
 
-豆腐（北豆腐） · 北京 · 数份数斤混合打匀 · 主要原料：黄豆、水等。黄豆浸泡后磨浆，卤水点制　见附图 ｜ 031306 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+豆腐（北豆腐） · 北京 ｜ 031306 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031306.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031306.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031306.html
 
-豆腐（南豆腐） · 北京 · 数份数斤混合打匀 · 主要原料：黄豆、水等。黄豆浸泡后磨浆，石膏点制　见附图 ｜ 031307 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+豆腐（南豆腐） · 北京 ｜ 031307 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031307.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031307.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031307.html
@@ -79,7 +79,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031402.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031402.html
 
-豆汁（生） · 生 ｜ 031403 ｜ 常规营养
+豆汁（生） ｜ 031403 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031403.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031403.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031403.html
@@ -89,12 +89,12 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031404.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031404.html
 
-豆浆 · 北京 · 数包混合均匀 · 主要原料：黄豆、水等。新南洋牌 ｜ 031405 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+豆浆 · 北京 ｜ 031405 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031405.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031405.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031405.html
 
-豆浆（甜） · 北京 · 数包混合均匀 · 主要原料：黄豆、水、糖等。新南洋牌 ｜ 031406 ｜ 常规营养
+豆浆（甜） · 北京 ｜ 031406 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031406.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031406.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031406.html
@@ -104,7 +104,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031501.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031501.html
 
-豆腐丝（干） · 干制 ｜ 031502 ｜ 常规营养
+豆腐丝（干） ｜ 031502 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031502.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031502.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031502.html
@@ -224,22 +224,22 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031526.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031526.html
 
-豆腐皮 · 辽宁 · 数包混合均匀磨碎 · 主要原料：黄豆等。禾宝牌　见附图 ｜ 031527 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+豆腐皮 · 辽宁 ｜ 031527 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031527.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031527.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031527.html
 
-腐竹 · 广西 · 数包混合均匀磨碎 · 主要原料：黄豆等。象山牌 ｜ 031528 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+腐竹 · 广西 ｜ 031528 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031528.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031528.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031528.html
 
-豆腐干 · 浙江 · 数包混合均匀磨碎 · 主要原料：黄豆等。老爸牌 ｜ 031529 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+豆腐干 · 浙江 ｜ 031529 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/031529.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/031529.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/031529.html
 
-绿豆（干） · 干制 ｜ 032101 ｜ 常规营养、氨基酸、脂肪酸
+绿豆（干） ｜ 032101 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/032101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/032101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/032101.html
@@ -254,7 +254,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/032201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/032201.html
 
-赤小豆（干）[小豆，红小豆] · 小豆 · 红小豆 · 干制 ｜ 033101 ｜ 常规营养、氨基酸、脂肪酸
+赤小豆（干）[小豆，红小豆] · 小豆 · 红小豆 ｜ 033101 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/033101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/033101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/033101.html
@@ -264,117 +264,117 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/033201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/033201.html
 
-红豆沙（去皮） · 去皮 · 北京 · 数袋等量混合均匀磨碎 · 主要原料：白砂糖、红小豆（去皮）、软化水等 ｜ 033204 ｜ 常规营养
+红豆沙（去皮） · 北京 ｜ 033204 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/033204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/033204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/033204.html
 
-红豆馅 · 北京 · 数袋等量混合均匀磨碎 · 主要原料：白砂糖、红小豆、软化水等 ｜ 033205 ｜ 常规营养
+红豆馅 · 北京 ｜ 033205 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/033205.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/033205.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/033205.html
 
-花豆（干，红） · 干制 ｜ 034101 ｜ 常规营养、氨基酸
+花豆（干，红） ｜ 034101 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034101.html
 
-花豆（干，紫） · 干制 ｜ 034102 ｜ 常规营养、氨基酸
+花豆（干，紫） ｜ 034102 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034102.html
 
-芸豆（干，白） · 干制 ｜ 034103 ｜ 常规营养、氨基酸
+芸豆（干，白） ｜ 034103 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034103.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034103.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034103.html
 
-芸豆（干，红） · 干制 ｜ 034104 ｜ 常规营养、氨基酸
+芸豆（干，红） ｜ 034104 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034104.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034104.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034104.html
 
-芸豆（干，虎皮） · 干制 ｜ 034105 ｜ 常规营养、氨基酸
+芸豆（干，虎皮） ｜ 034105 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034105.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034105.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034105.html
 
-芸豆（干，杂，带皮） · 干制、带皮 ｜ 034106 ｜ 常规营养、氨基酸
+芸豆（干，杂，带皮） ｜ 034106 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/034106.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/034106.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/034106.html
 
-蚕豆（干） · 干制 ｜ 035101 ｜ 常规营养、氨基酸
+蚕豆（干） ｜ 035101 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035101.html
 
-蚕豆（带皮） · 带皮 ｜ 035102 ｜ 常规营养、氨基酸、脂肪酸
+蚕豆（带皮） ｜ 035102 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035102.html
 
-蚕豆（去皮） · 去皮 ｜ 035103 ｜ 常规营养、氨基酸、脂肪酸
+蚕豆（去皮） ｜ 035103 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035103.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035103.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035103.html
 
-马牙大豆（干） · 干制 ｜ 035104 ｜ 常规营养、氨基酸、脂肪酸
+马牙大豆（干） ｜ 035104 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035104.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035104.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035104.html
 
-脑豆（干） · 干制 ｜ 035105 ｜ 常规营养、氨基酸
+脑豆（干） ｜ 035105 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035105.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035105.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035105.html
 
-蚕豆（烤） · 烤 ｜ 035201 ｜ 常规营养
+蚕豆（烤） ｜ 035201 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035201.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035201.html
 
-蚕豆（炸）[开花豆] · 开花豆 · 炸 ｜ 035202 ｜ 常规营养
+蚕豆（炸）[开花豆] · 开花豆 ｜ 035202 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035202.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035202.html
 
-蚕豆（煮） · 煮 ｜ 035203 ｜ 常规营养
+蚕豆（煮） ｜ 035203 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/035203.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/035203.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/035203.html
 
-扁豆（干） · 干制 ｜ 039101 ｜ 常规营养、氨基酸
+扁豆（干） ｜ 039101 ｜ 常规营养、氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039101.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039101.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039101.html
 
-扁豆（干，白） · 干制 ｜ 039102 ｜ 常规营养、氨基酸、脂肪酸
+扁豆（干，白） ｜ 039102 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039102.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039102.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039102.html
 
-眉豆（干）[饭豇豆] · 饭豇豆 · 干制 ｜ 039201 ｜ 常规营养、脂肪酸
+眉豆（干）[饭豇豆] · 饭豇豆 ｜ 039201 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039201.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039201.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039201.html
 
-豇豆（干） · 干制 ｜ 039202 ｜ 常规营养、氨基酸、脂肪酸
+豇豆（干） ｜ 039202 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039202.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039202.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039202.html
 
-豇豆（干，紫） · 干制 ｜ 039203 ｜ 常规营养
+豇豆（干，紫） ｜ 039203 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039203.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039203.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039203.html
 
-豇豆（煮） · 煮 ｜ 039204 ｜ 常规营养
+豇豆（煮） ｜ 039204 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039204.html
 
-豌豆（干） · 干制 ｜ 039301 ｜ 常规营养、氨基酸、脂肪酸
+豌豆（干） ｜ 039301 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039301.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039301.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039301.html
@@ -384,22 +384,22 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039302.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039302.html
 
-豌豆（煮） · 煮 ｜ 039303 ｜ 常规营养
+豌豆（煮） ｜ 039303 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039303.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039303.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039303.html
 
-鹰嘴豆[桃豆] · 桃豆 · 北京 · 数袋等量混合均匀磨碎 · 干 ｜ 039401 ｜ 常规营养
+鹰嘴豆（干）[桃豆] · 桃豆 · 北京 ｜ 039401 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039401.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039401.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039401.html
 
-荆豆（干） · 干制 ｜ 039901 ｜ 常规营养
+荆豆（干） ｜ 039901 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039901.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039901.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039901.html
 
-木豆（干）[扭豆，豆蓉] · 扭豆 · 豆蓉 · 干制 ｜ 039902 ｜ 常规营养
+木豆（干）[扭豆，豆蓉] · 扭豆 · 豆蓉 ｜ 039902 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/039902.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/039902.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/039902.html
@@ -489,7 +489,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002103.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002103.html
 
-豌豆（干，代表值） · 干制 ｜ SAMPLE-002104 ｜ 碘
+豌豆（干，代表值） ｜ SAMPLE-002104 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002104.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002104.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002104.html
@@ -934,7 +934,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003387.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003387.html
 
-豆腐（新鲜，广州） · 鲜 ｜ SAMPLE-003388 ｜ 植物化学物
+豆腐（新鲜，广州） ｜ SAMPLE-003388 ｜ 植物化学物
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003388.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003388.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003388.html
@@ -1079,7 +1079,7 @@ https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006984.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006984.html
 
-豌豆（代表值，干） · 干制 ｜ SAMPLE-006985 ｜ 碘
+豌豆（代表值，干） ｜ SAMPLE-006985 ｜ 碘
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-006985.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-006985.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-006985.html

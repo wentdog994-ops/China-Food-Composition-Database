@@ -1,5 +1,5 @@
 苹果（带皮，生）
-苹果（带皮，生） · 带皮、生 ｜ SAMPLE-002828 ｜ 胆碱分项
+苹果（带皮，生） ｜ SAMPLE-002828 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002828.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002828.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002828.html

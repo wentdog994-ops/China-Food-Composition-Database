@@ -1,5 +1,5 @@
 牛肉（东来顺）
-牛肉（东来顺） · 北京 · 数份等量混合打匀 · 生、鲜 ｜ 082123 ｜ 脂肪酸
+牛肉（东来顺、生、鲜） · 北京 ｜ 082123 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082123.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082123.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082123.html

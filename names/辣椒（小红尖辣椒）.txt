@@ -1,5 +1,5 @@
 辣椒（小红尖辣椒）
-辣椒（小红尖辣椒） · 去蒂，数斤混合打匀 · 生、鲜 ｜ 043121 ｜ 常规营养
+辣椒（小红尖辣椒、生、鲜、去蒂） ｜ 043121 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043121.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043121.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043121.html

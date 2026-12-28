@@ -1,5 +1,5 @@
 橙汁（冷藏，浓缩）
-橙汁（冷藏，浓缩） · 冷藏 ｜ SAMPLE-002872 ｜ 胆碱分项
+橙汁（冷藏，浓缩） ｜ SAMPLE-002872 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002872.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002872.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002872.html

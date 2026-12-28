@@ -1,5 +1,5 @@
 樱桃番茄（春桃圣女）
-樱桃番茄[小西红柿] · 小西红柿 · 去蒂，紫樱柿、春桃圣女、圣女果三个品种等量混合打匀 · 生、鲜。见附图 ｜ 043120 ｜ 常规营养、胆碱、生物素、泛酸
+樱桃番茄（生、鲜、去蒂）[小西红柿] · 小西红柿 ｜ 043120 ｜ 常规营养、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/043120.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/043120.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/043120.html

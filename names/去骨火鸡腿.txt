@@ -1,0 +1,5 @@
+去骨火鸡腿
+火鸡腿（熟、无皮、去骨） ｜ 094301 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/094301.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/094301.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/094301.html

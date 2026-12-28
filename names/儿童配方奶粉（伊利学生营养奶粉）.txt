@@ -1,5 +1,5 @@
 儿童配方奶粉（伊利学生营养奶粉）
-儿童配方奶粉（伊利学生营养奶粉） · 天津 · 超市购买 ｜ 102325 ｜ 常规营养
+儿童配方奶粉（伊利学生营养奶粉） · 天津 ｜ 102325 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102325.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102325.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102325.html

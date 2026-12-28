@@ -1,5 +1,5 @@
 婴儿配方奶粉（特选初生婴儿配方奶粉1阶段）
-婴儿配方奶粉（特选初生婴儿配方奶粉1阶段） · 杭州 · 超市购买 ｜ 131139 ｜ 常规营养
+婴儿配方奶粉（特选初生婴儿配方奶粉1阶段） · 杭州 ｜ 131139 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/131139.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/131139.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/131139.html

@@ -1,9 +1,9 @@
 芹菜（生）
-芹菜（生） · 生 ｜ SAMPLE-002789 ｜ 胆碱分项
+芹菜（生） ｜ SAMPLE-002789 ｜ 胆碱分项
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-002789.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-002789.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-002789.html
-芹菜（生） · 生 ｜ SAMPLE-003068 ｜ 叶黄素与玉米黄素
+芹菜（生） ｜ SAMPLE-003068 ｜ 叶黄素与玉米黄素
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/SAMPLE-003068.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/SAMPLE-003068.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/SAMPLE-003068.html

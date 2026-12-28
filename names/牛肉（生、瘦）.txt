@@ -1,0 +1,21 @@
+牛肉（生、瘦）
+牛肉（里脊肉、生、瘦）[牛柳] · 牛柳 · 河北 ｜ 082112 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082112.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082112.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082112.html
+牛肉（臀部肉、生、瘦）[紫盖、白板] · 紫盖 · 白板 · 河北 ｜ 082113 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082113.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082113.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082113.html
+牛肉（膝圆肉、生、瘦）[和尚头] · 和尚头 · 河北 ｜ 082117 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082117.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082117.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082117.html
+牛肉（股内肉、生、瘦）[针扒、米龙、黄瓜条] · 针扒 · 米龙 · 黄瓜条 · 河北 ｜ 082118 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082118.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082118.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082118.html
+牛肉（小腿肉、生、瘦）[牛展、牛腱子] · 牛展 · 牛腱子 · 河北 ｜ 082119 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082119.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082119.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082119.html

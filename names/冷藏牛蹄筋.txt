@@ -1,0 +1,5 @@
+冷藏牛蹄筋
+牛蹄筋（鲜肉、冷藏） · 上海 ｜ 082133 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082133.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082133.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082133.html

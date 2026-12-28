@@ -1,0 +1,5 @@
+冷藏猪肾
+猪肾（鲜、冷藏） · 上海 ｜ 081228 ｜ 氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/081228.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/081228.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/081228.html

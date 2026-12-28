@@ -1,5 +1,5 @@
 橄榄油（品利，特级，初榨）
-橄榄油（品利，特级，初榨） · 数桶混合 · 液态 ｜ 192205 ｜ 脂肪酸
+橄榄油（品利，特级，初榨） ｜ 192205 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192205.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192205.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192205.html

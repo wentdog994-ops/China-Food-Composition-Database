@@ -1,0 +1,5 @@
+牛肉干（沙爹牌、熟）
+牛肉干（沙爹牌、熟） · 云南 ｜ 082311 ｜ 常规营养
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082311.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082311.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082311.html

@@ -1,5 +1,5 @@
 调制奶（低脂，强化锌、钙，帕玛拉特）
-调制乳（低脂，强化锌、钙，帕玛拉特） · 天津 · 数盒混合均匀 · 主要原料：鲜牛奶、乳酸锌、乳酸亚铁等。利乐包装，超高温灭菌。商品名：保鲜牛奶（加锌、钙） ｜ 101181 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
+调制乳（低脂，强化锌、钙，帕玛拉特） · 天津 ｜ 101181 ｜ 常规营养、脂肪酸、胆碱、生物素、泛酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/101181.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/101181.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/101181.html

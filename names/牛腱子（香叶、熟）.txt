@@ -1,0 +1,5 @@
+牛腱子（香叶、熟）
+牛腱子（香叶、熟） · 北京 ｜ 082309 ｜ 常规营养、氨基酸、脂肪酸、胆碱、生物素、泛酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082309.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082309.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082309.html

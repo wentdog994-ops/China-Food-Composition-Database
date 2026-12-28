@@ -1,5 +1,5 @@
 菜籽油（汉中建兴，溢香）
-菜籽油（汉中建兴，溢香） · 数桶混合 · 液态 ｜ 192120 ｜ 脂肪酸
+菜籽油（汉中建兴，溢香） ｜ 192120 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192120.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192120.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192120.html

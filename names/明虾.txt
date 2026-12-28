@@ -7,7 +7,7 @@ https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122106.htm
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122112.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122112.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122112.html
-明虾 · 深圳 · 清洗、去壳、去内脏 · 身体挺且有弯曲度，虾节间外壳相互分离。肉质肥厚。 ｜ 122125 ｜ 脂肪酸
+明虾（去壳、去内脏） · 深圳 ｜ 122125 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/122125.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/122125.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/122125.html

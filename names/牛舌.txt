@@ -3,7 +3,7 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082207.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082207.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082207.html
-牛舌 · 上海 · 打碎机粉碎 · 鲜肉、冷藏 ｜ 082211 ｜ 氨基酸
+牛舌（鲜肉、冷藏） · 上海 ｜ 082211 ｜ 氨基酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/082211.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/082211.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/082211.html

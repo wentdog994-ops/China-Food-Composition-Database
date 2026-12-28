@@ -1,5 +1,5 @@
 全脂奶粉（伊利牌）
-全脂奶粉（伊利牌） · 内蒙古 · 数袋等量混合均匀 · 主要原料：牛奶、复合维生素等。无蔗糖 ｜ 102107 ｜ 常规营养、脂肪酸
+全脂奶粉（伊利牌） · 内蒙古 ｜ 102107 ｜ 常规营养、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/102107.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/102107.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/102107.html

@@ -1,5 +1,5 @@
 Dahurian bushclover seeds
-达乌里胡枝子子（鲜）[牛枝子子，豆豆苗子] · 牛枝子子 · 豆豆苗子 · 鲜 ｜ 048014 ｜ 常规营养
+达乌里胡枝子子（鲜）[牛枝子子，豆豆苗子] · 牛枝子子 · 豆豆苗子 ｜ 048014 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/048014.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/048014.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/048014.html

@@ -3,127 +3,127 @@
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192029x.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192029x.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192029x.html
-大豆油（古船） · 数桶混合 · 液态 ｜ 192030 ｜ 脂肪酸
+大豆油（古船） ｜ 192030 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192030.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192030.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192030.html
-大豆油（金龙鱼精炼，一级） · 数桶混合 · 液态 ｜ 192031 ｜ 脂肪酸
+大豆油（金龙鱼精炼，一级） ｜ 192031 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192031.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192031.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192031.html
-大豆油（福临门，一级） · 数桶混合 · 液态 ｜ 192032 ｜ 脂肪酸
+大豆油（福临门，一级） ｜ 192032 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192032.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192032.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192032.html
-大豆油（菜家村，一级） · 数桶混合 · 液态 ｜ 192033 ｜ 脂肪酸
+大豆油（菜家村，一级） ｜ 192033 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192033.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192033.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192033.html
-大豆油（黄龙山） · 数桶混合 · 液态 ｜ 192034 ｜ 脂肪酸
+大豆油（黄龙山） ｜ 192034 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192034.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192034.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192034.html
-大豆油（香满园，一级） · 数桶混合 · 液态 ｜ 192035 ｜ 脂肪酸
+大豆油（香满园，一级） ｜ 192035 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192035.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192035.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192035.html
-大豆油（汇福，一级） · 数桶混合 · 液态 ｜ 192036 ｜ 脂肪酸
+大豆油（汇福，一级） ｜ 192036 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192036.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192036.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192036.html
-大豆油（五湖，一级） · 数桶混合 · 液态 ｜ 192037 ｜ 脂肪酸
+大豆油（五湖，一级） ｜ 192037 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192037.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192037.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192037.html
-大豆油（润之家） · 数桶混合 · 液态 ｜ 192038 ｜ 脂肪酸
+大豆油（润之家） ｜ 192038 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192038.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192038.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192038.html
-大豆油（爱厨） · 数桶混合 · 液态 ｜ 192039 ｜ 脂肪酸
+大豆油（爱厨） ｜ 192039 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192039.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192039.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192039.html
-大豆油（一品龙江） · 数桶混合 · 液态 ｜ 192040 ｜ 脂肪酸
+大豆油（一品龙江） ｜ 192040 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192040.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192040.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192040.html
-大豆油（九三） · 数桶混合 · 液态 ｜ 192041 ｜ 脂肪酸
+大豆油（九三） ｜ 192041 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192041.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192041.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192041.html
-大豆油（德大） · 数桶混合 · 液态 ｜ 192042 ｜ 脂肪酸
+大豆油（德大） ｜ 192042 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192042.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192042.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192042.html
-大豆油（龙克） · 数桶混合 · 液态 ｜ 192043 ｜ 脂肪酸
+大豆油（龙克） ｜ 192043 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192043.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192043.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192043.html
-大豆油（龙克） · 数桶混合 · 液态 ｜ 192044 ｜ 脂肪酸
+大豆油（龙克） ｜ 192044 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192044.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192044.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192044.html
-大豆油（美天，压榨） · 数桶混合 · 液态 ｜ 192045 ｜ 脂肪酸
+大豆油（美天，压榨） ｜ 192045 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192045.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192045.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192045.html
-大豆油（老爷岭） · 数桶混合 · 液态 ｜ 192046 ｜ 脂肪酸
+大豆油（老爷岭） ｜ 192046 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192046.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192046.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192046.html
-大豆油（福来年丰） · 数桶混合 · 液态 ｜ 192047 ｜ 脂肪酸
+大豆油（福来年丰） ｜ 192047 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192047.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192047.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192047.html
-大豆油（散装） · 数桶混合 · 液态 ｜ 192048 ｜ 脂肪酸
+大豆油（散装） ｜ 192048 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192048.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192048.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192048.html
-大豆油（口福） · 数桶混合 · 液态 ｜ 192049 ｜ 脂肪酸
+大豆油（口福） ｜ 192049 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192049.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192049.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192049.html
-大豆油（元宝牌） · 数桶混合 · 液态 ｜ 192050 ｜ 脂肪酸
+大豆油（元宝牌） ｜ 192050 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192050.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192050.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192050.html
-大豆油（鸿鹤） · 数桶混合 · 液态 ｜ 192051 ｜ 脂肪酸
+大豆油（鸿鹤） ｜ 192051 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192051.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192051.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192051.html
-大豆油 · 昌吉（原料） · 数桶混合 · 液态 ｜ 192052 ｜ 脂肪酸
+大豆油 · 昌吉（原料） ｜ 192052 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192052.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192052.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192052.html
-大豆油 · 重庆（原料） · 数桶混合 · 液态 ｜ 192053 ｜ 脂肪酸
+大豆油 · 重庆（原料） ｜ 192053 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192053.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192053.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192053.html
-大豆油 · 广州（原料） · 数桶混合 · 液态 ｜ 192054 ｜ 脂肪酸
+大豆油 · 广州（原料） ｜ 192054 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192054.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192054.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192054.html
-大豆油 · 哈尔滨（原料） · 数桶混合 · 液态 ｜ 192055 ｜ 脂肪酸
+大豆油 · 哈尔滨（原料） ｜ 192055 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192055.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192055.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192055.html
-大豆油 · 连云港（原料） · 数桶混合 · 液态 ｜ 192056 ｜ 脂肪酸
+大豆油 · 连云港（原料） ｜ 192056 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192056.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192056.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192056.html
-大豆油 · 青岛（原料） · 数桶混合 · 液态 ｜ 192057 ｜ 脂肪酸
+大豆油 · 青岛（原料） ｜ 192057 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192057.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192057.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192057.html
-大豆油 · 天津（原料） · 数桶混合 · 液态 ｜ 192058 ｜ 脂肪酸
+大豆油 · 天津（原料） ｜ 192058 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192058.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192058.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192058.html
-大豆油 · 武汉（原料） · 数桶混合 · 液态 ｜ 192059 ｜ 脂肪酸
+大豆油 · 武汉（原料） ｜ 192059 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192059.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192059.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192059.html
-大豆油 · 安徽（原料） · 数桶混合 · 液态 ｜ 192060 ｜ 脂肪酸
+大豆油 · 安徽（原料） ｜ 192060 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192060.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192060.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192060.html

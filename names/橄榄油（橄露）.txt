@@ -1,5 +1,5 @@
 橄榄油（橄露）
-橄榄油（橄露） · 数桶混合 · 液态 ｜ 192204 ｜ 脂肪酸
+橄榄油（橄露） ｜ 192204 ｜ 脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/192204.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/192204.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/192204.html

@@ -1,5 +1,5 @@
 苔菜
-苔菜（干）[苔条，条浒苔] · 苔条 · 条浒苔 · 干制 ｜ 052007 ｜ 常规营养、氨基酸、脂肪酸
+苔菜（干）[苔条，条浒苔] · 苔条 · 条浒苔 ｜ 052007 ｜ 常规营养、氨基酸、脂肪酸
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/052007.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/052007.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/052007.html

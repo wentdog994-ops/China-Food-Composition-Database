@@ -1,5 +1,5 @@
 酸奶疙瘩（新鲜）
-酸奶疙瘩（新鲜） · 鲜 · 新疆 · 数袋混合打碎机搅匀 ｜ 104024 ｜ 常规营养
+酸奶疙瘩（新鲜） · 新疆 ｜ 104024 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104024.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104024.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104024.html

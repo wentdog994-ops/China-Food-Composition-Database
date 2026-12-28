@@ -1,0 +1,5 @@
+蓝鳃太阳鱼（冷藏、去刺、带皮）
+蓝鳃太阳鱼（冷藏、去刺、带皮） ｜ 121142 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121142.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121142.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121142.html

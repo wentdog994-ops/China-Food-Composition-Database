@@ -1,0 +1,5 @@
+去刺雅鱼
+雅鱼（鲜、去刺、带皮） ｜ 121148 ｜ 常规营养、氨基酸
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/121148.txt
+https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/121148.json
+https://wentdog994-ops.github.io/China-Food-Composition-Database/view/121148.html

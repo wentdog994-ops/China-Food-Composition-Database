@@ -1,7 +1,8 @@
 查询编号　045118
 食物编码　045118
 食材ID　FOOD-000322
-名称　大白菜（青口）
+名称　大白菜（青口、生、鲜、去粗根）
+原名　大白菜（青口）
 分类　蔬菜类及制品 / 嫩茎、叶、花菜类
 英文名　Chinese cabbage, *Bok choi*, green leaves and stems, raw
 

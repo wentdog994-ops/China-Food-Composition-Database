@@ -1,5 +1,5 @@
 奶酪（骑士牌）
-奶酪（骑士牌） · 内蒙古 · 数袋等量混合打匀 ｜ 104013 ｜ 常规营养
+奶酪（骑士牌） · 内蒙古 ｜ 104013 ｜ 常规营养
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/text/104013.txt
 https://raw.githubusercontent.com/wentdog994-ops/China-Food-Composition-Database/main/foods/104013.json
 https://wentdog994-ops.github.io/China-Food-Composition-Database/view/104013.html
